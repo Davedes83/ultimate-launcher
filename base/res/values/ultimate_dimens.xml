@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- A row and the space below it -->
+    <dimen name="notifications_widget_row_height">56dp</dimen>
+    <dimen name="notifications_widget_row_radius">18dp</dimen>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="widget_stack_next" type="id" />
+    <item name="widget_stack_previous" type="id" />
+    <item name="widget_stack_edit" type="id" />
+</resources>

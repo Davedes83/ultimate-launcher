@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Part of Ultimate Launcher. License: see LICENSE.md. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FF000000" android:pathData="M37.5,33h9a4.5,4.5 0 0 1 4.5,4.5v9a4.5,4.5 0 0 1 -4.5,4.5h-9a4.5,4.5 0 0 1 -4.5,-4.5v-9a4.5,4.5 0 0 1 4.5,-4.5z"/>
+    <path android:fillColor="#FF000000" android:pathData="M37.5,57h9a4.5,4.5 0 0 1 4.5,4.5v9a4.5,4.5 0 0 1 -4.5,4.5h-9a4.5,4.5 0 0 1 -4.5,-4.5v-9a4.5,4.5 0 0 1 4.5,-4.5z"/>
+    <path android:fillColor="#FF000000" android:pathData="M61.5,57h9a4.5,4.5 0 0 1 4.5,4.5v9a4.5,4.5 0 0 1 -4.5,4.5h-9a4.5,4.5 0 0 1 -4.5,-4.5v-9a4.5,4.5 0 0 1 4.5,-4.5z"/>
+    <path android:strokeColor="#FF000000" android:strokeWidth="5" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M66,49V36M59.5,42.5L66,36L72.5,42.5"/>
+</vector>

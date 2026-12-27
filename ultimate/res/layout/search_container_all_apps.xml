@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<app.ultimatelauncher.search.views.SearchBox xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/search_container_all_apps"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/search_box_container_height"
+    android:focusable="true">
+
+    <View
+        android:id="@+id/search_box_background"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/search_box_height"
+        android:layout_gravity="center"
+        android:background="@drawable/search_pill" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/search_box_height"
+        android:layout_gravity="center"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="2dp">
+
+        <ImageButton
+            android:id="@+id/search_box_icon"
+            style="@style/SearchButton"
+            android:contentDescription="@string/label_search" />
+
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1">
+
+            <TextView
+                android:id="@+id/completion"
+                style="@style/SearchText"
+                android:importantForAccessibility="no"
+                android:textColor="?android:textColorTertiary" />
+
+            <app.ultimatelauncher.search.views.SearchField
+                android:id="@+id/input"
+                style="@style/SearchText"
+                android:focusableInTouchMode="true"
+                android:hint="@string/all_apps_search_bar_hint"
+                android:imeOptions="actionGo|flagNoExtractUi"
+                android:importantForAutofill="no"
+                android:inputType="textNoSuggestions"
+                android:privateImeOptions="bc_search"
+                android:textColor="?android:textColorPrimary"
+                android:textColorHint="?android:textColorTertiary" />
+        </FrameLayout>
+
+        <ImageButton
+            android:id="@+id/search_box_voice"
+            style="@style/SearchButton"
+            android:visibility="gone"
+            android:contentDescription="@string/label_voice_search" />
+
+        <ImageButton
+            android:id="@+id/search_box_lens"
+            style="@style/SearchButton"
+            android:visibility="gone"
+            android:contentDescription="@string/label_lens" />
+
+        <ImageButton
+            android:id="@+id/search_box_clear"
+            style="@style/SearchButton"
+            android:visibility="gone"
+            android:contentDescription="@string/search_input_action_clear_results"
+            android:src="@drawable/ic_close" />
+    </LinearLayout>
+</app.ultimatelauncher.search.views.SearchBox>

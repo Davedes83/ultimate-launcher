@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The buttons under the recent apps. RecentsButtons fills the row; Android's part of it needs the views that are here. -->
+<app.ultimatelauncher.recents.RecentsButtons xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center_horizontal|bottom"
+    android:theme="?attr/overviewActionsContainerStyle">
+
+    <LinearLayout
+        android:id="@+id/action_buttons"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/overview_actions_height"
+        android:layout_gravity="bottom|center_horizontal"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/action_screenshot"
+            style="?attr/overviewActionButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/action_split"
+            style="?attr/overviewActionButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/action_split"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/action_save_app_pair"
+        style="?attr/overviewActionButtonStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:text="@string/action_save_app_pair"
+        android:visibility="gone" />
+</app.ultimatelauncher.recents.RecentsButtons>

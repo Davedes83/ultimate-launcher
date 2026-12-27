@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright 2021, Lawnchair
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+
+<resources>
+    <string name="calendar_component_name" translatable="false">com.google.android.calendar/com.android.calendar.AllInOneActivity</string>
+    <dimen name="settingslib_preferred_minimum_touch_target">48dp</dimen>
+    <string-array name="dynamic_calendar_components_name">
+        <item>com.android.calendar</item>
+        <item>com.blackberry.calendar</item>
+        <item>com.huawei.calendar</item>
+        <item>com.mi.calendar.agenda</item>
+        <item>com.oneplus.calendar</item>
+        <item>com.samsung.android.calendar</item>
+        <item>com.simplemobiletools.calendar.pro</item>
+        <item>com.xiaomi.calendar</item>
+        <item>org.lineageos.etar</item>
+        <item>org.withouthat.acalendarplus</item>
+        <item>org.withouthat.acalendar</item>
+        <item>ws.xsoh.etar</item>
+    </string-array>
+    <!-- String representing the intent for search on the apps market. To specify a query, add
+    q=<query> to the data to the intent -->
+    <string name="market_search_intent" translatable="false">market://search?c=apps</string>
+    <string name="icon_packs_intent_name" translatable="false">app.lawnchair.icons.THEMED_ICON</string>
+    <string name="clock_component_name" translatable="false">com.google.android.deskclock/com.android.deskclock.DeskClock</string>
+    <string name="main_process_initializer_class" translatable="false">app.ultimatelauncher.StartUp</string>
+    <string name="task_overlay_factory_class" translatable="false">app.ultimatelauncher.recents.RecentsOverlays</string>
+    <string name="wallpaper_picker_package" translatable="false">com.android.wallpaper</string>
+    <string name="wallpaper_picker_package_alt" translatable="false">com.google.android.apps.wallpaper</string>
+
+    <bool name="config_header_protection_supported">true</bool>
+
+    <string-array name="filtered_components">
+        <!-- Voice search -->
+        <item>com.google.android.googlequicksearchbox/.VoiceSearchActivity</item>
+        <!-- GNL -->
+        <item>com.google.android.launcher/.StubApp</item>
+        <!-- Action Services -->
+        <item>com.google.android.as/com.google.android.apps.miphone.aiai.allapps.main.MainDummyActivity</item>
+        <!-- Ultimate Launcher -->
+        <item>@string/launcher_component</item>
+    </string-array>
+
+    <dimen name="page_indicator_dot_size_v2">6dp</dimen>
+
+    <!-- Which QSB search provider to use by default -->
+    <string name="config_default_qsb_search_provider_id" translatable="false">google</string>
+
+    <!-- Which calendar to use on smartspace by default -->
+    <string name="config_default_smart_space_calendar" translatable="false">gregorian</string>
+
+    <item name="page_indicator_height_factor" type="dimen" format="float">1.0</item>
+
+    <!-- The max scale for the wallpaper when it's zoomed in -->
+    <item name="config_wallpaperMaxScale" format="float" type="dimen">1.10</item>
+
+    <attr name="isOldGrid" format="boolean" />
+</resources>
