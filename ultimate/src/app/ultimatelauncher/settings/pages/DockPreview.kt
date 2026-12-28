@@ -34,7 +34,7 @@ internal fun DockPreview() {
     val look = listOf(
         s.isHotseatEnabled, s.hasDockSearch, s.hasTwoSearchParts, s.firstSearchTarget, s.secondSearchTarget, s.firstSearchShare, s.showSearchNames, s.dockSearchStyle, s.dockSearchGlass.tone, s.dockSearchGlass.transparency, s.dockGlass.tone, s.dockGlass.transparency, s.hotseatColumns, s.hotseatColumnsUnfolded, s.hotseatRows, s.dockPages, s.themedHotseatQsb, s.hotseatQsbCornerRadius,
         s.hotseatQsbAlpha, s.hotseatQsbStrokeWidth, s.hotseatBottomFactor, s.strokeColorStyle, s.enableLabelInDock, s.hotseatBG, s.hotseatBGAlpha,
-        s.hotseatBGHorizontalInsetLeft, s.hotseatBGVerticalInsetTop, s.hotseatBGHorizontalInsetRight, s.hotseatBGVerticalInsetBottom, s.pageIndicatorHeightFactor,
+        s.hotseatBGHorizontalInsetLeft, s.hotseatBGVerticalInsetTop, s.hotseatBGHorizontalInsetRight, s.hotseatBGVerticalInsetBottom, s.pageIndicatorHeightFactor, s.dockSideSpace,
         s.hotseatBackgroundColor, s.dockStyle, s.dockPictureVersion, s.dockShadow, s.hotseatBackgroundCornerRadius,
     ).map { it.asState().value }
     Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {

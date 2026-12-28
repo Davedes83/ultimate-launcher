@@ -9,7 +9,7 @@ import android.view.MotionEvent
 import android.view.View
 import android.view.ViewTreeObserver
 import androidx.lifecycle.lifecycleScope
-import app.ultimatelauncher.HiddenStatusBar
+import app.ultimatelauncher.HiddenBars
 import app.ultimatelauncher.appcare.SpeedBumps
 import app.ultimatelauncher.backup.LayoutHistory
 import app.ultimatelauncher.backup.ScheduledBackup
@@ -134,7 +134,7 @@ class HomeActivity : QuickstepLauncher() {
         settings.useInternet.onChange(this) { Updates.update(this) }
         lifecycle.addObserver(ModeSwitcher(this))
 
-        if (!settings.showStatusBar.value) HiddenStatusBar(this).start()
+        HiddenBars.startIfNeeded(this)
         WallpaperDim.start(this)
         SoftWallpaper.start(this, rootView)
         settings.overrideWindowCornerRadius.observe(this) { QuickStepContract.sHasCustomCornerRadius = it }
@@ -262,7 +262,16 @@ class HomeActivity : QuickstepLauncher() {
 
     private fun dispatchToHome(ev: MotionEvent): Boolean {
         if (ev.actionMasked == MotionEvent.ACTION_DOWN) SpeedTest.stop()
+        val wasTaken = bottomEdgeSwipe.isOwnTouch
         bottomEdgeSwipe.onWindowTouch(ev)
+        if (bottomEdgeSwipe.isOwnTouch) {
+            if (!wasTaken) MotionEvent.obtain(ev).run {
+                action = MotionEvent.ACTION_CANCEL
+                super.dispatchTouchEvent(this)
+                recycle()
+            }
+            return true
+        }
         return reachMode.onTouchEvent(ev) || wallpaperView.onTouchEvent(ev) || super.dispatchTouchEvent(ev)
     }
 

@@ -128,12 +128,15 @@ import com.android.launcher3.widget.PendingAddShortcutInfo;
 import com.androidinternal.graphics.ColorUtils;
 
 import app.ultimatelauncher.widgets.popup.FolderWidgetView;
+import app.ultimatelauncher.folder.InnerFolders;
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Comparator;
+import java.util.IdentityHashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.Objects;
 import java.util.StringJoiner;
 import java.util.stream.Collectors;
@@ -307,6 +310,12 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
     private @Nullable FolderGlass mGlass;
 
     UltimateSettings preferenceManager2;
+
+    // The icons of the folders in this one, by their folder
+    private static final int INNER_OPEN_DELAY = 450;
+    private final Map<FolderInfo, FolderIcon> mInnerIcons = new IdentityHashMap<>();
+    // Where a dragged app goes if it's dropped now, instead of into this folder
+    private @Nullable FolderIcon mInnerTarget;
 
     /**
      * Used to inflate the Workspace from XML.
@@ -555,7 +564,13 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
     @Override
     public void onDragEnd() {
         if (mIsExternalDrag && mIsDragInProgress) {
-            completeDragExit();
+            if (isBehind()) {
+                // It went into the folder in front of this one
+                rearrangeChildren();
+                clearDragInfo();
+            } else {
+                completeDragExit();
+            }
         }
         mIsDragInProgress = false;
         mActivityContext.getDragController().removeDragListener(this);
@@ -706,6 +721,7 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
         reapplyItemInfo();
         // In case any children didn't come across during loading, clean up the folder accordingly
         mFolderIcon.post(() -> {
+            InnerFolders.tidy(this);
             if (getItemCount() <= 1) {
                 replaceFolderWithFinalItem();
             }
@@ -859,6 +875,9 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
         closeOpenFolder(openFolder);
 
         openGlass();
+        animate().cancel();
+        setAlpha(1);
+        if (getOuter() != null) getOuter().setBehind(true, true);
         mContent.bindItems(items);
         mContent.setCanAnnouncePageDescriptionForFolder(true);
         closeWidget(false);
@@ -986,7 +1005,7 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
         if (mGlass == null) return;
         FolderGlass.applyTextColor(mFolderName);
         FolderGlass.applyTextColor(mPageIndicator);
-        mGlass.fadeHomeScreen(true, true);
+        if (getOuter() == null) mGlass.fadeHomeScreen(true, true);
     }
 
     private void releaseGlass() {
@@ -1039,7 +1058,7 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
      */
     @VisibleForTesting
     boolean closeOpenFolder(Folder openFolder) {
-        if (openFolder != null && openFolder != this) {
+        if (openFolder != null && openFolder != this && openFolder != getOuter()) {
             // Close any open folder before opening a folder.
             openFolder.close(true);
             return true;
@@ -1054,6 +1073,9 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
 
     @Override
     protected void handleClose(boolean animate) {
+        closeInnerFolders();
+        setBehind(false, false);
+        if (getOuter() != null) getOuter().setBehind(false, animate);
         closeWidget(animate);
         mContent.setCanAnnouncePageDescriptionForFolder(false);
         if (!animate && mCurrentAnimator != null && mCurrentAnimator.isRunning()) {
@@ -1118,7 +1140,7 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
         mContent.snapToPageImmediately(mContent.getDestinationPage());
 
         cancelRunningAnimations();
-        if (mGlass != null) mGlass.fadeHomeScreen(false, true);
+        if (mGlass != null && getOuter() == null) mGlass.fadeHomeScreen(false, true);
         AnimatorSet animatorSet = getFolderAnimationManager()
                 .createAnimatorSet(/* isOpening */ false);
 
@@ -1161,7 +1183,7 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
 
     private void closeComplete(boolean wasAnimated) {
         mIsOpen = false;
-        if (mGlass != null && !wasAnimated) mGlass.fadeHomeScreen(false, false);
+        if (mGlass != null && !wasAnimated && getOuter() == null) mGlass.fadeHomeScreen(false, false);
         releaseGlass();
 
         // TODO: Clear all active animations.
@@ -1205,7 +1227,9 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
         }
         mSuppressFolderDeletion = false;
         clearDragInfo();
+        setInnerTarget(null, null);
         setState(STATE_CLOSED);
+        if (getOuter() != null) getOuter().takeOverDrag();
         mContent.setCurrentPage(0);
 
         if (Flags.enableExpressiveFolderExpansion()) {
@@ -1218,7 +1242,7 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
     public boolean acceptDrop(DragObject d) {
         // App drawer folders are not backed by the launcher model, so dropping
         // into them would write through ModelWriter and crash (#7127).
-        return !isInAppDrawer() && willAcceptItemType(d.dragInfo.itemType);
+        return !isInAppDrawer() && (d.dragSource == this || InnerFolders.accepts(getContext(), mInfo, d.dragInfo));
     }
 
     public void onDragEnter(DragObject d) {
@@ -1253,11 +1277,22 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
         }
         final float[] r = new float[2];
         mTargetRank = getTargetRank(d, r);
+        // What's dropped now still goes there
+        if (isInnerOpening()) return;
+        setInnerTarget(InnerFolders.findTarget(this, d, r), d.dragInfo);
+        if (mInnerTarget != null) {
+            // The others stay where they are, or this folder would move away
+            mReorderAlarm.cancelAlarm();
+            mPrevTargetRank = -1;
+            return;
+        }
 
         if (mTargetRank != mPrevTargetRank) {
             mReorderAlarm.cancelAlarm();
             mReorderAlarm.setOnAlarmListener(mReorderAlarmListener);
-            mReorderAlarm.setAlarm(REORDER_DELAY);
+            // There has to be enough time to get to the middle of a folder
+            mReorderAlarm.setAlarm(InnerFolders.isClose(this, d, r)
+                    ? 3 * REORDER_DELAY : REORDER_DELAY);
             mPrevTargetRank = mTargetRank;
 
             if (d.stateAnnouncer != null) {
@@ -1336,6 +1371,8 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
     }
 
     public void onDragExit(DragObject d) {
+        // Before a drop, this is still needed
+        if (!d.dragComplete) setInnerTarget(null, null);
         // We only close the folder if this is a true drag exit, ie. not because
         // a drop has occurred above the folder.
         if (!d.dragComplete) {
@@ -1374,6 +1411,11 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
             if (mDeleteFolderOnDropCompleted && !mItemAddedBackToSelfViaIcon
                     && target != this) {
                 replaceFolderWithFinalItem();
+            }
+            // It's somewhere else now, so nobody needs the outer folder anymore
+            if (getOuter() != null && getOuter().isOpen() && target != this
+                    && target != getOuter()) {
+                getOuter().close(true);
             }
         } else if (!isInAppDrawer()) {
             // App drawer folders keep the dragged item (see onDragStart), so there is
@@ -1453,7 +1495,7 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
     }
 
     public boolean isDropEnabled() {
-        return mState != STATE_ANIMATING && !isInAppDrawer();
+        return mState != STATE_ANIMATING && !isInAppDrawer() && (!isBehind() || isInnerOpening());
     }
 
     private void centerAboutIcon() {
@@ -1584,7 +1626,118 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
         return mInfo.getContents().size();
     }
 
+    // Folders inside this one
+
+    /** The folder that this one is in, or null if it's on the home screen itself. */
+    @Nullable
+    public Folder getOuter() {
+        return mFolderIcon == null ? null : mFolderIcon.getOuterFolder();
+    }
+
+    /** The icon of a folder in this one. */
+    public FolderIcon getInnerIcon(FolderInfo inner) {
+        FolderIcon icon = mInnerIcons.get(inner);
+        return icon == null ? createInnerIcon(inner) : icon;
+    }
+
+    /** Like {@link #getInnerIcon(FolderInfo)}, with everything as it is now. */
+    public FolderIcon createInnerIcon(FolderInfo inner) {
+        FolderIcon icon = FolderIcon.inflateInnerIcon(this, inner);
+        mInnerIcons.put(inner, icon);
+        return icon;
+    }
+
+    /** Opens this folder, and then the one in it. */
+    public void animateOpenWith(FolderInfo inner) {
+        animateOpen();
+        postDelayed(() -> {
+            if (mIsOpen && mInfo.getContents().contains(inner)) getInnerIcon(inner).getFolder().animateOpen();
+        }, INNER_OPEN_DELAY);
+    }
+
+    /** Whether a folder in this one is open, so that this one can't be seen. */
+    private boolean isBehind() {
+        return mInnerIcons.values().stream().anyMatch(icon -> icon.mFolder != null
+                && (icon.mFolder.mIsOpen || icon.mFolder.mState == STATE_ANIMATING));
+    }
+
+    /** Whether a folder in this one is about to open, because something was held over it. */
+    private boolean isInnerOpening() {
+        return mInnerTarget != null && mInnerTarget.mFolder != null && mInnerTarget.mFolder.mIsOpen
+                && mInnerTarget.mFolder.mState == STATE_ANIMATING;
+    }
+
+    private void closeInnerFolders() {
+        for (FolderIcon icon : new ArrayList<>(mInnerIcons.values())) {
+            if (icon.mFolder == null) continue;
+            if (icon.mFolder.mIsOpen) {
+                icon.mFolder.close(false);
+            } else {
+                icon.mFolder.cancelRunningAnimations();
+            }
+        }
+    }
+
+    /** Makes room for a folder in this one, or comes back when that closes. */
+    private void setBehind(boolean isBehind, boolean animate) {
+        animate().cancel();
+        float alpha = isBehind ? 0 : 1;
+        if (animate) {
+            animate().alpha(alpha).setDuration(isBehind ? 120 : 200);
+        } else {
+            setAlpha(alpha);
+        }
+    }
+
+    /** Something was dragged out of a folder in this one. Now it can be dropped here, or be dragged further out. */
+    private void takeOverDrag() {
+        if (!mIsOpen || mIsDragInProgress
+                || !mActivityContext.getDragController().isDragging()) return;
+        mIsExternalDrag = true;
+        mIsDragInProgress = true;
+        mActivityContext.getDragController().addDragListener(this);
+        ArrayList<View> views = new ArrayList<>(getIconsInReadingOrder());
+        mEmptyCellRank = views.size();
+        views.add(null);    // Add an empty spot at the end
+        mContent.arrangeChildren(views);
+        mItemsInvalidated = true;
+        centerAboutIcon();
+        requestLayout();
+        mContent.snapToPage(mEmptyCellRank / mContent.itemsPerPage());
+        mActivityContext.getDragController().forceTouchMove();
+    }
+
+    private void setInnerTarget(@Nullable FolderIcon icon, @Nullable ItemInfo item) {
+        if (icon == mInnerTarget) return;
+        if (mInnerTarget != null) mInnerTarget.onDragExit();
+        mInnerTarget = icon;
+        if (icon != null) icon.onDragEnter(item);
+    }
+
+    private void dropIntoInnerFolder(DragObject d) {
+        FolderIcon target = mInnerTarget;
+        setInnerTarget(null, null);
+        mReorderAlarm.cancelAlarm();
+        target.onDrop(d, false /* itemReturnedOnFailedDrop */);
+        mIsExternalDrag = false;
+        mIsDragInProgress = false;
+        mItemsInvalidated = true;
+        rearrangeChildren();
+        Launcher launcher = mLauncherDelegate.getLauncher();
+        if (launcher != null && !launcher.isInState(EDIT_MODE)) {
+            launcher.getStateManager().goToState(NORMAL, SPRING_LOADED_EXIT_DELAY);
+        }
+        // Only the folder in it is left
+        if (getItemCount() <= 1) post(() -> close(true));
+    }
+
     void replaceFolderWithFinalItem() {
+        if (getOuter() != null) {
+            mDestroyed = InnerFolders.dissolve(this);
+            return;
+        }
+        // The one in it is still open if the last other app was dropped there
+        if (mIsOpen && isBehind()) close(false);
         // App drawer folders are not on the workspace, so there is no cell to put the
         // final item in (crashes in addInScreen). They may legitimately hold a single app when
         // "Hide single-app folders" is off, so keep them as folders.
@@ -1634,6 +1787,10 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
 
     @Override
     public void onDrop(DragObject d, DragOptions options) {
+        if (mInnerTarget != null) {
+            dropIntoInnerFolder(d);
+            return;
+        }
         // If the icon was dropped while the page was being scrolled, we need to compute
         // the target location again such that the icon is placed of the final page.
         if (!mContent.rankOnCurrentPage(mEmptyCellRank)) {
@@ -1763,7 +1920,7 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
 
     /** Add an app or shortcut for a specified rank */
     public void addFolderContent(ItemInfo item, int rank, boolean animate) {
-        if (!willAcceptItemType(item.itemType)) {
+        if (!willAcceptItemType(item.itemType) && !(item instanceof FolderInfo)) {
             throw new RuntimeException("tried to add an illegal type into a folder");
         }
 

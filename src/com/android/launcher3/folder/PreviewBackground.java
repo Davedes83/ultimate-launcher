@@ -55,6 +55,7 @@ import com.android.launcher3.graphics.ShapeDelegate;
 import com.android.launcher3.graphics.ThemeManager;
 import com.android.launcher3.views.ActivityContext;
 
+import app.ultimatelauncher.folder.InnerFolders;
 import app.ultimatelauncher.colors.LauncherColors;
 import app.ultimatelauncher.glass.FolderGlass;
 
@@ -194,7 +195,9 @@ public class PreviewBackground extends DelegatedCellDrawing {
                 ? FolderGlass.create(icon, icon.isInAppDrawer()) : null;
 
         mStrokeColor = LauncherColors.folderOutline(context);
-        mBgColor = LauncherColors.folderIcon(context);
+        mBgColor = invalidateDelegate instanceof FolderIcon icon && icon.getOuterFolder() != null
+                ? InnerFolders.getPlateColor(LauncherColors.folder(context))
+                : LauncherColors.folderIcon(context);
 
         DeviceProfile grid = activity.getDeviceProfile();
         // Find the correct icon size depending on which parent owned them

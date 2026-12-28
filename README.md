@@ -39,6 +39,7 @@ and you can bring your home screen along from the launcher that you use now.
 
 ### Home screen
 - Your own number of rows and columns, and apps and folders that can be large, wide or tall. Apps in a large folder open with one tap
+- Folders inside folders, if you like it tidy
 - Move, hide and add pages in the page manager, and choose the one that the home button opens
 - Stack several widgets in one place and swipe between them
 - Date, weather, rain, appointments, alarms and music at the top of the first page
@@ -74,6 +75,7 @@ and you can bring your home screen along from the launcher that you use now.
 
 ### Its look
 - Icon packs, icon shapes, themed icons for every app, fonts and colors
+- Dark icons: the same symbols and colors on a black background, always or together with dark mode
 - Clear, frosted or liquid glass, or plain colors, for the dock, folders, widgets, menus and app drawer
 - Complete themes if you don't want to choose each part yourself: ready-made, random, or made from your wallpaper
 

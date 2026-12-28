@@ -49,6 +49,7 @@ import com.android.launcher3.graphics.PathWrapper;
 import com.android.launcher3.keyboard.ViewGroupFocusHelper;
 import com.android.launcher3.model.data.AppInfo;
 import com.android.launcher3.model.data.AppPairInfo;
+import com.android.launcher3.model.data.FolderInfo;
 import com.android.launcher3.model.data.ItemInfo;
 import com.android.launcher3.model.data.ItemInfoWithIcon;
 import com.android.launcher3.model.data.WorkspaceItemInfo;
@@ -348,6 +349,10 @@ public class FolderPagedView extends PagedView<PageIndicatorDots> implements Cli
             // TODO (b/332607759): Make view cache work with app pair icons
             icon = AppPairIcon.inflateIcon(R.layout.folder_app_pair, ActivityContext.lookupContext(
                     getContext()), null , api, BubbleTextView.DISPLAY_FOLDER);
+        } else if (item instanceof FolderInfo inner) {
+            FolderIcon innerIcon = mFolder.createInnerIcon(inner);
+            FolderGlass.applyTextColor(innerIcon.getFolderName());
+            icon = innerIcon;
         } else {
             if (mFolder.isInAppDrawer()) {
                 icon = mViewCache.getView(R.layout.all_apps_folder_application, getContext(), null);
@@ -369,7 +374,7 @@ public class FolderPagedView extends PagedView<PageIndicatorDots> implements Cli
             }
         }
 
-        if (!mFolder.isInAppDrawer()) FolderGlass.applyTextColor(icon);
+        if (!mFolder.isInAppDrawer() && !(icon instanceof FolderIcon)) FolderGlass.applyTextColor(icon);
 
         icon.setOnClickListener(mFolder.mActivityContext.getItemOnClickListener());
         icon.setOnLongClickListener(mFolder);

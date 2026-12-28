@@ -7,7 +7,9 @@ import android.content.pm.PackageManager
 import android.content.res.Resources
 import android.graphics.drawable.BitmapDrawable
 import android.graphics.drawable.Drawable
+import android.graphics.drawable.InsetDrawable
 import android.graphics.drawable.LayerDrawable
+import app.ultimatelauncher.settings.UltimateSettings
 import com.android.launcher3.R
 import com.android.launcher3.dagger.ApplicationContext
 import com.android.launcher3.dagger.LauncherAppComponent
@@ -49,8 +51,22 @@ class IconPacks @Inject constructor(@ApplicationContext private val context: Con
             ClockDrawableWrapper.forHands(hands, picture)?.let { return it }
             if (picture is LayerDrawable) ClockDrawableWrapper.showTime(hands, picture.mutate() as LayerDrawable)
         }
-        return keep(picture)
+        return keep(picture).withSymbols(getSymbolScale(pack))
     }
+
+    private fun getSymbolScale(pack: IconPack) = pack.symbolScale * UltimateSettings.get(context).packSymbolSize.value
+
+    private fun Drawable.withSymbols(scale: Float): Drawable {
+        if (scale == 1f || this !is ShapedIcon) return this
+        val symbol = foreground ?: return this
+        // Pictures fill the whole icon, and no symbol may be cut off
+        val size = SymbolSize.measure(this) ?: return this
+        val fitting = SymbolSize.limit(scale, size)
+        return ShapedIcon(background, InsetDrawable(symbol, (1 - fitting) / 2), themedLayer)
+    }
+
+    /** A saved icon of the pack is only used as long as this stays the same. */
+    fun getState(packageName: String): String? = get(packageName)?.let { "${it.id}*${getSymbolScale(it)}" }
 
     private fun loadFromApp(name: String, density: Int): Drawable? {
         val app = ComponentKey.fromString(name) ?: return null

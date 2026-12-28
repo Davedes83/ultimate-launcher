@@ -77,6 +77,7 @@ import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.core.view.ViewCompat;
 
+import app.ultimatelauncher.folder.InnerFolders;
 import app.ultimatelauncher.apps.ItemHost;
 import app.ultimatelauncher.widgets.WidgetMenu;
 import com.android.app.animation.Interpolators;
@@ -2610,7 +2611,8 @@ public class Workspace<T extends View & PageIndicator> extends PagedView<T>
         if (mDragMode == DRAG_MODE_CREATE_FOLDER) {
             mCreateUserFolderOnDrop = true;
         } else if (mDragMode == DRAG_MODE_ADD_TO_FOLDER) {
-            mAddToExistingFolderOnDrop = true;
+            mAddToExistingFolderOnDrop = mDragOverFolderIcon == null
+                    || mDragOverFolderIcon.isReadyFor(d.dragInfo);
         }
 
         // Reset the previous drag target
@@ -3843,6 +3845,7 @@ public class Workspace<T extends View & PageIndicator> extends PagedView<T>
                     }
                 } else if (child instanceof FolderIcon folderIcon) {
                     FolderInfo folderInfo = (FolderInfo) info;
+                    InnerFolders.removeMatching(folderIcon.getFolder(), matcher);
                     ItemInfo[] matches = folderInfo.getContents().stream()
                             .filter(matcher)
                             .toArray(ItemInfo[]::new);

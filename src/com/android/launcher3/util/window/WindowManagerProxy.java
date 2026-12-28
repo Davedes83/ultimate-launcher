@@ -63,6 +63,8 @@ import com.android.launcher3.util.DisplayController;
 import com.android.launcher3.util.NavigationMode;
 import com.android.launcher3.util.WindowBounds;
 
+import app.ultimatelauncher.settings.UltimateSettings;
+
 import java.util.ArrayList;
 import java.util.List;
 
@@ -175,6 +177,11 @@ public class WindowManagerProxy {
                 oldInsets, outInsets);
     }
 
+    /** The home screen uses its space then. It's the same before Android has hidden it, so nothing jumps. */
+    private static boolean isNavigationBarHidden(Context context) {
+        return !UltimateSettings.get(context).getShowNavigationBar().getValue();
+    }
+
     WindowInsets normalizeWindowInsets(Context context, boolean taskbarShownOnHome,
             WindowInsets oldInsets, Rect outInsets) {
         if (!Utilities.ATLEAST_R || !mTaskbarDrawnInProcess) {
@@ -210,6 +217,9 @@ public class WindowManagerProxy {
                 case Surface.ROTATION_90 -> rightNav = navBarWidth;
                 case Surface.ROTATION_270 -> leftNav = navBarWidth;
             }
+        }
+        if (isNavigationBarHidden(context)) {
+            leftNav = rightNav = bottomNav = 0;
         }
         Insets newNavInsets = Insets.of(leftNav, navInsets.top, rightNav, bottomNav);
         insetsBuilder.setInsets(WindowInsets.Type.navigationBars(), newNavInsets);
@@ -364,6 +374,9 @@ public class WindowManagerProxy {
         navbarWidthLandscape = isTabletOrGesture
                 ? 0
                 : getDimenByName(systemRes, NAVBAR_LANDSCAPE_LEFT_RIGHT_SIZE);
+        if (isNavigationBarHidden(context)) {
+            navBarHeightPortrait = navBarHeightLandscape = navbarWidthLandscape = 0;
+        }
 
         List<WindowBounds> result = new ArrayList<>(4);
         Point tempSize = new Point();

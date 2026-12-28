@@ -48,6 +48,7 @@ import app.ultimatelauncher.glass.GlassTint
 import app.ultimatelauncher.glass.GlassTone
 import app.ultimatelauncher.grid.Sideways
 import app.ultimatelauncher.icons.Corners
+import app.ultimatelauncher.icons.DarkIcons
 import app.ultimatelauncher.icons.IconShape
 import app.ultimatelauncher.online.Place
 import app.ultimatelauncher.online.weather.WeatherSource
@@ -179,6 +180,7 @@ class UltimateSettings private constructor(private val context: Context) {
      * so it comes back once.
      */
     val showStatusBar = own.flag("status_bar_visible", true, LAUNCHER)
+    val showNavigationBar = own.flag("navigation_bar_visible", true, LAUNCHER) { DisplayController.INSTANCE.get(context).notifyConfigChange() }
     val darkStatusBar = own.flag("dark_status_bar", false)
     val statusBarClock = own.flag("status_bar_clock", false, GRID)
 
@@ -214,6 +216,9 @@ class UltimateSettings private constructor(private val context: Context) {
     val hotseatColumnsUnfolded = shared.number("pref_hotseatColumnsUnfolded", { gridSize.dockColumnsUnfolded }, GRID)
     val hotseatRows = shared.number("pref_hotseatRows", 1, GRID)
     val dockPages = shared.number("pref_dockPages", 1, GRID)
+
+    /** How much more space than usual there is next to the first and the last icon in the dock, in dp. */
+    val dockSideSpace = own.number("dock_side_space", 0, GRID)
     val hotseatBottomFactor = own.decimal("hotseat_bottom_factor", 1f, GRID)
     val enableLabelInDock = own.flag("enable_label_dock", false, GRID)
 
@@ -289,6 +294,9 @@ class UltimateSettings private constructor(private val context: Context) {
     val customFolderShape = own.customShape("custom_folder_shape") { folderShape.set(it) }
     val folderIconStyle = own.choice("folder_icon_style", FolderIconStyle.GRID, GRID)
     val openFolderStyle = own.choice("open_folder_style", OpenFolderStyle.GRID)
+
+    /** Whether folders can be moved into others. The ones that are in one already stay there. */
+    val foldersInFolders = own.flag("folders_in_folders", false)
     val folderAnimationSpeed = own.choice("folder_animation_speed", FolderSpeed.NORMAL)
     val folderColor = own.color("folder_color", ColorSource.Automatic, GRID)
     val folderPreviewBackgroundOpacity = own.decimal("folder_preview_background_opacity", 1f, GRID)
@@ -303,6 +311,9 @@ class UltimateSettings private constructor(private val context: Context) {
     // Icons and names
 
     val iconPackPackage = shared.text("pref_iconPackPackage", "", ICONS)
+
+    /** The symbols on the icons of a pack, compared to the size that fits to other apps. */
+    val packSymbolSize = own.decimal("icon_pack_symbol_size", 1f, ICONS)
     val useIconPackFrame = own.flag("icon_pack_frame", true, ICONS)
 
     /** Whether calendars show today's date, also if their own icon always shows the same one. */
@@ -316,6 +327,8 @@ class UltimateSettings private constructor(private val context: Context) {
     val transparentIconBackground = shared.flag("prefs_transparentIconBackground", false)
     val shadowBGIcons = shared.flag("pref_shadowBGIcons", true)
     val coloredBackgroundLightness = shared.decimal("pref_coloredBackgroundLightness", 1f)
+    /** The symbols stay the same, but the background is black. */
+    val darkIcons = own.choice("dark_icons", DarkIcons.OFF)
     val iconShape = own.shape("icon_shape")
     val customIconShape = own.customShape("custom_icon_shape") { iconShape.set(it) }
     val alwaysReloadIcons = own.flag("always_reload_icons", true)
@@ -650,7 +663,7 @@ class UltimateSettings private constructor(private val context: Context) {
      */
     val look: List<Setting<*>> = buildList {
         addAll(listOf(themeWallpapers, launcherTheme, pureBlack, accentColor, colorStyle, dimWallpaper))
-        addAll(listOf(customIconShape, iconShape, iconPackPackage, useIconPackFrame, themedIconPackPackage, themedIcons, drawerThemedIcons, forceIconMonochrome, prioritizeThemedIconSource))
+        addAll(listOf(customIconShape, iconShape, iconPackPackage, packSymbolSize, useIconPackFrame, themedIconPackPackage, themedIcons, drawerThemedIcons, forceIconMonochrome, prioritizeThemedIconSource))
         addAll(listOf(wrapAdaptiveIcons, transparentIconBackground, shadowBGIcons, coloredBackgroundLightness))
         addAll(listOf(homeIconSizeFactor, showIconLabelsOnHomeScreen, homeIconLabelSizeFactor, workspaceTextColor, homePageEffect, smartspacePosition, glanceStyle))
         addAll(widgetGlass.settings + widgetColor + replaceWidgetBackground + roundedWidgets + widgetCorners)

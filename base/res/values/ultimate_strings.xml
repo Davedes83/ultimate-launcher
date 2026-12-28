@@ -805,6 +805,13 @@
     <string name="whats_new_earlier">Show earlier changes</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>Folders inside folders\nPut a folder into another one: drag it there and hold it for a moment, or hold it and tap \u201cMove into a folder\u201d. It opens in the same place, and back brings you to the folder around it. You turn it on under \u201cFolders\u201d.</item>
+        <item>Dark icons\nYour icons can get a black background and still look the same: symbols keep their colors, white ones get the color that was behind them. They change together with dark mode, or stay dark all the time. You find it under \u201cIcons\u201d.</item>
+        <item>Hide the navigation bar\nThe line or the buttons at the bottom can now disappear from the home screen, and the dock uses the space. A swipe up from the bottom edge brings them back for a moment. You find it under \u201cHome screen\u201d.</item>
+        <item>More room for your dock\nIts background can now go all the way to the edges of the screen, and its icons have a space of their own beside them. The space at the sides of the home screen no longer changes the app drawer, which has its own.</item>
+        <item>The dock background is easier to find\nIts switch is now always on the page \u201cDock\u201d, also while everything has the same look, and turning it off works there too.</item>
+        <item>Icon packs with small symbols\nSome icon packs, like Monocons, leave a lot of space around their symbols, so they looked smaller than your other icons. The launcher now notices this and makes them larger. A new slider below the icon packs changes the size further.</item>
+        <item>Smartspacer fits every grid\nIts text was cut off at the start on home screens with many rows.</item>
         <item>You hear about new versions\nOnce a day, the launcher asks GitHub if there is a new version, and shows a notification that opens the download. You can also look yourself under \u201cAbout\u201d, or turn it off under \u201cInternet\u201d.</item>
         <item>Discover opens with your scroll effect\nWhen you swipe to Google Discover, the home screen now leaves with your finger like any other page, with the scroll effect that you chose under \u201cHome screen\u201d, and the next page comes in the same way. Google then opens on it. The info page does this too, also on the way back.</item>
         <item>Version 1.0\nThe first complete version. Thank you to everyone who tried the launcher on the way here!</item>
@@ -953,6 +960,11 @@
     <string name="folder_in_it">In this folder</string>
     <string name="folder_show_used">Show apps from other folders</string>
     <string name="folder_hide_used">Hide apps from other folders</string>
+    <string name="dark_icons">Dark icons</string>
+    <string name="dark_icons_description">The same symbols and colors on a black background. Not for themed icons and icons that you chose yourself.</string>
+    <string name="dark_icons_off">Off</string>
+    <string name="dark_icons_in_dark_mode">In dark mode</string>
+    <string name="dark_icons_always">Always</string>
     <string name="themed_icons_group">Which icons</string>
     <string name="show_component_names">Show technical app names</string>
     <string name="show_component_names_description">When you change the name or icon of an app</string>
@@ -1064,6 +1076,8 @@
 
     <!-- Icons -->
     <string name="icon_pack_frame_label">Same style for all icons</string>
+    <string name="icon_pack_symbol_size">Size of the symbols</string>
+    <string name="icon_pack_symbol_size_description">Only for icons of the pack that have a symbol on a background. At 100%, they\u2019re as large as those of other apps.</string>
     <string name="icon_pack_frame_description">Apps that aren\'t in the icon pack get its background</string>
     <string name="suggested_icons">Suggestions</string>
     <string name="own_icon">My own picture</string>
@@ -1083,6 +1097,9 @@
     <string name="own_shape_paste_error">There\'s no shape to paste</string>
 
     <!-- Status bar -->
+    <string name="navigation_bar">Navigation bar</string>
+    <string name="show_navigation_bar">Show navigation bar</string>
+    <string name="show_navigation_bar_description">The line or the buttons at the bottom of the home screen. If it\u2019s hidden, the dock can use the space, and a swipe up from the bottom edge brings it back for a moment.</string>
     <string name="show_status_bar_description">The time, notifications and battery at the top of the home screen</string>
 
     <!-- Colors -->
@@ -1293,10 +1310,16 @@
     <string name="widgets_background">Background</string>
     <string name="widgets_shape">Shape and size</string>
     <string name="folder_background">Background</string>
+    <string name="folders_in_folders">Folders inside folders</string>
+    <string name="folders_in_folders_allow">Allow folders inside folders</string>
+    <string name="folders_in_folders_description">Drag a folder onto another one and hold it there for a moment, or hold a folder and tap \u201cMove into a folder\u201d. If you turn this off, the ones you have stay.</string>
+    <string name="move_into_folder">Move into a folder</string>
     <string name="dock_margins">Space around the background</string>
     <string name="dock_margins_description">How far the background stays away from the edges of the screen and from the icons</string>
-    <string name="dock_margin_left_description">Space to the left edge of the screen</string>
-    <string name="dock_margin_right_description">Space to the right edge of the screen</string>
+    <string name="dock_margin_left_description">Space to the left edge of the screen. 0 is the usual space, and all the way down it touches the edge.</string>
+    <string name="dock_margin_right_description">Space to the right edge of the screen. 0 is the usual space, and all the way down it touches the edge.</string>
+    <string name="dock_side_space">Space beside the icons</string>
+    <string name="dock_side_space_description">Only for the icons in the dock. Less moves them closer to the edges of the screen, more brings them together.</string>
     <string name="dock_margin_top_description">Space above the background</string>
     <string name="dock_margin_bottom_description">Space to the bottom edge of the screen</string>
     <string name="drawer_apps">Apps</string>

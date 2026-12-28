@@ -44,6 +44,7 @@ import com.android.launcher3.util.ContentWriter;
 
 import java.util.ArrayList;
 import java.util.OptionalInt;
+import java.util.function.Predicate;
 import java.util.stream.IntStream;
 
 /**
@@ -103,7 +104,7 @@ public class FolderInfo extends CollectionInfo {
 
     @Override
     public void add(@NonNull ItemInfo item) {
-        if (!willAcceptItemType(item.itemType)) {
+        if (!willAcceptItemType(item.itemType) && !(item instanceof FolderInfo)) {
             throw new RuntimeException("tried to add an illegal type into a folder");
         }
         getContents().add(item);
@@ -132,9 +133,23 @@ public class FolderInfo extends CollectionInfo {
                 workspaceItemInfos.add(wii);
             } else if (item instanceof AppPairInfo api) {
                 workspaceItemInfos.addAll(api.getAppContents());
+            } else if (item instanceof FolderInfo inner) {
+                workspaceItemInfos.addAll(inner.getAppContents());
             }
         }
         return workspaceItemInfos;
+    }
+
+    /** Whether this folder is inside another one. */
+    public boolean isInner() {
+        return container > 0;
+    }
+
+    /** Also looks at what is in the folders inside this one. */
+    @Override
+    public boolean anyMatch(@NonNull Predicate<ItemInfo> matcher) {
+        return contents.stream().anyMatch(item -> matcher.test(item)
+                || (item instanceof FolderInfo inner && inner.anyMatch(matcher)));
     }
 
     @Override

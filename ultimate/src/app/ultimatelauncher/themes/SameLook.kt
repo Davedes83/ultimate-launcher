@@ -68,6 +68,7 @@ data class SameLook(val kind: GlassKind, val transparency: Int, val tone: GlassT
             }
             s.dockSearchStyle.set(SearchBarStyle.DOCK)
             s.sameLook.set(true)
+            s.hotseatBG.set(true)
             update(s)
         }
 
@@ -80,7 +81,7 @@ data class SameLook(val kind: GlassKind, val transparency: Int, val tone: GlassT
             s.lookBefore.reset()
         }
 
-        /** Call this after a change of the glass or the color. */
+        /** Call this after a change of the glass or the color. The dock can still be without a background. */
         fun update(s: UltimateSettings) {
             if (!s.sameLook.value) return
             val glass = s.everywhereGlass
@@ -88,7 +89,7 @@ data class SameLook(val kind: GlassKind, val transparency: Int, val tone: GlassT
             val corners = DockStyle.CORNER_RADIUS.takeIf { !glass.kind.value.isPlain && !s.hotseatBackgroundCornerRadius.isSet }
             val same = SameLook(glass.kind.value, glass.transparency.value, glass.tone.value, s.everywhereColor.value, corners)
             val look = Look.build { same.addTo(this, s) }
-            look.restore(places(s).filter { it in look })
+            look.restore(places(s).filter { it in look && it !== s.hotseatBG })
         }
     }
 }

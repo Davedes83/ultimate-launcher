@@ -529,6 +529,7 @@ class WorkspaceItemProcessor(
         }
         if (collection is FolderInfo) {
             collection.options = c.options
+            if (collection.isInner) collection.rank = c.rank
         } else {
             // An app pair may be inside another folder, so it needs to preserve rank information.
             collection.rank = c.rank

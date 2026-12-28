@@ -677,7 +677,7 @@
     <string name="qsb_hotseat_stroke_color">Outline color</string>
     <string name="corner_radius_label">Corner radius</string>
     <string name="apply_accent_color_label">Apply accent color</string>
-    <string name="hotseat_background">Show background</string>
+    <string name="hotseat_background">Dock background</string>
     <string name="hotseat_bg_horizontal_inset_left">Left margin</string>
     <string name="hotseat_bg_horizontal_inset_right">Right margin</string>
     <string name="hotseat_bg_vertical_inset_top">Top margin</string>

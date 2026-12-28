@@ -24,6 +24,9 @@ internal fun foldersPage(s: UltimateSettings) = page(R.string.folders_label) {
             OpenFolderStylePreference(text(R.string.open_folder_style), style, s.openFolderStyle::set)
         }
     }
+    group(R.string.folders_in_folders) {
+        switch(s.foldersInFolders, R.string.folders_in_folders_allow, R.string.folders_in_folders_description)
+    }
     group(R.string.folder_background) {
         glass(s, s.folderGlass)
         wallpaperAccess { s.folderGlass.kind.asState().value.needsWallpaper }

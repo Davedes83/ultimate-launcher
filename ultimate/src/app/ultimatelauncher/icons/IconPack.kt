@@ -5,6 +5,7 @@ import android.content.ComponentName
 import android.content.Context
 import android.content.pm.PackageManager
 import android.content.res.Resources
+import android.graphics.drawable.AdaptiveIconDrawable
 import android.graphics.drawable.Drawable
 import android.util.Log
 import android.util.Xml
@@ -58,6 +59,22 @@ class IconPack private constructor(private val resources: Resources, private val
     private fun findId(icon: String) = ids.getOrPut(icon) {
         resources.getIdentifier(icon, "drawable", packageName).takeIf { it != Resources.ID_NULL } ?: resources.getIdentifier(icon, "mipmap", packageName)
     }
+
+    /** How large most symbols are, or null if most icons aren't a symbol on a background. */
+    private val symbolSize by lazy {
+        val icons = filter.icons.values.distinct().sorted()
+        val samples = icons.indices.step((icons.size / SAMPLES).coerceAtLeast(1)).take(SAMPLES)
+        val sizes = samples.mapNotNull { (load(icons[it], SAMPLE_DENSITY) as? AdaptiveIconDrawable)?.let(SymbolSize::measure) }.sorted()
+        if (sizes.size > samples.size / 2) sizes[sizes.size / 2] else null
+    }
+
+    val hasSymbols get() = symbolSize != null
+
+    /**
+     * How much larger the symbols on the icons have to be to fit to those of other apps. Some packs leave a lot of space
+     * around them. All icons of a pack get the same, so they still fit together.
+     */
+    val symbolScale get() = symbolSize?.let(SymbolSize::findScale) ?: 1f
 
     /** Finds out which icon the pack's own app means. */
     fun findIcon(resourceName: String): PackIcon? {
@@ -155,6 +172,8 @@ class IconPack private constructor(private val resources: Resources, private val
 
     companion object {
         private const val TAG = "IconPack"
+        private const val SAMPLES = 15
+        private const val SAMPLE_DENSITY = 320
 
         /** Null if it isn't installed. */
         fun open(context: Context, packageName: String): IconPack? = try {

@@ -13,6 +13,7 @@ import com.android.launcher3.folder.FolderIcon
 import com.android.launcher3.folder.PreviewItemDrawingParams
 import com.android.launcher3.icons.DotRenderer
 import com.android.launcher3.model.data.AppInfo
+import com.android.launcher3.model.data.FolderInfo
 import com.android.launcher3.model.data.ItemInfo
 import com.android.launcher3.model.data.WorkspaceItemInfo
 import com.android.launcher3.touch.ItemClickHandler
@@ -156,7 +157,7 @@ class FolderArt(private val icon: FolderIcon) {
         drawDot(canvas, area, others.sumOf(::countNotifications))
     }
 
-    private fun countNotifications(item: ItemInfo) = icon.activity.getDotInfoForItem(item)?.notificationCount ?: 0
+    private fun countNotifications(item: ItemInfo): Int = if (item is FolderInfo) item.getContents().sumOf(::countNotifications) else icon.activity.getDotInfoForItem(item)?.notificationCount ?: 0
 
     /** All apps in a big folder have the same size, so there's only one kind of dot. */
     private fun drawDot(canvas: Canvas, area: RectF, count: Int) {

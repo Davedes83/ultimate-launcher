@@ -35,7 +35,7 @@ abstract class CollectionInfo : ItemInfo() {
     abstract fun getAppContents(): List<WorkspaceItemInfo>
 
     /** Convenience function. Checks contents to see if any match a given predicate. */
-    fun anyMatch(matcher: Predicate<ItemInfo>) = getContents().any { matcher.test(it) }
+    open fun anyMatch(matcher: Predicate<ItemInfo>) = getContents().any { matcher.test(it) }
 
     override fun onAddToDatabase(writer: ContentWriter) {
         super.onAddToDatabase(writer)

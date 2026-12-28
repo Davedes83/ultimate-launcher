@@ -1,6 +1,8 @@
 package app.ultimatelauncher.icons
 
+import android.content.ComponentCallbacks
 import android.content.Context
+import android.content.res.Configuration
 import app.ultimatelauncher.colors.Palettes
 import app.ultimatelauncher.settings.UltimateSettings
 import com.android.launcher3.LauncherPrefs
@@ -39,7 +41,7 @@ class IconThemeManager @Inject constructor(
         // This also sets the style, which has to be done before the first icon is made
         iconState
 
-        val watched = with(settings) { style + listOf(iconShape, folderShape, launcherTheme) }
+        val watched = with(settings) { style + listOf(iconShape, folderShape, launcherTheme, darkIcons) }
         val watching = watched.map { it.onChange { update() } }
         val palettes = Palettes.get(context)
         val paletteListener = Palettes.Listener(::update)
@@ -49,11 +51,20 @@ class IconThemeManager @Inject constructor(
             if (flags and DisplayController.CHANGE_NIGHT_MODE != 0) update()
         }
         display.addChangeListener(displayListener)
+        // The display knows about dark mode a moment earlier than the app
+        val configuration = object : ComponentCallbacks {
+            override fun onConfigurationChanged(newConfig: Configuration) = update()
+
+            @Deprecated("Android doesn't call it anymore")
+            override fun onLowMemory() = Unit
+        }
+        context.registerComponentCallbacks(configuration)
 
         lifecycle.addCloseable {
             watching.forEach { it.close() }
             palettes.removeListener(paletteListener)
             display.removeChangeListener(displayListener)
+            context.unregisterComponentCallbacks(configuration)
         }
     }
 
@@ -69,7 +80,7 @@ class IconThemeManager @Inject constructor(
         val colors = if (themeController != null) ThemedIconDrawable.getColors(context).joinToString() else ""
         return IconState(
             // Saved icons are only used as long as this stays the same
-            iconMask = (style.map { it.value } + icons.outline + folders.outline + colors).joinToString(":"),
+            iconMask = (style.map { it.value } + icons.outline + folders.outline + colors + IconStyle.isDark).joinToString(":"),
             folderRadius = 1f,
             themeController = themeController,
             iconShape = icons.getDelegate(),
@@ -92,6 +103,7 @@ class IconThemeManager @Inject constructor(
         IconStyle.isReshapingFlatIcons = settings.wrapAdaptiveIcons.value
         IconStyle.backgroundLightness = settings.coloredBackgroundLightness.value
         IconStyle.hasShadow = settings.shadowBGIcons.value
+        IconStyle.isDark = settings.darkIcons.value.areDark(context)
         IconStyle.isThemedBackgroundClear = settings.transparentIconBackground.value
     }
 

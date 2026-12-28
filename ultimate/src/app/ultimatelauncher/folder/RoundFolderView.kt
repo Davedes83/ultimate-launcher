@@ -36,6 +36,7 @@ import com.android.launcher3.R
 import com.android.launcher3.apppairs.AppPairIcon
 import com.android.launcher3.folder.FolderIcon
 import com.android.launcher3.model.data.AppPairInfo
+import com.android.launcher3.model.data.FolderInfo
 import com.android.launcher3.model.data.ItemInfo
 import com.android.launcher3.model.data.WorkspaceItemInfo
 import com.android.launcher3.touch.ItemClickHandler
@@ -62,6 +63,8 @@ class RoundFolderView private constructor(
     private val style: OpenFolderStyle,
     private val cell: Int,
     apps: List<ItemInfo>,
+    /** The one with the folder around this one, which comes back when this one closes. */
+    private val outer: RoundFolderView?,
 ) : AbstractFloatingView(launcher, null) {
 
     /** @property home where it is while its [page] is the current one. */
@@ -114,6 +117,7 @@ class RoundFolderView private constructor(
     }
 
     private fun addApp(app: ItemInfo, place: PointF): View {
+        if (app is FolderInfo) return addFolder(app, place)
         val view = checkNotNull(launcher.itemInflater.inflateItem(app, frame, Favorites.CONTAINER_DESKTOP))
         val name = if (view is AppPairIcon) view.titleTextView else view as BubbleTextView
         if (view is AppPairIcon) view.verifyHighRes() else name.verifyHighRes()
@@ -122,8 +126,23 @@ class RoundFolderView private constructor(
         view.setOnClickListener {
             ItemClickHandler.INSTANCE.onClick(it)
             // The app grows out of its icon, so that has to stay until the app covers it
-            postDelayed({ close(false) }, APP_OPEN_TIME)
+            postDelayed({
+                close(false)
+                outer?.close(false)
+            }, APP_OPEN_TIME)
         }
+        view.setOnLongClickListener {
+            openGrid()
+            true
+        }
+        place(view, place.x - cell / 2, place.y - cell / 2, cell, cell)
+        return view
+    }
+
+    private fun addFolder(folder: FolderInfo, place: PointF): View {
+        val view = icon.folder.createInnerIcon(folder)
+        view.folderName.setTextColor(Color.WHITE)
+        view.setOnClickListener(ItemClickHandler.INSTANCE)
         view.setOnLongClickListener {
             openGrid()
             true
@@ -179,7 +198,9 @@ class RoundFolderView private constructor(
 
     private fun openGrid() {
         close(false)
-        icon.folder.animateOpen()
+        outer?.close(false)
+        val outerFolder = icon.outerFolder
+        if (outerFolder == null) icon.folder.animateOpen() else outerFolder.animateOpenWith(icon.mInfo)
     }
 
     private fun open() {
@@ -217,8 +238,14 @@ class RoundFolderView private constructor(
     private fun show(progress: Float, isOpening: Boolean) {
         this.progress = progress
         val background = Interpolators.EMPHASIZED_DECELERATE.getInterpolation(min(1f, progress * 1.4f))
-        fade.alpha = 1 - background
-        scrim.alpha = (background * SCRIM_ALPHA).toInt()
+        if (outer == null) {
+            fade.alpha = 1 - background
+            scrim.alpha = (background * SCRIM_ALPHA).toInt()
+        } else {
+            // It's already dark
+            scrim.alpha = 0
+            outer.setBehind(background)
+        }
         title.alpha = background
         editButton.alpha = background
         apps.forEach { app ->
@@ -244,6 +271,12 @@ class RoundFolderView private constructor(
         invalidate()
     }
 
+    /** Makes room for a folder in this one. */
+    private fun setBehind(progress: Float) {
+        frame.alpha = 1 - progress
+        invalidate()
+    }
+
     // More than one page
 
     /** Where an app is while its page is this many pages away. An arc turns around its corner, and a circle rolls like a wheel. */
@@ -259,7 +292,7 @@ class RoundFolderView private constructor(
     override fun onDraw(canvas: Canvas) {
         super.onDraw(canvas)
         if (lastPage == 0) return
-        val layer = canvas.saveLayerAlpha(null, (title.alpha * 255).toInt())
+        val layer = canvas.saveLayerAlpha(null, (title.alpha * frame.alpha * 255).toInt())
         dots.draw(canvas, title.left + title.width / 2f, dotsY, title.width * 0.8f, round.pages.size, position, isRtl = false)
         canvas.restoreToCount(layer)
     }
@@ -396,7 +429,7 @@ class RoundFolderView private constructor(
         pageAnimator?.cancel()
         velocity?.recycle()
         velocity = null
-        fade.alpha = 1f
+        if (outer == null) fade.alpha = 1f else outer.setBehind(0f)
     }
 
     override fun isOfType(type: Int) = type and TYPE_COMPOSE_VIEW != 0
@@ -434,8 +467,10 @@ class RoundFolderView private constructor(
             val launcher = icon.getActivity() as? Launcher ?: return false
             val style = UltimateSettings.get(launcher).openFolderStyle.value
             if (style == OpenFolderStyle.GRID || !launcher.isInState(LauncherState.NORMAL)) return false
-            val apps = icon.mInfo.getContents().filter { it is WorkspaceItemInfo || it is AppPairInfo }
+            val apps = icon.mInfo.getContents().filter { it is WorkspaceItemInfo || it is AppPairInfo || it is FolderInfo }
             if (apps.isEmpty()) return false
+            // It opens like the folder around it
+            val outer = if (icon.outerFolder == null) null else getOpenView<RoundFolderView>(launcher, TYPE_COMPOSE_VIEW) ?: return false
 
             // The widget of a folder is only in the grid
             if (FolderWidgetView.getWidget(launcher, icon.mInfo.id) != null) return false
@@ -454,8 +489,8 @@ class RoundFolderView private constructor(
             }
             // The dots for the pages need some room too
             val round = arrange(top)?.let { if (it.pages.size > 1) arrange(top + DOTS_HEIGHT * density) else it } ?: return false
-            closeAllOpenViews(launcher)
-            RoundFolderView(launcher, icon, round, style, cell.roundToInt(), apps).open()
+            if (outer == null) closeAllOpenViews(launcher)
+            RoundFolderView(launcher, icon, round, style, cell.roundToInt(), apps, outer).open()
             return true
         }
     }

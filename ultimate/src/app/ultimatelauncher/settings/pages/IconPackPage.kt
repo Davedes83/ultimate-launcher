@@ -33,6 +33,8 @@ import app.ultimatelauncher.settings.ui.HomeScreenPreview
 import app.ultimatelauncher.settings.ui.PageFrame
 import app.ultimatelauncher.settings.ui.RadioRow
 import app.ultimatelauncher.settings.ui.SettingRow
+import app.ultimatelauncher.settings.ui.SliderRow
+import app.ultimatelauncher.settings.ui.SliderUnit
 import app.ultimatelauncher.settings.ui.SwitchRow
 import app.ultimatelauncher.settings.ui.openWebsite
 import app.ultimatelauncher.settings.ui.text
@@ -50,7 +52,7 @@ fun IconPackPage() {
     val chosen by s.iconPackPackage.asState()
     val packs = rememberIconPacks { findInstalled() }.orEmpty()
     PageFrame(text(R.string.icon_pack)) {
-        PreviewOf(chosen, s.useIconPackFrame.asState().value)
+        PreviewOf(chosen, s.useIconPackFrame.asState().value, s.packSymbolSize.asState().value)
         CardGroup {
             RadioRow(text(R.string.system_icons), chosen.isEmpty(), { s.iconPackPackage.set("") })
             packs.forEach { pack ->
@@ -61,6 +63,23 @@ fun IconPackPage() {
                 start = { Icon(Icons.Rounded.Storefront, null, tint = MaterialTheme.colorScheme.primary) },
                 onClick = { searchForIconPacks(context) },
             )
+        }
+        val hasSymbols by produceState(false, chosen) {
+            value = withContext(Dispatchers.IO) { IconPacks.INSTANCE.get(context)[chosen]?.hasSymbols == true }
+        }
+        if (hasSymbols) {
+            CardGroup {
+                SliderRow(
+                    title = text(R.string.icon_pack_symbol_size),
+                    value = s.packSymbolSize.asState().value,
+                    range = 0.6f..1.6f,
+                    step = 0.05f,
+                    unit = SliderUnit.FACTOR,
+                    onChange = s.packSymbolSize::set,
+                    summary = text(R.string.icon_pack_symbol_size_description),
+                    onReset = s.packSymbolSize::reset,
+                )
+            }
         }
         val hasFrame by produceState(false, chosen) {
             value = withContext(Dispatchers.IO) { IconPacks.INSTANCE.get(context)[chosen]?.frame != null }

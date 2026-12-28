@@ -9,6 +9,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import app.ultimatelauncher.closing.ClosingEffect
 import app.ultimatelauncher.colors.ColorSource
 import app.ultimatelauncher.icons.CustomIcons
+import app.ultimatelauncher.icons.DarkIcons
 import app.ultimatelauncher.icons.IconPacks
 import app.ultimatelauncher.settings.Route
 import app.ultimatelauncher.settings.ThemeChoice
@@ -55,6 +56,7 @@ internal fun iconsPage(s: UltimateSettings, context: Context) = page(R.string.ic
         }
         shape(Route.Shape(), s.iconShape, R.string.icon_shape_label, R.string.icon_shape_description)
         link(Route.ThemedIcons, R.string.themed_icon_title, R.string.themed_icon_description) { text(themedIcons(s).label) }
+        choice(s.darkIcons, R.string.dark_icons, DarkIcons.entries.map { Option(it) { text(it.label) } }, R.string.dark_icons_description)
         switch(s.shadowBGIcons, R.string.shadow_bg_icons_label, R.string.shadow_bg_icons_description)
     }
     group(R.string.icons_calendar) {

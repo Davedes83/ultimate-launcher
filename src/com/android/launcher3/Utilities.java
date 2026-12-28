@@ -108,7 +108,9 @@ import java.util.Locale;
 import java.util.Objects;
 import java.util.function.Predicate;
 
+import app.ultimatelauncher.icons.DarkIcon;
 import app.ultimatelauncher.icons.FlatIcon;
+import app.ultimatelauncher.icons.IconStyle;
 import app.ultimatelauncher.icons.SymbolColor;
 import app.ultimatelauncher.settings.UltimateSettings;
 
@@ -843,6 +845,7 @@ public final class Utilities {
             return null;
         }
 
+        AdaptiveIconDrawable colored = result;
         // Inject theme icon drawable
         if (useTheme) {
             IconThemeController themeController =
@@ -858,6 +861,12 @@ public final class Utilities {
                 }
                 if (result != original) SymbolColor.fitLayers(result, context);
             }
+        }
+
+        if (IconStyle.isDark() && result == colored
+                && info.itemType != LauncherSettings.Favorites.ITEM_TYPE_FOLDER
+                && DarkIcon.of(result) instanceof AdaptiveIconDrawable dark) {
+            result = dark;
         }
 
         if (badge == null) {

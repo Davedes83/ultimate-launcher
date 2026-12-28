@@ -239,10 +239,10 @@ android {
             applicationId "app.ultimatelauncher"
             dimension "channel"
             isDefault true
-            versionCode 43
-            versionName "1.0.2"
-            buildConfigField "String", "VERSION_DISPLAY_NAME", "\"1.0.2 (${buildCommit})\""
-            buildConfigField "String", "MAJOR_VERSION", "\"1.0\""
+            versionCode 44
+            versionName "1.1.0"
+            buildConfigField "String", "VERSION_DISPLAY_NAME", "\"1.1.0 (${buildCommit})\""
+            buildConfigField "String", "MAJOR_VERSION", "\"1.1\""
             // Keeps the launcher itself out of the list of apps
             resValue("string", "launcher_component", "${applicationId}/app.lawnchair.LawnchairLauncher")
         }

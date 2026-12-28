@@ -151,13 +151,13 @@ class AppIconProvider @Inject constructor(
     override fun getStateForApp(info: ApplicationInfo?): String {
         val state = mutableListOf<String?>(super.getStateForApp(info))
         val pack = packs[settings.iconPackPackage.value]
-        state += pack?.id
+        state += packs.getState(settings.iconPackPackage.value)
         if (pack?.frame != null) state += "${settings.useIconPackFrame.value}"
         if (isThemed) state += listOf(packs[settings.themedIconPackPackage.value]?.id, "${settings.prioritizeThemedIconSource.value}")
         if (info != null) {
             val user = UserHandle.getUserHandleForUid(info.uid)
             state += customIcons.getState(info.packageName, user)
-            state += customIcons.getPacks(info.packageName, user).map { packs[it]?.id }
+            state += customIcons.getPacks(info.packageName, user).map(packs::getState)
             if (info.packageName in getCalendarApps()) state += "${CalendarIcons.today}"
         }
         return state.joinToString("|") { it.orEmpty() }
@@ -180,7 +180,7 @@ class AppIconProvider @Inject constructor(
 
     internal fun isInstalled(packageName: String, user: UserHandle) = getActivities(packageName, user).isNotEmpty()
 
-    internal fun getPackState() = packs[settings.iconPackPackage.value]?.id
+    internal fun getPackState() = packs.getState(settings.iconPackPackage.value)
 
     override fun registerIconChangeListener(listener: IconChangeListener, handler: Handler): SafeCloseable {
         val google = super.registerIconChangeListener(listener, handler)

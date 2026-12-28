@@ -174,7 +174,7 @@ class IconSwipe private constructor(private val view: View, private val item: St
         fun ofApp(view: View, app: ComponentKey?, old: IconSwipe?): IconSwipe? = app?.toString()?.let { item -> old?.takeIf { it.item == item } ?: IconSwipe(view, item) }
 
         @JvmStatic
-        fun ofFolder(view: FolderIcon): IconSwipe? = if (view.mInfo.container == ItemInfo.NO_ID) null else IconSwipe(view, getFolderItem(view.mInfo.id))
+        fun ofFolder(view: FolderIcon): IconSwipe? = if (view.mInfo.container == ItemInfo.NO_ID || view.outerFolder != null) null else IconSwipe(view, getFolderItem(view.mInfo.id))
 
         fun getFolderItem(folderId: Int) = "$FOLDER$folderId"
 

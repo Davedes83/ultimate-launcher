@@ -67,7 +67,8 @@ fun interface LauncherBindableItemsContainer {
         }
 
         mapOverItems(op)
-        Folder.getOpen(context)?.mapOverItems(op)
+        // A folder can be open inside another one
+        generateSequence(Folder.getOpen(context)) { it.outer }.forEach { it.mapOverItems(op) }
 
         // Check for moved items
         val itemsToRebind = updates.filterTo(mutableSetOf()) { isContainerSupported(it.container) }

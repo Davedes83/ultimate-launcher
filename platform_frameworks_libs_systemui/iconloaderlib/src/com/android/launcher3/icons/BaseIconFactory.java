@@ -50,6 +50,7 @@ import com.android.launcher3.util.UserIconInfo;
 
 import java.lang.annotation.Retention;
 
+import app.ultimatelauncher.icons.DarkIcon;
 import app.ultimatelauncher.icons.FlatIcon;
 import app.ultimatelauncher.icons.IconStyle;
 import app.ultimatelauncher.icons.ShapedIcon;
@@ -230,7 +231,9 @@ public class BaseIconFactory implements AutoCloseable {
             tempIcon = createShapedAdaptiveIcon(bitmapDrawable.getBitmap());
         }
         Drawable adaptiveIcon = normalizeAndWrapToAdaptiveIcon(tempIcon, scale);
-        Bitmap bitmap = createIconBitmap(adaptiveIcon, scale[0],
+        // The themed version is still made from the icon itself
+        Drawable shownIcon = IconStyle.isDark() ? DarkIcon.of(adaptiveIcon) : adaptiveIcon;
+        Bitmap bitmap = createIconBitmap(shownIcon, scale[0],
                 options == null ? MODE_WITH_SHADOW : options.mGenerationMode);
         int color = (options != null && options.mExtractedColor != null)
                 ? options.mExtractedColor : ColorExtractor.findDominantColorByHue(bitmap);

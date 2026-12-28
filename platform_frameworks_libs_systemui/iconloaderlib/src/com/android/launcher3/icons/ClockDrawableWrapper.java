@@ -49,6 +49,8 @@ import java.util.concurrent.TimeUnit;
 import java.util.function.IntFunction;
 
 import app.ultimatelauncher.icons.ClockHands;
+import app.ultimatelauncher.icons.DarkIcon;
+import app.ultimatelauncher.icons.IconStyle;
 import app.ultimatelauncher.icons.ShapedIcon;
 
 /**
@@ -169,6 +171,7 @@ public class ClockDrawableWrapper extends ShapedIcon implements BitmapInfo.Exten
             return null;
         }
         AdaptiveIconDrawable aid = (AdaptiveIconDrawable) icon.mutate();
+        if (IconStyle.isDark()) aid = DarkIcon.ofClock(aid);
         Drawable themedLayer = ShapedIcon.getThemedLayer(aid);
 
         // Each clock on the screen is a copy of this

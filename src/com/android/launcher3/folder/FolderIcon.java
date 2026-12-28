@@ -28,7 +28,6 @@ import static com.android.launcher3.icons.BitmapInfo.FLAG_THEMED;
 import static com.android.launcher3.logging.StatsLogManager.LauncherEvent.LAUNCHER_FOLDER_AUTO_LABELED;
 import static com.android.launcher3.logging.StatsLogManager.LauncherEvent.LAUNCHER_FOLDER_AUTO_LABELING_SKIPPED_EMPTY_PRIMARY;
 import static com.android.launcher3.logging.StatsLogManager.LauncherEvent.LAUNCHER_FOLDER_AUTO_LABELING_SKIPPED_EMPTY_SUGGESTIONS;
-import static com.android.launcher3.model.data.FolderInfo.willAcceptItemType;
 
 import android.animation.Animator;
 import android.animation.AnimatorListenerAdapter;
@@ -44,6 +43,7 @@ import android.graphics.drawable.Drawable;
 import android.os.Looper;
 import android.util.AttributeSet;
 import android.util.Property;
+import android.util.TypedValue;
 import android.view.LayoutInflater;
 import android.view.MotionEvent;
 import android.view.View;
@@ -108,6 +108,7 @@ import app.ultimatelauncher.folder.FolderArt;
 
 import app.ultimatelauncher.folder.FolderCover;
 import app.ultimatelauncher.folder.FolderMenu;
+import app.ultimatelauncher.folder.InnerFolders;
 import app.ultimatelauncher.gestures.IconSwipe;
 import app.ultimatelauncher.grid.NamePlace;
 import app.ultimatelauncher.grid.NamedIcon;
@@ -128,6 +129,10 @@ public class FolderIcon extends FrameLayout implements FloatingIconViewCompanion
     private CheckLongPressHelper mLongPressHelper;
 
     static final int DROP_IN_ANIMATION_DURATION = 400;
+
+    // How long a folder has to stay over this one until it can be dropped into it. It's often only
+    // on its way to another place.
+    private static final int FOLDER_HOLD_DELAY = 350;
 
     // Flag whether the folder should open itself when an item is dragged over is enabled.
     public static final boolean SPRING_LOADING_ENABLED = true;
@@ -163,6 +168,10 @@ public class FolderIcon extends FrameLayout implements FloatingIconViewCompanion
 
     private float mScaleForReorderBounce = 1f;
     private float mFitScale = 1f;
+
+    // The folder that this one is in, or null on the home screen and in the app drawer
+    @Nullable private Folder mOuterFolder;
+    private boolean mIsReadyForFolder;
 
     // Cover mode -- draws the folder's first app in place of the grid preview.
     private WorkspaceItemInfo mCoverItem;
@@ -229,6 +238,29 @@ public class FolderIcon extends FrameLayout implements FloatingIconViewCompanion
         return inflateIcon(R.layout.all_apps_folder_icon, activity, group, folderInfo);
     }
 
+    /** An icon inside another folder. Like in the app drawer, its own folder is only made once it's needed. */
+    static FolderIcon inflateInnerIcon(Folder outer, FolderInfo folderInfo) {
+        ActivityContext activity = outer.mActivityContext;
+        FolderIcon icon = inflateIcon(R.layout.folder_inner_icon, activity, null, folderInfo, outer);
+        DeviceProfile grid = activity.getDeviceProfile();
+        // It's drawn like on the home screen, and then made as small as the other icons in the folder
+        float scale = icon.getScaleInFolder();
+        ((FrameLayout.LayoutParams) icon.mFolderName.getLayoutParams()).topMargin =
+                Math.round((grid.folderChildIconSizePx + grid.folderChildDrawablePaddingPx) / scale);
+        icon.mFolderName.setTextSize(TypedValue.COMPLEX_UNIT_PX, grid.folderChildTextSizePx / scale);
+        return icon;
+    }
+
+    private float getScaleInFolder() {
+        DeviceProfile grid = mActivity.getDeviceProfile();
+        return Math.min(1f, (float) grid.folderChildIconSizePx / grid.iconSizePx);
+    }
+
+    @Nullable
+    public Folder getOuterFolder() {
+        return mOuterFolder;
+    }
+
     @SuppressWarnings("unchecked")
     private <T extends Context & ActivityContext> Folder createFolder() {
         Folder folder = Folder.fromXml((T) mActivity);
@@ -244,6 +276,11 @@ public class FolderIcon extends FrameLayout implements FloatingIconViewCompanion
      */
     public static FolderIcon inflateIcon(int resId, ActivityContext activity,
             @Nullable ViewGroup group, FolderInfo folderInfo) {
+        return inflateIcon(resId, activity, group, folderInfo, null);
+    }
+
+    private static FolderIcon inflateIcon(int resId, ActivityContext activity,
+            @Nullable ViewGroup group, FolderInfo folderInfo, @Nullable Folder outer) {
         @SuppressWarnings("all") // suppress dead code warning
         final boolean error = INITIAL_ITEM_ANIMATION_DURATION >= DROP_IN_ANIMATION_DURATION;
         if (error) {
@@ -257,6 +294,7 @@ public class FolderIcon extends FrameLayout implements FloatingIconViewCompanion
                 ? LayoutInflater.from(group.getContext())
                 : activity.getLayoutInflater();
         FolderIcon icon = (FolderIcon) inflater.inflate(resId, group, false);
+        icon.mOuterFolder = outer;
 
         icon.setClipToPadding(false);
         icon.mFolderName = icon.findViewById(R.id.folder_icon_name);
@@ -312,7 +350,7 @@ public class FolderIcon extends FrameLayout implements FloatingIconViewCompanion
     }
 
     public Folder getFolder() {
-        if (mFolder == null && isInAppDrawer()) setFolder(createFolder());
+        if (mFolder == null && (isInAppDrawer() || mOuterFolder != null)) setFolder(createFolder());
         return mFolder;
     }
 
@@ -326,15 +364,28 @@ public class FolderIcon extends FrameLayout implements FloatingIconViewCompanion
     }
 
     private boolean willAcceptItem(ItemInfo item) {
-        return (willAcceptItemType(item.itemType) && item != mInfo && !mFolder.isOpen());
+        return InnerFolders.accepts(getContext(), mInfo, item) && !getFolder().isOpen();
     }
 
     public boolean acceptDrop(ItemInfo dragInfo) {
-        return !mFolder.isDestroyed() && willAcceptItem(dragInfo);
+        return !getFolder().isDestroyed() && willAcceptItem(dragInfo);
+    }
+
+    /** Whether what's over this icon right now can be dropped into the folder already. */
+    public boolean isReadyFor(ItemInfo dragInfo) {
+        return !(dragInfo instanceof FolderInfo) || mIsReadyForFolder;
     }
 
     public void onDragEnter(ItemInfo dragInfo) {
-        if (mFolder.isDestroyed() || !willAcceptItem(dragInfo)) return;
+        if (getFolder().isDestroyed() || !willAcceptItem(dragInfo)) return;
+        if (dragInfo instanceof FolderInfo && !mIsReadyForFolder) {
+            mOpenAlarm.setOnAlarmListener(alarm -> {
+                mIsReadyForFolder = true;
+                onDragEnter(dragInfo);
+            });
+            mOpenAlarm.setAlarm(FOLDER_HOLD_DELAY);
+            return;
+        }
         CellLayoutLayoutParams lp = (CellLayoutLayoutParams) getLayoutParams();
         CellLayout cl = (CellLayout) getParent().getParent();
 
@@ -343,6 +394,7 @@ public class FolderIcon extends FrameLayout implements FloatingIconViewCompanion
         if (SPRING_LOADING_ENABLED &&
                 ((dragInfo instanceof WorkspaceItemFactory)
                         || (dragInfo instanceof PendingAddShortcutInfo)
+                        || (dragInfo instanceof FolderInfo)
                         || Folder.willAccept(dragInfo))) {
             mOpenAlarm.setAlarm(ON_OPEN_DELAY);
         }
@@ -350,7 +402,7 @@ public class FolderIcon extends FrameLayout implements FloatingIconViewCompanion
 
     OnAlarmListener mOnOpenListener = new OnAlarmListener() {
         public void onAlarm(Alarm alarm) {
-            mFolder.beginExternalDrag();
+            getFolder().beginExternalDrag();
         }
     };
 
@@ -389,6 +441,7 @@ public class FolderIcon extends FrameLayout implements FloatingIconViewCompanion
     }
 
     public void onDragExit() {
+        mIsReadyForFolder = false;
         mBackground.animateToRest();
         mOpenAlarm.cancelAlarm();
     }
@@ -414,7 +467,9 @@ public class FolderIcon extends FrameLayout implements FloatingIconViewCompanion
                 float scaleY = getScaleY() / mFitScale;
                 setScaleX(1.0f);
                 setScaleY(1.0f);
-                scaleRelativeToDragLayer = dragLayer.getDescendantRectRelativeToSelf(this, to);
+                // While the folder around it is closed, this icon isn't anywhere on the screen
+                View place = mOuterFolder == null || isAttachedToWindow() ? this : mOuterFolder.mFolderIcon;
+                scaleRelativeToDragLayer = dragLayer.getDescendantRectRelativeToSelf(place, to);
                 // Finished computing final animation locations, restore current state
                 setScaleX(scaleX);
                 setScaleY(scaleY);
@@ -562,7 +617,7 @@ public class FolderIcon extends FrameLayout implements FloatingIconViewCompanion
         } else {
             item = d.dragInfo;
         }
-        mFolder.notifyDrop();
+        getFolder().notifyDrop();
         onDrop(item, d, null, 1.0f,
                 itemReturnedOnFailedDrop ? item.rank : mInfo.getContents().size(),
                 itemReturnedOnFailedDrop
@@ -577,7 +632,12 @@ public class FolderIcon extends FrameLayout implements FloatingIconViewCompanion
         boolean hadDot = hasDot();
         mDotInfo.reset();
         for (ItemInfo si : mInfo.getContents()) {
-            mDotInfo.addDotInfo(mActivity.getDotInfoForItem(si));
+            if (si instanceof FolderInfo inner) {
+                inner.getContents().forEach(
+                        item -> mDotInfo.addDotInfo(mActivity.getDotInfoForItem(item)));
+            } else {
+                mDotInfo.addDotInfo(mActivity.getDotInfoForItem(si));
+            }
         }
         LauncherColors.setDotColors(getContext(), mDotParams);
         boolean isDotted = hasDot();
@@ -869,6 +929,18 @@ public class FolderIcon extends FrameLayout implements FloatingIconViewCompanion
             super.onMeasure(widthMeasureSpec, heightMeasureSpec);
             return;
         }
+        if (mOuterFolder != null) {
+            // In the middle, like the apps next to it
+            DeviceProfile grid = mActivity.getDeviceProfile();
+            Paint.FontMetrics fm = mFolderName.getPaint().getFontMetrics();
+            int contentHeight = Math.round((grid.folderChildIconSizePx
+                    + grid.folderChildDrawablePaddingPx) / getScaleInFolder())
+                    + (int) Math.ceil(fm.bottom - fm.top);
+            setPadding(getPaddingLeft(), Math.max(0, (MeasureSpec.getSize(heightMeasureSpec)
+                    - contentHeight) / 2), getPaddingRight(), getPaddingBottom());
+            super.onMeasure(widthMeasureSpec, heightMeasureSpec);
+            return;
+        }
         boolean shouldCenterIcon = mActivity.getDeviceProfile().iconCenterVertically;
         if (shouldCenterIcon) {
             int iconSize = mActivity.getDeviceProfile().iconSizePx;
@@ -937,6 +1009,7 @@ public class FolderIcon extends FrameLayout implements FloatingIconViewCompanion
         updateCoverMode();
         invalidate();
         requestLayout();
+        if (mOuterFolder != null) mOuterFolder.mFolderIcon.onItemsChanged(false);
     }
 
     /**
@@ -1089,6 +1162,7 @@ public class FolderIcon extends FrameLayout implements FloatingIconViewCompanion
 
     @Override
     public void setFitScale(float scale) {
+        if (mOuterFolder != null) scale = getScaleInFolder();
         if (scale == mFitScale) return;
         float animatedScale = getScaleX() / mFitScale;
         mFitScale = scale;

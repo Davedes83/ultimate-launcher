@@ -83,8 +83,7 @@ public class PopupDataProvider implements NotificationListener.NotificationsChan
         };
 
         mContext.getContent().mapOverItems(op);
-        Folder folder = Folder.getOpen(mContext);
-        if (folder != null) {
+        for (Folder folder = Folder.getOpen(mContext); folder != null; folder = folder.getOuter()) {
             folder.mapOverItems(op);
         }
 

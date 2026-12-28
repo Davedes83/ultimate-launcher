@@ -73,8 +73,9 @@ class DockBackground(
         val rowSpace = ((rowHeight - iconSize) / 2).coerceAtLeast(0f)
         val iconsTop = top + rowSpace
         val iconsBottom = top + (firstRow?.height ?: pages.height) - rowSpace
-        val left = prefs.hotseatBGHorizontalInsetLeft.value + SIDE * density
-        val right = dock.width - prefs.hotseatBGHorizontalInsetRight.value - SIDE * density
+        // Below 0, it's closer to the edge than usual, but never outside of the screen
+        val left = (prefs.hotseatBGHorizontalInsetLeft.value + SIDE * density).coerceAtLeast(0f)
+        val right = dock.width - (prefs.hotseatBGHorizontalInsetRight.value + SIDE * density).coerceAtLeast(0f)
         if (style == DockStyle.SHELF) {
             val depth = iconSize * 0.42f
             area.set(left, iconsBottom - depth * 0.55f, right, iconsBottom + depth * 0.45f)

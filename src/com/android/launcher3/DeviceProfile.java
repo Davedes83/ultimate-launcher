@@ -27,6 +27,8 @@ import static com.android.launcher3.Utilities.pxFromSp;
 import static com.android.launcher3.folder.ClippedFolderIconLayoutRule.ICON_OVERLAP_FACTOR;
 import static com.android.launcher3.icons.IconNormalizer.ICON_VISIBLE_AREA_FACTOR;
 import static com.android.launcher3.testing.shared.ResourceUtils.INVALID_RESOURCE_HANDLE;
+import static com.android.launcher3.testing.shared.ResourceUtils.NAVBAR_HEIGHT;
+import static com.android.launcher3.testing.shared.ResourceUtils.getDimenByName;
 import static com.android.launcher3.testing.shared.ResourceUtils.pxFromDp;
 import static com.android.launcher3.testing.shared.ResourceUtils.roundPxValueFromFloat;
 import static com.android.launcher3.util.OverviewReleaseFlags.enableGridOnlyOverview;
@@ -53,6 +55,7 @@ import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 
 import androidx.core.content.res.ResourcesCompat;
+import app.ultimatelauncher.dock.DockSides;
 import app.ultimatelauncher.ease.HomeButtons;
 import app.ultimatelauncher.grid.NameSizes;
 import com.android.launcher3.CellLayout.ContainerType;
@@ -155,6 +158,9 @@ public class DeviceProfile {
     // Workspace
     public final int desiredWorkspaceHorizontalMarginOriginalPx;
     public int desiredWorkspaceHorizontalMarginPx;
+    // Without what the user chose for the home screen. The drawer has a setting of its own.
+    private int mDrawerMarginOriginalPx;
+    private int mDrawerMarginPx;
     public int gridVisualizationPaddingX;
     public int gridVisualizationPaddingY;
     public Point cellLayoutBorderSpaceOriginalPx;
@@ -549,6 +555,12 @@ public class DeviceProfile {
         if (!isQsbEnable) {
             hotseatBarBottomSpace = 0;
             hotseatQsbSpace = 0;
+        } else if (!isVerticalBarLayout()
+                && !preferenceManager2.getShowNavigationBar().getValue()) {
+            // The space is for the navigation bar, too
+            int bar = getDimenByName(NAVBAR_HEIGHT, res, pxFromDp(24, mMetrics));
+            hotseatBarBottomSpace = Math.max(Math.min(hotseatBarBottomSpace,
+                    pxFromDp(16, mMetrics)), hotseatBarBottomSpace - bar);
         }
 
         hotseatProfile = HotseatProfile.Factory.createHotseatProfile(
@@ -662,6 +674,7 @@ public class DeviceProfile {
         }
 
         desiredWorkspaceHorizontalMarginPx = getHorizontalMarginPx(inv, res);
+        mDrawerMarginPx = mDrawerMarginOriginalPx = desiredWorkspaceHorizontalMarginPx;
         // Scale the horizontal workspace margin at the source so the cell layout
         // width calculation uses the scaled value too. Otherwise cells keep their original
         // width and get centered, leaving a visible side gap even at factor 0.
@@ -1312,6 +1325,7 @@ public class DeviceProfile {
             cellYPaddingPx = Math.max(0, cellHeightPx - cellContentHeight) / 2;
             desiredWorkspaceHorizontalMarginPx =
                     (int) (desiredWorkspaceHorizontalMarginOriginalPx * scale);
+            mDrawerMarginPx = (int) (mDrawerMarginOriginalPx * scale);
         } else {
             if (isVerticalLayout && iconScale < 1f) {
                 iconSizePx = Math.max(1, pxFromDp(inv.iconSize[mTypeIndex], mMetrics, iconScale));
@@ -1434,7 +1448,7 @@ public class DeviceProfile {
             allAppsLeftRightMargin = Math.max(1, (mDeviceProperties.getAvailableWidthPx() - usedWidth) / 2);
         } else if (!mIsResponsiveGrid) {
             allAppsPadding.left = allAppsPadding.right =
-                    Math.max(0, desiredWorkspaceHorizontalMarginPx + cellLayoutHorizontalPadding
+                    Math.max(0, mDrawerMarginPx + cellLayoutHorizontalPadding
                             - (getAllAppsProfile().getBorderSpacePx().x / 2));
         }
         var allAppLeftRightMarginMultiplier = preferenceManager2.getDrawerLeftRightMarginFactor().getValue();
@@ -1958,6 +1972,13 @@ public class DeviceProfile {
                     hotseatAdjustment + workspacePadding.right + cellLayoutPaddingPx.right
                             + mInsets.right,
                     getHotseatBarBottomPadding());
+        }
+        if (!isVerticalBarLayout()) {
+            DockSides.change(hotseatBarPadding,
+                    // Below 0, pxFromDp has no answer
+                    Math.round(preferenceManager2.getDockSideSpace().getValue()
+                            * mMetrics.density),
+                    mDeviceProperties.getAvailableWidthPx(), numShownHotseatIcons, iconSizePx);
         }
         return hotseatBarPadding;
     }

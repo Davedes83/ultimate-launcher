@@ -69,6 +69,9 @@ internal fun homeScreenPage(s: UltimateSettings, context: Context) = page(R.stri
         }
         switch(s.showTopShadow, R.string.show_sys_ui_scrim, R.string.show_sys_ui_scrim_description)
     }
+    group(R.string.navigation_bar) {
+        switch(s.showNavigationBar, R.string.show_navigation_bar, R.string.show_navigation_bar_description)
+    }
     group(R.string.status_bar_label) {
         switch(s.showStatusBar, R.string.show_status_bar, R.string.show_status_bar_description)
         switch(s.darkStatusBar, R.string.dark_status_bar_label, R.string.dark_status_bar_description) { s.showStatusBar.asState().value }

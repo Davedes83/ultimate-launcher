@@ -590,6 +590,9 @@ public class LoaderCursor extends CursorWrapper {
                     && info.container != CONTAINER_DESKTOP
                     && info.container != CONTAINER_HOTSEAT) {
                 findOrMakeFolder(info.container, loadedItems).add(info);
+            } else if (info instanceof FolderInfo inner && inner.isInner()
+                    && findOrMakeFolder(info.container, loadedItems) instanceof FolderInfo outer) {
+                outer.add(inner);
             }
             if (mRestoreEventLogger != null) {
                 mRestoreEventLogger.logSingleFavoritesItemRestored(itemType);

@@ -254,6 +254,7 @@ import com.android.launcher3.util.WallpaperThemeManager;
 import com.android.launcher3.views.FloatingIconView;
 import com.android.launcher3.views.FloatingSurfaceView;
 import com.android.launcher3.views.OptionsPopupView;
+import app.ultimatelauncher.folder.InnerFolders;
 import app.ultimatelauncher.pages.PageStrip;
 import app.ultimatelauncher.lock.AppLock;
 import app.ultimatelauncher.widgets.RestoredWidgets;
@@ -1428,7 +1429,8 @@ public class Launcher extends StatefulActivity<LauncherState>
 
     @Override
     public @Nullable FolderIcon findFolderIcon(final int folderIconId) {
-        return (FolderIcon) mWorkspace.getViewByItemId(folderIconId);
+        View icon = mWorkspace.getViewByItemId(folderIconId);
+        return icon == null ? InnerFolders.findIcon(mWorkspace, folderIconId) : (FolderIcon) icon;
     }
 
     /**
@@ -2052,6 +2054,9 @@ public class Launcher extends StatefulActivity<LauncherState>
             @Nullable final String reason) {
         if (itemInfo instanceof WorkspaceItemInfo) {
             View collectionIcon = mWorkspace.getViewByItemId(itemInfo.container);
+            if (collectionIcon == null && itemInfo.container > 0) {
+                collectionIcon = InnerFolders.findIcon(mWorkspace, itemInfo.container);
+            }
             if (collectionIcon instanceof FolderIcon folderIcon) {
                 // Remove the shortcut from the folder before removing it from launcher
                 Folder folder = folderIcon.getFolder();
@@ -2066,7 +2071,12 @@ public class Launcher extends StatefulActivity<LauncherState>
                 getModelWriter().deleteItemFromDatabase(itemInfo, reason);
             }
         } else if (itemInfo instanceof CollectionInfo ci) {
-            mWorkspace.removeWorkspaceItem(v);
+            if (ci instanceof FolderInfo inner && inner.isInner()) {
+                FolderIcon outer = findFolderIcon(inner.container);
+                if (outer != null) outer.getFolder().removeFolderContent(true, inner);
+            } else {
+                mWorkspace.removeWorkspaceItem(v);
+            }
             if (deleteFromDb) {
                 getModelWriter().deleteCollectionAndContentsFromDatabase(ci);
             }
@@ -2388,7 +2398,9 @@ public class Launcher extends StatefulActivity<LauncherState>
         if (folder != null) {
             View v = folder.getFirstMatch(preferredItem, packageAndUserAndApp);
             if (v == null) {
+                Folder outer = folder.getOuter();
                 folder.close(isStarted() && !isForceInvisible());
+                if (outer != null) outer.close(isStarted() && !isForceInvisible());
             } else {
                 return v;
             }

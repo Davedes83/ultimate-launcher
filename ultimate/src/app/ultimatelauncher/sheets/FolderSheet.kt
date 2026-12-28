@@ -44,7 +44,7 @@ object FolderSheet {
         val folder = icon.mInfo
         val oldName = folder.title?.toString().orEmpty()
         var name by remember { mutableStateOf(oldName) }
-        var hasCover by remember { mutableStateOf(FolderCover.isOn(folder)) }
+        var hasCover by remember { mutableStateOf(FolderCover.isOn(folder) && icon.outerFolder == null) }
         val lastName by rememberUpdatedState(name)
         DisposableEffect(Unit) {
             onDispose {
@@ -62,7 +62,8 @@ object FolderSheet {
                 }
                 CardGroup {
                     WritingRow(text(R.string.app_sheet_name), name, { name = it }, text(R.string.unnamed_folder))
-                    SwitchRow(
+                    // Inside of another folder, it always looks like a folder
+                    if (icon.outerFolder == null) SwitchRow(
                         title = text(R.string.folder_cover),
                         isOn = hasCover,
                         onChange = {
@@ -74,7 +75,7 @@ object FolderSheet {
                     )
                     WidgetRow(launcher, folder.id)
                 }
-                IconSwipeRows(IconSwipe.getFolderItem(folder.id), opensFolder = hasCover)
+                if (icon.outerFolder == null) IconSwipeRows(IconSwipe.getFolderItem(folder.id), opensFolder = hasCover)
             }
         }
     }

@@ -23,6 +23,11 @@ object IconStyle {
     @Volatile
     var hasShadow = true
 
+    /** Shows the dark version of all icons. It's not for themed ones, they have colors of their own. */
+    @JvmStatic
+    @Volatile
+    var isDark = false
+
     /** Shows the wallpaper behind themed icons. */
     @JvmStatic
     @Volatile

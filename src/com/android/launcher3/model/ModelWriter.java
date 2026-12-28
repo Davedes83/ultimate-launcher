@@ -41,6 +41,7 @@ import com.android.launcher3.config.FeatureFlags;
 import com.android.launcher3.logging.FileLog;
 import com.android.launcher3.model.BgDataModel.Callbacks;
 import com.android.launcher3.model.data.CollectionInfo;
+import com.android.launcher3.model.data.FolderInfo;
 import com.android.launcher3.model.data.ItemInfo;
 import com.android.launcher3.model.data.LauncherAppWidgetInfo;
 import com.android.launcher3.model.data.WorkspaceItemInfo;
@@ -361,13 +362,20 @@ public class ModelWriter {
         notifyDelete(Collections.singleton(info));
 
         enqueueDeleteRunnable(newModelTask(() -> {
+            List<ItemInfo> itemsToDelete = new ArrayList<>(info.getContents());
+            for (ItemInfo item : info.getContents()) {
+                if (item instanceof FolderInfo inner) {
+                    mModel.getModelDbController().delete(
+                            Favorites.CONTAINER + "=" + inner.id, null);
+                    itemsToDelete.addAll(inner.getContents());
+                }
+            }
             mModel.getModelDbController().delete(
                     Favorites.CONTAINER + "=" + info.id, null);
 
             mModel.getModelDbController().delete(
                     Favorites._ID + "=" + info.id, null);
 
-            List<ItemInfo> itemsToDelete = new ArrayList<>(info.getContents());
             itemsToDelete.add(info);
             mBgDataModel.removeItem(mContext, itemsToDelete, mOwner);
             verifier.verifyModel();

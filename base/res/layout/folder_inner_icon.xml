@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A folder in an open folder. Its name looks like those of the apps next to it. -->
+<com.android.launcher3.folder.FolderIcon xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:launcher="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:defaultFocusHighlightEnabled="false"
+    android:focusable="true"
+    android:hapticFeedbackEnabled="false">
+
+    <com.android.launcher3.BubbleTextView
+        android:id="@+id/folder_icon_name"
+        style="@style/BaseIcon"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="top"
+        android:focusable="false"
+        android:includeFontPadding="false"
+        android:textColor="?attr/folderTextColor"
+        launcher:iconDisplay="folder" />
+</com.android.launcher3.folder.FolderIcon>

@@ -46,6 +46,7 @@ import com.android.launcher3.apppairs.AppPairIcon;
 import com.android.launcher3.apppairs.AppPairIconDrawingParams;
 import com.android.launcher3.apppairs.AppPairIconGraphic;
 import com.android.launcher3.model.data.AppPairInfo;
+import com.android.launcher3.model.data.CollectionInfo;
 import com.android.launcher3.model.data.FolderInfo;
 import com.android.launcher3.model.data.ItemInfo;
 import com.android.launcher3.model.data.ItemInfoWithIcon;
@@ -56,6 +57,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.function.Predicate;
 import app.ultimatelauncher.grid.NamePlace;
+import app.ultimatelauncher.folder.InnerFolderPicture;
 import app.ultimatelauncher.icons.IconPlace;
 import app.ultimatelauncher.icons.SymbolColor;
 import app.ultimatelauncher.settings.UltimateSettings;
@@ -311,7 +313,7 @@ public class PreviewItemManager {
         boolean modified = false;
         for (PreviewItemDrawingParams param : mFirstPageParams) {
             if (itemCheck.test(param.item)
-                    || (param.item instanceof AppPairInfo api && api.anyMatch(itemCheck))) {
+                    || (param.item instanceof CollectionInfo collection && collection.anyMatch(itemCheck))) {
                 setDrawable(param, param.item);
                 modified = true;
             }
@@ -435,6 +437,9 @@ public class PreviewItemManager {
             AppPairIconDrawingParams appPairParams = new AppPairIconDrawingParams(mContext, DISPLAY_FOLDER);
             p.drawable = AppPairIconGraphic.composeDrawable(api, appPairParams);
             p.drawable.setBounds(0, 0, iconSize, iconSize);
+        } else if (item instanceof FolderInfo inner) {
+            p.drawable = new InnerFolderPicture(mIcon, inner);
+            p.drawable.setBounds(0, 0, iconSize, iconSize);
         } else if (item instanceof ItemInfoWithIcon withIcon){
             // A folder on the workspace must follow the workspace themed-icon
             // preference; only folders inside the app drawer follow the drawer preference.
@@ -446,7 +451,7 @@ public class PreviewItemManager {
             p.drawable.setBounds(0, 0, iconSize, iconSize);
         }
 
-        SymbolColor.fit(p.drawable, mContext, mIcon.isInAppDrawer() ? IconPlace.DRAWER_FOLDER : IconPlace.FOLDER);
+        if (!(item instanceof FolderInfo)) SymbolColor.fit(p.drawable, mContext, mIcon.isInAppDrawer() ? IconPlace.DRAWER_FOLDER : IconPlace.FOLDER);
         p.item = item;
         // Set the callback to FolderIcon as it is responsible to drawing the icon. The
         // callback will be released when the folder is opened.
