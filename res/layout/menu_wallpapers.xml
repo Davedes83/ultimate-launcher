@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<app.ultimatelauncher.popup.WallpaperRow xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/bg_popup_item_width"
+    android:layout_height="118dp"
+    android:elevation="@dimen/deep_shortcuts_elevation"
+    android:orientation="horizontal"
+    android:padding="12dp" />

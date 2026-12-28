@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="8dp">
+
+    <ImageView
+        android:id="@+id/widget_stack_back"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="0dp"
+        android:alpha="0.5"
+        android:importantForAccessibility="no"
+        android:src="@drawable/widget_stack_card" />
+
+    <TextView
+        android:id="@+id/widget_stack_text"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginEnd="12dp"
+        android:background="@drawable/widget_stack_card"
+        android:gravity="center"
+        android:text="@string/widget_stack_label"
+        android:textColor="@color/widget_preview_text"
+        android:textSize="16sp" />
+</FrameLayout>

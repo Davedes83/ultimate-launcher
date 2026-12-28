@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The width of a page that turns to the front with page_move. It is the sine of the angle -->
+<pathInterpolator xmlns:android="http://schemas.android.com/apk/res/android"
+    android:controlX1="0.2"
+    android:controlX2="0.15"
+    android:controlY1="1"
+    android:controlY2="1" />

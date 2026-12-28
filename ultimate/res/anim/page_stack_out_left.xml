@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- It stays behind the page that slides over it -->
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+    <scale
+        android:duration="400"
+        android:fromXScale="1"
+        android:fromYScale="1"
+        android:interpolator="@interpolator/page_move"
+        android:pivotX="50%"
+        android:pivotY="50%"
+        android:toXScale="0.75"
+        android:toYScale="0.75" />
+    <alpha
+        android:duration="400"
+        android:fromAlpha="1"
+        android:interpolator="@interpolator/page_move"
+        android:toAlpha="0" />
+</set>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Part of Ultimate Launcher. License: see LICENSE.md. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:scaleX="1.5" android:scaleY="1.5" android:pivotX="54" android:pivotY="54">
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="108" android:endY="108">
+                <item android:offset="0" android:color="#FF3D5AFE"/>
+                <item android:offset="1" android:color="#FF7C2AE8"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#FFFFFFFF" android:pathData="M37.5,33h9a4.5,4.5 0 0 1 4.5,4.5v9a4.5,4.5 0 0 1 -4.5,4.5h-9a4.5,4.5 0 0 1 -4.5,-4.5v-9a4.5,4.5 0 0 1 4.5,-4.5z"/>
+    <path android:fillColor="#FFFFFFFF" android:pathData="M37.5,57h9a4.5,4.5 0 0 1 4.5,4.5v9a4.5,4.5 0 0 1 -4.5,4.5h-9a4.5,4.5 0 0 1 -4.5,-4.5v-9a4.5,4.5 0 0 1 4.5,-4.5z"/>
+    <path android:fillColor="#FFFFFFFF" android:pathData="M61.5,57h9a4.5,4.5 0 0 1 4.5,4.5v9a4.5,4.5 0 0 1 -4.5,4.5h-9a4.5,4.5 0 0 1 -4.5,-4.5v-9a4.5,4.5 0 0 1 4.5,-4.5z"/>
+    <path android:strokeColor="#FFFFD54F" android:strokeWidth="5" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M66,49V36M59.5,42.5L66,36L72.5,42.5"/>
+    </group>
+</vector>

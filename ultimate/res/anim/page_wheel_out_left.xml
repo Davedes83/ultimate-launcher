@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+    <rotate
+        android:duration="400"
+        android:fromDegrees="0"
+        android:interpolator="@interpolator/page_move"
+        android:pivotX="50%"
+        android:pivotY="100%"
+        android:toDegrees="-18" />
+    <translate
+        android:duration="400"
+        android:fromXDelta="0%"
+        android:interpolator="@interpolator/page_move"
+        android:toXDelta="-100%" />
+</set>

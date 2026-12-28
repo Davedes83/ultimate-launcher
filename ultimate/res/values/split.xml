@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="split_background">#F2F2F2</color>
+
+    <!-- For the window that opens an app pair. Android fills it with this color while it changes its size -->
+    <style name="Theme.Split" parent="Theme.Transparent">
+        <item name="android:colorBackground">@color/split_background</item>
+    </style>
+</resources>
