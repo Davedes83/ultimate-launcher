@@ -9,8 +9,8 @@ link(){ $A shell am start -n $P/app.ultimatelauncher.settings.SettingsActivity -
 # HOME on the home screen opens the search, so leave the launcher first
 home(){ $A shell am start -a android.settings.SETTINGS >/dev/null 2>&1; sleep 1.5; $A shell input keyevent HOME; sleep 1.5; }
 # The search opens from the bottom edge, the app drawer from anywhere else
-search(){ home; $A shell input swipe 540 2399 540 1300 220; sleep 3; }
-# Not with "input swipe", whose flicks are too slow at the end
+# Both not with "input swipe", whose flicks are too slow at the end and often do nothing
+search(){ home; fingers 1 540 2395 0 -900 0 0 150 >/dev/null; sleep 3; }
 drawer(){ home; fingers 1 540 1600 0 -500 0 0 120 >/dev/null; sleep 2; }
 typed(){ $A shell input text "$(echo "$1" | sed 's/ /%s/g')"; sleep ${2:-2}; }
 key(){ $A shell input keyevent "$1"; sleep ${2:-1}; }

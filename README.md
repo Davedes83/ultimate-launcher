@@ -24,7 +24,7 @@ and you can bring your home screen along from the launcher that you use now.
 <img src="docs/images/peaks-light.webp" width="24%" alt="A calm home screen with mountains and a glass dock">
 <img src="docs/images/peaks-dark.webp" width="24%" alt="The mountains in dark mode">
 
-[Install](#install) · [Features](#features) · [Settings](#settings) · [Privacy](#privacy) · [Build it yourself](#build-it-yourself) · [Support](#support-the-project)
+[Install](#install) · [Features](#features) · [Languages](#languages) · [Settings](#settings) · [Privacy](#privacy) · [Build it yourself](#build-it-yourself) · [Support](#support-the-project)
 
 </div>
 
@@ -56,7 +56,7 @@ and you can bring your home screen along from the launcher that you use now.
 ### Search
 - Swipe up from the bottom edge: your recent apps are there before you type
 - Finds apps, contacts, files, settings and web suggestions, and the enter key opens the best result
-- Calculates, converts units and money, and understands "timer 10", "alarm 7:30", "call mum" or "navigate airport"
+- Calculates, converts units and money, and understands "timer 10", "alarm 7:30", "call mum" or "navigate airport", in all [fifteen languages](#languages)
 
 ### Gestures and dynamic panel
 - Swipes, taps and pinches with one to five fingers. You choose what each one does
@@ -83,6 +83,24 @@ and you can bring your home screen along from the launcher that you use now.
 <img src="docs/images/koi.webp" width="24%" alt="A look with liquid glass that bends the wallpaper behind it">
 <img src="docs/images/themes.webp" width="24%" alt="Some of the ready-made themes">
 </div>
+
+## Languages
+
+The launcher speaks fifteen languages:
+
+| | | |
+|---|---|---|
+| English | German (Deutsch) | Spanish (Español) |
+| French (Français) | Italian (Italiano) | Portuguese, Brazil (Português) |
+| Dutch (Nederlands) | Norwegian (Norsk bokmål) | Russian (Русский) |
+| Chinese, simplified (简体中文) | Japanese (日本語) | Korean (한국어) |
+| Hindi (हिन्दी) | Bengali (বাংলা) | Indonesian (Bahasa Indonesia) |
+
+It uses the language of your phone. On Android 13 and later you can also choose another one for the launcher alone, in its settings under **Language**.
+
+Commands in the search work in each of them, such as "wecker 7:30", "chiama mamma" or "闹钟 7:30". The ones in English work everywhere.
+
+Does a text sound odd in your language? Please [open an issue](https://github.com/Davedes83/ultimate-launcher/issues) with the text and how you would say it.
 
 ## Settings
 Every setting says what it does. Search all of them, or tap the part of the small phone that you want to change. The guide

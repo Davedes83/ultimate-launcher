@@ -1,0 +1,1863 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Texts of Ultimate Launcher's own features -->
+<resources>
+    <!-- Search -->
+    <string name="recent_apps_label">Nylige apper</string>
+    <string name="recent_apps_usage_access_title">Se alle nylige apper</string>
+    <string name="recent_apps_usage_access_subtitle">Trykk for å slå på brukstilgang</string>
+    <string name="recent_apps_usage_access_description">Uten brukstilgang vises bare apper som er åpnet fra launcheren</string>
+    <string name="recent_apps_rows">Rader med nylige apper</string>
+
+    <!-- Gestures -->
+    <string name="gesture_pinch_in">Knip sammen</string>
+    <string name="gesture_pinch_out">Knip fra hverandre</string>
+    <string name="action_home_menu">Åpne menyen for startskjermen</string>
+    <string name="action_launcher_settings">Åpne innstillingene for launcheren</string>
+
+    <!-- Home screen scroll effects -->
+    <string name="page_effect_label">Blaeffekt</string>
+    <string name="page_effect_slide">Skyv</string>
+    <string name="page_effect_cube">Kube</string>
+    <string name="page_effect_stack">Kortstabel</string>
+    <string name="page_effect_zoom">Zoom</string>
+    <string name="page_effect_fade">Toning</string>
+    <string name="page_effect_tilt">Vipp</string>
+    <string name="page_effect_flip">Vend</string>
+    <string name="page_effect_wheel">Hjul</string>
+    <string name="page_effect_accordion">Trekkspill</string>
+
+    <!-- App drawer order -->
+    <string name="drawer_sort_label">Sorter apper etter</string>
+    <string name="drawer_sort_name">Navn (A til Å)</string>
+    <string name="drawer_sort_name_reversed">Navn (Å til A)</string>
+    <string name="drawer_sort_most_used">Mest brukt</string>
+    <string name="drawer_sort_last_installed">Nyeste først</string>
+    <string name="drawer_sort_last_updated">Sist oppdatert</string>
+    <string name="drawer_sort_usage_access_description">Slå på brukstilgang for å sortere etter hvor lenge du bruker hver app. Inntil da kommer appene du oftest åpner fra launcheren, først.</string>
+
+    <!-- Animations -->
+    <string name="animations_label">Animasjoner</string>
+    <string name="animation_speed_label">Animasjonshastighet</string>
+    <string name="animation_speed_very_fast">Veldig rask</string>
+    <string name="animation_speed_fast">Rask</string>
+    <string name="animation_speed_normal">Normal</string>
+    <string name="animation_speed_slow">Langsom</string>
+    <string name="animation_speed_very_slow">Veldig langsom</string>
+
+    <!-- Settings home -->
+    <string name="usage_access_label">Brukstilgang</string>
+    <string name="crash_notifications_tip">Trykk for å tillate varsler, så får du vite om nye versjoner og får en rapport hvis launcheren krasjer</string>
+
+    <!-- Usage access steps -->
+    <string name="usage_access_reason">Med brukstilgang kan søket vise alle appene du nylig har brukt, og appskuffen kan sortere etter mest brukt. Denne informasjonen blir på telefonen din.</string>
+    <string name="usage_access_on">Brukstilgang er på. Du kan gå tilbake nå.</string>
+    <string name="usage_access_step_switch">Slå på brukstilgang</string>
+    <string name="usage_access_step_switch_description">Trykk på bryteren på neste skjerm</string>
+    <string name="usage_access_blocked">Hvis Android sier at tilgangen ble avslått</string>
+    <string name="usage_access_step_app_info">1. Åpne informasjonen om appen</string>
+    <string name="usage_access_step_app_info_description">Trykk på de tre prikkene øverst til høyre og deretter på \u00abTillat begrensede innstillinger\u00bb. De tre prikkene vises først etter at du har prøvd bryteren én gang.</string>
+    <string name="usage_access_step_retry">2. Prøv bryteren på nytt</string>
+    <string name="usage_access_step_retry_description">Nå virker den, og du trenger bare å gjøre dette én gang</string>
+
+    <!-- Widget popups -->
+    <string name="action_widget">Vis en modul</string>
+    <string name="action_widget_named">Vis modul: %1$s</string>
+    <string name="pick_widget">Velg en modul</string>
+    <string name="widget_size_in_cells">%1$d \u00d7 %2$d</string>
+    <string name="show_widget_not_found">Denne modulen er ikke tilgjengelig lenger</string>
+
+    <!-- Info page -->
+    <string name="action_info_page">Åpne infosiden</string>
+    <string name="info_page_alarm">Neste alarm</string>
+    <string name="info_page_no_alarm">Ingen alarm er stilt</string>
+    <string name="info_page_battery">Batteri %1$d %%</string>
+    <string name="info_page_battery_details">%1$s, %2$d \u00b0C</string>
+    <string name="info_page_charging">Lader</string>
+    <string name="info_page_charged">Fulladet</string>
+    <string name="info_page_not_charging">Lader ikke</string>
+    <string name="info_page_storage">Lagring</string>
+    <string name="info_page_memory">Minne</string>
+    <string name="info_page_free">%1$s ledig av %2$s</string>
+    <string name="info_page_screen_time">Skjermtid i dag: %1$s</string>
+    <plurals name="info_page_opens">
+        <item quantity="one">%d app åpnet</item>
+        <item quantity="other">Apper åpnet %d ganger</item>
+    </plurals>
+    <string name="info_page_screen_time_off">Skjermtid i dag</string>
+    <string name="info_page_screen_time_off_description">Trykk for å tillate brukstilgang. Denne informasjonen blir på telefonen din.</string>
+    <string name="duration_minutes">%1$d min</string>
+    <string name="duration_hours_minutes">%1$d t %2$d min</string>
+
+    <!-- Notifications widget -->
+    <string name="notifications_widget_label">Varsler</string>
+    <string name="notifications_widget_description">De nyeste varslene dine på startskjermen. Trykk på et varsel for å åpne det.</string>
+    <string name="notifications_widget_empty">Ingen varsler</string>
+    <string name="notifications_widget_no_access">Trykk for å tillate tilgang til varsler</string>
+    <string name="notifications_widget_dismiss">Fjern</string>
+
+    <!-- Widgets in folders -->
+    <string name="folder_widget_label">Modul</string>
+    <string name="folder_widget_description">Velg en modul som skal vises sammen med den åpne mappen</string>
+    <string name="folder_widget_remove">Ikke vis en modul</string>
+
+    <!-- The menu of a widget -->
+    <string name="widget_edit">Endre</string>
+
+    <!-- Widget stacks -->
+    <string name="recent_wallpaper">Nylig bakgrunn %1$d</string>
+    <string name="wallpaper_error">Telefonen din tillot ikke en annen bakgrunn</string>
+    <string name="stack_widgets">Stable moduler</string>
+    <string name="stack_widgets_settings">Denne modulen spør om innstillingene sine én gang til, for plassen i stabelen</string>
+    <string name="widget_stack_label">Modulstabel</string>
+    <string name="widget_stack_description">Flere moduler på ett sted. Sveip til siden for å bytte mellom dem.</string>
+    <string name="widget_stack_empty">Trykk for å legge til moduler</string>
+    <string name="widget_stack_widgets">Moduler</string>
+    <string name="widget_stack_add">Legg til en modul</string>
+    <string name="widget_stack_add_description">Du kan ha så mange du vil på samme sted</string>
+    <string name="widget_stack_remove">Fjern %1$s</string>
+    <string name="widget_stack_rotation">Bytt moduler automatisk</string>
+    <string name="widget_stack_rotation_description">Når neste modul kommer uten et sveip</string>
+    <string name="widget_stack_rotation_off">Aldri</string>
+    <string name="widget_stack_rotation_on_return">Hver gang du kommer tilbake til startskjermen</string>
+    <string name="widget_stack_rotation_timer">Hvert 30. sekund</string>
+    <string name="widget_stack_position">Modul %1$d av %2$d</string>
+    <string name="widget_stack_next">Neste modul</string>
+    <string name="widget_stack_previous">Forrige modul</string>
+    <string name="widget_stack_edit">Endre stabelen</string>
+    <string name="widget_not_available">Denne modulen er ikke tilgjengelig lenger</string>
+
+    <!-- App drawer tabs, letters and categories -->
+    <string name="drawer_navigation_heading">Finne apper</string>
+    <string name="drawer_pages_label">Sider ved siden av hverandre</string>
+    <string name="drawer_pages_description">Sveip til venstre eller høyre fra side til side i stedet for å rulle opp og ned</string>
+    <string name="drawer_tabs_label">Vis mapper som faner</string>
+    <string name="drawer_tabs_description">Mapper eller kategorier i appskuffen blir til faner nederst. Sveip til siden for å bytte fane.</string>
+    <string name="drawer_tab_all">Alle</string>
+    <string name="drawer_letters_label">Bokstaver langs kanten</string>
+    <string name="drawer_letters_description">La tommelen gli over bokstavene for å hoppe gjennom appene. Virker når appene er sortert etter navn.</string>
+    <string name="drawer_folders_by_category">Sorter apper i mapper</string>
+    <string name="drawer_folders_by_category_description">Lager en mappe for hver kategori. Du kan endre mappene etterpå.</string>
+    <string name="drawer_folders_by_category_confirmation">Apper som ikke ligger i en mappe ennå, blir sortert etter kategori. Dette skjer på telefonen din. Dine egne mapper blir som de er.</string>
+    <plurals name="drawer_folders_by_category_done">
+        <item quantity="one">%d app er sortert</item>
+        <item quantity="other">%d apper er sortert</item>
+    </plurals>
+
+    <!-- The layouts of the app drawer -->
+    <string name="drawer_search_place">Plassering</string>
+    <string name="drawer_search_bottom">Lite felt nederst</string>
+    <string name="drawer_search_top">Øverst</string>
+    <string name="drawer_search_hidden">Skjult</string>
+    <string name="drawer_search_like_dock">Samme ikoner som i Dock</string>
+    <string name="drawer_search_like_dock_description">Viser logoen og knappene fra søkefeltet i Dock</string>
+    <string name="drawer_search_finds">Hva søket finner</string>
+    <string name="drawer_layout_label">Oppsett</string>
+    <string name="drawer_layout_list">Alle apper</string>
+    <string name="drawer_layout_categories">Kategorier</string>
+    <string name="drawer_folder">Mappe</string>
+    <string name="drawer_folder_apps">Velg apper</string>
+    <string name="drawer_folder_choice">Hvilke mapper i appskuffen skal den ligge i?</string>
+    <string name="drawer_folder_to_home">Legg til på startskjermen</string>
+    <string name="drawer_folder_on_home">Mappen er på startskjermen din</string>
+    <string name="category_label">Kategori</string>
+    <string name="category_choice">Hvor skal den ligge i appskuffen?</string>
+    <string name="categories_label">Apper i hver kategori</string>
+    <string name="categories_reset">Angre endringene mine</string>
+    <string name="category_automatic">Nye apper finner plassen sin selv. Dette skjer på telefonen din, og ingenting sendes noe sted.</string>
+    <string name="categories_per_row">Kategorier per rad</string>
+    <string name="category_new_label">Vis nye apper</string>
+    <string name="category_new_description">Apper du har installert de siste 30 dagene, får sin egen flis øverst.</string>
+    <string name="category_new">Nye</string>
+    <string name="category_social">Sosialt</string>
+    <string name="category_work">Jobb og notater</string>
+    <string name="category_photos">Bilder</string>
+    <string name="category_video">Video</string>
+    <string name="category_music">Musikk og lyd</string>
+    <string name="category_games">Spill</string>
+    <string name="category_money">Penger</string>
+    <string name="category_shopping">Handel og mat</string>
+    <string name="category_travel">Reise</string>
+    <string name="category_health">Helse og trening</string>
+    <string name="category_reading">Nyheter og bøker</string>
+    <string name="category_learning">Læring</string>
+    <string name="category_home">Hjem og familie</string>
+    <string name="category_tools">Verktøy</string>
+    <string name="category_other">Annet</string>
+    <string name="all_on_home_label">Ingen appskuff</string>
+    <string name="all_on_home_description">Legger alle appene på startskjermen, i en mappe for hver kategori. Sveip opp for å åpne søket. Den vanlige startskjermen kommer tilbake når du slår dette av.</string>
+
+    <!-- Nicknames -->
+    <string name="app_nicknames_label">Kallenavn i søket</string>
+    <string name="app_nicknames_example">For eksempel: ff, nettleser</string>
+
+    <!-- Earlier layouts and scheduled backups -->
+    <string name="layout_history_label">Tidligere startskjermer</string>
+    <string name="layout_history_subtitle">Gå tilbake til slik startskjermen var før en endring</string>
+    <string name="layout_history_description">Det lagres en kopi på denne telefonen hver gang du endrer ikoner, moduler eller mapper. De 20 nyeste beholdes.</string>
+    <string name="layout_history_empty">Ingenting er lagret ennå. Det lagres en kopi noen sekunder etter at du har endret noe og forlatt startskjermen.</string>
+    <string name="layout_history_before_restore">Lagret før en sikkerhetskopi ble gjenopprettet</string>
+    <string name="layout_history_before_delete">Lagret før en side ble slettet</string>
+    <string name="backup_create_description">Lagre startskjermen, innstillingene og bakgrunnen i én fil</string>
+    <string name="backup_restore_description">Fra en fil fra denne launcheren</string>
+    <string name="backup_unreadable">Denne filen har ingen sikkerhetskopi som launcheren kan lese</string>
+    <string name="other_launcher_restore">Gjenopprett fra en annen launcher</string>
+    <string name="other_launcher_restore_description">Ta med startskjermen din fra One UI, Nova Launcher og andre</string>
+    <string name="other_launcher_from_backup">Fra en sikkerhetskopifil</string>
+    <string name="other_launcher_create">Lag en sikkerhetskopi i den andre launcheren</string>
+    <string name="other_launcher_create_description">Se etter \u00abSikkerhetskopi\u00bb eller \u00abEksporter\u00bb i innstillingene der, og lagre filen på denne telefonen.</string>
+    <string name="other_launcher_choose">Velg sikkerhetskopien</string>
+    <string name="other_launcher_choose_description">Du ser hva den inneholder, før noe blir endret.</string>
+    <string name="other_launcher_what">Tar med sidene, mappene, modulene og Dock. Innstillingene dine her blir som de er.</string>
+    <string name="other_launcher_works_with">Fungerer med</string>
+    <string name="other_launcher_nova">Tar også med ikonpakken hvis den er på denne telefonen</string>
+    <string name="other_launcher_others">Launchere som bygger på den fra Android</string>
+    <string name="other_launcher_others_description">Mange lagrer startskjermen på samme måte. Bare prøv filen din. Hvis den ikke kan leses, endres ingenting.</string>
+
+    <!-- Copying the home screen of another launcher from the screen. For example: Copy from One UI Home -->
+    <string name="copy_screen_title">Kopier fra %1$s</string>
+    <string name="copy_screen_from">Fra en launcher på denne telefonen</string>
+    <string name="copy_screen_from_description">Kopierer startskjermen slik den er nå. Du trenger ingen sikkerhetskopi.</string>
+    <!-- The name in the accessibility settings of the phone -->
+    <string name="copy_screen_label">Kopier en startskjerm</string>
+    <string name="copy_screen_service_description">Leser startskjermen til en annen launcher én gang, slik at Ultimate Launcher kan kopiere den. Den blar gjennom sidene og åpner mappene av seg selv.\n\nDen virker bare etter at du har valgt en launcher i Ultimate Launcher, under \u00abGjenopprett fra en annen launcher\u00bb. Den slår seg av så snart den er ferdig. Det den leser, blir på telefonen din.</string>
+    <string name="copy_screen_steps">Slik fungerer det</string>
+    <string name="copy_screen_step_access">1. Slå på tilgangen</string>
+    <!-- %1$s is the name in the accessibility settings -->
+    <string name="copy_screen_step_access_description">Android åpner tilgjengelighetsinnstillingene. Velg \u00ab%1$s\u00bb der og slå det på. På en Samsung-telefon ligger det under \u00abInstallerte apper\u00bb.</string>
+    <string name="copy_screen_step_wait">2. Vent litt</string>
+    <string name="copy_screen_step_wait_description">%1$s åpnes. Sidene blas gjennom og mappene åpnes av seg selv. Ikke ta på skjermen før det er ferdig.</string>
+    <string name="copy_screen_step_check">3. Se hva som ble funnet</string>
+    <string name="copy_screen_step_check_description">Ingenting endres før du trykker på \u00abGjenopprett\u00bb. Tilgangen slår seg av selv.</string>
+    <string name="copy_screen_private">Apper, mapper, moduler og Dock blir kopiert. Snarveier til en kontakt eller et nettsted blir ikke det. Alt blir på denne telefonen.</string>
+    <string name="copy_screen_start">Åpne tilgjengelighetsinnstillingene</string>
+    <string name="copy_screen_running">Kopierer %1$s</string>
+    <string name="copy_screen_wait">Ikke ta på skjermen</string>
+    <string name="copy_screen_stop">Stopp</string>
+    <string name="copy_screen_stopped">Du stoppet, så ingenting ble kopiert fra %1$s.</string>
+    <string name="copy_screen_nothing">Ingenting kunne leses fra %1$s. Prøv på nytt, og ikke ta på skjermen imens.</string>
+    <string name="copy_screen_missing">Hvis noe mangler</string>
+    <string name="copy_screen_report">Del en rapport</string>
+    <string name="copy_screen_report_description">En tekst med navn og plassering på det som er på den startskjermen. Den inneholder ingenting av det modulene dine viser.</string>
+    <string name="backup_part_home">Startskjerm og innstillinger</string>
+    <string name="backup_part_home_description">Også moduser, temaer, mapper, egne ikoner og skrifter</string>
+    <string name="backup_live_wallpaper">En levende bakgrunn fra en annen app kan ikke lagres</string>
+    <string name="backup_wallpaper_access">Launcheren kan ikke se bakgrunnen din ennå</string>
+    <string name="backup_wallpaper_access_description">Derfor kan den ikke lagre den. Android viser bare bakgrunnen til apper med tilgang til alle filer.</string>
+    <string name="backup_private">En sikkerhetskopi viser hvilke apper du bruker, så del den bare med folk du stoler på.</string>
+    <string name="backup_save">Lagre i en fil</string>
+    <string name="backup_share">Del</string>
+    <string name="backup_unknown_time">Sikkerhetskopi</string>
+    <!-- For example: Home screen of Nova Launcher -->
+    <string name="backup_from">Startskjermen til %1$s</string>
+    <string name="backup_from_other">Startskjermen til en annen launcher</string>
+    <!-- For example: Pixel 9, version 0.16.0 -->
+    <string name="backup_origin">%1$s, versjon %2$s</string>
+    <string name="backup_part_other">Startskjerm</string>
+    <string name="backup_part_other_description">Sider, mapper, moduler og Dock. Innstillingene dine blir som de er.</string>
+    <string name="backup_without_wallpaper">Denne sikkerhetskopien har ingen bakgrunn</string>
+    <string name="backup_restore_undo">Launcheren starter på nytt. Startskjermen du har nå, lagres først under \u00abTidligere startskjermer\u00bb.</string>
+    <string name="backup_restoring">Gjenoppretter \u2026</string>
+    <string name="backup_too_new">Denne sikkerhetskopien er fra en nyere versjon av launcheren. Oppdater launcheren først.</string>
+    <string name="backup_missing_apps_description">Legg igjen et grått ikon på plassen deres. Trykk på det for å installere appen.</string>
+    <plurals name="backup_missing_apps">
+        <item quantity="one">%d app er ikke på denne telefonen</item>
+        <item quantity="other">%d apper er ikke på denne telefonen</item>
+    </plurals>
+    <plurals name="backup_pages">
+        <item quantity="one">%d side</item>
+        <item quantity="other">%d sider</item>
+    </plurals>
+    <plurals name="backup_apps">
+        <item quantity="one">%d app</item>
+        <item quantity="other">%d apper</item>
+    </plurals>
+    <plurals name="backup_folders">
+        <item quantity="one">%d mappe</item>
+        <item quantity="other">%d mapper</item>
+    </plurals>
+    <plurals name="backup_widgets">
+        <item quantity="one">%d modul</item>
+        <item quantity="other">%d moduler</item>
+    </plurals>
+    <plurals name="widget_stack_missing">
+        <item quantity="one">%d modul fra sikkerhetskopien din mangler</item>
+        <item quantity="other">%d moduler fra sikkerhetskopien din mangler</item>
+    </plurals>
+    <string name="widget_stack_missing_description">Android spør deg før launcheren kan legge dem til.</string>
+    <string name="widget_stack_missing_add">Legg til</string>
+    <string name="scheduled_backup_heading">Automatiske sikkerhetskopier</string>
+    <string name="scheduled_backup_label">Sikkerhetskopier til en mappe</string>
+    <string name="scheduled_backup_description">Lagrer alt av seg selv, slik at du alltid har en fersk sikkerhetskopi</string>
+    <string name="scheduled_backup_off">Av</string>
+    <string name="scheduled_backup_daily">Hver dag</string>
+    <string name="scheduled_backup_weekly">Hver uke</string>
+    <string name="scheduled_backup_folder">Mappe</string>
+    <string name="scheduled_backup_no_folder">Trykk for å velge hvor sikkerhetskopiene skal lagres</string>
+    <string name="scheduled_backup_folder_lost">Launcheren kan ikke bruke denne mappen lenger. Trykk for å velge den på nytt.</string>
+    <string name="scheduled_backup_now">Sikkerhetskopier nå</string>
+    <string name="scheduled_backup_running">Sikkerhetskopierer \u2026</string>
+    <string name="scheduled_backup_last">Siste sikkerhetskopi: %1$s. De 5 nyeste beholdes.</string>
+    <string name="scheduled_backup_never">Ingen sikkerhetskopi ennå. De 5 nyeste beholdes.</string>
+    <string name="scheduled_backup_failed">Kunne ikke lagre sikkerhetskopien</string>
+
+    <!-- Modes -->
+    <string name="modes_label">Moduser</string>
+    <string name="modes_summary">Ulike startskjermer for jobben, hjemmet, bilen og annet</string>
+    <string name="modes_description">Hver modus har sine egne ikoner, moduler, mapper og sin egen Dock. Hvis flere passer samtidig, brukes den første i listen. Dra for å endre rekkefølgen.</string>
+    <string name="modes_edit">Sett opp moduser</string>
+    <string name="mode_first_name">Normal</string>
+    <string name="mode_add">Legg til en modus</string>
+    <string name="mode_add_copy">Kopier denne startskjermen</string>
+    <string name="mode_add_empty">Bare Dock</string>
+    <string name="mode_name">Navn</string>
+    <string name="mode_in_use">I bruk nå</string>
+    <string name="mode_by_hand">Du bytter til den selv</string>
+    <string name="mode_use_now">Bruk denne modusen nå</string>
+    <string name="mode_wallpaper">Bakgrunn</string>
+    <string name="mode_wallpaper_description">Den vanlige bakgrunnen din. Trykk for å velge et bilde til denne modusen.</string>
+    <string name="mode_wallpaper_description_needed">En annen modus har sitt eget bilde. Velg et bilde her også, ellers blir det bildet værende når du bytter til denne modusen.</string>
+    <string name="mode_wallpaper_set">Denne modusen har sitt eget bilde. Trykk for å endre det.</string>
+    <string name="mode_wallpaper_set_needs_others">Denne modusen har sitt eget bilde. Velg et bilde til de andre modusene også, ellers blir det værende når du går ut av denne modusen.</string>
+    <string name="mode_wallpaper_failed">Kunne ikke bruke dette bildet</string>
+    <string name="mode_automatic">Bytt automatisk</string>
+    <string name="mode_automatic_description">Det holder at én av disse passer. Launcheren sjekker når du ser på startskjermen, og går tilbake til forrige modus når ingen av dem passer lenger.</string>
+    <string name="mode_time">På et bestemt tidspunkt</string>
+    <string name="mode_time_description">For eksempel på hverdager fra 9 til 17</string>
+    <string name="mode_time_start">Fra</string>
+    <string name="mode_time_end">Til</string>
+    <string name="mode_bluetooth">Med en Bluetooth-enhet</string>
+    <string name="mode_bluetooth_description">For eksempel bilen eller hodetelefonene dine. Koble til først, og trykk deretter her.</string>
+    <string name="mode_bluetooth_none">Ingen bil, hodetelefoner eller høyttaler er tilkoblet nå. Koble til, og kom tilbake hit.</string>
+    <string name="mode_wifi">På et wifi-nettverk</string>
+    <string name="mode_wifi_description">Trykk for å bruke nettverket du er på nå. Android ber om posisjonen din, for bare da oppgis navnet på nettverket.</string>
+    <string name="mode_wifi_unknown">Fant ikke navnet på nettverket. Sjekk at wifi er tilkoblet og at posisjon er på.</string>
+    <string name="mode_wifi_no_permission">Dette krever tilgang til den nøyaktige posisjonen din. Launcheren bruker den bare til å lese navnet på wifi-nettverket.</string>
+    <string name="mode_trigger_remove">Fjern</string>
+    <string name="mode_delete">Slett denne modusen</string>
+    <string name="mode_delete_confirmation">Startskjermen til \u00ab%1$s\u00bb går tapt.</string>
+    <string name="action_switch_mode">Bytt modus</string>
+
+    <!-- Reach mode -->
+    <string name="action_reach_mode">Flytt startskjermen ned (enhåndsmodus)</string>
+
+    <!-- Commands in the search -->
+    <string name="commands_label">Kommandoer og omregning av enheter</string>
+    <string name="commands_description">Skriv \u00abtimer 10\u00bb, \u00abalarm 7:30\u00bb, \u00abring mamma\u00bb, \u00absms til mamma hei\u00bb, \u00abnaviger til flyplassen\u00bb, \u00abavinstaller\u00bb eller \u00abappinfo\u00bb med en app, en modus eller \u00ab10 km in mi\u00bb</string>
+    <string name="command_timer">Start en nedtelling: %1$s</string>
+    <string name="command_timers">Vis nedtellinger</string>
+    <string name="command_timers_hint">Eller skriv en varighet, for eksempel \u00abtimer 10\u00bb</string>
+    <string name="command_alarm">Still en alarm: %1$s</string>
+    <string name="command_alarms">Vis alarmer</string>
+    <string name="command_alarms_hint">Eller skriv et klokkeslett, for eksempel \u00abalarm 7:30\u00bb</string>
+    <string name="command_call">Ring %1$s</string>
+    <string name="command_text">Send melding til %1$s</string>
+    <string name="command_contacts_permission">Tillat tilgang til kontakter</string>
+    <string name="command_contacts_permission_hint">Slå på \u00abFolk\u00bb i søkeinnstillingene for å bruke navn her</string>
+    <string name="command_navigate">Naviger til %1$s</string>
+    <string name="command_app_info">Info om appen: %1$s</string>
+    <string name="command_uninstall">Avinstaller %1$s</string>
+    <string name="command_mode">Bytt til \u00ab%1$s\u00bb</string>
+
+    <!-- App care -->
+    <string name="app_care_label">Appstell</string>
+    <string name="app_care_summary">En pause før noen apper, apper du ikke bruker</string>
+    <string name="speed_bumps_label">Fartsdumper</string>
+    <string name="speed_bumps_description">Disse appene åpnes etter en kort pause som viser hvor mye du har brukt dem i dag. Deretter åpnes de med en gang i 5 minutter. Apper som åpnes fra et varsel, har ingen pause.</string>
+    <string name="speed_bumps_apps">Apper med pause</string>
+    <string name="speed_bumps_none">Trykk for å velge apper</string>
+    <plurals name="speed_bumps_count">
+        <item quantity="one">%1$d app</item>
+        <item quantity="other">%1$d apper</item>
+    </plurals>
+    <string name="speed_bumps_pause">Lengden på pausen</string>
+    <plurals name="speed_bumps_seconds">
+        <item quantity="one">%1$d sekund</item>
+        <item quantity="other">%1$d sekunder</item>
+    </plurals>
+    <string name="speed_bump_title">Vil du åpne %1$s?</string>
+    <string name="speed_bump_text">Pust dypt først.</string>
+    <string name="speed_bump_not_used">Du har ikke åpnet den i dag.</string>
+    <plurals name="speed_bump_usage">
+        <item quantity="one">Du har åpnet den én gang i dag, i %2$s.</item>
+        <item quantity="other">Du har åpnet den %1$d ganger i dag, i %2$s.</item>
+    </plurals>
+    <string name="speed_bump_less_than_minute">mindre enn ett minutt</string>
+    <string name="speed_bump_minutes">%1$d min</string>
+    <string name="speed_bump_hours">%1$d t %2$d min</string>
+    <string name="speed_bump_open">Åpne</string>
+    <string name="speed_bump_open_in">Åpne om %1$d</string>
+    <string name="speed_bump_cancel">Ikke nå</string>
+    <string name="app_janitor_label">Appvaktmester</string>
+    <string name="app_janitor_open">Finn apper du kan fjerne</string>
+    <string name="app_janitor_summary">Apper du ikke har brukt på lenge, og de største appene</string>
+    <string name="app_janitor_access">Tillat brukstilgang</string>
+    <string name="app_janitor_access_description">Bare da forteller Android når du sist brukte en app, og hvor stor den er. Ingenting forlater telefonen din.</string>
+    <string name="app_janitor_none">Det er ingen apper du kan avinstallere.</string>
+    <string name="app_janitor_all_used">Du har brukt eller installert alle disse appene de siste %1$d dagene.</string>
+    <plurals name="app_janitor_unused">
+        <item quantity="one">%1$d app har ikke blitt brukt på %2$d dager. Den tar opp %3$s.</item>
+        <item quantity="other">%1$d apper har ikke blitt brukt på %2$d dager. De tar opp %3$s til sammen.</item>
+    </plurals>
+    <string name="app_janitor_by_use">Ikke brukt på lengst tid</string>
+    <string name="app_janitor_by_size">Størst</string>
+    <string name="app_janitor_last_used">Sist brukt: %1$s</string>
+    <string name="app_janitor_never_used">Aldri brukt, så langt Android husker</string>
+
+    <!-- Add-ons -->
+    <!-- Internet -->
+    <string name="online_label">Internett</string>
+    <string name="online_summary">Vær, valutakurser, nettforslag og nye versjoner</string>
+    <string name="online_switch">Bruk internett</string>
+    <string name="online_description">Launcheren går bare på nett for det du ser her. Når dette er av, går den aldri på nett.</string>
+    <string name="online_needed">Internettilgangen er slått av i innstillingene for launcheren</string>
+    <string name="online_exchange_rates">Valutakurser</string>
+    <string name="online_exchange_rates_description">Skriv \u00ab45 usd\u00bb eller \u00ab45 usd in eur\u00bb i søket. Kurser fra Den europeiske sentralbanken via frankfurter.dev.</string>
+    <string name="online_suggestions_description">Søkemotoren får det du skriver i søket</string>
+    <string name="online_search_engine">Søkemotor</string>
+    <string name="online_loading">Laster inn \u2026</string>
+    <string name="online_no_connection">Ingen tilkobling</string>
+    <string name="updates_label">Nye versjoner</string>
+    <string name="updates_description">Spør GitHub én gang om dagen og viser et varsel når det finnes en ny versjon</string>
+    <!-- %1$s is a version like 1.0.2 -->
+    <string name="updates_ready">Ultimate Launcher %1$s er klar</string>
+    <string name="updates_ready_description">Trykk for å se hva som er nytt, og laste ned</string>
+    <string name="updates_check">Se etter en ny versjon</string>
+    <string name="updates_checking">Sjekker \u2026</string>
+    <string name="updates_none">Du har den nyeste versjonen</string>
+    <string name="online_try_again">Trykk for å prøve på nytt</string>
+    <string name="online_old_add_on">Ultimate Online trengs ikke lenger</string>
+    <string name="online_old_add_on_description">Launcheren gjør dette selv nå. Trykk for å avinstallere appen.</string>
+    <string name="add_ons_label">Tillegg</string>
+    <string name="add_ons_description">Et tillegg som er slått på, får alt du skriver i søket. Slå bare på apper du stoler på.</string>
+
+    <!-- Weather -->
+    <string name="weather_label">Vær</string>
+    <string name="weather_choose_place">Velg et sted for været</string>
+    <string name="weather_choose_place_description">Da vises det også på startskjermen</string>
+    <string name="weather_now">%1$s, %2$s</string>
+    <string name="weather_in_place">%1$s: %2$s</string>
+    <string name="weather_high_low">Høyest %1$s, lavest %2$s</string>
+    <string name="weather_feels_like">Føles som %1$s</string>
+    <string name="weather_wind_humidity">Vind %1$s, luftfuktighet %2$d %%</string>
+    <string name="weather_sun">Soloppgang %1$s, solnedgang %2$s</string>
+    <string name="weather_updated">Oppdatert %1$s</string>
+    <string name="weather_kmh">%1$d km/t</string>
+    <string name="weather_mph">%1$d mph</string>
+    <string name="weather_percent">%1$d %%</string>
+    <string name="weather_today">I dag</string>
+    <string name="weather_next_hours">De neste timene</string>
+    <string name="weather_next_days">De neste dagene</string>
+    <string name="weather_place">Sted</string>
+    <string name="weather_use_location">Bruk posisjonen min</string>
+    <string name="weather_use_location_description">Været følger med deg. Bare den omtrentlige posisjonen brukes.</string>
+    <string name="weather_my_location">Posisjonen min</string>
+    <string name="weather_location_failed">Fant ikke posisjonen din. Sjekk at posisjon er slått på, eller skriv inn stedet ditt nedenfor.</string>
+    <string name="weather_location_denied">Uten tilgang til posisjonen din kan du skrive inn stedet ditt nedenfor</string>
+    <string name="weather_town">Sted eller by</string>
+    <string name="weather_search">Søk</string>
+    <string name="weather_no_places">Fant ingen steder med dette navnet</string>
+    <string name="weather_show_at_home">Vis på startskjermen</string>
+    <string name="weather_show_at_home_description">Under datoen i \u00abHurtig overblikk\u00bb</string>
+    <string name="weather_remove_place">Fjern %1$s</string>
+    <string name="weather_use_place">Bruk %1$s for været</string>
+    <string name="weather_use_place_description">Erstatter stedet du valgte før</string>
+    <string name="weather_source">Vær fra %1$s. Tjenesten får koordinatene til stedet, avrundet til omtrent en kilometer.</string>
+    <string name="weather_service">Værtjeneste</string>
+    <string name="weather_service_label">Hent været fra</string>
+    <!-- For example: Open-Meteo (free, no key) -->
+    <string name="weather_service_free">%1$s (gratis, uten nøkkel)</string>
+    <string name="weather_key">API-nøkkelen din</string>
+    <string name="weather_key_of">Nøkkelen din for %1$s</string>
+    <string name="weather_key_missing">Trykk for å legge den til. Inntil da kommer været fra Open-Meteo.</string>
+    <string name="weather_key_hint">Kopier API-nøkkelen fra kontoen din, og lim den inn her. Det kan ta noen timer før en ny nøkkel virker.</string>
+    <string name="weather_get_key">Skaff en nøkkel</string>
+    <string name="weather_get_key_description">Åpner nettstedet til %1$s</string>
+    <string name="weather_key_private">Nøkkelen blir på denne telefonen og sendes bare til %1$s. Den er ikke med i sikkerhetskopiene dine.</string>
+    <string name="weather_wrong_key">%1$s godtar ikke nøkkelen din, eller abonnementet ditt omfatter ikke dette. Det kan ta noen timer før en ny nøkkel virker.</string>
+    <string name="weather_limit">Du har brukt opp det abonnementet ditt hos %1$s tillater for øyeblikket</string>
+    <string name="weather_unknown_answer">%1$s har ikke noe vær for dette stedet akkurat nå</string>
+    <string name="weather_clear">Klart</string>
+    <string name="weather_partly_cloudy">Delvis skyet</string>
+    <string name="weather_cloudy">Skyet</string>
+    <string name="weather_fog">Tåke</string>
+    <string name="weather_haze">Dis</string>
+    <string name="weather_drizzle">Yr</string>
+    <string name="weather_rain">Regn</string>
+    <string name="weather_snow">Snø</string>
+    <string name="weather_thunder">Tordenvær</string>
+
+    <!-- Crash reports -->
+    <string name="crash_channel">Krasj</string>
+    <string name="crash_title">Launcheren stoppet</string>
+    <string name="crash_text">Trykk for å dele rapporten. Ingenting sendes uten deg.</string>
+    <string name="crash_heading">Siste krasj</string>
+    <string name="crash_description">Rapporten har versjonen, telefonmodellen din og stedet i koden. Den blir på telefonen til du deler den.</string>
+    <string name="crash_report_share">Del krasjrapport</string>
+    <string name="crash_report_delete">Slett krasjrapport</string>
+    <string name="trouble_title">Launcheren svarte ikke</string>
+    <string name="trouble_heading">Hvis noe går galt</string>
+    <string name="trouble_share">Del problemrapport</string>
+    <string name="trouble_share_description">Etter at noe har hengt seg, eller hvis startskjermen ikke kom tilbake</string>
+    <string name="trouble_footer">Den viser når og hvor launcheren hang seg eller stoppet, sammen med versjonen, telefonmodellen din og utseendet du har valgt. Appene, mappene og meldingene dine er ikke med, og ingenting sendes uten deg.</string>
+    <string name="currency_from">%1$s (kurs fra %2$s)</string>
+
+    <!-- First use -->
+    <string name="ultimate_onboarding_welcome">Velkommen til Ultimate Launcher</string>
+    <string name="ultimate_onboarding_swipe_up">Sveip opp fra den nederste kanten for å søke, eller fra et annet sted for å se alle appene</string>
+    <string name="ultimate_onboarding_settings">Sett opp Ultimate Launcher</string>
+    <string name="ultimate_default_launcher_tip">Trykk for å gjøre Ultimate Launcher til startskjermappen din</string>
+
+    <!-- Big icons and folders -->
+    <string name="item_size">Størrelse</string>
+    <string name="item_size_normal">Normal</string>
+    <string name="item_size_wide">Bred</string>
+    <string name="item_size_tall">Høy</string>
+    <string name="item_size_large">Stor</string>
+    <string name="item_size_no_room">Det er ikke plass til denne størrelsen her. Gjør litt plass på denne siden først.</string>
+    <string name="item_size_shortcuts">Vis snarveier</string>
+    <string name="item_size_shortcuts_description">Handlinger i appen som du kan trykke på i ikonet</string>
+
+    <string name="item_size_menu_description">Gjør ikonet større</string>
+    <string name="item_size_sheet_description">Hvor mye plass den tar på startskjermen</string>
+
+    <!-- App pairs -->
+    <string name="app_pair_create">App-par</string>
+    <string name="app_pair_menu_description">Samler to apper i ett ikon som åpner dem på delt skjerm</string>
+    <string name="app_pair_pick">Velg den andre appen</string>
+    <string name="app_pair_same_app">Velg en annen app fra den personlige profilen din</string>
+    <string name="app_pair_no_split">Telefonen din åpnet ikke disse appene på delt skjerm</string>
+
+    <!-- Folder styles -->
+    <string name="folder_style">Ikonstil</string>
+    <string name="folder_style_grid">Rutenett med 4</string>
+    <string name="folder_style_grid_nine">Rutenett med 9</string>
+    <string name="folder_style_hero">Én stor app</string>
+    <string name="folder_style_honeycomb">Bikube</string>
+    <string name="folder_style_diamond">Diamant</string>
+    <string name="folder_style_stack">Stabel</string>
+    <string name="folder_style_fan">Vifte</string>
+
+    <string name="open_folder_style">Åpne mapper som</string>
+    <string name="open_folder_grid">Rutenett</string>
+    <string name="open_folder_circle">Sirkel</string>
+    <string name="open_folder_arc">Bue for tommelen</string>
+    <string name="open_folder_edit">Endre mappe</string>
+
+    <!-- Video wallpaper -->
+    <string name="dim_wallpaper">Mørkere bakgrunn i mørk modus</string>
+    <string name="dim_wallpaper_description">Hvis telefonen din allerede gjør dette, bør du slå av én av de to</string>
+    <string name="soft_wallpaper">Uskarp bakgrunn</string>
+    <string name="soft_wallpaper_description">Gjør bakgrunnen på startskjermen myk, slik at ikoner og tekst kommer bedre frem</string>
+    <string name="soft_wallpaper_strength">Uskarphet</string>
+    <string name="soft_wallpaper_strength_description">Hvor myk bakgrunnen blir</string>
+    <string name="soft_wallpaper_access">Launcheren kan ikke se bakgrunnen din ennå</string>
+    <string name="soft_wallpaper_access_description">Derfor kan den ikke gjøre den uskarp. Android viser bare bakgrunnen til apper med tilgang til alle filer.</string>
+    <string name="soft_wallpaper_live">Android viser ikke en levende bakgrunn til andre apper, så din kan ikke gjøres uskarp. Det virker med et bilde.</string>
+    <string name="video_wallpaper_label">Videobakgrunn</string>
+    <string name="video_wallpaper_modes">En modus med sitt eget bilde erstatter videoen. Når modusen er over, ser du det første bildet i videoen. Trykk på \u00abBruk som bakgrunn\u00bb for å spille den av igjen.</string>
+    <string name="video_wallpaper_choose">Velg en video</string>
+    <string name="video_wallpaper_choose_other">Velg en annen video</string>
+    <string name="video_wallpaper_copying">Kopierer videoen \u2026</string>
+    <string name="video_wallpaper_set">Bruk som bakgrunn</string>
+    <string name="video_wallpaper_in_use">I bruk. Velg en annen bakgrunn for å slå den av.</string>
+    <string name="video_wallpaper_play">Spill av</string>
+    <string name="video_wallpaper_loop">Om og om igjen</string>
+    <string name="video_wallpaper_once">Én gang hver gang startskjermen vises</string>
+    <string name="video_wallpaper_save_power">Stopp ved batterisparing</string>
+    <string name="video_wallpaper_save_power_description">Viser et stillbilde mens batterisparing er på</string>
+    <string name="video_wallpaper_not_playable">Denne videoen kan ikke spilles av</string>
+    <string name="video_wallpaper_no_space">Det er ikke nok ledig plass til denne videoen</string>
+    <string name="video_wallpaper_not_supported">Telefonen din støtter ikke levende bakgrunner</string>
+
+    <!-- Glass -->
+    <string name="glass_label">Glass</string>
+    <string name="glass_none">Uten glass</string>
+    <string name="glass_clear">Klart</string>
+    <string name="glass_frosted">Frostet glass</string>
+    <string name="glass_liquid">Flytende glass</string>
+    <string name="glass_tone">Lyst eller mørkt</string>
+    <string name="glass_tone_auto">Samme som temaet</string>
+    <string name="glass_tone_light">Lyst</string>
+    <string name="glass_tone_dark">Mørkt</string>
+    <string name="glass_transparency">Gjennomsiktighet</string>
+    <string name="glass_replaces_background">Fjern modulenes egen bakgrunn</string>
+    <string name="glass_replaces_background_description">Ellers ligger glasset bak den</string>
+    <string name="glass_access">Glasset kan ikke se bakgrunnen din ennå</string>
+    <string name="glass_access_description">Derfor kan det ikke gjøre den uskarp eller bøye den. Android viser bare bakgrunnen til apper med tilgang til alle filer.</string>
+    <string name="glass_access_allow">Tillat</string>
+    <string name="glass_access_question">Vil du la glasset se bakgrunnen din?</string>
+    <string name="glass_access_steps">Android viser bare bakgrunnen til apper med tilgang til alle filer. Uten den kan ikke dette glasset gjøre bakgrunnen uskarp eller bøye den.\n\nSlå på bryteren for %1$s på neste skjerm, og kom deretter tilbake.</string>
+    <string name="glass_live_wallpaper">Android viser ikke en levende bakgrunn til andre apper, så glasset kan ikke gjøre din uskarp eller bøye den. Det virker med et bilde.</string>
+    <string name="glass_color">Farge</string>
+    <string name="glass_color_description">Fargen som alt her får</string>
+    <string name="glass_more">Flere steder</string>
+    <string name="glass_dock_description">Bak ikonene nederst</string>
+    <string name="glass_search_description">I Dock</string>
+    <string name="glass_drawer_description">Bak listen over alle apper</string>
+    <string name="glass_menus_description">Når du holder inne et ikon eller bakgrunnen</string>
+    <string name="glass_side_dock_description">Med formen \u00abSvevende\u00bb</string>
+    <string name="same_look_title">Samme utseende overalt</string>
+    <string name="same_look">Bruk ett utseende overalt</string>
+    <string name="same_look_description">For moduler, mapper, Dock, appskuffen og menyer på én gang</string>
+    <string name="same_look_footer">Slå det av, så ser alt ut som før.</string>
+    <string name="same_look_is_on">Du har valgt ett utseende for alt. Trykk for å endre det.</string>
+    <string name="same_look_short">Likt overalt</string>
+    <string name="everywhere_color">Farge på alt</string>
+    <string name="widget_color">Farge på moduler</string>
+    <string name="app_drawer_color_description">Bak listen over alle apper</string>
+    <string name="glass_widgets">Moduler med glass</string>
+    <string name="glass_widgets_description">Du kan også holde inne en modul på startskjermen og trykke på \u00abSlå av glass\u00bb. Noen moduler tegnes som ett bilde, så bakgrunnen deres kan ikke fjernes. De ser bedre ut uten glass.</string>
+    <string name="glass_widget_turn_on">Slå på glass</string>
+    <string name="glass_widget_turn_off">Slå av glass</string>
+
+    <string name="search_bar_like_dock">Samme som Dock</string>
+    <string name="search_bar_glass">Glass på søkefeltet</string>
+
+    <!-- Dock styles -->
+    <string name="dock_style">Utseende</string>
+    <string name="dock_style_color">Én farge</string>
+    <string name="dock_style_glass">Glass</string>
+    <string name="dock_style_mint">Mynte</string>
+    <string name="dock_style_blush">Rosa</string>
+    <string name="dock_style_sunset">Solnedgang</string>
+    <string name="dock_style_night">Natt</string>
+    <string name="dock_style_metal">Metall</string>
+    <string name="dock_style_theme">Temaets farger</string>
+    <string name="dock_style_shelf">Hylle</string>
+    <string name="dock_style_picture">Eget bilde</string>
+    <string name="dock_shadow">Skygge</string>
+    <string name="side_dock_label">Dynamisk panel</string>
+    <string name="side_dock_switch">Bruk det dynamiske panelet</string>
+    <string name="side_dock_description">Sveip inn fra siden av skjermen for å åpne et panel med apper du velger selv</string>
+    <string name="side_dock_on">På</string>
+    <string name="side_dock_off">Av</string>
+    <string name="side_dock_open">Åpne det dynamiske panelet</string>
+    <string name="side_dock_edit">Velg hva som er i det dynamiske panelet</string>
+    <string name="side_dock_removed">%1$s er ikke lenger i det dynamiske panelet</string>
+    <string name="side_dock_contents">I panelet</string>
+    <string name="side_dock_contents_description">Hold inne et ikon i det åpne panelet for å flytte det, eller dra det ut for å fjerne det.</string>
+    <string name="side_dock_choose_apps">Velg apper</string>
+    <string name="side_dock_add_action">Legg til noe annet</string>
+    <string name="side_dock_add_action_description">For eksempel et nettsted, en ny chat i en app, en modul eller lommelykten</string>
+    <string name="side_dock_place">Plass</string>
+    <string name="side_dock_edge">Side av skjermen</string>
+    <string name="side_dock_left">Venstre</string>
+    <string name="side_dock_right">Høyre</string>
+    <string name="side_dock_height">Avstand fra toppen</string>
+    <string name="side_dock_handle">Vis stripen ved kanten</string>
+    <string name="side_dock_handle_description">Hold inne stripen for å flytte den. Uten den kan du fortsatt sveipe inn fra samme sted.</string>
+    <string name="side_dock_handle_length">Lengden på stripen</string>
+    <string name="side_dock_handle_transparency">Gjennomsiktigheten til stripen</string>
+    <string name="side_dock_shape">Form</string>
+    <string name="side_dock_shape_edge">Vokser ut fra kanten</string>
+    <string name="side_dock_shape_floating">Svevende</string>
+    <string name="side_dock_everywhere">Også i andre apper</string>
+    <string name="side_dock_everywhere_description">Åpner panelet fra alle apper, ikke bare fra startskjermen</string>
+    <string name="side_dock_everywhere_purpose">åpne panelet fra andre apper</string>
+    <string name="side_dock_color">Farge på det dynamiske panelet</string>
+    <string name="side_dock_icon_size">Ikonstørrelse</string>
+    <string name="side_dock_columns">Kolonner</string>
+    <string name="action_side_dock">Åpne det dynamiske panelet</string>
+    <string name="calendar_day">Dagens dato på kalendere</string>
+    <string name="calendar_day_description">Også for kalendere der ikonet alltid viser samme dag</string>
+    <string name="dock_suggestions">Foreslåtte apper i Dock</string>
+    <string name="suggestions_places">Hvor de vises</string>
+    <string name="suggestions_in_drawer">En rad over alle andre apper</string>
+    <string name="suggestions_in_search">En rad under de nylige appene</string>
+    <string name="suggestions_clues">Hva de bygger på</string>
+    <string name="suggestions_private">Alt som læres, blir på telefonen din. Det er heller ikke med i sikkerhetskopier.</string>
+    <string name="suggest_by_time">Tid og dag</string>
+    <string name="suggest_by_time_description">Det du åpner på denne tiden av dagen, denne ukedagen eller i helgen</string>
+    <string name="suggest_by_sound">Hodetelefoner og høyttalere</string>
+    <string name="suggest_by_sound_description">Det du åpner mens de er tilkoblet</string>
+    <string name="suggest_by_power">Lading</string>
+    <string name="suggest_by_power_description">Det du åpner mens telefonen lader</string>
+    <string name="suggest_by_order">Forrige app</string>
+    <string name="suggest_by_order_description">Det du vanligvis åpner rett etter den siste appen</string>
+    <string name="suggestions_usage_description">Teller også apper du åpner fra varsler, nylige apper eller andre apper</string>
+    <string name="suggestions_forget">Start på nytt</string>
+    <string name="suggestions_forget_description">Glemmer når og hvor ofte du har åpnet appene dine</string>
+    <string name="suggestions_forget_question">Det tar noen dager før forslagene passer igjen.</string>
+    <string name="suggestions_now">Akkurat nå</string>
+    <string name="suggestions_never">Foreslå aldri %1$s</string>
+    <string name="suggestion_source_own">Ultimate Launcher</string>
+    <string name="suggestion_often">Du åpner den ofte</string>
+    <string name="suggestion_time">Ofte på denne tiden</string>
+    <!-- The day is a weekday, like Monday -->
+    <string name="suggestion_day">Ofte på %1$s</string>
+    <string name="suggestion_weekend">Ofte i helgen</string>
+    <string name="suggestion_power">Ofte under lading</string>
+    <string name="suggestion_after">Ofte etter %1$s</string>
+    <string name="suggestion_new">Ny på telefonen din</string>
+    <string name="suggestion_headphones">Med hodetelefoner</string>
+    <!-- The name of headphones or speakers -->
+    <string name="suggestion_sound">Med %1$s</string>
+    <string name="suggested_apps_widget">Foreslåtte apper</string>
+    <string name="suggested_apps_widget_description">Appene du kan få bruk for som det neste, i én eller flere rader</string>
+    <string name="suggested_apps_off">Forslag er av. Trykk for å slå dem på.</string>
+    <string name="dock_suggestions_description">Fyller tomme plasser med apper du bruker ofte</string>
+    <string name="dock_folders">Slipp apper på hverandre for å lage mapper</string>
+    <string name="dock_folders_description">Når dette er av, gjør de andre appene i Dock alltid plass</string>
+    <string name="dock_choose_picture">Velg bilde</string>
+    <string name="dock_picture_failed">Dette bildet kan ikke leses</string>
+
+    <!-- Locked apps -->
+    <string name="app_lock_label">Låste apper</string>
+    <string name="app_lock_description">Disse appene ber om fingeravtrykk, ansikt eller PIN-kode når du åpner dem fra launcheren. Varsler og oversikten over nylige apper åpner dem fortsatt direkte.</string>
+    <string name="app_lock_app">Lås appen</string>
+    <string name="app_lock_app_description">Be om fingeravtrykk, ansikt eller PIN-kode før den åpnes</string>
+    <string name="app_lock_hidden">Lås også skjulte apper</string>
+    <string name="app_lock_hidden_description">Spør også før listen over skjulte apper vises</string>
+    <string name="app_lock_every_time">Spør hver gang</string>
+    <string name="app_lock_every_time_description">Ellers forblir en opplåst app åpen for deg til skjermen slås av</string>
+    <string name="app_lock_open">Åpne %1$s</string>
+    <string name="app_lock_settings">Låste apper og skjulte apper</string>
+    <string name="app_lock_unlock">Lås opp</string>
+    <string name="app_lock_no_screen_lock">Telefonen din har ingen skjermlås</string>
+    <string name="app_lock_no_screen_lock_description">Sett opp en PIN-kode, et mønster eller et passord først. Uten det åpnes låste apper som alle andre.</string>
+
+    <!-- Gestures with three to five fingers -->
+    <string name="multi_finger_label">Bevegelser med 3 til 5 fingre</string>
+    <string name="multi_finger_switch">Bruk 3 til 5 fingre</string>
+    <string name="multi_finger_description">Disse bevegelsene virker overalt på startskjermen, også oppå ikoner og moduler.</string>
+    <string name="multi_finger_off">Av</string>
+    <string name="multi_finger_on">På</string>
+    <string name="multi_finger_3">Tre fingre</string>
+    <string name="multi_finger_4">Fire fingre</string>
+    <string name="multi_finger_5">Fem fingre</string>
+    <string name="gesture_bottom_edge_swipe">Sveip opp fra den nederste kanten</string>
+    <string name="multi_finger_swipe_up">Sveip opp</string>
+    <string name="multi_finger_swipe_down">Sveip ned</string>
+    <string name="multi_finger_swipe_left">Sveip til venstre</string>
+    <string name="multi_finger_swipe_right">Sveip til høyre</string>
+    <string name="multi_finger_tap">Trykk</string>
+    <string name="multi_finger_double_tap">Dobbelttrykk</string>
+    <string name="multi_finger_touch">Berøring</string>
+    <string name="gesture_sensitivity">Følsomhet</string>
+    <string name="gesture_sensitivity_low">Lav, lange bevegelser</string>
+    <string name="gesture_sensitivity_normal">Normal</string>
+    <string name="gesture_sensitivity_high">Høy, korte bevegelser</string>
+    <string name="gesture_vibration">Vibrer</string>
+
+    <!-- Actions for gestures -->
+    <string name="action_group_apps">Apper</string>
+    <string name="action_group_phone">Telefon</string>
+    <string name="action_group_sound">Lyd og musikk</string>
+    <string name="action_shortcut">Åpne noe i en app</string>
+    <string name="action_shortcut_description">For eksempel en ny chat eller et nytt notat</string>
+    <string name="action_shortcut_named">%1$s: %2$s</string>
+    <string name="action_website">Åpne et nettsted</string>
+    <string name="action_left_page">Åpne siden til venstre</string>
+    <string name="action_wallpaper">Vis bare bakgrunnen</string>
+    <string name="action_previous_app">Åpne forrige app</string>
+    <string name="action_previous_app_none">Det finnes ingen forrige app ennå</string>
+    <string name="action_internet">Vis wifi og mobildata</string>
+    <string name="action_vibrate">Bytt mellom ringing og vibrering</string>
+    <string name="action_vibrate_on">Telefonen vibrerer nå</string>
+    <string name="action_vibrate_off">Telefonen ringer nå</string>
+    <string name="action_vibrate_blocked">Dette er ikke mulig mens \u00abIkke forstyrr\u00bb er på</string>
+    <string name="action_previous_track">Forrige sang</string>
+    <string name="gestures_one_finger">Én finger</string>
+    <string name="gestures_two_fingers">To fingre</string>
+    <string name="gestures_buttons">Knapper</string>
+    <string name="gestures_touch">Berøring</string>
+    <string name="swipe_sensitivity">Sveipefølsomhet</string>
+    <string name="icon_swipes">Sveip på dette ikonet</string>
+    <string name="folder_swipe_opens">Åpne mappen</string>
+    <string name="action_screenshot">Ta skjermbilde</string>
+    <string name="action_screenshot_hint">ta et skjermbilde</string>
+    <string name="action_volume">Vis volumkontrollen</string>
+    <string name="action_brightness">Lysstyrke</string>
+    <string name="action_brightness_automatic">Automatisk lysstyrke</string>
+    <string name="action_brightness_permission">For å endre lysstyrken må du la Ultimate Launcher endre systeminnstillinger. Trykk på \u00abÅpne innstillinger\u00bb og slå på bryteren.</string>
+    <string name="action_flashlight">Slå lommelykten av eller på</string>
+    <string name="action_flashlight_busy">Kameraet er i bruk, så lommelykten kan ikke slås på</string>
+    <string name="action_play_pause">Spill av musikk eller sett på pause</string>
+    <string name="action_next_track">Neste sang</string>
+    <string name="action_power_menu">Åpne av/på-menyen</string>
+    <string name="action_power_menu_hint">åpne av/på-menyen</string>
+    <string name="action_not_supported">Denne telefonen støtter ikke denne handlingen</string>
+
+    <!-- Page manager -->
+    <string name="pages_label">Sider</string>
+    <string name="pages_open">Sidebehandling</string>
+    <string name="page_strip_tip">Trykk på en side for å åpne den, eller hold den inne og dra den til et annet sted. Huset markerer hovedsiden din.</string>
+    <string name="pages_hint">Hold inne en side for å flytte den</string>
+    <string name="pages_done">Ferdig</string>
+    <string name="pages_add">Legg til side</string>
+    <string name="pages_number">Side %1$d</string>
+    <string name="pages_number_home">Side %1$d, hovedside</string>
+    <string name="pages_is_home">Hovedside</string>
+    <string name="pages_make_home">Gjør til hovedside</string>
+    <string name="pages_hide">Skjul side</string>
+    <string name="pages_show">Vis siden igjen</string>
+    <string name="pages_delete">Slett side</string>
+    <string name="pages_deleted">Siden er slettet</string>
+    <string name="pages_move_back">Flytt fremover</string>
+    <string name="pages_move_forward">Flytt bakover</string>
+    <string name="pages_hidden">Skjulte sider</string>
+    <string name="pages_hidden_description">Trykk på en side for å vise den igjen. Ikonene og modulene på den beholdes.</string>
+    <string name="pages_at_a_glance">\u00abHurtig overblikk\u00bb er på denne siden. Slå det av først for å skjule eller slette siden.</string>
+    <string name="pages_last">Startskjermen trenger minst én side</string>
+
+    <!-- About -->
+    <string name="whats_new_label">Nytt i denne versjonen</string>
+    <string name="whats_new_earlier">Vis tidligere endringer</string>
+    <!-- The first line is the title. -->
+    <string-array name="whats_new">
+        <item>Launcheren snakker fjorten språk til\nTysk, italiensk, fransk, portugisisk, nederlandsk, spansk, russisk, norsk, kinesisk, japansk, koreansk, indonesisk, hindi og bengali. Den bruker språket på telefonen din. Fra Android 13 kan du velge et annet språk bare for launcheren i innstillingene, under \u00abSpråk\u00bb. Hvis en tekst høres rar ut, meld gjerne fra på GitHub.</item>
+        <item>Skriv kommandoer på ditt språk\nSøket forstår \u00abtimer 10\u00bb, \u00abalarm 7:30\u00bb eller \u00abring mamma\u00bb, og også klokkeslett som \u00abhalv 8\u00bb eller \u00ab8 om kvelden\u00bb. De engelske kommandoene virker fortsatt.</item>
+        <item>Mapper i mapper\nLegg en mappe i en annen: Dra den dit og hold den der et øyeblikk, eller hold den inne og trykk på \u00abFlytt til en mappe\u00bb. Den åpnes på samme sted, og tilbake tar deg til mappen rundt den. Du slår det på under \u00abMapper\u00bb.</item>
+        <item>Mørke ikoner\nIkonene dine kan få svart bakgrunn og fortsatt se like ut: Symbolene beholder fargene sine, og de hvite får fargen som var bak dem. De endrer seg sammen med mørk modus, eller er mørke hele tiden. Du finner det under \u00abIkoner\u00bb.</item>
+        <item>Skjul navigasjonslinjen\nStreken eller knappene nederst kan nå forsvinne fra startskjermen, og Dock bruker plassen. Sveip opp fra den nederste kanten for å hente dem tilbake et øyeblikk. Du finner det under \u00abStartskjerm\u00bb.</item>
+        <item>Mer plass til Dock\nBakgrunnen kan nå gå helt ut til kantene av skjermen, og ikonene har sin egen avstand ved siden av seg. Avstanden på sidene av startskjermen endrer ikke lenger appskuffen, som har sin egen.</item>
+        <item>Bakgrunnen til Dock er lettere å finne\nBryteren er nå alltid på siden \u00abDock\u00bb, også når alt har samme utseende, og du kan slå bakgrunnen av der også.</item>
+        <item>Ikonpakker med små symboler\nNoen ikonpakker, som Monocons, har mye luft rundt symbolene, så de så mindre ut enn de andre ikonene dine. Launcheren oppdager dette nå og gjør dem større. En ny glidebryter under ikonpakkene justerer størrelsen videre.</item>
+        <item>Smartspacer passer til alle rutenett\nTeksten ble kuttet i starten på startskjermer med mange rader.</item>
+        <item>Du får vite om nye versjoner\nÉn gang om dagen spør launcheren GitHub om det finnes en ny versjon, og viser et varsel som åpner nedlastingen. Du kan også se etter selv under \u00abOm\u00bb, eller slå det av under \u00abInternett\u00bb.</item>
+        <item>Discover åpnes med blaeffekten din\nNår du sveiper til Google Discover, følger startskjermen nå fingeren din som en hvilken som helst annen side, med blaeffekten du valgte under \u00abStartskjerm\u00bb, og neste side kommer inn på samme måte. Deretter åpnes Google oppå den. Infosiden gjør det samme, også på vei tilbake.</item>
+        <item>Versjon 1.0\nDen første komplette versjonen. Takk til alle som har prøvd launcheren på veien hit!</item>
+        <item>En veiledning i innstillingene\nKorte trinn for alt launcheren kan gjøre, fra det første sveipet til bytte av telefon, og hva som hjelper hvis Android blokkerer en tillatelse. Hvert punkt har en knapp til de riktige innstillingene, og søket i innstillingene finner dem også.</item>
+        <item>Sikkerhetskopier viser hovedsiden din\nBildet av en sikkerhetskopi og av en tidligere startskjerm viser nå siden som hjemknappen åpner, også etter at du har endret rekkefølgen på sidene.</item>
+        <item>Navnene på store mapper er tilbake\nSiden versjon 0.25.0 hadde en bred, høy eller stor mappe ikke noe navn, og fikk det heller ikke tilbake i normal størrelse. App-par mistet sitt etter at telefonen ble holdt på siden.</item>
+        <item>Apper som mangler, er lette å se\nEtter at du hadde gjenopprettet en sikkerhetskopi, var plassen til en app som ikke er på telefonen, nesten usynlig og uten navn. Nå har den et grått ikon med navnet og et lite nedlastingstegn, også med ikoner med tema. Trykk på det for å hente appen eller fjerne ikonet. Gjenopprettingssiden viser navnene på disse appene før du starter.</item>
+        <item>\u00abGå tilbake\u00bb er trygt nå\nHvis du trykket en gang til mens det fortsatt jobbet, kunne launcheren lukkes og bakgrunnen på låseskjermen gå tapt. Nå vises det at den er opptatt, og temaene venter på hverandre. Låseskjermen kommer også tilbake hvis du først prøvde et tema uten bakgrunn.</item>
+        <item>Mange temaer på rad\nHvert nye tema lot den gamle startskjermen bli liggende i minnet, så launcheren trengte stadig mer og kunne henge seg. De gamle fjernes nå med en gang. Et tema venter også bare noen sekunder på at Android bytter bakgrunn, i stedet for opptil et halvt minutt, og startskjermen starter på nytt én gang i stedet for opptil fem. Skulle den henge seg igjen, viser \u00abDel problemrapport\u00bb i statussjekken hvor.</item>
+        <item>Godt å bruke liggende\nNavnene på apper, mapper og app-par står nå ved siden av ikonene når du holder telefonen på siden, i stedet for å mangle. Appskuffen viser flere apper per rad over hele bredden, og redigering av sider bruker hele skjermen. Slå det på under \u00abLiggende\u00bb i innstillingene for startskjermen.</item>
+        <item>Innstillinger med to sider\nPå et nettbrett, en utbrettet telefon eller en telefon som holdes på siden, blir alle delene stående til venstre mens den åpne siden er til høyre.</item>
+        <item>Jobbapper på din måte\nHa dem i sin egen fane eller mellom de andre appene dine. En bevegelse, det dynamiske panelet eller en modus kan sette dem på pause og hente dem tilbake, og de har den lille kofferten sin i alle lister i innstillingene.</item>
+        <item>Tydeligere side for jobbapper på pause\nDen har nå samme utseende som appskuffen din, og knappen ligger ikke lenger bak søkefeltet.</item>
+        <item>Lett å se og bruke\nEn ny side i innstillingene for alle som vil ha det enklere: større ikoner og navn overalt på én gang, fete navn, ensfargede bakgrunner i stedet for glass, og knapper for søket og appskuffen ved siden av sideprikkene.</item>
+        <item>Mindre bevegelse\nSider, mapper, menyer, appskuffen og apper tones inn og ut i stedet for å fly, hoppe og zoome. Du slår det på under \u00abLett å se og bruke\u00bb.</item>
+        <item>Temaets farger på alt\nModuler, mapper, menyer, appskuffen, det dynamiske panelet og søkefeltet kan nå få fargene fra temaet ditt, slik Dock allerede kunne. Tilfeldige temaer og temaer fra bakgrunnen din bruker det også, med to nye startskjermer: \u00abFargerike kort\u00bb og \u00abFarger overalt\u00bb.</item>
+        <item>Hastighetstestene dine\nStatussjekken viser de 10 siste testene med det som var slått på under hver av dem. Du kan slette enkelte av dem eller alle.</item>
+        <item>Bedre med skjermlesere og stor tekst\nSøket, appskuffen og det dynamiske panelet kan åpnes uten sveip, forhåndsvisninger leser ikke lenger opp ikoner du ikke kan trykke på, og menyer og innstillinger gir plass til veldig stor tekst.</item>
+        <item>Statussjekk: Hvor rask er launcheren din?\nDen nye siden nederst i innstillingene viser hvor lang tid launcheren bruker på å starte, hvor mye minne den bruker, og hvor mye den jobber. Hastighetstesten beveger sider, appskuffen og en mappe av seg selv og forteller hvor jevnt det gikk, så du kan sammenligne med andre innstillinger. Under det ser du hva av det du har slått på, som koster mest.</item>
+        <item>Raskere start\nAndroid gjør nå de riktige delene av launcheren klare når den installeres, og ikonene dine kommer før alt som kan vente.</item>
+        <item>Langt færre tillatelser\n30 tillatelser som Android aldri gir til en vanlig app, er borte fra listen. Ingenting du bruker, trengte dem.</item>
+        <item>Seks komplette oppsett å starte med\n\u00abHurtigoppsett\u00bb øverst i innstillingene endrer rutenettet, Dock, appskuffen, bevegelsene og utseendet på én gang: Klassisk, Side om side, Flytende glass, Minimalistisk, Alt for hånden eller Stort og enkelt. Du velger hva av dette som kan endres, appene, mappene og modulene dine blir værende, og ett trykk henter tilbake startskjermen fra før.</item>
+        <item>En oppsettsguide for nye brukere\nAlle som installerer launcheren, får nå hjelp med de første trinnene: ta med en sikkerhetskopi fra denne launcheren eller en annen, velge et oppsett, tillate det som trengs, og lære de viktigste bevegelsene. Du kan åpne den igjen under \u00abHurtigoppsett\u00bb.</item>
+        <item>Et nytt rutenett lar alt bli på plass\nNår du endrer antall rader og kolonner, blir det som fortsatt får plass, der det er, og modulene beholder størrelsen hvis det er plass. Apper og moduler som ikke lenger får plass i en mindre Dock, flyttes til startskjermen i stedet for å forsvinne. Med mange kolonner er ikonene ikke lenger helt inntil hverandre.</item>
+        <item>Din egen meny for ikoner\nVelg hva du ser når du holder inne et ikon, og i hvilken rekkefølge. Det er også nye valg: endre ikonet, skjule appen, låse den, legge den til i det dynamiske panelet og dele den. Du finner det i innstillingene under \u00abPopup-menyer\u00bb.</item>
+        <item>Alt om en app på ett ark\nHold inne et ikon og trykk på \u00abTilpass\u00bb: Navn, ikon, lås, sveip, mappe, forslag og pausen før åpning er samlet på ett sted. En mappe har sitt eget ark med utseendet, og endringer vises med en gang.</item>
+        <item>Temaer i menyen for startskjermen\nHold inne et tomt sted og trykk på \u00abTemaer\u00bb for å endre hele utseendet. Innstillingene viser nå hva hvert valg i denne menyen gjør, og du kan dra valgene på plass.</item>
+        <item>Angre når du skjuler en app\nNår du skjuler en app fra menyen dens, kan du hente den tilbake med en gang med ett trykk.</item>
+        <item>Flytt sidene med små bilder\nSlå på \u00abEndre startsiden\u00bb i innstillingene for menyen på startskjermen. Når du bruker det, ser du små bilder av sidene under dem. Trykk på et bilde for å åpne siden, eller hold det inne og dra det til et annet sted. Huset markerer hovedsiden din.</item>
+        <item>Tips i temaets farger\nDe små tipsene på startskjermen, for eksempel det om å endre størrelse på moduler, passer nå til temaet ditt og kan leses i både lyst og mørkt.</item>
+        <item>Forslag som vet når du trenger en app\nDe foreslåtte appene bygger nå på klokkeslettet og dagen, hodetelefonene dine, om telefonen lader, og appen du hadde åpen før. Innstillingene under \u00abForslag\u00bb viser de beste akkurat nå og hvorfor de er der, og hvert spor kan slås av. Alt blir på telefonen din.</item>
+        <item>Ny modul: foreslåtte apper\nLegg appene du kan få bruk for som det neste, på startskjermen, i én rad eller så mange du vil. De ser ut som de andre ikonene dine, og apper som allerede er på siden eller i Dock, blir utelatt.</item>
+        <item>Forslag i søket\nUnder de nylige appene har søket nå en rad med apper som passer akkurat nå. Når du kobler til hodetelefoner, viser den det du pleier å åpne med dem.</item>
+        <item>Uskarp bakgrunn\nGjør bakgrunnen myk bak ikonene, litt eller mye. Det går nå raskere og følger bakgrunnen når du blar. Du finner det i innstillingene under \u00abStartskjerm\u00bb.</item>
+        <item>Hurtig overblikk i fem stiler\nTo linjer, én linje, en stor klokke, en stor dag eller været i stort format. Velg en i innstillingene under \u00abHurtig overblikk\u00bb. Tilfeldige temaer velger også en, og noen av de ferdige temaene har sin egen.</item>
+        <item>Mer å se med et raskt blikk\nRegn og snø før det begynner, neste alarm og neste avtale hvis du slår på \u00abKalenderhendelser\u00bb. Sangen som spilles, har nå knapper for å sette på pause og hoppe over. Det som skjer innen en time, kommer først, og et sveip viser resten.</item>
+        <item>Hurtig overblikk hindrer deg ikke lenger i å bla\nNår det ikke er noe annet å se der, blar et sveip til neste side på startskjermen, som alle andre steder. \u00abTrykk for å sette opp\u00bb er borte når du har vært i innstillingene.</item>
+        <item>Mindre batteribruk med stablede moduler\nStablede moduler tegnet seg selv på nytt hele tiden hvis du hadde valgt egne hjørner for moduler. Nå gjør de det bare når noe endrer seg.</item>
+        <item>Tema fra bakgrunnen min\nLauncheren ser på fargene i bakgrunnen din og på hvor mye som er å se i den, og viser temaer som passer til. Trykk på \u00abFlere ideer\u00bb for å se andre, eller velg et bilde du liker, og se hvordan telefonen kan se ut med det. Du finner det i innstillingene under \u00abTemaer\u00bb.</item>
+        <item>Runde mapper med så mange apper du vil\nSirkelen og buen virker nå uansett hvor mange apper som er i en mappe. Med flere apper blir ikonene litt mindre, eller det kommer en ring til, og veldig fulle mapper har flere sider: Sveip for å bla til neste. App-par kan også ligge i runde mapper.</item>
+        <item>Varselprikker følger temaet\nPrikker og tall har nå hovedfargen i temaet ditt, og når du prøver temaer, slås ikke tallene av lenger.</item>
+        <item>Tilfeldige temaer med flere ideer\nBare omtrent halvparten av dem har Dock nå. De andre har svevende glass, enkle kort, tynne linjer eller ingenting annet enn ikoner. Blaeffekten, størrelsen på ikonene, mappene, menyene og plassen til Hurtig overblikk endres også, og alt passer til bakgrunnen. Under bildet ser du hva et tema inneholder.</item>
+        <item>En Dock i temaets farger\nEt nytt utseende for Dock som alltid passer til fargene dine, i både lyst og mørkt. Du finner det i innstillingene for Dock.</item>
+        <item>Nye farger på Prisme\nBlått, turkis og fiolett med et streif av kobber, og tynne linjer som i slipt glass som viser hvordan flytende glass bøyer dem.</item>
+        <item>Statuslinjen i mørke temaer\nKlokken og symbolene øverst ser nå på den delen av bakgrunnen som er rett bak dem. Dermed er de aldri svarte på noe mørkt, uansett tema.</item>
+        <item>Tre temaer for flytende glass\nKoidam, Prisme og Regn har bakgrunner fulle av linjer og kanter. Da kan du se hvordan Dock, mappene og modulene bøyer dem. Tilfeldige temaer kan også få disse bakgrunnene.</item>
+        <item>Temaer for låseskjermen\nSlå på \u00abOgså på låseskjermen\u00bb når du åpner et tema, så er bakgrunnen på begge. Dette virker også med tilfeldige temaer og med nytt tema hver dag.</item>
+        <item>14 nye temaer\nSaturn, neon, gyllen marmor, en lotus, en bysilhuett om natten og mer. Alle har en lys og en mørk versjon, og launcheren tegner bakgrunnene selv.</item>
+        <item>Flere overraskelser i tilfeldige temaer\nDet er 17 nye typer bakgrunner, og ingen kommer igjen før alle de andre har hatt sin tur.</item>
+        <item>Nytt tema hver dag\nSlå det på under \u00abTemaer\u00bb, så ser telefonen annerledes ut hver morgen. Du velger hva som skal være likt, for eksempel ikonene.</item>
+        <item>Én tekstfarge overalt\nNavnene under alle ikonene, Hurtig overblikk, statuslinjen og tekstene på glass har nå samme farge: mørk på lys bakgrunn, lys på mørk bakgrunn. Der det er vanskelig å lese, er det et mykt skinn eller en myk skygge rundt teksten.</item>
+        <item>Gjennomsiktige popup-menyer\nGjør menyene som åpnes når du holder inne et ikon eller bakgrunnen, mer eller mindre gjennomsiktige. Du finner det i innstillingene under \u00abPopup-menyer\u00bb.</item>
+        <item>Temaer følger mørk modus\nHvert ferdige og tilfeldige tema har nå en lys og en mørk versjon med sin egen bakgrunn, og endrer seg sammen med telefonen. Liker du en av dem bedre, kan du trykke på den for å beholde den.</item>
+        <item>Alle ikoner i temaets farger\nEt tema med ikoner med tema endrer nå alle ikoner, også ikonene til apper som ikke har et slikt ikon, og ikoner du har valgt selv.</item>
+        <item>Størrelse og plassering av Hurtig overblikk\nGjør datoen og været øverst på den første siden større eller mindre, og plasser dem til venstre, i midten eller til høyre. Du finner det i innstillingene under \u00abHurtig overblikk\u00bb.</item>
+        <item>Feilrettinger\nLauncheren krasjer ikke lenger hvis en skjerm lukkes mens du sveiper tilbake. En ensfarget Dock er ikke lenger svart når alt annet er lyst. Det dynamiske panelet er hvitt i lys modus. Når du slår på Hurtig overblikk, flyttes ikonene i den første raden til et ledig sted og fjernes ikke lenger.</item>
+        <item>Ny innstillingsmeny\nAlt er sortert etter hvilken del av launcheren det endrer. Trykk på en del av den lille telefonen øverst for å komme dit, eller bruk søket. Hver innstilling forteller nå hva den gjør.</item>
+        <item>Temaer\nEndre hele utseendet med ett trykk: ti ferdige temaer eller et tilfeldig. Lagre ditt eget utseende, del det som en fil, og åpne temaer fra andre. \u00abGå tilbake\u00bb henter tilbake utseendet fra før.</item>
+        <item>Ett utseende overalt\nÉn bryter gir moduler, mapper, Dock og søkefeltet der, appskuffen og menyene samme glass eller farge. Du finner det i innstillingene under \u00abGlass\u00bb.</item>
+        <item>Glass på appskuffen og menyene\nAppskuffen og menyene til ikoner, moduler og startskjermen kan også være av glass, eller ha sin egen farge.</item>
+        <item>Fire stiler for menyer\nMenyene som åpnes når du holder inne et ikon eller bakgrunnen, kan være flere kort, ett kort, en kompakt liste eller fliser. Du finner dem i innstillingene under \u00abPopup-menyer\u00bb.</item>
+        <item>Stable moduler\nHold inne en modul og trykk på \u00abStable moduler\u00bb for å legge flere på samme sted. Sveip deretter til siden for å bytte mellom dem.</item>
+        <item>Hjørner på moduler\nBryteren \u00abAvrundede hjørner\u00bb gjør nå det den sier, og du kan velge hvor runde hjørnene skal være. Du finner begge deler i innstillingene under \u00abModuler\u00bb.</item>
+        <item>Kopier startskjermen din fra en hvilken som helst launcher\nFlytter du fra One UI Home eller en annen launcher på denne telefonen? Ultimate Launcher kan nå lese sidene, mappene, modulene og Dock fra skjermen og sette dem opp her. Du trenger ingen sikkerhetskopi. Du finner det i innstillingene under \u00abSikkerhetskopiering og gjenoppretting\u00bb, \u00abGjenopprett fra en annen launcher\u00bb.</item>
+        <item>Det dynamiske panelet åpnes i andre apper igjen\nDette er det nye navnet på den skjulte Dock. Etter at telefonen hadde vært låst én gang, åpnet den seg bare på startskjermen. Nå er den tilgjengelig i alle andre apper også.</item>
+        <item>Se hvor en bokstav begynner\nStopp på en bokstav ved kanten av appskuffen, så hopper den første appen på den bokstaven.</item>
+        <item>Appskuffen i sider\nSveip gjennom appene fra side til side i stedet for opp og ned. Slå på \u00abSider ved siden av hverandre\u00bb i innstillingene under \u00abAppskuff\u00bb.</item>
+        <item>Et dynamisk panel som et hakk\nDet dynamiske panelet vokser nå ut fra kanten av skjermen i dyp svart. Flytt stripen til hvilken høyde du vil, og velg hvor lang og gjennomsiktig den skal være. Liker du glassutseendet bedre, kan du velge formen \u00abSvevende\u00bb.</item>
+        <item>Åpne mapper er lette å lese\nIkoner og navn i en åpen glassmappe blir nå lyse når bakgrunnen bak er mørk, også i lys modus. Google-logoen i søkefeltet i Dock gjør det samme.</item>
+        <item>Statuslinjen er tilbake\nLinjen med klokken og batteriet vises på startskjermen igjen, og den blir værende etter at du har åpnet appskuffen. Vil du skjule den, slår du av \u00abVis statuslinje\u00bb i innstillingene under \u00abStartskjerm\u00bb.</item>
+        <item>Lyst og mørkt ser forskjellig ut\nIkoner med tema og glass følger nå temaet: lyse symboler og melkehvitt glass i lys modus, dypere farger og røykfarget glass i mørk modus. I mørk modus blir også bakgrunnen litt mørkere. Du kan slå det av i innstillingene under \u00abStartskjerm\u00bb.</item>
+        <item>Et dynamisk panel\nSveip inn fra siden av skjermen for å åpne et panel med appene, snarveiene og handlingene du velger, også mens du bruker en annen app. Slå det på i innstillingene under \u00abDock\u00bb, \u00abDynamisk panel\u00bb.</item>
+        <item>Moduler blir på plass\nModuler forsvinner ikke lenger en stund etter at noen innstillinger er endret.</item>
+        <item>Bedre sikkerhetskopier\nEn sikkerhetskopi har nå også med dine egne ikoner, skrifter og bilder, og en videobakgrunn. Før du gjenoppretter, ser du hva den inneholder. Moduler beholder innstillingene sine, og apper som ikke er på telefonen, legger igjen et ikon som installerer dem. Du kan også dele en sikkerhetskopi.</item>
+        <item>Kommer du fra en annen launcher?\nTa med startskjermen din med en sikkerhetskopi fra Nova Launcher eller en annen launcher. Du finner det i innstillingene under \u00abSikkerhetskopiering og gjenoppretting\u00bb.</item>
+        <item>Bruk din egen værtjeneste\nBetaler du for AccuWeather, OpenWeather eller en annen tjeneste? Legg til nøkkelen din i innstillingene under \u00abInternett\u00bb, \u00abVær\u00bb.</item>
+        <item>Tall på mapper\nNår varseltelleren er på, viser mapper nå også tallet, ikke bare en prikk. Prikker og tall kan passe til systemet eller bakgrunnen din: Du finner begge fargene i innstillingene under \u00abGenerelt\u00bb, \u00abPrikker for varsling\u00bb.</item>
+        <item>Ikoner med tema uten bakgrunn er lette å se\nDe er nå lyse på en mørk bakgrunn, Dock, mappe eller appskuff, og mørke på en lys, uansett hvilket tema launcheren har.</item>
+        <item>Lett å lese på glass\nTekst og ikoner på glass, som søkefeltet og moduler, blir lyse eller mørke, slik at du kan lese dem på alle bakgrunner.</item>
+        <item>Reparerte innstillinger\n\u00abAvanserte ikoninnstillinger\u00bb kan åpnes igjen, og dekkevnen til lukkede mapper virker igjen.</item>
+        <item>Mapper får tilbake normal størrelse\nEn høy mappe som du satte tilbake til normal størrelse, ble kuttet på midten. Nå ser den riktig ut igjen.</item>
+        <item>Moduler har en meny\nHold inne en modul for å endre den, endre størrelsen eller fjerne den, eller for å slå glasset av eller på. Du trenger ikke lenger å dra den til toppen. Hold den inne og flytt den for å plassere den et annet sted.</item>
+        <item>Søkefeltet passer til Dock\nNår du endrer glasset i Dock, endres også søkefeltet der. Vil du ha søkefeltet uten glass, slår du av \u00abGlass på søkefeltet\u00bb i innstillingene under \u00abDock\u00bb.</item>
+        <item>Det er lett å flytte apper i Dock\nDe andre appene gjør plass med en gang du drar en app over dem. For å lage mapper på den måten igjen slår du på \u00abSlipp apper på hverandre for å lage mapper\u00bb i innstillingene under \u00abDock\u00bb.</item>
+        <item>Bare dine egne apper i Dock\nForeslåtte apper fyller ikke lenger tomme plasser. Du kan slå dem på igjen i innstillingene under \u00abDock\u00bb.</item>
+        <item>Kalenderen viser dagens dato\nDette virker nå også for kalendere som den fra Samsung.</item>
+        <item>Søket åpnes med en gang\nEt trykk på søkefeltet viser ikke lenger appskuffen først. Google åpner søkefeltet sitt med tastaturet, ikke nettleseren eller hjemmesiden.</item>
+        <item>Flere handlinger for bevegelser\nGå tilbake til forrige app, start noe i en app, for eksempel en ny chat, åpne et nettsted, bytt mellom ringing og vibrering, vis wifi og mobildata, eller se bare på bakgrunnen.</item>
+        <item>Sveip på mapper\nHold inne en mappe og trykk på \u00abTilpass\u00bb for å velge hva et sveip opp, ned, til venstre eller til høyre på den gjør. Appikoner kunne allerede dette, og nå virker langsomme sveip også.</item>
+        <item>Ikoner for handlinger\nLegg en hvilken som helst handling på startskjermen som et ikon: Åpne modulene, trykk på \u00abUltimate Launcher\u00bb og legg til \u00abHandlinger\u00bb.</item>
+        <item>Du velger hvor langt du sveiper\n\u00abSveipefølsomhet\u00bb er nederst på siden \u00abBevegelser\u00bb.</item>
+    </string-array>
+    <string name="open_source_licenses">Lisenser</string>
+    <string name="license_libraries">Biblioteker</string>
+    <string name="license_own">Vår egen kode</string>
+    <string name="license_base">Android og andre prosjekter</string>
+    <string name="license_base_notice">Apache License 2.0</string>
+
+    <!-- Settings -->
+    <string name="weather_from_google">Vær fra Google</string>
+    <string name="settings_back">Tilbake</string>
+    <string name="settings_more">Mer</string>
+    <string name="settings_search">Søk i alle innstillinger</string>
+    <string name="settings_search_clear">Tøm</string>
+    <string name="settings_search_nothing">Fant ingen innstilling</string>
+    <string name="search_settings_label">Søk</string>
+    <string name="search_settings_summary">Nylige apper, hva søket finner, søkefelter</string>
+    <string name="search_bars">Søkefelter</string>
+    <string name="search_drawer_label">Søkefeltet i appskuffen</string>
+    <string name="search_dock_label">Søkefeltet i Dock</string>
+    <string name="search_bar_show">Vis søkefeltet</string>
+    <string name="search_two_parts">To deler</string>
+    <string name="search_two_parts_description">To søk, apper eller moduler ved siden av hverandre</string>
+    <string name="search_part_opens">Åpner</string>
+    <string name="search_part_left">Venstre del</string>
+    <string name="search_part_right">Høyre del</string>
+    <string name="search_part_share">Bredden på venstre del</string>
+    <string name="search_part_swap">Bytt om venstre og høyre</string>
+    <string name="search_part_names">Vis navn</string>
+    <string name="search_part_searches">Søk</string>
+    <string name="search_part_apps">App</string>
+    <string name="search_part_websites">Nettsted</string>
+    <string name="search_part_website_description">Åpnes i nettleseren din</string>
+    <string name="search_part_other_app">Velg en annen app</string>
+    <string name="search_part_widget">Velg en modul</string>
+    <string name="search_part_widget_description">Viser en modul fra en app, med knappene den har</string>
+    <!-- The name of a widget -->
+    <string name="search_part_widget_name">Modul: %1$s</string>
+    <string name="search_part_open_app">Åpne appen</string>
+    <string name="google_search_allow_widget">Tillat dette, slik at Google åpner søkefeltet sitt</string>
+    <string name="search_target_launcher_description">Finner apper, folk, filer og nettet i launcherens eget søk</string>
+    <string name="settings_search_apps">Søk i apper</string>
+    <string name="move_up">Flytt opp</string>
+    <string name="move_down">Flytt ned</string>
+    <string name="drag_to_move">Dra for å flytte</string>
+    <string name="choose_all">Velg alle</string>
+    <string name="choose_none">Velg ingen</string>
+    <string name="choose_others">Snu utvalget</string>
+    <string name="folder_rename">Gi mappen nytt navn</string>
+    <string name="folder_delete">Slett mappe</string>
+    <string name="folder_delete_question">Appene i \u00ab%1$s\u00bb blir på telefonen din.</string>
+    <string name="folder_in_it">I denne mappen</string>
+    <string name="folder_show_used">Vis apper fra andre mapper</string>
+    <string name="folder_hide_used">Skjul apper fra andre mapper</string>
+    <string name="dark_icons">Mørke ikoner</string>
+    <string name="dark_icons_description">De samme symbolene og fargene på svart bakgrunn. Gjelder ikke ikoner med tema og ikoner du har valgt selv.</string>
+    <string name="dark_icons_off">Av</string>
+    <string name="dark_icons_in_dark_mode">I mørk modus</string>
+    <string name="dark_icons_always">Alltid</string>
+    <string name="themed_icons_group">Hvilke ikoner</string>
+    <string name="show_component_names">Vis tekniske navn på apper</string>
+    <string name="show_component_names_description">Når du endrer navnet eller ikonet til en app</string>
+
+
+    <!-- Page left of the home screen -->
+    <string name="left_page">Venstre side</string>
+    <string name="left_page_swipe">Sveip til høyre på den første siden</string>
+    <string name="left_page_shows">Vis</string>
+    <string name="left_page_google">Google (Discover)</string>
+    <string name="left_page_google_opens">Åpner Google-appen med Discover-strømmen din. Google lar bare launchere som følger med telefonen, vise den rett ved siden av startskjermen</string>
+    <string name="left_page_info">Infoside</string>
+    <string name="left_page_info_description">Åpner en side i launcheren med klokkeslett, batteri og lagring</string>
+    <string name="left_page_missing">Denne appen er ikke installert eller er slått av. Velg noe annet nedenfor</string>
+
+    <!-- What the search finds -->
+    <string name="search_mode">Søket finner</string>
+    <string name="search_mode_everything">Alt som er valgt ovenfor</string>
+    <string name="search_mode_apps">Bare apper</string>
+    <string name="search_typos">Godta skrivefeil</string>
+    <string name="search_typos_description">Finner \u00abKalender\u00bb også når du skriver \u00abkalneder\u00bb</string>
+    <string name="search_settings_found">Innstillinger på telefonen og i launcheren</string>
+    <string name="recent_searches">Siste søk</string>
+    <string name="recent_searches_remove">Fjern fra siste søk</string>
+    <string name="search_start_title">Begynn å søke</string>
+    <string name="search_start_text">Finn apper, kontakter, innstillinger og mer</string>
+    <string name="search_nothing_found">Fant ingenting for \u00ab%1$s\u00bb</string>
+    <string name="search_show_all">Vis alle (%1$d til)</string>
+    <string name="search_action">Handlinger i launcheren</string>
+    <string name="search_chat">Chat med %1$s</string>
+    <string name="search_fill">Sett \u00ab%1$s\u00bb i søkefeltet</string>
+    <string name="search_open_website">Åpne %1$s</string>
+    <string name="search_settings_title">Innstillinger</string>
+    <string name="search_phone_setting">Telefoninnstillinger</string>
+    <string name="search_launcher_setting">Launcherinnstillinger \u203a %1$s</string>
+
+    <!-- Settings of the phone, and other words for them -->
+    <string name="phone_setting_wifi">Wifi</string>
+    <string name="phone_setting_wifi_words">internett, trådløst, wi-fi, wlan, nettverk</string>
+    <string name="phone_setting_bluetooth">Bluetooth</string>
+    <string name="phone_setting_bluetooth_words">blåtann, hodetelefoner, tilkobling, tilkoblede enheter</string>
+    <string name="phone_setting_mobile_network">Mobilnettverk</string>
+    <string name="phone_setting_mobile_network_words">sim, sim-kort, roaming, mobildata, 4g, 5g</string>
+    <string name="phone_setting_data_usage">Databruk</string>
+    <string name="phone_setting_data_usage_words">mobildata, datagrense, datasparing</string>
+    <string name="phone_setting_hotspot">Wifi-sone og internettdeling</string>
+    <string name="phone_setting_hotspot_words">hotspot, internettdeling, deling av mobildata, tethering</string>
+    <string name="phone_setting_airplane_mode">Flymodus</string>
+    <string name="phone_setting_airplane_mode_words">flymodus, frakoblet</string>
+    <string name="phone_setting_nfc">NFC</string>
+    <string name="phone_setting_nfc_words">kontaktløs, kontaktløs betaling</string>
+    <string name="phone_setting_vpn">VPN</string>
+    <string name="phone_setting_vpn_words">virtuelt privat nettverk</string>
+    <string name="phone_setting_cast">Cast</string>
+    <string name="phone_setting_cast_words">skjermdeling, speiling, smart view, tv</string>
+    <string name="phone_setting_display">Skjerm</string>
+    <string name="phone_setting_display_words">lysstyrke, oppløsning, oppdateringsfrekvens, tidsavbrudd for skjermen, skriftstørrelse</string>
+    <string name="phone_setting_dark_theme">Mørkt tema</string>
+    <string name="phone_setting_dark_theme_words">mørk modus, nattmodus, svart</string>
+    <string name="phone_setting_night_light">Nattlys</string>
+    <string name="phone_setting_night_light_words">blålysfilter, øyebeskyttelse</string>
+    <string name="phone_setting_sound">Lyd</string>
+    <string name="phone_setting_sound_words">volum, ringelyd, vibrering, lydløs</string>
+    <string name="phone_setting_do_not_disturb">Ikke forstyrr</string>
+    <string name="phone_setting_do_not_disturb_words">lydløs, stille, avbrudd, dnd</string>
+    <string name="phone_setting_notifications">Varsler</string>
+    <string name="phone_setting_notifications_words">prikker, merker, varsellyd</string>
+    <string name="phone_setting_battery">Batteri</string>
+    <string name="phone_setting_battery_words">strøm, lading, batteribruk</string>
+    <string name="phone_setting_battery_saver">Batterisparing</string>
+    <string name="phone_setting_battery_saver_words">strømsparing, sparemodus</string>
+    <string name="phone_setting_storage">Lagring</string>
+    <string name="phone_setting_storage_words">plass, minne, frigjør plass</string>
+    <string name="phone_setting_apps">Administrer apper</string>
+    <string name="phone_setting_apps_words">apper, apptillatelser, avinstaller apper, tøm buffer</string>
+    <string name="phone_setting_default_apps">Standardapper</string>
+    <string name="phone_setting_default_apps_words">nettleser, telefonapp, åpne linker</string>
+    <string name="phone_setting_home_app">Standard startskjermapp</string>
+    <string name="phone_setting_home_app_words">launcher, startsideapp, hjemmeskjerm</string>
+    <string name="phone_setting_location">Posisjon</string>
+    <string name="phone_setting_location_words">gps, sted, plassering</string>
+    <string name="phone_setting_security">Sikkerhet</string>
+    <string name="phone_setting_security_words">fingeravtrykk, ansiktsopplåsing, pin-kode, passord, skjermlås</string>
+    <string name="phone_setting_privacy">Personvern</string>
+    <string name="phone_setting_privacy_words">tillatelser, kameratilgang, mikrofontilgang</string>
+    <string name="phone_setting_accounts">Kontoer</string>
+    <string name="phone_setting_accounts_words">google-konto, samsung-konto, synkronisering</string>
+    <string name="phone_setting_accessibility">Tilgjengelighet</string>
+    <string name="phone_setting_accessibility_words">talkback, forstørring, hørsel, syn</string>
+    <string name="phone_setting_language">Språk</string>
+    <string name="phone_setting_language_words">region, oversettelse</string>
+    <string name="phone_setting_keyboard">Tastatur</string>
+    <string name="phone_setting_keyboard_words">inndatametode, skriving, autokorrektur</string>
+    <string name="phone_setting_date">Dato og klokkeslett</string>
+    <string name="phone_setting_date_words">klokke, tidssone, 24-timers format</string>
+    <string name="phone_setting_print">Utskrift</string>
+    <string name="phone_setting_print_words">skriver, skrive ut</string>
+    <string name="phone_setting_update">Programvareoppdatering</string>
+    <string name="phone_setting_update_words">systemoppdatering, android-oppdatering, sikkerhetsoppdatering</string>
+    <string name="phone_setting_about">Om telefonen</string>
+    <string name="phone_setting_about_words">telefonmodell, android-versjon, serienummer, imei, delversjonsnummer</string>
+    <string name="phone_setting_developer">Utvikleralternativer</string>
+    <string name="phone_setting_developer_words">usb-feilsøking, animasjonsskala</string>
+
+    <!-- Donations -->
+    <string name="support_label">Støtt meg på Ko-fi</string>
+    <string name="support_paypal">Støtt meg med PayPal</string>
+    <string name="support_description">Hvis Ultimate Launcher gjør telefonen din bedre, hjelper en liten donasjon på Ko-fi eller PayPal meg med å fortsette å utvikle den. Hvis du ikke kan donere, betyr det like mye å dele den med en venn. Takk for støtten!</string>
+
+    <!-- Icons -->
+    <string name="icon_pack_frame_label">Én stil for alle ikoner</string>
+    <string name="icon_pack_symbol_size">Størrelse på symbolene</string>
+    <string name="icon_pack_symbol_size_description">Bare for ikoner i pakken som har et symbol på en bakgrunn. Med 100 % er de like store som i andre apper.</string>
+    <string name="icon_pack_frame_description">Apper som ikke er i ikonpakken, får bakgrunnen dens</string>
+    <string name="suggested_icons">Forslag</string>
+    <string name="own_icon">Mitt eget bilde</string>
+    <string name="own_icon_description">Velg et bilde fra telefonen</string>
+    <string name="own_icon_error">Kunne ikke åpne dette bildet</string>
+    <string name="icons_of_other_apps">Ikoner fra andre apper</string>
+    <string name="icon_search">Søk etter ikoner</string>
+    <string name="icon_search_nothing">Fant ingen ikoner</string>
+    <string name="use_icon_pack">Vil du bruke denne ikonpakken?</string>
+    <string name="own_shape">Egen form</string>
+    <string name="own_shape_create">Lag din egen form</string>
+    <string name="own_shape_edit">Endre din egen form</string>
+    <string name="own_shape_same_corners">Samme hjørner overalt</string>
+    <string name="own_shape_corner_size">Størrelse</string>
+    <string name="own_shape_copy">Kopier form</string>
+    <string name="own_shape_paste">Lim inn form</string>
+    <string name="own_shape_paste_error">Ingen form å lime inn</string>
+
+    <!-- Status bar -->
+    <string name="navigation_bar">Navigasjonslinje</string>
+    <string name="show_navigation_bar">Vis navigasjonslinjen</string>
+    <string name="show_navigation_bar_description">Streken eller knappene nederst på startskjermen. Uten den bruker Dock plassen, og et sveip opp fra den nederste kanten henter den tilbake et øyeblikk.</string>
+    <string name="show_status_bar_description">Klokkeslettet, varslene og batteriet øverst på startskjermen</string>
+
+    <!-- Colors -->
+    <string name="automatic">Automatisk</string>
+    <string name="pure_black_label">Helt svart</string>
+    <string name="pure_black_description">Svart bakgrunn i stedet for mørkegrå i det mørke temaet. På de fleste telefoner sparer dette batteri.</string>
+    <string name="colors_following">Farger fra</string>
+    <string name="color_of_phone">System</string>
+    <string name="colors_following_description">\u00abSystem\u00bb bruker Material You-fargene fra telefonen din. \u00abBakgrunn\u00bb velger farger fra bildet. Begge endrer seg med bakgrunnen din.</string>
+    <string name="color_of_wallpaper">Bakgrunn %1$d</string>
+    <string name="colors_ready_made">Ferdige farger</string>
+    <string name="colors_own">Egen farge</string>
+    <string name="color_code">Fargekode</string>
+    <string name="color_style_balanced">Balansert</string>
+    <string name="color_style_calm">Myk</string>
+    <string name="color_style_true_to_color">Tro mot fargen</string>
+    <string name="color_style_black_and_white">Svart-hvitt</string>
+
+    <!-- Fonts -->
+    <string name="fonts_label">Skrifter</string>
+    <string name="font_main">Skrift</string>
+    <string name="fonts_several_label">Bruk ulike skrifter</string>
+    <string name="fonts_several_description">Velg en skrift for hver type tekst</string>
+    <string name="font_for_names">Appnavn</string>
+    <string name="font_for_headings">Overskrifter</string>
+    <string name="font_for_buttons">Knapper og faner</string>
+    <string name="font_for_text">Tekst</string>
+    <string name="font_for_important_text">Viktig tekst</string>
+    <string name="font_search">Søk etter skrifter</string>
+    <string name="font_thickness">Tykkelse</string>
+    <string name="font_width">Bredde</string>
+    <string name="font_roundness">Rundhet</string>
+    <string name="fonts_own">Skriftene dine</string>
+    <string name="font_files">TTF- og OTF-filer</string>
+    <string name="font_invalid">Denne filen er ikke en skrift</string>
+    <string name="fonts_phone">På telefonen din</string>
+    <string name="font_of_phone">Telefonens skrift</string>
+    <string name="font_condensed">Smal</string>
+    <string name="font_serif">Med seriffer</string>
+    <string name="font_monospace">Fast bredde</string>
+    <string name="font_casual">Uformell</string>
+    <string name="font_cursive">Håndskrift</string>
+    <string name="fonts_popular">Populære Google-skrifter</string>
+    <string name="fonts_google">Alle Google-skrifter</string>
+    <string name="font_preview_text">God morgen! Det er sol og 24 grader i dag.</string>
+    <string name="font_preview_camera">Kamera</string>
+    <string name="font_preview_music">Musikk</string>
+    <string name="font_preview_photos">Bilder</string>
+    <string name="font_preview_mail">E-post</string>
+
+    <!-- Settings: areas -->
+    <string name="settings_map">Trykk på en del av skjermen for å endre den</string>
+    <string name="settings_step_less">Mindre</string>
+    <string name="settings_step_more">Mer</string>
+    <string name="settings_reset_one">Tilbake til standard: %1$s</string>
+    <string name="sections_look">Utseende</string>
+    <string name="sections_places">Hva som er på skjermen</string>
+    <string name="sections_use">Slik bruker du den</string>
+    <string name="sections_launcher">Selve launcheren</string>
+    <string name="support_title">Støtt prosjektet</string>
+    <string name="themes_label">Temaer</string>
+    <string name="themes_now">Utseendet ditt nå</string>
+    <string name="themes_now_description">Ikoner, farger, skrift, glass og bakgrunn. Appene og modulene dine blir der de er, uansett hva du velger her.</string>
+    <string name="themes_wallpaper">Tema fra bakgrunnen min</string>
+    <string name="themes_wallpaper_description">Finner farger, ikoner og glass som passer til bildet du har, eller et du liker</string>
+    <string name="themes_wallpaper_in_current">Bakgrunnen din</string>
+    <string name="themes_wallpaper_in_picture">Bildet ditt</string>
+    <string name="themes_wallpaper_more">Flere ideer</string>
+    <string name="themes_wallpaper_pick">Velg et annet bilde</string>
+    <string name="themes_wallpaper_current">Tilbake til bakgrunnen min</string>
+    <string name="themes_wallpaper_error">Launcheren kunne ikke lese dette bildet</string>
+    <string name="themes_wallpaper_hidden">Launcheren kan ikke se bakgrunnen din</string>
+    <string name="themes_wallpaper_hidden_description">Den kjenner bare hovedfargene. Hvis den også kan se bildet, passer ideene bedre og forhåndsvisningen er mer virkelighetstro. Android viser bare bildet til apper med tilgang til alle filer.</string>
+    <string name="themes_wallpaper_live">Du har en levende bakgrunn, så launcheren kjenner bare hovedfargene i den.</string>
+    <string name="wallpaper_gray">Svart og hvitt</string>
+    <string name="wallpaper_detail_little">Rolig, med mye tom plass</string>
+    <string name="wallpaper_detail_some">Noen detaljer</string>
+    <string name="wallpaper_detail_much">Fullt av detaljer</string>
+    <string name="themes_ready">Ferdige temaer</string>
+    <string name="themes_ready_description">Komplette utseender som passer sammen, med bakgrunn</string>
+    <string name="themes_random">Tilfeldig tema</string>
+    <string name="themes_random_description">En overraskende blanding av farger, ikoner, glass og skrifter</string>
+    <string name="daily_theme">Nytt tema hver dag</string>
+    <string name="daily_theme_description">Byttes tidlig om morgenen, mens skjermen er av</string>
+    <string name="daily_theme_source">Temaer fra</string>
+    <string name="daily_theme_source_description">Ingenting kommer igjen før alle andre temaer og bakgrunner har hatt sin tur</string>
+    <string name="daily_theme_random">Tilfeldig</string>
+    <string name="daily_theme_keep">Dette blir som det er</string>
+    <string name="daily_theme_no_own">Du har ikke lagret et tema ennå.</string>
+    <string name="daily_theme_now">Bytt nå</string>
+    <string name="daily_theme_now_description">Viser neste tema uten å vente til i morgen</string>
+    <string name="daily_theme_before">Utseendet mitt, %1$s</string>
+    <string name="daily_theme_look_saved">Utseendet ditt ble lagret under \u00abMine temaer\u00bb</string>
+    <string name="themes_own">Mine temaer</string>
+    <string name="themes_own_description">Utseender du har lagret eller fått av noen</string>
+    <string name="themes_own_empty">Lagre utseendet ditt ovenfor, så vises det her.</string>
+    <string name="themes_colors">Hurtigfarge</string>
+    <string name="themes_colors_footer">Ikoner, prikker, mapper og alt annet følger denne fargen. Den erstatter farger du har valgt for enkelte ting.</string>
+    <string name="themes_colors_from">Farge fra</string>
+    <string name="themes_colors_own_description">Den samme overalt der fargene i launcheren brukes</string>
+    <string name="theme_save">Lagre</string>
+    <string name="theme_share">Del</string>
+    <string name="theme_undo">Gå tilbake</string>
+    <string name="theme_undone">Utseendet ditt fra før er tilbake</string>
+    <string name="theme_apply">Bruk dette temaet</string>
+    <string name="theme_applied">Ferdig. Trykk på \u00abGå tilbake\u00bb for å få tilbake utseendet du hadde før.</string>
+    <string name="theme_name">Navn på temaet</string>
+    <string name="theme_default_name">Mitt tema %1$d</string>
+    <string name="theme_saved">Lagret under \u00abMine temaer\u00bb</string>
+    <string name="theme_save_file">Lagre fil</string>
+    <string name="theme_saved_to_file">Temaet er lagret</string>
+    <string name="theme_file_error">Kunne ikke lagre temaet</string>
+    <string name="theme_rename">Gi nytt navn</string>
+    <string name="theme_delete_question">Vil du slette \u00ab%1$s\u00bb?</string>
+    <string name="theme_delete_description">Utseendet på startskjermen din blir som det er.</string>
+    <string name="theme_open">Åpne temafil</string>
+    <string name="theme_open_description">Fra en venn eller en annen telefon. Navnet på filen slutter på \u00ablaunchertheme\u00bb.</string>
+    <string name="theme_open_error">Dette er ikke et tema, eller filen er ødelagt</string>
+    <string name="theme_follows_phone">Endre sammen med telefonen</string>
+    <string name="theme_follows_phone_description">Lyst når telefonen er lys, mørkt når den er mørk</string>
+    <string name="theme_with_wallpaper">Bruk bakgrunnen også</string>
+    <string name="theme_with_wallpaper_description">Ellers blir din værende</string>
+    <string name="theme_lock_screen">Også på låseskjermen</string>
+    <string name="theme_lock_screen_description">Ellers beholder låseskjermen bakgrunnen sin</string>
+    <string name="daily_theme_lock_screen_description">Hvert nye tema endrer også bakgrunnen på låseskjermen</string>
+    <string name="theme_lock_screen_lost">Trenger du fortsatt bakgrunnen på låseskjermen?</string>
+    <string name="theme_wallpaper_lost">Trenger du fortsatt bakgrunnen din?</string>
+    <string name="theme_wallpaper_blocked">Launcheren kan ikke se den, så \u00abGå tilbake\u00bb kan ikke hente den tilbake. Android viser bare bakgrunnen til apper med tilgang til alle filer.</string>
+    <string name="theme_wallpaper_live">Du har en levende bakgrunn eller en video. \u00abGå tilbake\u00bb kan ikke hente den tilbake, så da må du velge den på nytt.</string>
+    <string name="theme_wallpaper_error">Utseendet er endret, men telefonen din tillot ikke en annen bakgrunn</string>
+    <string name="theme_not_applied">Ingenting ble endret. Telefonen kan være tom for plass.</string>
+    <string name="theme_needs_icon_pack">Dette temaet bruker ikonpakken \u00ab%1$s\u00bb, som ikke er på telefonen din. Du får vanlige ikoner i stedet.</string>
+    <string name="theme_shuffle">Bland</string>
+    <string name="setup_label">Rundt Dock</string>
+    <string name="setup_glass_pieces">Svevende glass</string>
+    <string name="setup_plain_pieces">Enkle kort</string>
+    <string name="setup_outlines">Tynne linjer</string>
+    <string name="setup_bare">Bare ikoner</string>
+    <string name="setup_panel">Dock av glass</string>
+    <string name="setup_tray">Brett</string>
+    <string name="setup_gradient">Farget Dock</string>
+    <string name="setup_colorful_pieces">Fargerike kort</string>
+    <string name="setup_colorful">Farger overalt</string>
+    <string name="theme_keep">Behold ved blanding</string>
+    <string name="theme_part_colors">Farger</string>
+    <string name="theme_part_icons">Ikoner</string>
+    <string name="theme_part_glass">Dock og glass</string>
+    <string name="theme_part_font">Skrifter</string>
+    <string name="theme_aurora">Nordlys</string>
+    <string name="theme_dunes">Sanddyner</string>
+    <string name="theme_midnight">Midnatt</string>
+    <string name="theme_paper">Papir</string>
+    <string name="theme_candy">Godteri</string>
+    <string name="theme_peaks">Fjell</string>
+    <string name="theme_mosaic">Mosaikk</string>
+    <string name="theme_orbit">Bane</string>
+    <string name="theme_ocean">Hav</string>
+    <string name="theme_koi">Koidam</string>
+    <string name="theme_prism">Prisme</string>
+    <string name="theme_rain">Regn</string>
+    <string name="theme_saturn">Saturn</string>
+    <string name="theme_neon">Neon</string>
+    <string name="theme_marble">Gyllen marmor</string>
+    <string name="theme_lotus">Lotus</string>
+    <string name="theme_galaxy">Galakse</string>
+    <string name="theme_sunset">Solnedgang</string>
+    <string name="theme_forest">Tåkeskog</string>
+    <string name="theme_skyline">Bysilhuett</string>
+    <string name="theme_silk">Silke</string>
+    <string name="theme_jungle">Jungel</string>
+    <string name="theme_lake">Fjellvann</string>
+    <string name="theme_balloons">Ballonger</string>
+    <string name="theme_window">Glassmaleri</string>
+    <string name="theme_crystal">Krystall</string>
+    <string name="theme_standard">Standard</string>
+    <string name="themes_description">Endre hele utseendet med ett trykk, eller lagre og del ditt eget</string>
+    <string name="language_label">Språk</string>
+    <string name="language_summary">Språket i launcheren, hvis du vil ha et annet enn på telefonen</string>
+    <string name="language_phone">Som på telefonen</string>
+    <string name="look_label">Farger og skrifter</string>
+    <string name="look_description">Lyst eller mørkt, hovedfargen, skrifter og animasjoner</string>
+    <string name="icons_description">Ikonpakke, form og ikoner med tema</string>
+    <string name="glass_description">Ett utseende for Dock, mapper, moduler og mer</string>
+    <string name="menus_label">Popup-menyer</string>
+    <string name="menus_description">Menyene som åpnes når du holder inne et ikon eller bakgrunnen</string>
+    <string name="home_screen_summary">Rutenett, ikonstørrelse, bakgrunn, statuslinje og sider</string>
+    <string name="widgets_summary">Bakgrunn, hjørner og størrelse på modulene dine</string>
+    <string name="dock_summary">Linjen nederst, med ikonene og søkefeltet</string>
+    <string name="side_dock_summary">Et panel med apper som åpnes fra siden</string>
+    <string name="app_drawer_summary">Listen over alle appene dine</string>
+    <string name="folders_summary">Form, bakgrunn og størrelse på mapper</string>
+    <string name="smartspace_summary">Datoen, været og mer øverst på den første siden</string>
+    <string name="gestures_summary">Hva trykk, sveip og knip gjør</string>
+    <string name="notification_dots_summary">En prikk eller et tall på apper som har noe nytt</string>
+    <string name="quickstep_summary">Skjermen med appene du brukte sist</string>
+    <string name="backup_and_restore_summary">Lagre oppsettet ditt, eller kopier det fra en annen launcher</string>
+    <string name="about_summary">Versjon, hva som er nytt, og lisenser</string>
+
+    <!-- Settings: groups -->
+    <string name="icons_look">Utseende på ikoner</string>
+    <string name="icons_calendar">Kalender</string>
+    <string name="icons_more">Mer</string>
+    <string name="home_pages">Sider</string>
+    <string name="home_movement">Vipping</string>
+    <string name="sideways">Liggende</string>
+    <string name="sideways_description">Startskjermen dreier sammen med telefonen</string>
+    <string name="names_beside_icons">Navn ved siden av ikoner</string>
+    <string name="names_beside_icons_description">Når telefonen holdes på siden, er det ikke plass til navn under ikonene. Uten dette vises bare ikonene.</string>
+    <string name="drawer_columns_sideways">Kolonner liggende</string>
+    <string name="drawer_columns_sideways_description">Hvor mange apper som får plass ved siden av hverandre når telefonen holdes på siden</string>
+    <string name="widgets_background">Bakgrunn</string>
+    <string name="widgets_shape">Form og størrelse</string>
+    <string name="folder_background">Bakgrunn</string>
+    <string name="folders_in_folders">Mapper i mapper</string>
+    <string name="folders_in_folders_allow">Tillat mapper i mapper</string>
+    <string name="folders_in_folders_description">Dra en mappe over på en annen og hold den der et øyeblikk, eller hold inne en mappe og trykk på \u00abFlytt til en mappe\u00bb. Hvis du slår dette av, blir de som allerede finnes, værende.</string>
+    <string name="move_into_folder">Flytt til en mappe</string>
+    <string name="dock_margins">Avstand rundt bakgrunnen</string>
+    <string name="dock_margins_description">Mellom bakgrunnen og kantene av skjermen eller ikonene</string>
+    <string name="dock_margin_left_description">Til venstre kant av skjermen. 0 er normal avstand, og den laveste verdien går helt til kanten.</string>
+    <string name="dock_margin_right_description">Til høyre kant av skjermen. 0 er normal avstand, og den laveste verdien går helt til kanten.</string>
+    <string name="dock_side_space">Avstand ved siden av ikonene</string>
+    <string name="dock_side_space_description">Bare for ikonene i Dock. Mindre avstand flytter dem mot kantene av skjermen, mer avstand samler dem.</string>
+    <string name="dock_margin_top_description">Avstand over bakgrunnen</string>
+    <string name="dock_margin_bottom_description">Til den nederste kanten av skjermen</string>
+    <string name="drawer_apps">Apper</string>
+    <string name="drawer_scrolling">Rulling</string>
+    <string name="gestures_more_fingers">Tre til fem fingre</string>
+    <string name="search_how">Hvordan det søker</string>
+    <string name="menus_arrangement">Ordning</string>
+    <string name="menus_arrangement_description">Hold inne et ikon eller et tomt sted på startskjermen for å se dem</string>
+    <string name="menu_of_icons">Menyer for ikoner, mapper og moduler</string>
+    <string name="menu_of_home">Menyen for startskjermen</string>
+    <string name="menu_style_cards">Flere kort</string>
+    <string name="menu_style_one">Ett kort</string>
+    <string name="menu_style_compact">Kompakt liste</string>
+    <string name="menu_style_tiles">Fliser</string>
+    <string name="menu_color">Farge på menyene</string>
+    <string name="menu_color_description">Bak radene i menyen</string>
+    <string name="menu_own_transparency">Endre gjennomsiktigheten</string>
+    <string name="menu_own_transparency_description">Egen gjennomsiktighet for popup-menyene, også når \u00abBruk ett utseende overalt\u00bb er på</string>
+    <string name="menu_transparency_description">Hvor mye du ser av startskjermen gjennom menyene</string>
+    <string name="menus_contents">Hva som er i menyen</string>
+    <string name="menu_entries">Slå på det du vil ha, og dra det på plass</string>
+    <string name="menu_of_apps">Menyen for ikoner</string>
+    <string name="menu_of_apps_description">Velg hva du ser når du holder inne et ikon, og i hvilken rekkefølge</string>
+    <string name="menu_of_apps_footer">Et ikon viser bare det som gjelder for det. For eksempel kan en app som fulgte med telefonen, ikke avinstalleres.</string>
+    <string name="icon_menu_info_description">Åpner siden for appen i telefonens innstillinger</string>
+    <string name="icon_menu_edit_description">Navn, ikon, lås, sveip og mer på ett ark</string>
+    <string name="icon_menu_widgets_description">Modulene til appen</string>
+    <string name="icon_menu_group">Mappe eller kategori</string>
+    <string name="icon_menu_group_description">Hvor appen er i appskuffen</string>
+    <string name="icon_menu_remove_description">Tar ikonet bort fra startskjermen. Appen blir på telefonen din.</string>
+    <string name="icon_menu_uninstall_description">Sletter appen fra telefonen din</string>
+    <string name="icon_menu_store_description">Åpner siden for appen i butikken den kom fra</string>
+    <string name="icon_menu_never_suggest_description">Appen vises ikke lenger blant forslagene</string>
+    <string name="icon_menu_change_icon">Endre ikon</string>
+    <string name="icon_menu_change_icon_description">Går rett til valg av ikon</string>
+    <string name="icon_menu_hide">Skjul appen</string>
+    <string name="icon_menu_hide_description">Appskuffen viser ikke lenger appen</string>
+    <string name="icon_menu_hidden">%1$s er skjult</string>
+    <string name="icon_menu_locked">%1$s er låst</string>
+    <string name="icon_menu_unlock">Fjern låsen</string>
+    <string name="icon_menu_panel">Legg til i panelet</string>
+    <string name="icon_menu_panel_description">Legger appen i det dynamiske panelet, hvis det er på</string>
+    <string name="icon_menu_in_panel">%1$s er allerede i panelet</string>
+    <string name="icon_menu_share">Del appen</string>
+    <string name="icon_menu_share_description">Sender en link til siden for appen i butikken</string>
+    <string name="home_menu_carousel_description">De siste bakgrunnene dine, som du kan hente tilbake med ett trykk</string>
+    <string name="home_menu_lock_description">Ingenting kan flyttes eller fjernes før du låser opp</string>
+    <string name="home_menu_arrange_description">Zoomer ut og viser alle sidene, så du kan ordne dem</string>
+    <string name="home_menu_wallpaper_description">Åpner bakgrunnene på telefonen din</string>
+    <string name="home_menu_themes_description">Endrer hele utseendet med ett trykk</string>
+    <string name="home_menu_widgets_description">Listen over alle moduler</string>
+    <string name="home_menu_apps_description">Åpner appskuffen</string>
+    <string name="home_menu_settings_description">Innstillingene for launcheren. Dette valget er alltid i menyen.</string>
+    <string name="home_menu_modes_description">Vises bare når du har mer enn én modus</string>
+    <string name="home_menu_pages_description">Legg til, flytt, skjul og slett sider</string>
+    <string name="home_menu_phone_settings_description">Innstillingene for telefonen din</string>
+    <string name="home_menu_main_page_description">Siden hjemknappen tar deg til</string>
+    <string name="app_sheet_name">Navn</string>
+    <string name="app_sheet_folder_description">Mappen i appskuffen som den ligger i</string>
+    <string name="app_sheet_category_description">Kategorien i appskuffen som den ligger i</string>
+    <string name="app_sheet_opening">Når appen åpnes</string>
+    <string name="app_sheet_pause">Pause før den åpnes</string>
+    <string name="app_sheet_pause_description">En kort ventetid som viser hvor mye du har brukt den i dag</string>
+    <string name="app_sheet_never_suggest">Foreslå aldri</string>
+    <string name="app_sheet_panel">I det dynamiske panelet</string>
+    <string name="app_sheet_panel_description">Åpnes også fra siden av skjermen</string>
+    <string name="folder_cover">Et trykk åpner den første appen</string>
+    <string name="folder_cover_description">Mappen ser ut som den første appen i den. Sveip opp på den for å åpne mappen.</string>
+
+    <!-- Settings: what each of them does -->
+    <string name="theme_description">Gjør launcheren lys, mørk eller lik telefonen din</string>
+    <string name="accent_color_description">Farger knapper, menyer og ikoner med tema</string>
+    <string name="font_main_description">Bokstavene i hele launcheren</string>
+    <string name="animation_speed_description">Hvor raskt apper og mapper åpnes og lukkes</string>
+    <string name="app_closing_animation_description">Det du ser når en app går tilbake til startskjermen</string>
+    <string name="icon_pack_description">Bytter ut ikonene til appene dine med dem fra en pakke</string>
+    <string name="icon_shape_description">Skjærer alle ikoner til samme form</string>
+    <string name="themed_icon_description">Tegner ikoner i fargene til launcheren</string>
+    <string name="shadow_bg_icons_description">Legger en myk skygge under hvert ikon</string>
+    <string name="background_lightness_description">Hvor lys bakgrunnen er som disse ikonene får</string>
+    <string name="reset_custom_icons_description">Gir alle apper tilbake ikonet de hadde før du valgte et annet</string>
+    <string name="show_notification_count_description">Viser hvor mange varsler en app har, i stedet for en prikk</string>
+    <string name="notification_dots_color_description">For prikkene og tallene på ikoner og mapper</string>
+    <string name="notification_dots_text_color_description">For selve tallet</string>
+    <string name="home_screen_grid_description">Hvor mange ikoner som får plass bortover og nedover</string>
+    <string name="horizontal_padding_description">Avstand til venstre og høyre for ikonene</string>
+    <string name="vertical_padding_description">Avstand over og under ikonene</string>
+    <string name="auto_add_shortcuts_description">Legger et ikon på startskjermen når du installerer en app</string>
+    <string name="home_icon_size_description">For ikoner og mapper på startskjermen og i Dock</string>
+    <string name="home_labels_description">Viser navnet under hvert ikon på startskjermen</string>
+    <string name="label_size_description">Hvor store navnene under ikonene er</string>
+    <string name="home_screen_text_color_description">Gjør all tekst på startskjermen lys eller mørk. \u00abAutomatisk\u00bb velger det som er lett å lese på det meste av bakgrunnen.</string>
+    <string name="video_wallpaper_hint">Videoen spilles av uten lyd, og bare mens du ser startskjermen. Den bruker mer batteri enn et bilde.</string>
+    <string name="categories_hint">Flytt apper som er på feil sted. Du kan også holde inne en app i appskuffen.</string>
+    <string name="video_wallpaper_description">Spiller av en av videoene dine som bakgrunn</string>
+    <string name="wallpaper_scrolling_description">Flytter bakgrunnen litt når du går til en annen side</string>
+    <string name="show_sys_ui_scrim_description">Gjør toppen av bakgrunnen mørkere, slik at statuslinjen er lettere å lese</string>
+    <string name="dark_status_bar_description">Viser klokken og symbolene øverst i svart, overalt der bakgrunnen er lys nok til det</string>
+    <string name="page_effect_description">Hvordan sidene beveger seg når du sveiper til siden, og hvordan Discover eller infosiden åpnes</string>
+    <string name="page_indicator_height_description">Plass til prikkene som viser hvilken side du er på</string>
+    <string name="left_page_description">Viser en annen side når du sveiper til høyre på den første</string>
+    <string name="left_page_shows_description">Det du ser på den siden</string>
+    <string name="pan_to_move_sensitivity_description">Hvor mye du må vippe telefonen</string>
+    <string name="remove_all_views_description">Tømmer alle sidene. Appene blir på telefonen din.</string>
+    <string name="force_rounded_widgets_description">Gir alle moduler de samme hjørnene. Slå det av for å beholde formen de fikk av appen sin.</string>
+    <string name="readable_widget_texts">Lesbar tekst</string>
+    <string name="readable_widget_texts_description">Endrer fargen på tekst og symboler i moduler som du nesten ikke kunne se på bakgrunnen</string>
+    <string name="widget_corners_description">Fra firkantet til veldig rundt. Noen moduler tegner hjørnene inn i et bilde, og de kan bare bli rundere.</string>
+    <string name="widget_padding_description">Avstand rundt hver modul</string>
+    <string name="allow_widget_overlap_description">Lar deg legge en modul over ikoner og andre moduler</string>
+    <string name="show_hotseat_description">Raden med ikoner som blir værende nederst på hver side</string>
+    <string name="hotseat_background_description">Legger en linje bak ikonene i Dock</string>
+    <string name="hotseat_bg_color_description">Fargen på den linjen</string>
+    <string name="dock_shadow_description">Lar linjen sveve litt over bakgrunnen</string>
+    <string name="hotseat_bg_corner_radius_description">Hvor runde hjørnene på linjen er</string>
+    <string name="background_opacity_description">En lav verdi lar bakgrunnen skinne gjennom</string>
+    <string name="dock_search_bar_description">Hva det åpner, og hvordan det ser ut</string>
+    <string name="dock_icons_description">Hvor mange ikoner som får plass ved siden av hverandre i Dock</string>
+    <string name="dock_rows_description">En rad til gir deg plass til flere ikoner</string>
+    <string name="dock_pages_description">Sveip Dock til siden for å se de andre sidene</string>
+    <string name="hotseat_bottom_space_description">Avstand mellom Dock og bunnen av skjermen</string>
+    <string name="dock_labels_description">Viser navnet under hvert ikon i Dock</string>
+    <string name="drawer_layout_description">Én liste over alle apper, eller en flis for hver kategori</string>
+    <string name="app_drawer_folder_description">Samle apper i appskuffen i mapper</string>
+    <string name="categories_description">Velg hvilke apper som er i hvilken kategori</string>
+    <string name="categories_per_row_description">Hvor mange fliser som får plass ved siden av hverandre</string>
+    <string name="drawer_search_place_description">Hvor søkefeltet er i appskuffen</string>
+    <string name="auto_show_keyboard_description">Lar deg skrive med en gang du har åpnet appskuffen</string>
+    <string name="drawer_search_background_description">Legger en rund linje bak søketeksten</string>
+    <string name="drawer_sort_description">Etter navn, etter bruk eller etter når du installerte dem</string>
+    <string name="hidden_apps_description">Apper som ikke er i appskuffen</string>
+    <string name="app_lock_short_description">Apper som bare åpnes med fingeravtrykket eller PIN-koden din</string>
+    <string name="suggestions_description">Tilbyr appene du kan få bruk for som det neste</string>
+    <string name="work_apps">Jobbapper</string>
+    <string name="work_tab">Egen fane for jobbapper</string>
+    <string name="work_tab_description">Uten den ligger de mellom dine egne apper, med en liten koffert på</string>
+    <string name="work_apps_none">Denne telefonen har ingen jobbapper</string>
+    <string name="action_work_apps">Sett jobbapper på pause eller hent dem tilbake</string>
+    <string name="mode_pauses_work">Sett jobbapper på pause</string>
+    <string name="mode_pauses_work_description">De sender ingen varsler mens denne modusen er i bruk, og kommer tilbake når en annen starter</string>
+    <string name="work_profile_tab_background_description">For bryteren mellom dine egne apper og dem for jobben</string>
+    <string name="work_profile_tab_container_description">Legger en linje bak de to fanene</string>
+    <string name="app_drawer_columns_description">Hvor mange apper som får plass ved siden av hverandre</string>
+    <string name="row_height_description">Avstand mellom radene med apper</string>
+    <string name="app_drawer_indent_description">Avstand til venstre og høyre for appene</string>
+    <string name="top_padding_description">Avstand over den første raden</string>
+    <string name="drawer_icon_size_description">For ikoner i appskuffen</string>
+    <string name="drawer_labels_description">Viser navnet under hver app i appskuffen</string>
+    <string name="twoline_description">Viser lange navn på to linjer, slik at de ikke blir kuttet</string>
+    <string name="show_scrollbar_description">Viser hvor du er i listen</string>
+    <string name="app_drawer_haptic_feedback_description">Vibrerer litt ved hver bokstav mens du ruller</string>
+    <string name="folder_shape_description">Omrisset av lukkede mapper</string>
+    <string name="folder_color_description">Det som er bak de små ikonene</string>
+    <string name="folder_preview_opacity_description">For lukkede mapper. En lav verdi lar bakgrunnen skinne gjennom.</string>
+    <string name="folder_opacity_description">For åpne mapper. En lav verdi lar bakgrunnen skinne gjennom.</string>
+    <string name="max_folder_columns_description">Hvor mange apper som får plass ved siden av hverandre i en åpen mappe</string>
+    <string name="max_folder_rows_description">Hvor mange rader en åpen mappe har før den får en side til</string>
+    <string name="folder_labels_description">Viser navnene under appene i en åpen mappe</string>
+    <string name="gesture_bottom_edge_swipe_description">Start helt nederst på skjermen</string>
+    <string name="gesture_swipe_up_description">Start et annet sted på startskjermen</string>
+    <string name="gesture_swipe_down_description">Med én finger, hvor som helst på startskjermen</string>
+    <string name="gesture_double_tap_description">På et tomt sted på startskjermen</string>
+    <string name="gesture_two_finger_swipe_up_description">Med begge fingrene samtidig</string>
+    <string name="gesture_two_finger_swipe_down_description">Med begge fingrene samtidig</string>
+    <string name="gesture_pinch_in_description">Før to fingre sammen</string>
+    <string name="gesture_pinch_out_description">Før to fingre fra hverandre</string>
+    <string name="gesture_home_tap_description">Mens du allerede er på startskjermen</string>
+    <string name="gesture_back_tap_description">Mens ingenting annet er åpent på startskjermen</string>
+    <string name="multi_finger_short_description">Trykk, sveip og knip med flere fingre</string>
+    <string name="swipe_sensitivity_description">Hvor langt fingrene dine må bevege seg</string>
+    <string name="sleep_mode_description">Hvordan launcheren slår av skjermen</string>
+    <string name="gesture_vibration_description">Vibrerer når en bevegelse er gjenkjent</string>
+    <string name="side_dock_edge_description">Hvor panelet kommer fra</string>
+    <string name="side_dock_height_description">Hvor på denne siden du sveiper for å åpne det</string>
+    <string name="side_dock_handle_length_description">En lengre stripe er lettere å treffe</string>
+    <string name="side_dock_handle_transparency_description">En høy verdi gjør stripen nesten usynlig</string>
+    <string name="side_dock_shape_description">Den ved kanten er hvit i lys modus og svart i mørk modus</string>
+    <string name="side_dock_color_description">Det som er bak ikonene</string>
+    <string name="side_dock_icon_size_description">For appene i panelet</string>
+    <string name="side_dock_columns_description">Hvor mange apper som er ved siden av hverandre</string>
+    <string name="side_dock_names_description">Viser navnet under hver app i panelet</string>
+    <string name="what_to_apply_first_description">Hvilket som brukes hvis en app har et ikon med tema i begge</string>
+    <string name="transparent_background_icons_description">Viser bare symbolet, uten en farget form bak</string>
+    <string name="smartspace_size">Størrelse</string>
+    <string name="smartspace_size_description">Gjør teksten og symbolene større eller mindre. De kan fylle høyden på én rad på startskjermen din, eller på modulen.</string>
+    <string name="position_center">Midten</string>
+    <string name="smartspace_position_description">Hvilken side av raden datoen og været er på</string>
+    <string name="smartspace_mode_description">Hvilken app som fyller denne plassen</string>
+    <string name="smartspace_date_description">Viser dagen og måneden</string>
+    <string name="smartspace_time_description">Viser klokkeslettet ved siden av datoen</string>
+    <string name="smartspace_time_format_description">12 eller 24 timer</string>
+    <string name="maximum_number_of_targets_description">Flere kort gir mer å sveipe gjennom</string>
+    <string name="smartspace_weather_description">Temperaturen på stedet du har valgt</string>
+    <string name="weather_from_google_description">Det Googles egen modul viser</string>
+    <string name="smartspace_torch_description">Minner deg på det mens lommelykten er på</string>
+    <string name="smartspace_battery_description">Viser når telefonen lader eller batteriet er lavt</string>
+    <string name="smartspace_onboarding_description">Viser hva denne launcheren kan, til du har sett det</string>
+    <string name="smartspace_now_playing_description">Sangen som spilles, med knapper for å sette på pause og hoppe over</string>
+    <string name="speed_bumps_apps_description">De du vil åpne sjeldnere</string>
+    <string name="speed_bumps_pause_description">Hvor lenge du venter før appen åpnes</string>
+    <string name="recents_background_description">Lar deg velge hvor mye du ser av bakgrunnen bak de nylige appene</string>
+    <string name="override_window_corner_radius_description">For telefoner der hjørnene på åpne apper ikke passer til skjermen</string>
+    <string name="enable_taskbar_description">Viser en linje med apper mens en annen app er åpen</string>
+    <string name="recents_screenshot_description">Tar et bilde av appen</string>
+    <string name="recents_share_description">Sender et bilde av appen til noen</string>
+    <string name="recents_lens_description">Søker etter det som er på skjermen, med Google Lens</string>
+    <string name="recents_clear_all_description">Lukker alle nylige apper</string>
+    <string name="prediction_mode_description">Hvem som velger de foreslåtte appene</string>
+    <string name="dismissed_prediction_apps_description">Apper du ikke vil se der</string>
+    <string name="folder_animation_speed_description">Hvor raskt mapper åpnes</string>
+    <string name="vibration_feedback_level_description">Hvor kraftig launcheren vibrerer når du trykker og drar</string>
+    <string name="recent_apps_description">Viser appene du brukte sist, når søket åpnes</string>
+    <string name="recent_apps_rows_description">En rad har så mange apper som får plass ved siden av hverandre</string>
+    <string name="search_apps_description">Finner appene dine og snarveiene i dem</string>
+    <string name="search_phone_settings_description">Finner innstillinger på telefonen din, for eksempel wifi</string>
+    <string name="search_history_description">Foreslår det du har søkt etter før</string>
+    <string name="search_calculator_description">Regner ut det du skriver, for eksempel 12*7</string>
+    <string name="search_mode_description">Alt på telefonen din, eller bare apper</string>
+    <string name="hidden_apps_in_search_description">Om søket finner apper du har skjult</string>
+    <string name="search_drawer_description">Plasseringen, eller skjul det</string>
+    <string name="max_results_description">Det meste du ser før du ruller videre</string>
+    <string name="max_web_suggestion_delay_description">Etter denne tiden kommer de andre resultatene uten dem</string>
+    <string name="web_engine_description">Hvor forslagene kommer fra, og hvor søkene går</string>
+    <string name="search_all_files_description">Finner alt som er lagret på telefonen din</string>
+    <string name="search_photos_description">Finner bilder og videoer etter navn</string>
+    <string name="search_music_description">Finner sanger og opptak etter navn</string>
+    <string name="search_in_all_files">Allerede med i alle filer</string>
+    <string name="search_bar_show_description">Legger et søkefelt i Dock</string>
+    <string name="search_part_opens_description">Hva et trykk på søkefeltet starter</string>
+    <string name="search_part_left_description">Hva et trykk på venstre del starter</string>
+    <string name="search_part_right_description">Hva et trykk på høyre del starter</string>
+    <string name="search_part_share_description">Hvor mye av bredden venstre del får</string>
+    <string name="search_part_swap_description">Den venstre går til høyre, og omvendt</string>
+    <string name="dock_search_style_description">Hva søkefeltet er laget av</string>
+    <string name="search_part_names_description">Viser navnet ved siden av symbolet</string>
+    <string name="apply_accent_color_description">Farger symbolene som resten av launcheren</string>
+    <string name="corner_radius_description">Fra firkantet til helt rundt</string>
+    <string name="qsb_hotseat_stroke_width_description">En tynn linje rundt søkefeltet</string>
+    <string name="search_outline_color_description">Fargen på den linjen</string>
+    <string name="max_people_description">Hvor mange kontakter et søk viser på det meste</string>
+    <string name="glass_tone_description">Hvilken farge glasset har</string>
+    <string name="glass_transparency_description">Hvor mye du ser av bakgrunnen gjennom det</string>
+    <string name="weather_description">For startskjermen, moduler og søket</string>
+    <string name="own_shape_same_corners_description">Slå det av for å gi hvert hjørne sin egen størrelse</string>
+    <string name="font_italic_description">Bokstaver som heller mot høyre</string>
+    <string name="font_thickness_description">Fra tynn til fet</string>
+    <string name="font_width_description">Fra smale til brede bokstaver</string>
+    <string name="font_roundness_description">Hvor runde endene på bokstavene er</string>
+    <string name="restore_part_home_description">Sider, ikoner, mapper og moduler</string>
+    <string name="edit_menu_items_description">Velg hva du ser når du holder inne et tomt sted, og i hvilken rekkefølge</string>
+
+    <!-- At a Glance -->
+    <string name="glance_on_home_description">I den første raden. Du kan også legge det til hvor som helst som en modul.</string>
+    <string name="glance_weather_place">Sted for været</string>
+    <string name="glance_weather_place_description">Temperaturen og regnet gjelder for dette stedet</string>
+    <string name="glance_widget_description">Datoen, været og det som skjer akkurat nå</string>
+    <string name="glance_style">Stil</string>
+    <string name="glance_style_description">Hvordan datoen, været og alt annet er ordnet</string>
+    <string name="glance_style_two_lines">To linjer</string>
+    <string name="glance_style_one_line">Én linje</string>
+    <string name="glance_style_clock">Stor klokke</string>
+    <string name="glance_style_day">Stor dag</string>
+    <string name="glance_style_weather">Stort vær</string>
+    <string name="glance_rain">Regn og snø</string>
+    <string name="glance_rain_description">Sier fra når det begynner i løpet av de neste timene, og når det slutter</string>
+    <!-- For example "Rain until 3:00 PM" -->
+    <string name="glance_rain_until">%1$s til kl. %2$s</string>
+    <!-- For example "Light rain at 3:00 PM" -->
+    <string name="glance_rain_from">%1$s kl. %2$s</string>
+    <string name="glance_rain_dry">Tørt etter det</string>
+    <string name="glance_rain_chance">%1$d %% sjanse</string>
+    <string name="glance_events">Kalenderhendelser</string>
+    <string name="glance_events_description">Neste avtale, fra tre timer før den begynner</string>
+    <string name="glance_event_now">Nå</string>
+    <string name="glance_event_untitled">Avtale</string>
+    <string name="glance_alarm">Neste alarm</string>
+    <string name="glance_alarm_description">Sveip for å se den hvis en ringer i løpet av de neste 14 timene</string>
+    <string name="glance_alarm_at">Alarm kl. %1$s</string>
+    <string name="glance_music_previous">Forrige sang</string>
+    <string name="glance_music_pause">Pause</string>
+    <string name="glance_music_play">Spill av</string>
+    <string name="glance_music_next">Neste sang</string>
+    <string name="glance_tips">Tips</string>
+    <string name="glance_tip_setup">Noe du har slått på, trenger tillatelse fra deg</string>
+    <string name="glance_google_settings">Google-innstillinger</string>
+    <string name="glance_access_title">Telefonen din tillater ikke dette ennå</string>
+    <string name="glance_access_calendar">Launcheren må kunne lese kalenderen din. Ingenting fra den forlater telefonen din.</string>
+    <string name="glance_access_music">Launcheren må kunne se varsler for å finne ut hva som spilles.</string>
+    <string name="glance_access_google">Modulen fra Google må tillates én gang. Den blir ikke lagt til på startskjermen din.</string>
+
+    <!-- Quick setup: ready-made launchers to start with -->
+    <string name="quick_setup_label">Hurtigoppsett</string>
+    <string name="quick_setup_summary">Rutenett, Dock, appskuff, bevegelser og utseende på én gang</string>
+    <string name="preset_classic">Klassisk</string>
+    <string name="preset_classic_description">Android-launcheren du kjenner, ryddig og rask å bruke.</string>
+    <string name="preset_sides">Side om side</string>
+    <string name="preset_sides_description">Bla om overalt, både på startskjermen og i appskuffen.</string>
+    <string name="preset_liquid">Flytende glass</string>
+    <string name="preset_liquid_description">Klart glass som bøyer bakgrunnen, og apper sortert etter hva de er til.</string>
+    <string name="preset_minimal">Minimalistisk</string>
+    <string name="preset_minimal_description">Bare en klokke og noen få symboler. Alt annet er ett sveip unna.</string>
+    <string name="preset_everything">Alt for hånden</string>
+    <string name="preset_everything_description">Små ikoner, flere plasser til apper og flere bevegelser, for deg som bruker mye på én gang.</string>
+    <string name="preset_large">Stort og enkelt</string>
+    <string name="preset_large_description">Lett å lese og lett å treffe, for foreldre, besteforeldre eller slitne øyne.</string>
+    <string name="preset_grid">%1$d \u00d7 %2$d ikoner, og %3$d i Dock</string>
+    <string name="preset_drawer_list">Én lang liste over apper, med bokstaver på siden</string>
+    <string name="preset_dock_search">Et søkefelt i Dock</string>
+    <string name="preset_own_icons">Ikoner i sine egne farger, med navn</string>
+    <string name="preset_drawer_pages">En appskuff med sider du blar i</string>
+    <string name="preset_drawer_pill">Et lite søkefelt nederst i appskuffen</string>
+    <string name="preset_free_dock">Dock-ikoner rett på bakgrunnen</string>
+    <string name="preset_drawer_categories">En appskuff med grupper, for eksempel for spill og bilder</string>
+    <string name="preset_swipe_search">Sveip ned hvor som helst for å søke</string>
+    <string name="preset_glass_dock">Dock, mapper, moduler og menyer av samme glass</string>
+    <string name="preset_no_names">Symboler uten navn eller bakgrunn</string>
+    <string name="preset_clock">Klokkeslettet i midten, med tynne tegn</string>
+    <string name="preset_double_tap">Dobbelttrykk for å slå av skjermen</string>
+    <string name="preset_two_search">En side til i Dock, og to søkefelter ved siden av hverandre</string>
+    <string name="preset_panel">Det dynamiske panelet på siden av skjermen</string>
+    <string name="preset_multi_finger">Bevegelser med tre til fem fingre</string>
+    <string name="preset_big_icons">Store ikoner, navn og mapper</string>
+    <string name="preset_big_clock">Klokkeslettet med store tall</string>
+    <string name="preset_locked">En låst startskjerm, så ingenting flyttes ved et uhell</string>
+    <string name="preset_use">Bruk dette oppsettet</string>
+    <string name="preset_done">Alt er klart. Ta en titt på startskjermen din</string>
+    <string name="preset_undo">Gå tilbake til før det siste oppsettet</string>
+    <string name="preset_undo_description">Slik alt var %1$s</string>
+    <string name="preset_undo_question">Startskjermen og alle innstillingene går tilbake til slik de var da. Det du har endret etterpå, går tapt. Launcheren starter på nytt.</string>
+    <string name="preset_parts">Hva som skal endres</string>
+    <string name="preset_parts_footer">Dock, søkefeltet og appskuffen endres alltid. Appene, mappene og modulene dine blir værende, og du kan gå tilbake senere på denne skjermen.</string>
+    <string name="preset_part_look">Utseende</string>
+    <string name="preset_part_look_description">Farger, glass, ikonform, menyer og skrift</string>
+    <string name="preset_part_wallpaper">Bakgrunn</string>
+    <string name="preset_part_wallpaper_description">Den på bildet, som endrer seg med det mørke temaet</string>
+    <string name="preset_part_grid">Rutenett</string>
+    <string name="preset_part_grid_description">Antall kolonner og rader. Noen ikoner kan flytte seg til et annet sted.</string>
+    <string name="preset_part_gestures">Bevegelser</string>
+    <string name="preset_part_gestures_description">Sveip, dobbelttrykk og knip. Slå av dette for å beholde dine egne.</string>
+    <string name="layout_history_before_preset">Før et hurtigoppsett</string>
+
+    <!-- The setup guide for new users -->
+    <string name="welcome_again">Åpne oppsettsguiden</string>
+    <string name="welcome_again_description">De første trinnene fra begynnelsen, ett etter ett</string>
+    <string name="welcome_position">Trinn %1$d av %2$d</string>
+    <string name="welcome_skip">Hopp over</string>
+    <string name="welcome_hello">Velkommen til %1$s</string>
+    <string name="welcome_hello_description">La oss gjøre denne telefonen til din. Det tar bare noen få trinn, og du kan endre alt senere.</string>
+    <string name="welcome_start">Sett i gang</string>
+    <string name="welcome_home">Startskjermen din</string>
+    <string name="welcome_home_description">Ta med ikonene, mappene og modulene dine, eller begynn med en helt ny startskjerm.</string>
+    <string name="welcome_backup">Jeg har en sikkerhetskopi</string>
+    <string name="welcome_backup_description">Fra denne launcheren eller en annen, for eksempel Nova Launcher</string>
+    <string name="welcome_fresh">Start helt på nytt</string>
+    <string name="welcome_preset">Velg et oppsett</string>
+    <string name="welcome_preset_description">Sveip for å se alle. Det er bare begynnelsen: Hver del har sine egne innstillinger.</string>
+    <string name="welcome_keep">Behold det som det er</string>
+    <string name="welcome_access">Det Android må tillate</string>
+    <string name="welcome_access_description">Alt dette er valgfritt. Du kan også gjøre det senere i innstillingene.</string>
+    <string name="welcome_access_footer">Det launcheren ser, blir på telefonen din.</string>
+    <string name="welcome_default">Standard startskjermapp</string>
+    <string name="welcome_default_description">Åpnes når du trykker på hjemknappen eller sveiper opp og ut av en app</string>
+    <string name="welcome_dots_description">Viser på ikonene hvilke apper som har noe nytt</string>
+    <string name="welcome_usage_description">For bedre appforslag, og for å finne apper du ikke bruker</string>
+    <string name="welcome_reports">Nye versjoner og krasjrapporter</string>
+    <string name="welcome_reports_description">Et varsel når det finnes en ny versjon, og ett med en rapport du kan dele hvis launcheren skulle krasje</string>
+    <string name="welcome_allow">Tillat</string>
+    <string name="welcome_allowed">Tillatt</string>
+    <string name="welcome_next">Neste</string>
+    <string name="welcome_moves">Du er klar</string>
+    <string name="welcome_moves_description">Disse bevegelsene er alt du trenger å kunne.</string>
+    <string name="welcome_moves_footer">Du kan velge en annen handling for hvert sveip under \u00abBevegelser\u00bb i innstillingene. Veiledningen der har flere tips.</string>
+    <string name="welcome_move_up">Sveip opp et annet sted</string>
+    <string name="welcome_move_hold">Hold inne et tomt sted</string>
+    <string name="welcome_move_hold_description">Moduler, bakgrunner, temaer og alle innstillinger</string>
+    <string name="welcome_move_icon">Hold inne et ikon</string>
+    <string name="welcome_move_icon_description">Snarveiene i appen, og flytting, nytt navn, skjuling eller låsing av appen</string>
+    <string name="welcome_finish">Gå til startskjermen</string>
+
+    <!-- Check-up -->
+    <string name="checkup_label">Statussjekk</string>
+    <string name="checkup_summary">Hastighetstest, minne og hva som koster mest</string>
+    <string name="figure_unknown">Ikke målt ennå</string>
+    <string name="figure_none">\u2013</string>
+    <string name="figure_seconds">%1$s s</string>
+    <string name="figure_start">Start</string>
+    <string name="figure_start_description">Til startskjermen er der med alle ikonene, etter at Android har lukket launcheren</string>
+    <string name="figure_smoothness">Jevnhet</string>
+    <string name="figure_smoothness_description">Bilder som kom i tide i den siste hastighetstesten</string>
+    <string name="figure_memory">Minne</string>
+    <string name="figure_memory_description">Det launcheren bruker nå, av %1$s i denne telefonen</string>
+    <string name="figure_work">Arbeid</string>
+    <string name="figure_work_description">Hvor mye av tiden den holdt prosessoren opptatt. Den startet %1$s</string>
+    <string name="figure_work_early">Hvor mye av tiden den holdt prosessoren opptatt. Dette vises først 10 minutter etter en start</string>
+    <string name="speed_test_label">Hastighetstest</string>
+    <string name="speed_test_start">Start hastighetstesten</string>
+    <string name="speed_test_description">Blar om og åpner appskuffen og en mappe av seg selv, i omtrent 15 sekunder</string>
+    <string name="speed_test_footer">Ikke ta på skjermen mens den pågår, ellers stopper den. Prøv for eksempel med og uten flytende glass for å se hva telefonen din takler best.</string>
+    <string name="speed_test_running">Hastighetstest \u2026 ta på skjermen for å stoppe den</string>
+    <string name="speed_tests_label">Testene dine</string>
+    <string name="speed_tests_footer">De siste %1$d testene beholdes. Når det kommer en ny, forsvinner den eldste.</string>
+    <string name="speed_test_time">%1$s (%2$s)</string>
+    <string name="speed_test_with">Med: %1$s</string>
+    <string name="speed_test_without">Ingenting spesielt var på</string>
+    <string name="speed_test_delete">Slett testen: %1$s</string>
+    <string name="speed_tests_delete">Slett alle tester</string>
+    <string name="speed_tests_delete_question">Tallene fra alle testene blir borte. Innstillingene dine blir som de er.</string>
+    <string name="speed_test_pages">Sider</string>
+    <string name="speed_test_drawer">Appskuff</string>
+    <string name="speed_test_folders">Mapper</string>
+    <string name="costs_label">Det som koster mest</string>
+    <string name="costs_footer">Alt dette er helt greit på en rask telefon. Blir din treg eller varm, eller tømmes batteriet fort, kan du begynne her.</string>
+    <string name="costs_none">Ingenting spesielt</string>
+    <string name="costs_none_description">Ingenting som krever mye strøm eller minne, er på</string>
+    <string name="cost_video">Videobakgrunn</string>
+    <string name="cost_video_description">Bruker strøm hele tiden mens du ser startskjermen</string>
+    <string name="cost_live_wallpaper">Levende bakgrunn</string>
+    <string name="cost_live_wallpaper_description">Den tilhører en annen app og kan bruke strøm hele tiden mens du ser startskjermen</string>
+    <string name="cost_liquid_glass">Flytende glass</string>
+    <string name="cost_liquid_glass_description">Det som krever mest for hvert bilde når noe beveger seg. Frostet glass krever mindre</string>
+    <string name="cost_widgets">Mange moduler</string>
+    <string name="cost_widgets_description">De trenger minne, og starten tar litt lengre tid</string>
+    <string name="cost_panel">Dynamisk panel i andre apper</string>
+    <string name="cost_panel_description">Launcheren blir i minnet mens du bruker andre apper</string>
+    <string name="cost_slow_animations">Langsomme animasjoner</string>
+    <string name="cost_slow_animations_description">Du har valgt dem, men de gjør at launcheren føles tregere enn den er</string>
+    <string name="code_label">Klargjort av Android</string>
+    <string name="code_title">Koden til launcheren</string>
+    <string name="code_ready">Klar. Android har oversatt delene som trengs mest, så launcheren starter raskere</string>
+    <string name="code_planned">Ikke klar ennå. Android gjør dette selv mens telefonen lader og du ikke bruker den, og da starter launcheren raskere</string>
+    <string name="code_unknown">Android sier ikke noe om dette</string>
+    <string name="checkup_share">Del tallene</string>
+    <string name="checkup_share_description">Som en kort tekst med tallene, versjonen og telefonmodellen din. Ingenting om deg eller appene dine</string>
+
+    <!-- Easy to see and use -->
+    <string name="ease_label">Lett å se og bruke</string>
+    <string name="ease_summary">Større ikoner, ensfargede bakgrunner, mindre bevegelse og skjermlesere</string>
+    <string name="ease_see">Se</string>
+    <string name="ease_size">Størrelse på ikoner og navn</string>
+    <string name="ease_size_description">På startskjermen, i Dock, i mapper og i appskuffen, så langt det er plass. Størrelsene du har valgt for hvert sted, beholdes</string>
+    <string name="ease_grid_description">Med færre kolonner er det mer plass til store ikoner og navn</string>
+    <string name="ease_size_normal">Normal</string>
+    <string name="ease_size_large">Stor</string>
+    <string name="ease_size_very_large">Veldig stor</string>
+    <string name="ease_bold">Fete navn</string>
+    <string name="ease_bold_description">Tykkere navn på apper og mapper, med alle skrifter</string>
+    <string name="ease_solid">Ensfargede bakgrunner</string>
+    <string name="ease_solid_description">Én farge bak alt i stedet for glass. Glassinnstillingene dine beholdes og kommer tilbake når du slår dette av</string>
+    <string name="ease_solid_is_on">Dette er på, så du ser ikke noe glass eller noe gjennomsiktig nå</string>
+    <string name="ease_move">Bevege</string>
+    <string name="ease_motion">Mindre bevegelse</string>
+    <string name="ease_motion_description">Sider, mapper, menyer, appskuffen og apper tones inn og ut i stedet for å fly, hoppe og zoome. Bakgrunnen står stille</string>
+    <string name="ease_touch">Berøre</string>
+    <string name="ease_buttons">Knapper i stedet for sveip</string>
+    <string name="ease_buttons_description">Runde knapper ved siden av sideprikkene åpner søket og appskuffen, og det dynamiske panelet hvis du bruker det</string>
+    <string name="ease_gestures_description">Trykk kan gjøre det samme som sveip, for eksempel et dobbelttrykk på startskjermen</string>
+    <string name="ease_reader">Skjermlesere</string>
+    <string name="ease_reader_footer">Handlingene er i menyen som skjermleseren din har for dem. I TalkBack trykker du med tre fingre for å åpne den og velger \u00abHandlinger\u00bb.</string>
+    <string name="ease_reader_state">Skjermleser</string>
+    <string name="ease_reader_on">Én er på nå</string>
+    <string name="ease_reader_off">Ingen er på nå</string>
+    <string name="ease_reader_home">På et ledig sted på startskjermen</string>
+    <string name="ease_reader_home_description">Handlinger for søket, appskuffen, det dynamiske panelet, moduler, bakgrunnen og innstillingene, så du ikke trenger å sveipe</string>
+    <string name="ease_reader_icons">På ikoner, mapper og moduler</string>
+    <string name="ease_reader_icons_description">Handlinger for å flytte dem, lage mapper, endre størrelsen, fjerne dem og åpne menyen deres</string>
+    <string name="ease_android">Innstillinger i Android</string>
+    <string name="ease_android_description">Skjermlesere, tekststørrelse, kontrast og forstørring for hele telefonen</string>
+
+    <!-- The guide in the settings. Each line of the steps gets a number -->
+    <string name="guide_label">Veiledning</string>
+    <string name="guide_summary">Hva launcheren kan gjøre, og hvordan</string>
+    <string name="guide_moves">De viktigste bevegelsene</string>
+    <string name="guide_moves_change">Velg andre handlinger</string>
+    <string name="guide_open">Åpne: %1$s</string>
+    <string name="guide_home_app">Startskjermapp</string>
+    <string name="guide_look">Gjør den til din</string>
+    <string name="guide_themes">Et nytt utseende med ett trykk</string>
+    <string name="guide_themes_summary">Ferdige temaer, tilfeldige temaer og ett fra din egen bakgrunn</string>
+    <string name="guide_themes_steps">Trykk på et tema for å se det, og trykk deretter på \u00abBruk dette temaet\u00bb. Appene og modulene dine blir der de er.\n\u00abTilfeldig tema\u00bb blander et nytt hver gang du trykker på \u00abBland\u00bb.\n\u00abTema fra bakgrunnen min\u00bb finner farger som passer til ditt eget bilde.\nTrykk på \u00abGå tilbake\u00bb hvis du likte utseendet fra før bedre.</string>
+    <string name="guide_pages">Legg til, flytt og skjul sider</string>
+    <string name="guide_pages_summary">Sidebehandling viser alle sidene på én gang</string>
+    <string name="guide_pages_steps">Hold inne et tomt sted på startskjermen og trykk på \u00abSidebehandling\u00bb.\nHold inne en side for å flytte den. Under den kan du skjule den, slette den eller gjøre den til siden som hjemknappen åpner.\nHvis du trenger flere plasser til ikoner, kan du velge flere kolonner og rader.</string>
+    <string name="guide_folders">Mapper og store ikoner</string>
+    <string name="guide_folders_summary">Apper i en stor mappe åpnes med ett trykk</string>
+    <string name="guide_folders_steps">Dra en app over på en annen for å lage en mappe.\nHold inne mappen og trykk på \u00abStørrelse\u00bb for å gjøre den stor, bred eller høy. Dette virker for apper også.\n\u00abTilpass\u00bb i samme meny har navnet på mappen, og en modul som kan vises sammen med den åpne mappen.</string>
+    <string name="guide_icons">Endre ikoner</string>
+    <string name="guide_icons_summary">For én app eller for alle</string>
+    <string name="guide_icons_steps">Hold inne en app og trykk på \u00abTilpass\u00bb og deretter \u00abEndre ikon\u00bb.\nFor alle apper på én gang kan du velge en ikonpakke, en form eller ikoner i fargene til temaet ditt.</string>
+    <string name="guide_widgets">Moduler og stabler</string>
+    <string name="guide_widgets_summary">Flere moduler kan dele ett sted</string>
+    <string name="guide_widgets_steps">Hold inne et tomt sted på startskjermen og trykk på \u00abModuler\u00bb.\nHold inne en modul for å endre den, endre størrelsen eller fjerne den.\nTrykk på \u00abStable moduler\u00bb i samme meny for å legge flere på samme sted. Sveip til siden for å bytte mellom dem.</string>
+    <string name="guide_glass">Glass</string>
+    <string name="guide_glass_summary">Klart, frostet eller flytende, på Dock, mapper, moduler og menyer</string>
+    <string name="guide_glass_steps">Slå på \u00abBruk ett utseende overalt\u00bb for å gi alt samme glass.\nFor å utelate én modul holder du den inne og trykker på \u00abSlå av glass\u00bb.</string>
+    <string name="guide_quick">Raskere hver dag</string>
+    <string name="guide_search">Finn hva som helst</string>
+    <string name="guide_search_summary">Apper, kontakter, filer, innstillinger, regnestykker og kommandoer</string>
+    <string name="guide_search_steps">Åpne søket og begynn å skrive. De nylige appene dine er der før du skriver.\nEnter-tasten på tastaturet åpner det beste resultatet.\nPrøv \u00abtimer 10\u00bb, \u00abring mamma\u00bb eller \u00ab12*7\u00bb.</string>
+    <string name="guide_panel">Det dynamiske panelet</string>
+    <string name="guide_panel_summary">Favorittappene dine på siden av skjermen</string>
+    <string name="guide_panel_steps">Slå det på og velg hva det skal inneholde.\nSveip inn fra stripen på siden av skjermen for å åpne det.\n\u00abOgså i andre apper\u00bb lar deg åpne det uansett hvor du er.</string>
+    <string name="guide_icon_menu">Mer fra ett ikon</string>
+    <string name="guide_icon_menu_summary">Sveip, app-par og låser</string>
+    <string name="guide_icon_menu_steps">Hold inne en app og trykk på \u00abTilpass\u00bb. Der kan du velge hva et sveip på ikonet gjør, låse appen eller skjule den.\n\u00abApp-par\u00bb i samme meny lager ett ikon som åpner to apper ved siden av hverandre.\nDu kan velge selv hva som er i denne menyen.</string>
+    <string name="guide_modes">Moduser</string>
+    <string name="guide_modes_summary">En annen startskjerm for jobben, for bilen eller for kvelden</string>
+    <string name="guide_modes_steps">Trykk på \u00abLegg til en modus\u00bb og ordne startskjermen som du vil. Den andre blir som den er.\nVelg når den skal starte av seg selv: på et bestemt tidspunkt, med en Bluetooth-enhet eller på et wifi-nettverk.</string>
+    <string name="guide_glance">Dato og vær</string>
+    <string name="guide_glance_summary">Øverst på den første siden</string>
+    <string name="guide_glance_steps">Slå på det du vil se, for eksempel været, avtaler, alarmer eller musikk.\nTrykk på \u00abSted for været\u00bb og velg stedet ditt.\nStil, størrelse og plassering bestemmer du selv.</string>
+    <string name="guide_safe">Ta vare på alt</string>
+    <string name="guide_backup">Lagre alt</string>
+    <string name="guide_backup_summary">I én fil, manuelt eller automatisk</string>
+    <string name="guide_backup_steps">\u00abLag sikkerhetskopi\u00bb lagrer startskjermen, innstillingene og bakgrunnen din.\n\u00abSikkerhetskopier til en mappe\u00bb gjør dette av seg selv og beholder de 5 nyeste.</string>
+    <string name="guide_new_phone">Flytt til en ny telefon</string>
+    <string name="guide_new_phone_summary">Startskjermen din blir med</string>
+    <string name="guide_new_phone_steps">Lag en sikkerhetskopi på den gamle telefonen og send filen til den nye.\nInstaller launcheren der. I de første trinnene trykker du på \u00abJeg har en sikkerhetskopi\u00bb og velger filen.\nApper som fortsatt mangler, får et grått ikon. Trykk på det for å installere appen.</string>
+    <string name="guide_earlier">Angre en feil</string>
+    <string name="guide_earlier_summary">De siste 20 startskjermene beholdes</string>
+    <string name="guide_earlier_steps">Har et ikon, en modul eller en hel side blitt borte? Velg startskjermen fra før det skjedde.</string>
+    <string name="guide_help">Hvis noe ikke virker</string>
+    <string name="guide_restricted">Android blokkerer en tillatelse</string>
+    <string name="guide_restricted_summary">\u00abBegrenset innstilling\u00bb, eller en bryter som forblir grå</string>
+    <string name="guide_restricted_steps">Prøv å slå på bryteren én gang, slik at meldingen vises.\nÅpne informasjonen om appen med knappen nedenfor. Trykk på de tre prikkene øverst og deretter på \u00abTillat begrensede innstillinger\u00bb.\nGå tilbake og slå på bryteren.</string>
+    <string name="guide_no_glass">Glasset ser ensfarget ut</string>
+    <string name="guide_no_glass_summary">Det kan ikke se bakgrunnen din</string>
+    <string name="guide_no_glass_steps">Siden om glass viser om en tillatelse mangler. Trykk på den for å tillate det.\nAndroid viser aldri en levende bakgrunn til andre apper. Bruk et bilde i stedet.</string>
+    <string name="guide_no_dots">Ingen prikker på ikonene</string>
+    <string name="guide_no_dots_summary">De trenger tilgang til varsler</string>
+    <string name="guide_no_dots_steps">Slå på tilgang til varsler for launcheren.\nHvis bare én app ikke har prikker, kan du sjekke i informasjonen om appen om den kan sende varsler.</string>
+    <string name="guide_no_feed">Ingen nyheter på venstre side</string>
+    <string name="guide_no_feed_summary">Google bestemmer hvem som kan vise dem</string>
+    <string name="guide_no_feed_steps">Google lar bare launchere som fulgte med telefonen, vise Discover rett ved siden av startskjermen. Derfor åpnes appen deres i stedet.\nDu kan også velge infosiden eller en annen app for denne siden.</string>
+    <string name="guide_other_home">Den gamle startskjermen er tilbake</string>
+    <string name="guide_other_home_summary">En annen launcher er startskjermapp</string>
+    <string name="guide_other_home_steps">Velg Ultimate Launcher som startskjermapp i innstillingene på telefonen din.</string>
+    <string name="guide_slow">Launcheren er treg eller har hengt seg</string>
+    <string name="guide_slow_summary">Se hva som koster mest</string>
+    <string name="guide_slow_steps">Statussjekken måler hvor jevnt alt går, og viser hva du kan slå av.\nEtter at noe har hengt seg, trykker du på \u00abDel problemrapport\u00bb der. Appene, mappene og meldingene dine er ikke med.</string>
+</resources>

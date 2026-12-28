@@ -63,7 +63,7 @@
         android:name="${packageName}.permission.HOTSEAT_EDU"
         tools:node="remove" />
 
-    <application android:usesCleartextTraffic="false">
+    <application android:usesCleartextTraffic="false" android:localeConfig="@xml/languages">
         <activity
             android:name="app.ultimatelauncher.settings.SettingsActivity"
             android:autoRemoveFromRecents="true"

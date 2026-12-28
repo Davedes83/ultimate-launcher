@@ -1,0 +1,1851 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Texts of Ultimate Launcher's own features -->
+<resources>
+    <!-- Search -->
+    <string name="recent_apps_label">最近使ったアプリ</string>
+    <string name="recent_apps_usage_access_title">最近使ったアプリをすべて表示</string>
+    <string name="recent_apps_usage_access_subtitle">タップして使用状況へのアクセスをオンにします</string>
+    <string name="recent_apps_usage_access_description">使用状況へのアクセスがオフの場合、ランチャーから開いたアプリだけが表示されます</string>
+    <string name="recent_apps_rows">最近使ったアプリの行数</string>
+
+    <!-- Gestures -->
+    <string name="gesture_pinch_in">ピンチイン</string>
+    <string name="gesture_pinch_out">ピンチアウト</string>
+    <string name="action_home_menu">ホーム画面のメニューを開く</string>
+    <string name="action_launcher_settings">ランチャーの設定を開く</string>
+
+    <!-- Home screen scroll effects -->
+    <string name="page_effect_label">スクロール効果</string>
+    <string name="page_effect_slide">スライド</string>
+    <string name="page_effect_cube">キューブ</string>
+    <string name="page_effect_stack">カードの束</string>
+    <string name="page_effect_zoom">ズーム</string>
+    <string name="page_effect_fade">フェード</string>
+    <string name="page_effect_tilt">チルト</string>
+    <string name="page_effect_flip">フリップ</string>
+    <string name="page_effect_wheel">ホイール</string>
+    <string name="page_effect_accordion">アコーディオン</string>
+
+    <!-- App drawer order -->
+    <string name="drawer_sort_label">アプリの並べ替え</string>
+    <string name="drawer_sort_name">名前（昇順）</string>
+    <string name="drawer_sort_name_reversed">名前（降順）</string>
+    <string name="drawer_sort_most_used">よく使う順</string>
+    <string name="drawer_sort_last_installed">新しい順</string>
+    <string name="drawer_sort_last_updated">更新が新しい順</string>
+    <string name="drawer_sort_usage_access_description">使用状況へのアクセスをオンにすると、各アプリの利用時間で並べ替えられます。それまでは、ランチャーからよく開くアプリが先に表示されます。</string>
+
+    <!-- Animations -->
+    <string name="animations_label">アニメーション</string>
+    <string name="animation_speed_label">アニメーションの速度</string>
+    <string name="animation_speed_very_fast">とても速い</string>
+    <string name="animation_speed_fast">速い</string>
+    <string name="animation_speed_normal">標準</string>
+    <string name="animation_speed_slow">遅い</string>
+    <string name="animation_speed_very_slow">とても遅い</string>
+
+    <!-- Settings home -->
+    <string name="usage_access_label">使用状況へのアクセス</string>
+    <string name="crash_notifications_tip">タップして通知を許可すると、新しいバージョンのお知らせや、ランチャーがクラッシュしたときのレポートを受け取れます</string>
+
+    <!-- Usage access steps -->
+    <string name="usage_access_reason">使用状況へのアクセスをオンにすると、検索に最近使ったすべてのアプリが表示され、アプリドロワーをよく使う順に並べ替えられます。この情報はスマートフォンの外に出ません。</string>
+    <string name="usage_access_on">使用状況へのアクセスはオンです。前の画面に戻れます。</string>
+    <string name="usage_access_step_switch">使用状況へのアクセスをオンにする</string>
+    <string name="usage_access_step_switch_description">次の画面でスイッチをタップします</string>
+    <string name="usage_access_blocked">アクセスが拒否されたと表示された場合</string>
+    <string name="usage_access_step_app_info">1. アプリ情報を開く</string>
+    <string name="usage_access_step_app_info_description">右上のその他アイコン（点が 3 つ並んだもの）をタップし、「制限付き設定を許可」をタップします。このアイコンは、スイッチを一度操作した後にだけ表示されます。</string>
+    <string name="usage_access_step_retry">2. もう一度スイッチを操作する</string>
+    <string name="usage_access_step_retry_description">これでオンにできます。この操作は一度だけで済みます</string>
+
+    <!-- Widget popups -->
+    <string name="action_widget">ウィジェットを表示</string>
+    <string name="action_widget_named">ウィジェットを表示: %1$s</string>
+    <string name="pick_widget">ウィジェットを選択</string>
+    <string name="widget_size_in_cells">%1$d \u00d7 %2$d</string>
+    <string name="show_widget_not_found">このウィジェットは利用できなくなりました</string>
+
+    <!-- Info page -->
+    <string name="action_info_page">情報ページを開く</string>
+    <string name="info_page_alarm">次のアラーム</string>
+    <string name="info_page_no_alarm">アラームは設定されていません</string>
+    <string name="info_page_battery">バッテリー %1$d%%</string>
+    <string name="info_page_battery_details">%1$s、%2$d \u00b0C</string>
+    <string name="info_page_charging">充電中</string>
+    <string name="info_page_charged">充電完了</string>
+    <string name="info_page_not_charging">充電していません</string>
+    <string name="info_page_storage">ストレージ</string>
+    <string name="info_page_memory">メモリ</string>
+    <string name="info_page_free">空き %1$s / 全体 %2$s</string>
+    <string name="info_page_screen_time">今日の利用時間: %1$s</string>
+    <plurals name="info_page_opens">
+        <item quantity="other">アプリを開いた回数: %d 回</item>
+    </plurals>
+    <string name="info_page_screen_time_off">今日の利用時間</string>
+    <string name="info_page_screen_time_off_description">タップして使用状況へのアクセスを許可します。この情報はスマートフォンの外に出ません。</string>
+    <string name="duration_minutes">%1$d 分</string>
+    <string name="duration_hours_minutes">%1$d 時間 %2$d 分</string>
+
+    <!-- Notifications widget -->
+    <string name="notifications_widget_label">通知</string>
+    <string name="notifications_widget_description">最新の通知をホーム画面に表示します。通知をタップすると開きます。</string>
+    <string name="notifications_widget_empty">通知はありません</string>
+    <string name="notifications_widget_no_access">タップして通知へのアクセスを許可します</string>
+    <string name="notifications_widget_dismiss">閉じる</string>
+
+    <!-- Widgets in folders -->
+    <string name="folder_widget_label">ウィジェット</string>
+    <string name="folder_widget_description">開いたフォルダと一緒に表示するウィジェットを選択します</string>
+    <string name="folder_widget_remove">ウィジェットを表示しない</string>
+
+    <!-- The menu of a widget -->
+    <string name="widget_edit">編集</string>
+
+    <!-- Widget stacks -->
+    <string name="recent_wallpaper">最近の壁紙 %1$d</string>
+    <string name="wallpaper_error">お使いのスマートフォンでは別の壁紙が許可されませんでした</string>
+    <string name="stack_widgets">ウィジェットを重ねる</string>
+    <string name="stack_widgets_settings">スタックに入れるため、このウィジェットの設定をもう一度行います</string>
+    <string name="widget_stack_label">ウィジェットスタック</string>
+    <string name="widget_stack_description">1 か所に複数のウィジェットを置けます。左右にスワイプして切り替えます。</string>
+    <string name="widget_stack_empty">タップしてウィジェットを追加します</string>
+    <string name="widget_stack_widgets">ウィジェット</string>
+    <string name="widget_stack_add">ウィジェットを追加</string>
+    <string name="widget_stack_add_description">同じ場所にいくつでも置けます</string>
+    <string name="widget_stack_remove">%1$s を削除</string>
+    <string name="widget_stack_rotation">ウィジェットを自動的に切り替える</string>
+    <string name="widget_stack_rotation_description">スワイプしなくても次のウィジェットが表示されるタイミング</string>
+    <string name="widget_stack_rotation_off">切り替えない</string>
+    <string name="widget_stack_rotation_on_return">ホーム画面に戻るたび</string>
+    <string name="widget_stack_rotation_timer">30 秒ごと</string>
+    <string name="widget_stack_position">ウィジェット %1$d / %2$d</string>
+    <string name="widget_stack_next">次のウィジェット</string>
+    <string name="widget_stack_previous">前のウィジェット</string>
+    <string name="widget_stack_edit">スタックを編集</string>
+    <string name="widget_not_available">このウィジェットは利用できなくなりました</string>
+
+    <!-- App drawer tabs, letters and categories -->
+    <string name="drawer_navigation_heading">アプリを探す</string>
+    <string name="drawer_pages_label">ページを横に並べる</string>
+    <string name="drawer_pages_description">上下にスクロールする代わりに、左右にスワイプしてページを切り替えます</string>
+    <string name="drawer_tabs_label">フォルダをタブとして表示</string>
+    <string name="drawer_tabs_description">アプリドロワーのフォルダやカテゴリが下部のタブになります。左右にスワイプしてタブを切り替えます。</string>
+    <string name="drawer_tab_all">すべて</string>
+    <string name="drawer_letters_label">端の文字一覧</string>
+    <string name="drawer_letters_description">文字の上で親指をすべらせると、アプリの間をすばやく移動できます。名前順に並べ替えている場合に使えます。</string>
+    <string name="drawer_folders_by_category">アプリをフォルダに整理する</string>
+    <string name="drawer_folders_by_category_description">カテゴリごとにフォルダを作成します。フォルダは後から変更できます。</string>
+    <string name="drawer_folders_by_category_confirmation">まだフォルダに入っていないアプリをカテゴリ別に整理します。処理はスマートフォン内で行われます。ご自分で作成したフォルダは変わりません。</string>
+    <plurals name="drawer_folders_by_category_done">
+        <item quantity="other">%d 個のアプリを整理しました</item>
+    </plurals>
+
+    <!-- The layouts of the app drawer -->
+    <string name="drawer_search_place">位置</string>
+    <string name="drawer_search_bottom">下部に小さなバー</string>
+    <string name="drawer_search_top">上部</string>
+    <string name="drawer_search_hidden">非表示</string>
+    <string name="drawer_search_like_dock">ドックと同じアイコン</string>
+    <string name="drawer_search_like_dock_description">ドックの検索バーのロゴとボタンを表示します</string>
+    <string name="drawer_search_finds">検索対象</string>
+    <string name="drawer_layout_label">レイアウト</string>
+    <string name="drawer_layout_list">すべてのアプリ</string>
+    <string name="drawer_layout_categories">カテゴリ</string>
+    <string name="drawer_folder">フォルダ</string>
+    <string name="drawer_folder_apps">アプリを選択</string>
+    <string name="drawer_folder_choice">アプリドロワーのどのフォルダに入れますか？</string>
+    <string name="drawer_folder_to_home">ホーム画面に追加</string>
+    <string name="drawer_folder_on_home">フォルダはホーム画面にあります</string>
+    <string name="category_label">カテゴリ</string>
+    <string name="category_choice">アプリドロワーのどこに入れますか？</string>
+    <string name="categories_label">カテゴリごとのアプリ</string>
+    <string name="categories_reset">変更を元に戻す</string>
+    <string name="category_automatic">新しいアプリは自動的に分類されます。処理はスマートフォン内で行われ、どこにも送信されません。</string>
+    <string name="categories_per_row">1 行のカテゴリ数</string>
+    <string name="category_new_label">新しいアプリを表示</string>
+    <string name="category_new_description">過去 30 日間にインストールしたアプリを、上部の専用タイルに表示します。</string>
+    <string name="category_new">新着</string>
+    <string name="category_social">ソーシャル</string>
+    <string name="category_work">仕事とメモ</string>
+    <string name="category_photos">写真</string>
+    <string name="category_video">動画</string>
+    <string name="category_music">音楽とオーディオ</string>
+    <string name="category_games">ゲーム</string>
+    <string name="category_money">お金</string>
+    <string name="category_shopping">買い物とグルメ</string>
+    <string name="category_travel">旅行</string>
+    <string name="category_health">健康とスポーツ</string>
+    <string name="category_reading">ニュースと本</string>
+    <string name="category_learning">学習</string>
+    <string name="category_home">家庭と家族</string>
+    <string name="category_tools">ツール</string>
+    <string name="category_other">その他</string>
+    <string name="all_on_home_label">アプリドロワーを使わない</string>
+    <string name="all_on_home_description">すべてのアプリを、カテゴリごとのフォルダに入れてホーム画面に置きます。上にスワイプすると検索が開きます。オフにすると、通常のホーム画面に戻ります。</string>
+
+    <!-- Nicknames -->
+    <string name="app_nicknames_label">検索用のニックネーム</string>
+    <string name="app_nicknames_example">例: ff, ブラウザ</string>
+
+    <!-- Earlier layouts and scheduled backups -->
+    <string name="layout_history_label">以前のホーム画面</string>
+    <string name="layout_history_subtitle">ホーム画面を変更前の状態に戻します</string>
+    <string name="layout_history_description">アイコン、ウィジェット、フォルダを変更するたびに、コピーがこのスマートフォンに保存されます。最新の 20 件が保持されます。</string>
+    <string name="layout_history_empty">まだ何も保存されていません。変更してホーム画面を離れると、数秒後にコピーが保存されます。</string>
+    <string name="layout_history_before_restore">バックアップの復元前に保存</string>
+    <string name="layout_history_before_delete">ページの削除前に保存</string>
+    <string name="backup_create_description">ホーム画面、設定、壁紙を 1 つのファイルに保存します</string>
+    <string name="backup_restore_description">このランチャーのファイルから復元します</string>
+    <string name="backup_unreadable">このファイルには、ランチャーが読み取れるバックアップがありません</string>
+    <string name="other_launcher_restore">他のランチャーから復元</string>
+    <string name="other_launcher_restore_description">One UI や Nova Launcher などからホーム画面を取り込みます</string>
+    <string name="other_launcher_from_backup">バックアップファイルから</string>
+    <string name="other_launcher_create">他のランチャーでバックアップを作成する</string>
+    <string name="other_launcher_create_description">そのランチャーの設定で「バックアップ」や「エクスポート」を探し、ファイルをこのスマートフォンに保存します。</string>
+    <string name="other_launcher_choose">バックアップを選択する</string>
+    <string name="other_launcher_choose_description">変更される前に、内容を確認できます。</string>
+    <string name="other_launcher_what">ページ、フォルダ、ウィジェット、ドックを取り込みます。ここでの設定は変わりません。</string>
+    <string name="other_launcher_works_with">対応しているランチャー</string>
+    <string name="other_launcher_nova">アイコンパックがこのスマートフォンにあれば、それも引き継ぎます</string>
+    <string name="other_launcher_others">Android 標準のランチャーをもとに作られたランチャー</string>
+    <string name="other_launcher_others_description">多くのランチャーは、同じ方法でホーム画面を保存しています。お手元のファイルでお試しください。読み取れない場合、何も変更されません。</string>
+
+    <!-- Copying the home screen of another launcher from the screen. For example: Copy from One UI Home -->
+    <string name="copy_screen_title">%1$s からコピー</string>
+    <string name="copy_screen_from">このスマートフォンのランチャーから</string>
+    <string name="copy_screen_from_description">現在のホーム画面をそのままコピーします。バックアップは不要です。</string>
+    <!-- The name in the accessibility settings of the phone -->
+    <string name="copy_screen_label">ホーム画面をコピー</string>
+    <string name="copy_screen_service_description">Ultimate Launcher がコピーできるように、他のランチャーのホーム画面を一度だけ読み取ります。ページの切り替えやフォルダの展開は自動で行われます。\n\nUltimate Launcher の「他のランチャーから復元」でランチャーを選択した後にだけ動作します。完了するとすぐに自動でオフになります。読み取った内容はスマートフォンの外に出ません。</string>
+    <string name="copy_screen_steps">仕組み</string>
+    <string name="copy_screen_step_access">1. アクセスをオンにする</string>
+    <!-- %1$s is the name in the accessibility settings -->
+    <string name="copy_screen_step_access_description">Android のユーザー補助の設定が開きます。「%1$s」を選択してオンにします。Samsung のスマートフォンでは「インストール済みアプリ」の中にあります。</string>
+    <string name="copy_screen_step_wait">2. 少し待つ</string>
+    <string name="copy_screen_step_wait_description">%1$s が開きます。ページの切り替えやフォルダの展開は自動で行われます。完了するまで画面に触れないでください。</string>
+    <string name="copy_screen_step_check">3. 見つかった内容を確認する</string>
+    <string name="copy_screen_step_check_description">「復元」をタップするまで、何も変更されません。アクセスは自動でオフになります。</string>
+    <string name="copy_screen_private">アプリ、フォルダ、ウィジェット、ドックがコピーされます。連絡先やウェブサイトへのショートカットはコピーされません。すべてこのスマートフォン内に保存されます。</string>
+    <string name="copy_screen_start">ユーザー補助の設定を開く</string>
+    <string name="copy_screen_running">%1$s をコピーしています</string>
+    <string name="copy_screen_wait">画面に触れないでください</string>
+    <string name="copy_screen_stop">停止</string>
+    <string name="copy_screen_stopped">停止したため、%1$s からは何もコピーされませんでした。</string>
+    <string name="copy_screen_nothing">%1$s から何も読み取れませんでした。画面に触れずに、もう一度お試しください。</string>
+    <string name="copy_screen_missing">足りないものがある場合</string>
+    <string name="copy_screen_report">レポートを共有</string>
+    <string name="copy_screen_report_description">そのホーム画面にあるものの名前と位置を記したテキストです。ウィジェットに表示されている内容は含まれません。</string>
+    <string name="backup_part_home">ホーム画面と設定</string>
+    <string name="backup_part_home_description">モード、テーマ、フォルダ、独自のアイコンとフォントも含まれます</string>
+    <string name="backup_live_wallpaper">他のアプリのライブ壁紙は保存できません</string>
+    <string name="backup_wallpaper_access">ランチャーはまだ壁紙を参照できません</string>
+    <string name="backup_wallpaper_access_description">そのため保存できません。Android は、すべてのファイルへのアクセスがあるアプリにだけ壁紙を表示します。</string>
+    <string name="backup_private">バックアップを見ると、どのアプリを使っているかがわかります。信頼できる人にだけ共有してください。</string>
+    <string name="backup_save">ファイルに保存</string>
+    <string name="backup_share">共有</string>
+    <string name="backup_unknown_time">バックアップ</string>
+    <!-- For example: Home screen of Nova Launcher -->
+    <string name="backup_from">%1$s のホーム画面</string>
+    <string name="backup_from_other">他のランチャーのホーム画面</string>
+    <!-- For example: Pixel 9, version 0.16.0 -->
+    <string name="backup_origin">%1$s、バージョン %2$s</string>
+    <string name="backup_part_other">ホーム画面</string>
+    <string name="backup_part_other_description">ページ、フォルダ、ウィジェット、ドック。設定は変わりません。</string>
+    <string name="backup_without_wallpaper">このバックアップには壁紙が含まれていません</string>
+    <string name="backup_restore_undo">ランチャーが再起動します。現在のホーム画面は、先に「以前のホーム画面」に保存されます。</string>
+    <string name="backup_restoring">復元しています\u2026</string>
+    <string name="backup_too_new">このバックアップは、より新しいバージョンのランチャーで作成されています。先にランチャーを更新してください。</string>
+    <string name="backup_missing_apps_description">代わりに灰色のアイコンを残します。タップするとアプリをインストールできます。</string>
+    <plurals name="backup_missing_apps">
+        <item quantity="other">%d 個のアプリがこのスマートフォンにありません</item>
+    </plurals>
+    <plurals name="backup_pages">
+        <item quantity="other">%d ページ</item>
+    </plurals>
+    <plurals name="backup_apps">
+        <item quantity="other">%d 個のアプリ</item>
+    </plurals>
+    <plurals name="backup_folders">
+        <item quantity="other">%d 個のフォルダ</item>
+    </plurals>
+    <plurals name="backup_widgets">
+        <item quantity="other">%d 個のウィジェット</item>
+    </plurals>
+    <plurals name="widget_stack_missing">
+        <item quantity="other">バックアップのウィジェットが %d 個足りません</item>
+    </plurals>
+    <string name="widget_stack_missing_description">ランチャーがウィジェットを追加する前に、Android の確認画面が表示されます。</string>
+    <string name="widget_stack_missing_add">追加</string>
+    <string name="scheduled_backup_heading">自動バックアップ</string>
+    <string name="scheduled_backup_label">フォルダにバックアップ</string>
+    <string name="scheduled_backup_description">自動ですべて保存するため、いつでも最近のバックアップがあります</string>
+    <string name="scheduled_backup_off">OFF</string>
+    <string name="scheduled_backup_daily">毎日</string>
+    <string name="scheduled_backup_weekly">毎週</string>
+    <string name="scheduled_backup_folder">フォルダ</string>
+    <string name="scheduled_backup_no_folder">タップしてバックアップの保存先を選択します</string>
+    <string name="scheduled_backup_folder_lost">ランチャーはこのフォルダを使用できなくなりました。タップして選択し直してください。</string>
+    <string name="scheduled_backup_now">今すぐバックアップ</string>
+    <string name="scheduled_backup_running">バックアップしています\u2026</string>
+    <string name="scheduled_backup_last">前回のバックアップ: %1$s。最新の 5 件が保持されます。</string>
+    <string name="scheduled_backup_never">バックアップはまだありません。最新の 5 件が保持されます。</string>
+    <string name="scheduled_backup_failed">バックアップを保存できませんでした</string>
+
+    <!-- Modes -->
+    <string name="modes_label">モード</string>
+    <string name="modes_summary">仕事、自宅、車などに合わせた別々のホーム画面</string>
+    <string name="modes_description">モードごとに、独自のアイコン、ウィジェット、フォルダ、ドックがあります。同時に複数のモードの条件を満たす場合は、一覧で最初のモードが使われます。ドラッグして順序を変更できます。</string>
+    <string name="modes_edit">モードを設定</string>
+    <string name="mode_first_name">標準</string>
+    <string name="mode_add">モードを追加</string>
+    <string name="mode_add_copy">このホーム画面をコピー</string>
+    <string name="mode_add_empty">ドックのみ</string>
+    <string name="mode_name">名前</string>
+    <string name="mode_in_use">使用中</string>
+    <string name="mode_by_hand">手動で切り替えます</string>
+    <string name="mode_use_now">このモードを今すぐ使う</string>
+    <string name="mode_wallpaper">壁紙</string>
+    <string name="mode_wallpaper_description">いつもの壁紙です。タップすると、このモード用の画像を選択できます。</string>
+    <string name="mode_wallpaper_description_needed">別のモードに専用の画像があります。ここでも画像を選択しないと、このモードに切り替えてもその画像のままになります。</string>
+    <string name="mode_wallpaper_set">このモードには専用の画像があります。タップして変更できます。</string>
+    <string name="mode_wallpaper_set_needs_others">このモードには専用の画像があります。他のモードの画像も選択しないと、このモードを終了してもこの画像のままになります。</string>
+    <string name="mode_wallpaper_failed">この画像を使用できませんでした</string>
+    <string name="mode_automatic">自動で切り替える</string>
+    <string name="mode_automatic_description">どれか 1 つを満たせば切り替わります。ランチャーはホーム画面の表示時に確認し、どの条件も満たさなくなると前のモードに戻ります。</string>
+    <string name="mode_time">設定した時間</string>
+    <string name="mode_time_description">例: 平日の 9 時から 17 時まで</string>
+    <string name="mode_time_start">開始</string>
+    <string name="mode_time_end">終了</string>
+    <string name="mode_bluetooth">Bluetooth デバイスに接続中</string>
+    <string name="mode_bluetooth_description">例: 車やヘッドホン。先に接続してから、ここをタップしてください。</string>
+    <string name="mode_bluetooth_none">現在、車、ヘッドホン、スピーカーは接続されていません。接続してから戻ってください。</string>
+    <string name="mode_wifi">Wi-Fi ネットワークに接続中</string>
+    <string name="mode_wifi_description">タップすると、現在のネットワークを使用します。ネットワーク名を取得するために必要なため、Android が位置情報の許可を求めます。</string>
+    <string name="mode_wifi_unknown">ネットワーク名が見つかりませんでした。Wi-Fi に接続され、位置情報がオンになっているか確認してください。</string>
+    <string name="mode_wifi_no_permission">正確な位置情報へのアクセスが必要です。ランチャーは Wi-Fi ネットワークの名前を読み取るためだけに使用します。</string>
+    <string name="mode_trigger_remove">削除</string>
+    <string name="mode_delete">このモードを削除</string>
+    <string name="mode_delete_confirmation">「%1$s」のホーム画面は失われます。</string>
+    <string name="action_switch_mode">モードを切り替える</string>
+
+    <!-- Reach mode -->
+    <string name="action_reach_mode">ホーム画面を下げる（片手モード）</string>
+
+    <!-- Commands in the search -->
+    <string name="commands_label">コマンドと単位の換算</string>
+    <string name="commands_description">「タイマー 10」、「アラーム 7:30」、「母に電話」、「メッセージ 母 こんにちは」、「空港までナビ」、「アンインストール」や「アプリ情報」とアプリ名、モード名、または「10 km in mi」と入力します</string>
+    <string name="command_timer">タイマーを開始: %1$s</string>
+    <string name="command_timers">タイマーを表示</string>
+    <string name="command_timers_hint">または「タイマー 10」のように時間を入力します</string>
+    <string name="command_alarm">アラームを設定: %1$s</string>
+    <string name="command_alarms">アラームを表示</string>
+    <string name="command_alarms_hint">または「アラーム 7:30」のように時刻を入力します</string>
+    <string name="command_call">%1$s に電話をかける</string>
+    <string name="command_text">%1$s にメッセージを送る</string>
+    <string name="command_contacts_permission">連絡先へのアクセスを許可</string>
+    <string name="command_contacts_permission_hint">ここで名前を使うには、検索の設定で「人物」をオンにしてください</string>
+    <string name="command_navigate">%1$s へのナビを開始</string>
+    <string name="command_app_info">アプリ情報: %1$s</string>
+    <string name="command_uninstall">%1$s をアンインストール</string>
+    <string name="command_mode">「%1$s」に切り替える</string>
+
+    <!-- App care -->
+    <string name="app_care_label">アプリケア</string>
+    <string name="app_care_summary">一部のアプリを開く前のひと呼吸、使っていないアプリ</string>
+    <string name="speed_bumps_label">ひと呼吸</string>
+    <string name="speed_bumps_description">これらのアプリは、短い待ち時間の後に開きます。その間、今日の利用時間が表示されます。その後 5 分間はすぐに開きます。通知から開いたアプリに待ち時間はありません。</string>
+    <string name="speed_bumps_apps">ひと呼吸おくアプリ</string>
+    <string name="speed_bumps_none">タップしてアプリを選択します</string>
+    <plurals name="speed_bumps_count">
+        <item quantity="other">%1$d 個のアプリ</item>
+    </plurals>
+    <string name="speed_bumps_pause">待ち時間の長さ</string>
+    <plurals name="speed_bumps_seconds">
+        <item quantity="other">%1$d 秒</item>
+    </plurals>
+    <string name="speed_bump_title">%1$s を開きますか？</string>
+    <string name="speed_bump_text">まずは深呼吸しましょう。</string>
+    <string name="speed_bump_not_used">今日はまだ開いていません。</string>
+    <plurals name="speed_bump_usage">
+        <item quantity="other">今日は %1$d 回開き、合計 %2$s 使いました。</item>
+    </plurals>
+    <string name="speed_bump_less_than_minute">1 分未満</string>
+    <string name="speed_bump_minutes">%1$d 分</string>
+    <string name="speed_bump_hours">%1$d 時間 %2$d 分</string>
+    <string name="speed_bump_open">開く</string>
+    <string name="speed_bump_open_in">あと %1$d 秒で開けます</string>
+    <string name="speed_bump_cancel">後で</string>
+    <string name="app_janitor_label">アプリのお掃除</string>
+    <string name="app_janitor_open">削除できるアプリを探す</string>
+    <string name="app_janitor_summary">長い間使っていないアプリと、サイズの大きいアプリ</string>
+    <string name="app_janitor_access">使用状況へのアクセスを許可</string>
+    <string name="app_janitor_access_description">許可した場合にのみ、Android はアプリを最後に使った日時とサイズを知らせます。情報がスマートフォンの外に出ることはありません。</string>
+    <string name="app_janitor_none">アンインストールできるアプリはありません。</string>
+    <string name="app_janitor_all_used">これらのアプリはすべて、過去 %1$d 日間に使用またはインストールされています。</string>
+    <plurals name="app_janitor_unused">
+        <item quantity="other">%1$d 個のアプリが %2$d 日間使われていません。合計で %3$s を使用しています。</item>
+    </plurals>
+    <string name="app_janitor_by_use">使っていない期間が長い順</string>
+    <string name="app_janitor_by_size">サイズの大きい順</string>
+    <string name="app_janitor_last_used">最終使用: %1$s</string>
+    <string name="app_janitor_never_used">Android の記録では一度も使われていません</string>
+
+    <!-- Add-ons -->
+    <!-- Internet -->
+    <string name="online_label">インターネット</string>
+    <string name="online_summary">天気、為替レート、ウェブの候補、新しいバージョン</string>
+    <string name="online_switch">インターネットを使用</string>
+    <string name="online_description">ランチャーは、ここに表示されている機能のためだけにインターネットに接続します。オフにすると、一切接続しません。</string>
+    <string name="online_needed">ランチャーの設定でインターネットへのアクセスがオフになっています</string>
+    <string name="online_exchange_rates">為替レート</string>
+    <string name="online_exchange_rates_description">検索に「45 usd」または「45 usd in eur」と入力します。欧州中央銀行のレートを frankfurter.dev から取得します。</string>
+    <string name="online_suggestions_description">検索に入力した内容が検索エンジンに送られます</string>
+    <string name="online_search_engine">検索エンジン</string>
+    <string name="online_loading">読み込んでいます\u2026</string>
+    <string name="online_no_connection">接続されていません</string>
+    <string name="updates_label">新しいバージョン</string>
+    <string name="updates_description">1 日 1 回 GitHub に問い合わせ、新しいバージョンがあれば通知します</string>
+    <!-- %1$s is a version like 1.0.2 -->
+    <string name="updates_ready">Ultimate Launcher %1$s が公開されました</string>
+    <string name="updates_ready_description">タップして変更点を確認し、ダウンロードします</string>
+    <string name="updates_check">新しいバージョンを確認</string>
+    <string name="updates_checking">確認しています\u2026</string>
+    <string name="updates_none">最新バージョンです</string>
+    <string name="online_try_again">タップしてもう一度試します</string>
+    <string name="online_old_add_on">Ultimate Online は不要になりました</string>
+    <string name="online_old_add_on_description">この機能はランチャーに組み込まれました。タップしてアプリをアンインストールします。</string>
+    <string name="add_ons_label">アドオン</string>
+    <string name="add_ons_description">オンにしたアドオンには、検索に入力した内容がすべて送られます。信頼できるアプリだけをオンにしてください。</string>
+
+    <!-- Weather -->
+    <string name="weather_label">天気</string>
+    <string name="weather_choose_place">天気の場所を選択</string>
+    <string name="weather_choose_place_description">選択すると、ホーム画面にも天気が表示されます</string>
+    <string name="weather_now">%1$s、%2$s</string>
+    <string name="weather_in_place">%1$s: %2$s</string>
+    <string name="weather_high_low">最高 %1$s、最低 %2$s</string>
+    <string name="weather_feels_like">体感 %1$s</string>
+    <string name="weather_wind_humidity">風速 %1$s、湿度 %2$d%%</string>
+    <string name="weather_sun">日の出 %1$s、日の入り %2$s</string>
+    <string name="weather_updated">%1$s に更新</string>
+    <string name="weather_kmh">%1$d km/h</string>
+    <string name="weather_mph">%1$d mph</string>
+    <string name="weather_percent">%1$d%%</string>
+    <string name="weather_today">今日</string>
+    <string name="weather_next_hours">これから数時間</string>
+    <string name="weather_next_days">これから数日間</string>
+    <string name="weather_place">場所</string>
+    <string name="weather_use_location">現在地を使用</string>
+    <string name="weather_use_location_description">移動すると、天気も現在地に合わせて変わります。おおよその位置情報だけを使用します。</string>
+    <string name="weather_my_location">現在地</string>
+    <string name="weather_location_failed">現在地が見つかりませんでした。位置情報がオンになっているか確認するか、下に市区町村を入力してください。</string>
+    <string name="weather_location_denied">位置情報へのアクセスを許可しない場合は、下に市区町村を入力してください</string>
+    <string name="weather_town">市区町村</string>
+    <string name="weather_search">検索</string>
+    <string name="weather_no_places">この名前の場所は見つかりませんでした</string>
+    <string name="weather_show_at_home">ホーム画面に表示</string>
+    <string name="weather_show_at_home_description">At a Glance の日付の下に表示します</string>
+    <string name="weather_remove_place">%1$s を削除</string>
+    <string name="weather_use_place">%1$s の天気を表示</string>
+    <string name="weather_use_place_description">以前に選択した場所と置き換えます</string>
+    <string name="weather_source">天気の提供元: %1$s。約 1 km 単位に丸めた場所の座標が送信されます。</string>
+    <string name="weather_service">天気サービス</string>
+    <string name="weather_service_label">天気の取得元</string>
+    <!-- For example: Open-Meteo (free, no key) -->
+    <string name="weather_service_free">%1$s（無料、キー不要）</string>
+    <string name="weather_key">API キー</string>
+    <string name="weather_key_of">%1$s のキー</string>
+    <string name="weather_key_missing">タップして追加します。それまでは Open-Meteo の天気を使用します。</string>
+    <string name="weather_key_hint">アカウントから API キーをコピーして、ここに貼り付けてください。新しいキーは、使えるようになるまで数時間かかることがあります。</string>
+    <string name="weather_get_key">キーを取得</string>
+    <string name="weather_get_key_description">%1$s のウェブサイトを開きます</string>
+    <string name="weather_key_private">キーはこのスマートフォンに保存され、%1$s にのみ送信されます。バックアップには含まれません。</string>
+    <string name="weather_wrong_key">%1$s でこのキーが受け付けられないか、ご利用のプランにこの機能が含まれていません。新しいキーは、使えるようになるまで数時間かかることがあります。</string>
+    <string name="weather_limit">%1$s のプランで現在利用できる上限に達しました</string>
+    <string name="weather_unknown_answer">%1$s には現在、この場所の天気がありません</string>
+    <string name="weather_clear">晴れ</string>
+    <string name="weather_partly_cloudy">晴れ時々曇り</string>
+    <string name="weather_cloudy">曇り</string>
+    <string name="weather_fog">霧</string>
+    <string name="weather_haze">もや</string>
+    <string name="weather_drizzle">霧雨</string>
+    <string name="weather_rain">雨</string>
+    <string name="weather_snow">雪</string>
+    <string name="weather_thunder">雷雨</string>
+
+    <!-- Crash reports -->
+    <string name="crash_channel">クラッシュ</string>
+    <string name="crash_title">ランチャーが停止しました</string>
+    <string name="crash_text">タップしてレポートを共有します。ご自分で操作しない限り、何も送信されません。</string>
+    <string name="crash_heading">前回のクラッシュ</string>
+    <string name="crash_description">レポートには、バージョン、スマートフォンの機種、コード内の位置が含まれます。共有するまで、スマートフォンの外に出ることはありません。</string>
+    <string name="crash_report_share">クラッシュレポートを共有</string>
+    <string name="crash_report_delete">クラッシュレポートを削除</string>
+    <string name="trouble_title">ランチャーが応答しませんでした</string>
+    <string name="trouble_heading">問題が起きたとき</string>
+    <string name="trouble_share">問題レポートを共有</string>
+    <string name="trouble_share_description">フリーズした後や、ホーム画面が戻らなかったときに使います</string>
+    <string name="trouble_footer">ランチャーがいつ、どこで動かなくなったか、または停止したかを、バージョン、スマートフォンの機種、選択した外観とともに記録します。アプリ、フォルダ、メッセージは含まれず、ご自分で操作しない限り何も送信されません。</string>
+    <string name="currency_from">%1$s（%2$s のレート）</string>
+
+    <!-- First use -->
+    <string name="ultimate_onboarding_welcome">Ultimate Launcher へようこそ</string>
+    <string name="ultimate_onboarding_swipe_up">下端から上にスワイプすると検索、それ以外の場所から上にスワイプするとすべてのアプリが開きます</string>
+    <string name="ultimate_onboarding_settings">Ultimate Launcher を設定</string>
+    <string name="ultimate_default_launcher_tip">タップして Ultimate Launcher をホームアプリに設定します</string>
+
+    <!-- Big icons and folders -->
+    <string name="item_size">サイズ</string>
+    <string name="item_size_normal">標準</string>
+    <string name="item_size_wide">横長</string>
+    <string name="item_size_tall">縦長</string>
+    <string name="item_size_large">大</string>
+    <string name="item_size_no_room">ここにはこのサイズを置くスペースがありません。先にこのページのスペースを空けてください。</string>
+    <string name="item_size_shortcuts">ショートカットを表示</string>
+    <string name="item_size_shortcuts_description">アイコン上でタップできるアプリの操作</string>
+
+    <string name="item_size_menu_description">アイコンを大きくします</string>
+    <string name="item_size_sheet_description">ホーム画面で占めるスペース</string>
+
+    <!-- App pairs -->
+    <string name="app_pair_create">アプリのペア</string>
+    <string name="app_pair_menu_description">2 つのアプリを 1 つのアイコンにまとめ、分割画面で開きます</string>
+    <string name="app_pair_pick">2 つ目のアプリを選択</string>
+    <string name="app_pair_same_app">個人用プロファイルから別のアプリを選択してください</string>
+    <string name="app_pair_no_split">これらのアプリを分割画面で開けませんでした</string>
+
+    <!-- Folder styles -->
+    <string name="folder_style">アイコンのスタイル</string>
+    <string name="folder_style_grid">4 個のグリッド</string>
+    <string name="folder_style_grid_nine">9 個のグリッド</string>
+    <string name="folder_style_hero">大きなアプリ 1 個</string>
+    <string name="folder_style_honeycomb">ハニカム</string>
+    <string name="folder_style_diamond">ひし形</string>
+    <string name="folder_style_stack">重ねる</string>
+    <string name="folder_style_fan">扇形</string>
+
+    <string name="open_folder_style">フォルダの開き方</string>
+    <string name="open_folder_grid">グリッド</string>
+    <string name="open_folder_circle">円形</string>
+    <string name="open_folder_arc">親指が届く弧</string>
+    <string name="open_folder_edit">フォルダを編集</string>
+
+    <!-- Video wallpaper -->
+    <string name="dim_wallpaper">ダークモードで壁紙を暗くする</string>
+    <string name="dim_wallpaper_description">スマートフォンにすでに同じ機能がある場合は、どちらか一方をオフにしてください</string>
+    <string name="soft_wallpaper">壁紙をぼかす</string>
+    <string name="soft_wallpaper_description">ホーム画面の壁紙をやわらかくして、アイコンや文字を見やすくします</string>
+    <string name="soft_wallpaper_strength">ぼかし</string>
+    <string name="soft_wallpaper_strength_description">壁紙をぼかす強さ</string>
+    <string name="soft_wallpaper_access">ランチャーはまだ壁紙を参照できません</string>
+    <string name="soft_wallpaper_access_description">そのため、ぼかすことができません。Android は、すべてのファイルへのアクセスがあるアプリにだけ壁紙を表示します。</string>
+    <string name="soft_wallpaper_live">Android はライブ壁紙を他のアプリに表示しないため、現在の壁紙はぼかせません。画像なら使えます。</string>
+    <string name="video_wallpaper_label">動画の壁紙</string>
+    <string name="video_wallpaper_modes">専用の画像があるモードでは、動画の代わりにその画像が表示されます。モードが終わると、動画の最初の画面が表示されます。もう一度再生するには「壁紙に設定」をタップしてください。</string>
+    <string name="video_wallpaper_choose">動画を選択</string>
+    <string name="video_wallpaper_choose_other">別の動画を選択</string>
+    <string name="video_wallpaper_copying">動画をコピーしています\u2026</string>
+    <string name="video_wallpaper_set">壁紙に設定</string>
+    <string name="video_wallpaper_in_use">使用中です。オフにするには、別の壁紙を選択してください。</string>
+    <string name="video_wallpaper_play">再生</string>
+    <string name="video_wallpaper_loop">繰り返し</string>
+    <string name="video_wallpaper_once">ホーム画面を表示するたびに 1 回</string>
+    <string name="video_wallpaper_save_power">バッテリー セーバー中は停止</string>
+    <string name="video_wallpaper_save_power_description">バッテリー セーバーがオンの間は静止画を表示します</string>
+    <string name="video_wallpaper_not_playable">この動画は再生できません</string>
+    <string name="video_wallpaper_no_space">この動画に必要な空き容量がありません</string>
+    <string name="video_wallpaper_not_supported">お使いのスマートフォンはライブ壁紙に対応していません</string>
+
+    <!-- Glass -->
+    <string name="glass_label">ガラス</string>
+    <string name="glass_none">ガラスなし</string>
+    <string name="glass_clear">透明</string>
+    <string name="glass_frosted">すりガラス</string>
+    <string name="glass_liquid">リキッドガラス</string>
+    <string name="glass_tone">ライトまたはダーク</string>
+    <string name="glass_tone_auto">テーマに合わせる</string>
+    <string name="glass_tone_light">ライト</string>
+    <string name="glass_tone_dark">ダーク</string>
+    <string name="glass_transparency">透明度</string>
+    <string name="glass_replaces_background">ウィジェット自体の背景を取り除く</string>
+    <string name="glass_replaces_background_description">オフにすると、ガラスは元の背景の後ろに表示されます</string>
+    <string name="glass_access">ガラスはまだ壁紙を参照できません</string>
+    <string name="glass_access_description">そのため、壁紙をぼかしたりゆがめたりできません。Android は、すべてのファイルへのアクセスがあるアプリにだけ壁紙を表示します。</string>
+    <string name="glass_access_allow">許可</string>
+    <string name="glass_access_question">ガラスに壁紙の参照を許可しますか？</string>
+    <string name="glass_access_steps">Android は、すべてのファイルへのアクセスがあるアプリにだけ壁紙を表示します。許可がないと、このガラスは壁紙をぼかしたりゆがめたりできません。\n\n次の画面で %1$s のスイッチをオンにしてから戻ってください。</string>
+    <string name="glass_live_wallpaper">Android はライブ壁紙を他のアプリに表示しないため、ガラスは現在の壁紙をぼかしたりゆがめたりできません。画像なら使えます。</string>
+    <string name="glass_color">色</string>
+    <string name="glass_color_description">ここにあるものすべての色</string>
+    <string name="glass_more">その他の場所</string>
+    <string name="glass_dock_description">下部のアイコンの後ろ</string>
+    <string name="glass_search_description">ドック内</string>
+    <string name="glass_drawer_description">すべてのアプリの一覧の後ろ</string>
+    <string name="glass_menus_description">アイコンや壁紙を長押ししたとき</string>
+    <string name="glass_side_dock_description">形状が「フローティング」のとき</string>
+    <string name="same_look_title">同じ外観</string>
+    <string name="same_look">すべて同じ外観にする</string>
+    <string name="same_look_description">ウィジェット、フォルダ、ドック、アプリドロワー、メニューにまとめて適用します</string>
+    <string name="same_look_footer">オフにすると、すべて元の外観に戻ります。</string>
+    <string name="same_look_is_on">すべてに同じ外観を選択しています。タップして変更できます。</string>
+    <string name="same_look_short">すべて共通</string>
+    <string name="everywhere_color">すべての色</string>
+    <string name="widget_color">ウィジェットの色</string>
+    <string name="app_drawer_color_description">すべてのアプリの一覧の後ろ</string>
+    <string name="glass_widgets">ガラスを使うウィジェット</string>
+    <string name="glass_widgets_description">ホーム画面でウィジェットを長押しし、「ガラスをオフにする」をタップすることもできます。ウィジェットによっては全体が 1 枚の画像として描かれているため、背景を取り除けません。そのようなウィジェットは、ガラスなしの方がきれいに見えます。</string>
+    <string name="glass_widget_turn_on">ガラスをオンにする</string>
+    <string name="glass_widget_turn_off">ガラスをオフにする</string>
+
+    <string name="search_bar_like_dock">ドックと同じ</string>
+    <string name="search_bar_glass">検索バーにガラスを使う</string>
+
+    <!-- Dock styles -->
+    <string name="dock_style">外観</string>
+    <string name="dock_style_color">単色</string>
+    <string name="dock_style_glass">ガラス</string>
+    <string name="dock_style_mint">ミント</string>
+    <string name="dock_style_blush">ブラッシュ</string>
+    <string name="dock_style_sunset">夕焼け</string>
+    <string name="dock_style_night">夜</string>
+    <string name="dock_style_metal">メタル</string>
+    <string name="dock_style_theme">テーマの色</string>
+    <string name="dock_style_shelf">棚</string>
+    <string name="dock_style_picture">自分の画像</string>
+    <string name="dock_shadow">影</string>
+    <string name="side_dock_label">ダイナミックパネル</string>
+    <string name="side_dock_switch">ダイナミックパネルを使う</string>
+    <string name="side_dock_description">画面の横から内側にスワイプすると、好きなアプリを並べたパネルが開きます</string>
+    <string name="side_dock_on">ON</string>
+    <string name="side_dock_off">OFF</string>
+    <string name="side_dock_open">ダイナミックパネルを開く</string>
+    <string name="side_dock_edit">ダイナミックパネルの内容を選択</string>
+    <string name="side_dock_removed">%1$s をダイナミックパネルから削除しました</string>
+    <string name="side_dock_contents">パネルの内容</string>
+    <string name="side_dock_contents_description">開いたパネルでアイコンを長押しすると移動でき、パネルの外にドラッグすると削除できます。</string>
+    <string name="side_dock_choose_apps">アプリを選択</string>
+    <string name="side_dock_add_action">その他の項目を追加</string>
+    <string name="side_dock_add_action_description">例: ウェブサイト、アプリの新しいチャット、ウィジェット、ライト</string>
+    <string name="side_dock_place">位置</string>
+    <string name="side_dock_edge">画面のどちら側か</string>
+    <string name="side_dock_left">左</string>
+    <string name="side_dock_right">右</string>
+    <string name="side_dock_height">上からの距離</string>
+    <string name="side_dock_handle">端にハンドルを表示</string>
+    <string name="side_dock_handle_description">ハンドルを長押しすると移動できます。ハンドルがなくても、同じ場所から内側にスワイプできます。</string>
+    <string name="side_dock_handle_length">ハンドルの長さ</string>
+    <string name="side_dock_handle_transparency">ハンドルの透明度</string>
+    <string name="side_dock_shape">形状</string>
+    <string name="side_dock_shape_edge">端から伸びる</string>
+    <string name="side_dock_shape_floating">フローティング</string>
+    <string name="side_dock_everywhere">他のアプリでも使う</string>
+    <string name="side_dock_everywhere_description">ホーム画面だけでなく、どのアプリからでもパネルを開けます</string>
+    <string name="side_dock_everywhere_purpose">他のアプリからパネルを開く操作</string>
+    <string name="side_dock_color">ダイナミックパネルの色</string>
+    <string name="side_dock_icon_size">アイコンのサイズ</string>
+    <string name="side_dock_columns">列数</string>
+    <string name="action_side_dock">ダイナミックパネルを開く</string>
+    <string name="calendar_day">カレンダーに今日の日付を表示</string>
+    <string name="calendar_day_description">アイコンがいつも同じ日付のカレンダーにも対応します</string>
+    <string name="dock_suggestions">ドックにおすすめアプリを表示</string>
+    <string name="suggestions_places">表示する場所</string>
+    <string name="suggestions_in_drawer">他のすべてのアプリの上に 1 行</string>
+    <string name="suggestions_in_search">最近使ったアプリの下に 1 行</string>
+    <string name="suggestions_clues">判断のもとになる情報</string>
+    <string name="suggestions_private">学習した内容はすべてスマートフォン内に保存されます。バックアップにも含まれません。</string>
+    <string name="suggest_by_time">時刻と曜日</string>
+    <string name="suggest_by_time_description">この時間帯、この曜日、または週末に開くアプリ</string>
+    <string name="suggest_by_sound">ヘッドホンとスピーカー</string>
+    <string name="suggest_by_sound_description">接続中に開くアプリ</string>
+    <string name="suggest_by_power">充電</string>
+    <string name="suggest_by_power_description">スマートフォンの充電中に開くアプリ</string>
+    <string name="suggest_by_order">直前のアプリ</string>
+    <string name="suggest_by_order_description">直前のアプリの後によく開くアプリ</string>
+    <string name="suggestions_usage_description">通知、最近使ったアプリ、他のアプリから開いたアプリも数えます</string>
+    <string name="suggestions_forget">最初からやり直す</string>
+    <string name="suggestions_forget_description">アプリを開いた時刻と頻度の記録を消去します</string>
+    <string name="suggestions_forget_question">サジェストが再び適切になるまで、数日かかります。</string>
+    <string name="suggestions_now">現在のサジェスト</string>
+    <string name="suggestions_never">%1$s をサジェストしない</string>
+    <string name="suggestion_source_own">Ultimate Launcher</string>
+    <string name="suggestion_often">よく開くアプリ</string>
+    <string name="suggestion_time">この時間帯によく開くアプリ</string>
+    <!-- The day is a weekday, like Monday -->
+    <string name="suggestion_day">%1$sによく開くアプリ</string>
+    <string name="suggestion_weekend">週末によく開くアプリ</string>
+    <string name="suggestion_power">充電中によく開くアプリ</string>
+    <string name="suggestion_after">%1$s の後によく開くアプリ</string>
+    <string name="suggestion_new">スマートフォンに新しく追加</string>
+    <string name="suggestion_headphones">ヘッドホンの接続中</string>
+    <!-- The name of headphones or speakers -->
+    <string name="suggestion_sound">%1$s の接続中</string>
+    <string name="suggested_apps_widget">おすすめアプリ</string>
+    <string name="suggested_apps_widget_description">次に必要になりそうなアプリを 1 行または複数行で表示します</string>
+    <string name="suggested_apps_off">サジェストはオフです。タップしてオンにします。</string>
+    <string name="dock_suggestions_description">空いている場所に、よく使うアプリを表示します</string>
+    <string name="dock_folders">アプリを重ねてフォルダを作成</string>
+    <string name="dock_folders_description">オフにすると、ドック内の他のアプリは常に場所を空けます</string>
+    <string name="dock_choose_picture">画像を選択</string>
+    <string name="dock_picture_failed">この画像を読み取れません</string>
+
+    <!-- Locked apps -->
+    <string name="app_lock_label">ロックしたアプリ</string>
+    <string name="app_lock_description">これらのアプリをランチャーから開くときは、指紋、顔、または PIN での確認が必要です。通知や最近使ったアプリの画面からは、これまでどおり直接開けます。</string>
+    <string name="app_lock_app">アプリをロック</string>
+    <string name="app_lock_app_description">開く前に指紋、顔、または PIN での確認を求めます</string>
+    <string name="app_lock_hidden">隠したアプリもロック</string>
+    <string name="app_lock_hidden_description">隠したアプリの一覧を表示する前にも確認を求めます</string>
+    <string name="app_lock_every_time">毎回確認する</string>
+    <string name="app_lock_every_time_description">オフにすると、ロックを解除したアプリは画面がオフになるまで開けます</string>
+    <string name="app_lock_open">%1$s を開く</string>
+    <string name="app_lock_settings">ロックしたアプリと隠したアプリ</string>
+    <string name="app_lock_unlock">ロックを解除</string>
+    <string name="app_lock_no_screen_lock">このスマートフォンには画面ロックが設定されていません</string>
+    <string name="app_lock_no_screen_lock_description">先に PIN、パターン、またはパスワードを設定してください。設定しないと、ロックしたアプリも他のアプリと同じように開きます。</string>
+
+    <!-- Gestures with three to five fingers -->
+    <string name="multi_finger_label">3～5 本指のジェスチャー</string>
+    <string name="multi_finger_switch">3～5 本の指を使う</string>
+    <string name="multi_finger_description">これらのジェスチャーは、アイコンやウィジェットの上も含め、ホーム画面のどこでも使えます。</string>
+    <string name="multi_finger_off">OFF</string>
+    <string name="multi_finger_on">ON</string>
+    <string name="multi_finger_3">3 本指</string>
+    <string name="multi_finger_4">4 本指</string>
+    <string name="multi_finger_5">5 本指</string>
+    <string name="gesture_bottom_edge_swipe">下端から上にスワイプ</string>
+    <string name="multi_finger_swipe_up">上にスワイプ</string>
+    <string name="multi_finger_swipe_down">下にスワイプ</string>
+    <string name="multi_finger_swipe_left">左にスワイプ</string>
+    <string name="multi_finger_swipe_right">右にスワイプ</string>
+    <string name="multi_finger_tap">タップ</string>
+    <string name="multi_finger_double_tap">ダブルタップ</string>
+    <string name="multi_finger_touch">タッチ</string>
+    <string name="gesture_sensitivity">感度</string>
+    <string name="gesture_sensitivity_low">低（大きな動き）</string>
+    <string name="gesture_sensitivity_normal">標準</string>
+    <string name="gesture_sensitivity_high">高（小さな動き）</string>
+    <string name="gesture_vibration">バイブレーション</string>
+
+    <!-- Actions for gestures -->
+    <string name="action_group_apps">アプリ</string>
+    <string name="action_group_phone">スマートフォン</string>
+    <string name="action_group_sound">音と音楽</string>
+    <string name="action_shortcut">アプリの機能を直接開く</string>
+    <string name="action_shortcut_description">例: 新しいチャットや新しいメモ</string>
+    <string name="action_shortcut_named">%1$s: %2$s</string>
+    <string name="action_website">ウェブサイトを開く</string>
+    <string name="action_left_page">左側のページを開く</string>
+    <string name="action_wallpaper">壁紙だけを表示</string>
+    <string name="action_previous_app">前のアプリを開く</string>
+    <string name="action_previous_app_none">前のアプリはまだありません</string>
+    <string name="action_internet">Wi-Fi とモバイルデータを表示</string>
+    <string name="action_vibrate">着信音とバイブレーションを切り替える</string>
+    <string name="action_vibrate_on">バイブレーションに切り替えました</string>
+    <string name="action_vibrate_off">着信音に切り替えました</string>
+    <string name="action_vibrate_blocked">「サイレント モード」がオンの間は使用できません</string>
+    <string name="action_previous_track">前の曲</string>
+    <string name="gestures_one_finger">1 本指</string>
+    <string name="gestures_two_fingers">2 本指</string>
+    <string name="gestures_buttons">ボタン</string>
+    <string name="gestures_touch">タッチ</string>
+    <string name="swipe_sensitivity">スワイプの感度</string>
+    <string name="icon_swipes">このアイコンのスワイプ操作</string>
+    <string name="folder_swipe_opens">フォルダを開く</string>
+    <string name="action_screenshot">スクリーンショットを撮る</string>
+    <string name="action_screenshot_hint">スクリーンショットの撮影</string>
+    <string name="action_volume">音量スライダーを表示</string>
+    <string name="action_brightness">明るさ</string>
+    <string name="action_brightness_automatic">明るさの自動調節</string>
+    <string name="action_brightness_permission">明るさを変更するには、Ultimate Launcher にシステム設定の変更を許可してください。「設定を開く」をタップし、スイッチをオンにします。</string>
+    <string name="action_flashlight">ライトをオンまたはオフにする</string>
+    <string name="action_flashlight_busy">カメラが使用中のため、ライトをオンにできません</string>
+    <string name="action_play_pause">音楽を再生または一時停止</string>
+    <string name="action_next_track">次の曲</string>
+    <string name="action_power_menu">電源ボタン メニューを開く</string>
+    <string name="action_power_menu_hint">電源ボタン メニューを開く操作</string>
+    <string name="action_not_supported">このスマートフォンはこの操作に対応していません</string>
+
+    <!-- Page manager -->
+    <string name="pages_label">ページ</string>
+    <string name="pages_open">ページ管理</string>
+    <string name="page_strip_tip">ページをタップすると開き、長押ししてドラッグすると別の場所に移動できます。家のマークはメインページを示します。</string>
+    <string name="pages_hint">ページを長押しすると移動できます</string>
+    <string name="pages_done">完了</string>
+    <string name="pages_add">ページを追加</string>
+    <string name="pages_number">ページ %1$d</string>
+    <string name="pages_number_home">ページ %1$d、メインページ</string>
+    <string name="pages_is_home">メインページ</string>
+    <string name="pages_make_home">メインページにする</string>
+    <string name="pages_hide">ページを隠す</string>
+    <string name="pages_show">ページを再表示</string>
+    <string name="pages_delete">ページを削除</string>
+    <string name="pages_deleted">ページを削除しました</string>
+    <string name="pages_move_back">前に移動</string>
+    <string name="pages_move_forward">後ろに移動</string>
+    <string name="pages_hidden">隠したページ</string>
+    <string name="pages_hidden_description">ページをタップすると再表示されます。アイコンとウィジェットは残っています。</string>
+    <string name="pages_at_a_glance">At a Glance がこのページにあります。ページを隠すか削除するには、先にオフにしてください。</string>
+    <string name="pages_last">ホーム画面には少なくとも 1 つのページが必要です</string>
+
+    <!-- About -->
+    <string name="whats_new_label">このバージョンの新機能</string>
+    <string name="whats_new_earlier">以前の変更を表示</string>
+    <!-- The first line is the title. -->
+    <string-array name="whats_new">
+        <item>ランチャーが新たに14の言語に対応\nドイツ語、イタリア語、フランス語、ポルトガル語、オランダ語、スペイン語、ロシア語、ノルウェー語、中国語、日本語、韓国語、インドネシア語、ヒンディー語、ベンガル語です。スマートフォンの言語で表示されます。Android 13 以降では、設定の「言語」で、ランチャーだけ別の言語を選べます。不自然な文章があれば、GitHub でお知らせください。</item>
+        <item>日本語でコマンドを入力\n検索で「タイマー 10」、「アラーム 7:30」、「母に電話」などが使えます。「午後3時半」のような時刻もわかります。英語のコマンドもこれまでどおり使えます。</item>
+        <item>フォルダの中のフォルダ\nフォルダを別のフォルダに入れられます。別のフォルダの上にドラッグして少し待つか、長押しして「フォルダに移動」をタップします。同じ場所で開き、「戻る」で外側のフォルダに戻ります。「フォルダ」でオンにできます。</item>
+        <item>ダークアイコン\nアイコンの見た目はそのままに、背景を黒にできます。記号の色は変わらず、白い記号には元の背景の色が付きます。ダークモードに合わせて切り替えることも、常にダークにすることもできます。「アイコン」にあります。</item>
+        <item>ナビゲーションバーを隠す\n画面下部のラインやボタンをホーム画面から消し、そのスペースをドックに使えるようになりました。下端から上にスワイプすると、一時的に表示されます。「ホーム画面」にあります。</item>
+        <item>ドックがより広く\n背景を画面の端まで広げられるようになり、アイコンの両側にも専用の余白ができました。ホーム画面の左右の余白はアプリドロワーに影響しなくなり、アプリドロワーには独自の余白があります。</item>
+        <item>ドックの背景が見つけやすく\n背景のスイッチは、すべて同じ外観にしている間も、常に「ドック」のページに表示されます。そこでオフにすることもできます。</item>
+        <item>記号の小さいアイコンパック\nMonocons など、記号の周囲の余白が大きいアイコンパックは、他のアイコンより小さく見えていました。ランチャーがこれを検出し、大きく表示するようになりました。アイコンパックの下の新しいスライダーで、さらに調整できます。</item>
+        <item>Smartspacer がすべてのグリッドに対応\n行数の多いホーム画面で、テキストの先頭が切れていました。</item>
+        <item>新しいバージョンをお知らせ\nランチャーが 1 日 1 回、新しいバージョンがあるか GitHub に問い合わせ、ダウンロードを開ける通知を表示します。「このアプリについて」で自分で確認することも、「インターネット」でオフにすることもできます。</item>
+        <item>Discover がスクロール効果付きで開きます\nGoogle Discover にスワイプすると、ホーム画面が他のページと同じように指の動きに合わせて移動します。「ホーム画面」で選択したスクロール効果が使われ、次のページも同じように現れます。その上に Google が開きます。情報ページも同様で、戻るときも同じです。</item>
+        <item>バージョン 1.0\n最初の完成版です。ここまでランチャーを試してくださった皆様、ありがとうございました！</item>
+        <item>設定に使い方ガイドを追加\n最初のスワイプから新しいスマートフォンへの移行まで、ランチャーでできることを短い手順で紹介します。Android が権限をブロックしたときの対処法もあります。各項目には該当する設定を開くボタンがあり、設定の検索でも見つかります。</item>
+        <item>バックアップにメインページを表示\nバックアップや以前のホーム画面の画像に、ホームボタンで開くページが表示されるようになりました。ページの順序を変更した後も同じです。</item>
+        <item>大きなフォルダの名前が復活\nバージョン 0.25.0 以降、横長、縦長、大サイズのフォルダに名前が表示されず、標準サイズに戻しても表示されないままでした。アプリのペアでも、スマートフォンを横向きにすると名前が消えていました。</item>
+        <item>見つからないアプリがわかりやすく\nバックアップを復元した後、スマートフォンにないアプリの場所はほとんど見えず、名前もありませんでした。現在は、灰色のアイコンに名前と小さなダウンロードマークが表示されます。テーマアイコンの場合も同じです。タップすると、アプリを入手するか、アイコンを削除できます。復元の画面では、開始する前にこれらのアプリの名前を確認できます。</item>
+        <item>「元に戻す」が安全に\n処理中にもう一度タップすると、ランチャーが終了したり、ロック画面の壁紙が失われたりすることがありました。現在は処理中であることが表示され、テーマは順番に適用されます。先に壁紙なしのテーマを試した場合も、ロック画面が元に戻ります。</item>
+        <item>テーマを続けて試せます\n新しいテーマを試すたびに古いホーム画面がメモリに残り、ランチャーのメモリ使用量が増え続けて、フリーズすることがありました。現在は、古いホーム画面がすぐに消去されます。また、Android が壁紙を変更するのを待つ時間が最長 30 秒から数秒になり、ホーム画面の再起動も最大 5 回から 1 回になりました。もし再びフリーズした場合は、診断の「問題レポートを共有」で場所がわかります。</item>
+        <item>横向きでも使いやすく\nスマートフォンを横向きにすると、アプリ、フォルダ、アプリのペアの名前が消えずに、アイコンの横に表示されるようになりました。アプリドロワーは画面の幅全体を使って 1 行により多くのアプリを表示し、ページの編集も全画面で行えます。ホーム画面の設定の「横向き」でオンにしてください。</item>
+        <item>設定を左右に分割\nタブレット、開いた折りたたみスマートフォン、横向きのスマートフォンでは、左側にすべてのセクションが、右側に開いているページが表示されます。</item>
+        <item>仕事用アプリをお好みの場所に\n専用のタブにまとめることも、他のアプリの間に置くこともできます。ジェスチャー、ダイナミックパネル、モードで一時停止や再開ができます。設定のすべての一覧で、小さなブリーフケースのマークが付きます。</item>
+        <item>一時停止中の仕事用アプリのページを改善\nアプリドロワーと同じ外観になり、ボタンが検索バーの後ろに隠れなくなりました。</item>
+        <item>見やすく使いやすく\nもっとシンプルに使いたい方のための新しい設定ページです。すべてのアイコンと名前の拡大、太字の名前、ガラスの代わりの単色の背景、ページのドットの横にある検索とアプリドロワーのボタンをまとめて設定できます。</item>
+        <item>動きを減らす\nページ、フォルダ、メニュー、アプリドロワー、アプリが、飛んだり跳ねたり拡大したりする代わりに、フェードで表示されます。「見やすく使いやすく」でオンにできます。</item>
+        <item>すべてにテーマの色\nこれまでのドックに加えて、ウィジェット、フォルダ、メニュー、アプリドロワー、ダイナミックパネル、検索バーもテーマの色にできるようになりました。ランダムテーマや壁紙から作るテーマでも使われ、「カラフルなカード」と「どこでもカラー」の 2 つの新しいホーム画面が加わりました。</item>
+        <item>スピードテストの記録\n診断に、直近 10 回のテストと、それぞれのテスト中にオンだった機能が表示されます。1 件ずつ、またはまとめて削除できます。</item>
+        <item>スクリーン リーダーと大きな文字に、より適切に対応\n検索、アプリドロワー、ダイナミックパネルをスワイプせずに開けます。プレビューでは、タップできないアイコンが読み上げられなくなりました。メニューと設定では、とても大きな文字にも十分なスペースが確保されます。</item>
+        <item>診断: ランチャーの速さは？\n設定の一番下にある新しいページに、ランチャーの起動にかかる時間、メモリの使用量、処理の量が表示されます。スピードテストでは、ページ、アプリドロワー、フォルダが自動で動き、どれだけ滑らかだったかがわかるので、別の設定と比較できます。その下には、オンにしている機能のうち負荷の大きいものが表示されます。</item>
+        <item>起動がより速く\nAndroid がインストール時にランチャーの必要な部分を準備するようになりました。また、後回しにできるものより先にアイコンが表示されます。</item>
+        <item>権限を大幅に削減\nAndroid が通常のアプリには決して許可しない 30 個の権限を一覧から削除しました。お使いの機能には必要のないものでした。</item>
+        <item>すぐに始められる 6 つのセットアップ\n設定の一番上にある「かんたん設定」で、グリッド、ドック、アプリドロワー、ジェスチャー、外観を一度に変更できます。クラシック、横にめくる、リキッドガラス、ミニマル、すべてを手元に、大きくシンプルから選べます。変更する項目を選択でき、アプリ、フォルダ、ウィジェットはそのまま残ります。1 回のタップで以前のホーム画面に戻せます。</item>
+        <item>新しいユーザーのための設定ガイド\nランチャーをインストールした方に、最初の手順をご案内します。このランチャーや他のランチャーのバックアップの取り込み、セットアップの選択、必要な許可、大切な操作の説明があります。「かんたん設定」でもう一度開けます。</item>
+        <item>グリッドを変えても配置はそのまま\n行数や列数を変更しても、収まるものは元の場所に残り、スペースがあればウィジェットのサイズも変わりません。ドックを小さくして収まらなくなったアプリやウィジェットは、消えずにホーム画面へ移動します。列数が多くても、アイコンどうしが重ならなくなりました。</item>
+        <item>アイコンのメニューを自由に\nアイコンを長押ししたときに表示される項目と順序を選択できます。アイコンの変更、アプリを隠す、アプリのロック、ダイナミックパネルへの追加、アプリの共有という新しい項目もあります。設定の「ポップアップメニュー」にあります。</item>
+        <item>アプリの設定を 1 つのシートに\nアイコンを長押しして「カスタマイズ」をタップすると、名前、アイコン、ロック、スワイプ、フォルダ、サジェスト、開く前の待ち時間を 1 か所で設定できます。フォルダには外観用の専用シートがあり、変更はすぐに反映されます。</item>
+        <item>ホーム画面のメニューにテーマを追加\n何もない場所を長押しして「テーマ」をタップすると、全体の外観を変更できます。設定では、このメニューの各項目の機能を確認でき、ドラッグして並べ替えられます。</item>
+        <item>アプリを隠した後に元に戻せます\nメニューからアプリを隠しても、タップするだけですぐに元に戻せます。</item>
+        <item>小さな画像でページを移動\nホーム画面のメニューの設定で「ホーム画面を編集」をオンにします。使用すると、ページの下に小さなページの画像が表示されます。タップすると開き、長押ししてドラッグすると別の場所に移動できます。家のマークはメインページを示します。</item>
+        <item>テーマの色のヒント\nウィジェットのサイズ変更の案内など、ホーム画面の小さなヒントがテーマに合った色になり、ライトでもダークでも読みやすくなりました。</item>
+        <item>必要なタイミングでアプリをサジェスト\nおすすめアプリは、時刻と曜日、ヘッドホンの接続、スマートフォンの充電、直前に開いていたアプリをもとに選ばれるようになりました。「サジェスト」の設定では、現在おすすめのアプリとその理由を確認でき、判断のもとになる情報を個別にオフにできます。すべての情報はスマートフォンの外に出ません。</item>
+        <item>新しいウィジェット: おすすめアプリ\n次に必要になりそうなアプリを、1 行でも好きな行数でもホーム画面に置けます。他のアイコンと同じ外観で表示され、そのページやドックにすでにあるアプリは省かれます。</item>
+        <item>検索にもサジェスト\n検索の最近使ったアプリの下に、今おすすめのアプリが 1 行表示されるようになりました。ヘッドホンを接続すると、そのときによく開くアプリが表示されます。</item>
+        <item>壁紙をぼかす\nアイコンの後ろの壁紙を、少しだけ、またはしっかりとぼかせます。処理が速くなり、ページを切り替えると壁紙に合わせて動きます。設定の「ホーム画面」にあります。</item>
+        <item>At a Glance に 5 つのスタイル\n2 行、1 行、大きな時計、大きな日付、大きな天気から選べます。設定の「At a Glance」で選択してください。ランダムテーマでもスタイルが選ばれ、一部の既製テーマには専用のスタイルがあります。</item>
+        <item>ひと目でより多くの情報を\n雨や雪が降り始める前のお知らせ、次のアラーム、そして「カレンダーの予定」をオンにすると次の予定が表示されます。再生中の曲には、一時停止とスキップのボタンが付きました。1 時間以内の予定などが先に表示され、スワイプすると残りを見られます。</item>
+        <item>At a Glance の上でもページを切り替えられます\n他に表示するものがない場合は、その上でスワイプすると、他の場所と同じようにホーム画面のページが切り替わります。「タップでセットアップ」は、設定を一度開くと表示されなくなります。</item>
+        <item>重ねたウィジェットのバッテリー消費を削減\nウィジェットの角の丸みを変更していると、重ねたウィジェットが何度も描き直されていました。現在は、変化があったときにだけ描き直されます。</item>
+        <item>壁紙から作るテーマ\nランチャーが壁紙の色と細かさを調べて、壁紙に合うテーマを表示します。「他のアイデア」をタップして別のテーマを見ることも、好きな画像を選んでスマートフォンがどう見えるか確認することもできます。設定の「テーマ」にあります。</item>
+        <item>円形のフォルダにアプリをいくつでも\nフォルダ内のアプリの数にかかわらず、円形と弧を使えるようになりました。アプリが多いと、アイコンが少し小さくなるか、2 つ目の輪ができます。さらに多い場合は複数のページに分かれ、スワイプして次のページに進めます。アプリのペアも円形のフォルダに入れられます。</item>
+        <item>通知ドットがテーマに合わせて変化\nドットと数字がテーマのメインカラーになり、テーマを試しても数字がオフにならなくなりました。</item>
+        <item>ランダムテーマがより多彩に\nドックがあるのは約半数だけになりました。その他は、浮かぶガラス、シンプルなカード、細い線、またはアイコンだけです。スクロール効果、アイコンのサイズ、フォルダ、メニュー、At a Glance の位置も変わり、すべて壁紙に合わせられます。画像の下で、テーマの内容を確認できます。</item>
+        <item>テーマの色のドック\nライトでもダークでも、常にお使いの色に合うドックの新しい外観です。ドックの設定にあります。</item>
+        <item>プリズムの新しい色\n青、ターコイズ、すみれ色に銅色の筋が入り、カットガラスのような細い線で、リキッドガラスのゆがみがよくわかります。</item>
+        <item>ダークテーマのステータスバー\n上部の時計と記号が、すぐ後ろにある壁紙の明るさに合わせて変わるようになりました。どのテーマでも、暗い背景の上で黒くなることはありません。</item>
+        <item>リキッドガラス向けの 3 つのテーマ\n鯉の池、プリズム、雨の壁紙は、線や輪郭がたくさんあります。ドック、フォルダ、ウィジェットがそれをどのようにゆがめるかがよくわかります。ランダムテーマでもこれらの壁紙が使われます。</item>
+        <item>ロック画面のテーマ\nテーマを開いて「ロック画面にも適用」をオンにすると、壁紙が両方の画面に設定されます。ランダムテーマや毎日新しいテーマでも使えます。</item>
+        <item>14 種類の新しいテーマ\n土星、ネオン、金色の大理石、蓮、夜の街並みなど。すべてにライト版とダーク版があり、壁紙はランチャーが描きます。</item>
+        <item>ランダムテーマの楽しみが増えました\n17 種類の壁紙が新しく加わりました。すべての壁紙が使われるまで、同じものは再び出てきません。</item>
+        <item>毎日新しいテーマ\n「テーマ」でオンにすると、スマートフォンの外観が毎朝変わります。アイコンなど、変えたくない項目を選べます。</item>
+        <item>文字の色をすべて統一\nすべてのアイコンの名前、At a Glance、ステータスバー、ガラスの上の文字が同じ色になりました。明るい壁紙では暗い色、暗い壁紙では明るい色です。読みにくい場所では、文字の周りにやわらかい光や影が付きます。</item>
+        <item>ポップアップメニューの透明度\nアイコンや壁紙を長押ししたときに開くメニューの透明度を調整できます。設定の「ポップアップメニュー」にあります。</item>
+        <item>テーマがダークモードに対応\nすべての既製テーマとランダムテーマに、それぞれ専用の壁紙を備えたライト版とダーク版ができ、スマートフォンに合わせて切り替わります。どちらか一方が好みなら、タップして固定できます。</item>
+        <item>すべてのアイコンをテーマの色に\nテーマアイコンを使うテーマでは、テーマアイコンのないアプリや、自分で選んだアイコンも含めて、すべてのアイコンが変わるようになりました。</item>
+        <item>At a Glance のサイズと位置\n最初のページの上部にある日付と天気を拡大、縮小し、左、中央、右に配置できます。設定の「At a Glance」にあります。</item>
+        <item>修正\n戻るスワイプの途中で画面が閉じても、ランチャーがクラッシュしなくなりました。他がすべてライトのときに、単色のドックが黒くなることもなくなりました。ダイナミックパネルはライトモードで白になります。At a Glance をオンにすると、最初の行のアイコンは削除されずに空いている場所へ移動します。</item>
+        <item>新しい設定メニュー\nすべての設定を、変更される部分ごとに整理しました。上部の小さなスマートフォンの一部をタップすると該当する設定に移動でき、検索も使えます。各設定には機能の説明が付きました。</item>
+        <item>テーマ\n10 種類の既製テーマまたはランダムテーマで、タップするだけで全体の外観を変更できます。自分の外観を保存してファイルで共有したり、他の人のテーマを開いたりできます。「元に戻す」で以前の外観に戻せます。</item>
+        <item>すべて同じ外観に\n1 つのスイッチで、ウィジェット、フォルダ、ドックとその検索バー、アプリドロワー、メニューを同じガラスまたは色にできます。設定の「ガラス」にあります。</item>
+        <item>アプリドロワーとメニューにもガラス\nアプリドロワーと、アイコン、ウィジェット、ホーム画面のメニューもガラスにしたり、独自の色にしたりできます。</item>
+        <item>メニューの 4 つのスタイル\nアイコンや壁紙を長押ししたときに開くメニューを、複数のカード、1 枚のカード、コンパクトなリスト、タイルから選べます。設定の「ポップアップメニュー」にあります。</item>
+        <item>ウィジェットを重ねる\nウィジェットを長押しして「ウィジェットを重ねる」をタップすると、同じ場所に複数のウィジェットを置けます。左右にスワイプして切り替えます。</item>
+        <item>ウィジェットの角\n「角を丸くする」スイッチが正しく動作するようになり、角の丸みも選べます。どちらも設定の「ウィジェット」にあります。</item>
+        <item>どのランチャーからでもホーム画面をコピー\nこのスマートフォンの One UI ホームや他のランチャーから乗り換えますか？Ultimate Launcher は、ページ、フォルダ、ウィジェット、ドックを画面から読み取って、ここに再現できるようになりました。バックアップは不要です。設定の「バックアップと復元」の「他のランチャーから復元」にあります。</item>
+        <item>ダイナミックパネルが再び他のアプリでも開きます\n「隠れるドック」の新しい名前です。スマートフォンを一度ロックすると、ホーム画面でしか開けなくなっていました。現在は、他のすべてのアプリでも使い続けられます。</item>
+        <item>文字の始まりがわかりやすく\nアプリドロワーの端の文字で指を止めると、その文字で始まる最初のアプリが跳ねます。</item>
+        <item>アプリドロワーをページ表示に\nアプリを上下ではなく左右にスワイプして見られます。設定の「アプリドロワー」で「ページを横に並べる」をオンにしてください。</item>
+        <item>ノッチのようなダイナミックパネル\nダイナミックパネルが、画面の端から深い黒色で伸びるようになりました。ハンドルは好きな高さに移動でき、長さと透明度も選べます。ガラスの外観がお好みなら、形状「フローティング」を選択してください。</item>
+        <item>開いたフォルダが読みやすく\n開いたガラスのフォルダのアイコンと名前は、後ろの壁紙が暗いと、ライトモードでも明るい色になります。ドックの検索バーの Google ロゴも同様です。</item>
+        <item>ステータスバーが復活\n時刻とバッテリーのバーが再びホーム画面に表示され、アプリドロワーを開いた後も残ります。隠すには、設定の「ホーム画面」で「ステータスバーを表示」をオフにしてください。</item>
+        <item>ライトとダークで異なる外観\nテーマアイコンとガラスがテーマに合わせて変わるようになりました。ライトモードでは明るい記号と乳白色のガラス、ダークモードではより深い色とスモークガラスになります。ダークモードでは壁紙も少し暗くなります。設定の「ホーム画面」でオフにできます。</item>
+        <item>ダイナミックパネル\n画面の横から内側にスワイプすると、好きなアプリ、ショートカット、操作を並べたパネルが開きます。他のアプリの使用中も開けます。設定の「ドック」の「ダイナミックパネル」でオンにしてください。</item>
+        <item>ウィジェットが消えなくなりました\n一部の設定を変更した後に、ウィジェットがしばらく消えることがなくなりました。</item>
+        <item>バックアップを改善\nバックアップに、独自のアイコン、フォント、画像、動画の壁紙も含まれるようになりました。復元する前に内容を確認できます。ウィジェットの設定は保持され、スマートフォンにないアプリの場所には、インストール用のアイコンが残ります。バックアップの共有もできます。</item>
+        <item>他のランチャーから乗り換えますか？\nNova Launcher や他のランチャーのバックアップからホーム画面を取り込めます。設定の「バックアップと復元」にあります。</item>
+        <item>お使いの天気サービスを利用\nAccuWeather や OpenWeather などの有料サービスをお使いですか？設定の「インターネット」の「天気」でキーを追加してください。</item>
+        <item>フォルダに数字を表示\n通知の数をオンにすると、フォルダにもドットだけでなく数字が表示されるようになりました。ドットと数字の色は、システムや壁紙に合わせられます。どちらの色も設定の「一般設定」の「通知ドット」にあります。</item>
+        <item>背景のないテーマアイコンが見やすく\nランチャーのテーマに関係なく、暗い壁紙、ドック、フォルダ、アプリドロワーの上では明るい色、明るい背景の上では暗い色になります。</item>
+        <item>ガラスの上でも読みやすく\n検索バーやウィジェットなど、ガラスの上の文字とアイコンが明るい色または暗い色に変わり、どの壁紙でも読みやすくなります。</item>
+        <item>修正した設定\n「高度なアイコン設定」が再び開くようになり、閉じたフォルダの不透明度の設定も再び機能するようになりました。</item>
+        <item>フォルダが標準サイズに戻ります\n縦長のフォルダを標準サイズに戻すと、半分に切れていました。現在は正しく表示されます。</item>
+        <item>ウィジェットのメニュー\nウィジェットを長押しすると、編集、サイズ変更、削除、ガラスのオンとオフができます。画面の上部までドラッグする必要はなくなりました。別の場所に移動するには、長押ししたまま動かします。</item>
+        <item>検索バーがドックに合わせて変化\nドックのガラスを変更すると、検索バーも変わります。検索バーをガラスなしのままにするには、設定の「ドック」で「検索バーにガラスを使う」をオフにしてください。</item>
+        <item>ドック内のアプリの移動が簡単に\nアプリを他のアプリの上にドラッグすると、すぐに場所が空きます。以前のようにこの方法でフォルダを作成するには、設定の「ドック」で「アプリを重ねてフォルダを作成」をオンにしてください。</item>
+        <item>ドックには自分のアプリだけ\n空いている場所におすすめアプリが表示されなくなりました。設定の「ドック」で再びオンにできます。</item>
+        <item>カレンダーに今日の日付を表示\nSamsung のカレンダーなどでも使えるようになりました。</item>
+        <item>検索がすぐに開きます\n検索バーをタップしても、先にアプリドロワーが表示されなくなりました。Google は、ブラウザやホームページではなく、キーボード付きの検索欄を開きます。</item>
+        <item>ジェスチャーの操作を追加\n前のアプリに戻る、新しいチャットなどアプリの機能を開始する、ウェブサイトを開く、着信音とバイブレーションを切り替える、Wi-Fi とモバイルデータを表示する、壁紙だけを見る、といった操作ができます。</item>
+        <item>フォルダのスワイプ操作\nフォルダを長押しして「カスタマイズ」をタップすると、上下左右のスワイプの操作を選択できます。これまでもアプリのアイコンで使えましたが、ゆっくりしたスワイプにも対応しました。</item>
+        <item>操作のアイコン\nどの操作もアイコンとしてホーム画面に置けます。ウィジェットを開き、「Ultimate Launcher」をタップして「アクション」を追加してください。</item>
+        <item>スワイプの距離を調整\n「スワイプの感度」は「ジェスチャー」ページの一番下にあります。</item>
+    </string-array>
+    <string name="open_source_licenses">ライセンス</string>
+    <string name="license_libraries">ライブラリ</string>
+    <string name="license_own">独自のコード</string>
+    <string name="license_base">Android とその他のプロジェクト</string>
+    <string name="license_base_notice">Apache License 2.0</string>
+
+    <!-- Settings -->
+    <string name="weather_from_google">Google の天気</string>
+    <string name="settings_back">戻る</string>
+    <string name="settings_more">その他</string>
+    <string name="settings_search">すべての設定を検索</string>
+    <string name="settings_search_clear">消去</string>
+    <string name="settings_search_nothing">設定が見つかりません</string>
+    <string name="search_settings_label">検索</string>
+    <string name="search_settings_summary">最近使ったアプリ、検索対象、検索バー</string>
+    <string name="search_bars">検索バー</string>
+    <string name="search_drawer_label">アプリドロワーの検索バー</string>
+    <string name="search_dock_label">ドックの検索バー</string>
+    <string name="search_bar_show">検索バーを表示</string>
+    <string name="search_two_parts">2 つに分ける</string>
+    <string name="search_two_parts_description">検索、アプリ、ウィジェットを 2 つ並べます</string>
+    <string name="search_part_opens">開く項目</string>
+    <string name="search_part_left">左側</string>
+    <string name="search_part_right">右側</string>
+    <string name="search_part_share">左側の幅</string>
+    <string name="search_part_swap">左右を入れ替える</string>
+    <string name="search_part_names">名前を表示</string>
+    <string name="search_part_searches">検索</string>
+    <string name="search_part_apps">アプリ</string>
+    <string name="search_part_websites">ウェブサイト</string>
+    <string name="search_part_website_description">ブラウザで開きます</string>
+    <string name="search_part_other_app">別のアプリを選択</string>
+    <string name="search_part_widget">ウィジェットを選択</string>
+    <string name="search_part_widget_description">アプリのウィジェットを、付属のボタンと一緒に表示します</string>
+    <!-- The name of a widget -->
+    <string name="search_part_widget_name">ウィジェット: %1$s</string>
+    <string name="search_part_open_app">アプリを開く</string>
+    <string name="google_search_allow_widget">Google の検索欄を開くには、この操作を許可してください</string>
+    <string name="search_target_launcher_description">ランチャー独自の検索で、アプリ、人物、ファイル、ウェブを検索します</string>
+    <string name="settings_search_apps">アプリを検索</string>
+    <string name="move_up">上に移動</string>
+    <string name="move_down">下に移動</string>
+    <string name="drag_to_move">ドラッグして移動</string>
+    <string name="choose_all">すべて選択</string>
+    <string name="choose_none">選択をすべて解除</string>
+    <string name="choose_others">選択を反転</string>
+    <string name="folder_rename">フォルダの名前を変更</string>
+    <string name="folder_delete">フォルダを削除</string>
+    <string name="folder_delete_question">「%1$s」のアプリはスマートフォンに残ります。</string>
+    <string name="folder_in_it">このフォルダ内</string>
+    <string name="folder_show_used">他のフォルダのアプリを表示</string>
+    <string name="folder_hide_used">他のフォルダのアプリを隠す</string>
+    <string name="dark_icons">ダークアイコン</string>
+    <string name="dark_icons_description">同じ記号と色を黒い背景に表示します。テーマアイコンと、自分で選んだアイコンには適用されません。</string>
+    <string name="dark_icons_off">OFF</string>
+    <string name="dark_icons_in_dark_mode">ダークモードのとき</string>
+    <string name="dark_icons_always">常に</string>
+    <string name="themed_icons_group">対象のアイコン</string>
+    <string name="show_component_names">アプリの技術的な名前を表示</string>
+    <string name="show_component_names_description">アプリの名前やアイコンを変更するときに表示します</string>
+
+
+    <!-- Page left of the home screen -->
+    <string name="left_page">左側のページ</string>
+    <string name="left_page_swipe">最初のページで右にスワイプ</string>
+    <string name="left_page_shows">表示内容</string>
+    <string name="left_page_google">Google (Discover)</string>
+    <string name="left_page_google_opens">Google アプリを開いて Discover フィードを表示します。Google は、スマートフォンに最初から入っているランチャーにのみ、ホーム画面のすぐ横への表示を許可しています</string>
+    <string name="left_page_info">情報ページ</string>
+    <string name="left_page_info_description">時刻、バッテリー、ストレージを表示するランチャーのページを開きます</string>
+    <string name="left_page_missing">このアプリはインストールされていないか、オフになっています。下から別の項目を選択してください</string>
+
+    <!-- What the search finds -->
+    <string name="search_mode">検索で見つける対象</string>
+    <string name="search_mode_everything">上で選択したすべて</string>
+    <string name="search_mode_apps">アプリのみ</string>
+    <string name="search_typos">入力ミスを許容する</string>
+    <string name="search_typos_description">「かれんだ」と入力しても「カレンダー」が見つかります</string>
+    <string name="search_settings_found">スマートフォンとランチャーの設定</string>
+    <string name="recent_searches">最近の検索</string>
+    <string name="recent_searches_remove">最近の検索から削除</string>
+    <string name="search_start_title">検索を始める</string>
+    <string name="search_start_text">アプリ、連絡先、設定などを検索できます</string>
+    <string name="search_nothing_found">「%1$s」に一致するものはありません</string>
+    <string name="search_show_all">すべて表示（他 %1$d 件）</string>
+    <string name="search_action">ランチャーの操作</string>
+    <string name="search_chat">%1$s とのチャット</string>
+    <string name="search_fill">「%1$s」を検索欄に入力</string>
+    <string name="search_open_website">%1$s を開く</string>
+    <string name="search_settings_title">設定</string>
+    <string name="search_phone_setting">スマートフォンの設定</string>
+    <string name="search_launcher_setting">ランチャーの設定 \u203a %1$s</string>
+
+    <!-- Settings of the phone, and other words for them -->
+    <string name="phone_setting_wifi">Wi-Fi</string>
+    <string name="phone_setting_wifi_words">インターネット, 無線, ワイヤレス, wifi, wlan, ネットワーク</string>
+    <string name="phone_setting_bluetooth">Bluetooth</string>
+    <string name="phone_setting_bluetooth_words">ブルートゥース, ヘッドホン, イヤホン, ペア設定, 接続済みのデバイス</string>
+    <string name="phone_setting_mobile_network">モバイル ネットワーク</string>
+    <string name="phone_setting_mobile_network_words">sim カード, ローミング, モバイルデータ, 4g, 5g</string>
+    <string name="phone_setting_data_usage">データ使用量</string>
+    <string name="phone_setting_data_usage_words">モバイルデータ, 通信量, データ上限, データセーバー</string>
+    <string name="phone_setting_hotspot">アクセス ポイントとテザリング</string>
+    <string name="phone_setting_hotspot_words">テザリング, wifi アクセスポイント, インターネット共有</string>
+    <string name="phone_setting_airplane_mode">機内モード</string>
+    <string name="phone_setting_airplane_mode_words">フライトモード, オフライン</string>
+    <string name="phone_setting_nfc">NFC</string>
+    <string name="phone_setting_nfc_words">非接触, タッチ決済, おサイフケータイ</string>
+    <string name="phone_setting_vpn">VPN</string>
+    <string name="phone_setting_vpn_words">仮想プライベートネットワーク</string>
+    <string name="phone_setting_cast">キャスト</string>
+    <string name="phone_setting_cast_words">画面ミラーリング, スクリーンキャスト, smart view, テレビ</string>
+    <string name="phone_setting_display">ディスプレイ</string>
+    <string name="phone_setting_display_words">画面, 明るさ, 解像度, リフレッシュレート, 画面自動消灯, 文字サイズ</string>
+    <string name="phone_setting_dark_theme">ダークモード</string>
+    <string name="phone_setting_dark_theme_words">ダークテーマ, 黒い画面</string>
+    <string name="phone_setting_night_light">夜間モード</string>
+    <string name="phone_setting_night_light_words">ブルーライト, 目の保護</string>
+    <string name="phone_setting_sound">音</string>
+    <string name="phone_setting_sound_words">音量, 着信音, バイブレーション, マナーモード, サウンド</string>
+    <string name="phone_setting_do_not_disturb">サイレント モード</string>
+    <string name="phone_setting_do_not_disturb_words">dnd, 応答不可, 通知オフ</string>
+    <string name="phone_setting_notifications">通知</string>
+    <string name="phone_setting_notifications_words">バッジ, 通知音, お知らせ</string>
+    <string name="phone_setting_battery">バッテリー</string>
+    <string name="phone_setting_battery_words">電池, 充電, バッテリー使用量</string>
+    <string name="phone_setting_battery_saver">バッテリー セーバー</string>
+    <string name="phone_setting_battery_saver_words">省電力, 節電, 省エネ</string>
+    <string name="phone_setting_storage">ストレージ</string>
+    <string name="phone_setting_storage_words">容量, メモリ, 空き容量を増やす</string>
+    <string name="phone_setting_apps">アプリを管理</string>
+    <string name="phone_setting_apps_words">アプリケーション, アプリの権限, アンインストール, キャッシュを消去</string>
+    <string name="phone_setting_default_apps">デフォルトのアプリ</string>
+    <string name="phone_setting_default_apps_words">既定のアプリ, ブラウザアプリ, 電話アプリ, リンクを開く</string>
+    <string name="phone_setting_home_app">デフォルトのホームアプリ</string>
+    <string name="phone_setting_home_app_words">ランチャー, ホーム画面アプリ</string>
+    <string name="phone_setting_location">位置情報</string>
+    <string name="phone_setting_location_words">gps, 現在地</string>
+    <string name="phone_setting_security">セキュリティ</string>
+    <string name="phone_setting_security_words">指紋, 顔認証, pin, パスワード, 画面ロック</string>
+    <string name="phone_setting_privacy">プライバシー</string>
+    <string name="phone_setting_privacy_words">権限, カメラへのアクセス, マイクへのアクセス</string>
+    <string name="phone_setting_accounts">アカウント</string>
+    <string name="phone_setting_accounts_words">google アカウント, samsung アカウント, 同期</string>
+    <string name="phone_setting_accessibility">ユーザー補助</string>
+    <string name="phone_setting_accessibility_words">talkback, アクセシビリティ, 拡大, 聴覚, 視覚</string>
+    <string name="phone_setting_language">言語</string>
+    <string name="phone_setting_language_words">地域, 翻訳, 日本語</string>
+    <string name="phone_setting_keyboard">キーボード</string>
+    <string name="phone_setting_keyboard_words">入力方法, 文字入力, 自動修正, ime</string>
+    <string name="phone_setting_date">日付と時刻</string>
+    <string name="phone_setting_date_words">時計, タイムゾーン, 24 時間表示</string>
+    <string name="phone_setting_print">印刷</string>
+    <string name="phone_setting_print_words">プリンタ</string>
+    <string name="phone_setting_update">ソフトウェア アップデート</string>
+    <string name="phone_setting_update_words">システム アップデート, android アップデート, セキュリティ アップデート</string>
+    <string name="phone_setting_about">デバイス情報</string>
+    <string name="phone_setting_about_words">端末情報, 機種名, android バージョン, シリアル番号, imei, ビルド番号</string>
+    <string name="phone_setting_developer">開発者向けオプション</string>
+    <string name="phone_setting_developer_words">usb デバッグ, アニメーションスケール</string>
+
+    <!-- Donations -->
+    <string name="support_label">Ko-fi で支援する</string>
+    <string name="support_paypal">PayPal で支援する</string>
+    <string name="support_description">Ultimate Launcher がお役に立っていましたら、Ko-fi や PayPal での少額の寄付が開発を続ける助けになります。寄付が難しい場合は、お友だちに紹介していただくだけでも大きな力になります。ご支援ありがとうございます！</string>
+
+    <!-- Icons -->
+    <string name="icon_pack_frame_label">すべてのアイコンを同じスタイルに</string>
+    <string name="icon_pack_symbol_size">記号のサイズ</string>
+    <string name="icon_pack_symbol_size_description">背景の上に記号があるアイコンパックのアイコンだけに適用されます。100% にすると、他のアプリのアイコンと同じ大きさになります。</string>
+    <string name="icon_pack_frame_description">パックにないアプリにも、パックの背景を付けます</string>
+    <string name="suggested_icons">サジェスト</string>
+    <string name="own_icon">自分の画像</string>
+    <string name="own_icon_description">スマートフォンから画像を選択</string>
+    <string name="own_icon_error">この画像を開けませんでした</string>
+    <string name="icons_of_other_apps">他のアプリのアイコン</string>
+    <string name="icon_search">アイコンを検索</string>
+    <string name="icon_search_nothing">アイコンが見つかりません</string>
+    <string name="use_icon_pack">このアイコンパックを使いますか？</string>
+    <string name="own_shape">自分の形状</string>
+    <string name="own_shape_create">自分の形状を作成</string>
+    <string name="own_shape_edit">自分の形状を変更</string>
+    <string name="own_shape_same_corners">すべての角を同じにする</string>
+    <string name="own_shape_corner_size">サイズ</string>
+    <string name="own_shape_copy">形状をコピー</string>
+    <string name="own_shape_paste">形状を貼り付け</string>
+    <string name="own_shape_paste_error">貼り付ける形状がありません</string>
+
+    <!-- Status bar -->
+    <string name="navigation_bar">ナビゲーションバー</string>
+    <string name="show_navigation_bar">ナビゲーションバーを表示</string>
+    <string name="show_navigation_bar_description">ホーム画面の下部にあるラインまたはボタンです。隠すとドックがそのスペースを使います。下端から上にスワイプすると、一時的に表示されます。</string>
+    <string name="show_status_bar_description">ホーム画面の上部に表示される時刻、通知、バッテリー</string>
+
+    <!-- Colors -->
+    <string name="automatic">自動</string>
+    <string name="pure_black_label">真っ黒</string>
+    <string name="pure_black_description">ダークテーマで、背景を濃いグレーではなく黒にします。多くのスマートフォンでバッテリーの節約になります。</string>
+    <string name="colors_following">色の取得元</string>
+    <string name="color_of_phone">システム</string>
+    <string name="colors_following_description">「システム」はスマートフォンの Material You の色を使います。「壁紙」は画像から色を選びます。どちらも壁紙に合わせて変わります。</string>
+    <string name="color_of_wallpaper">壁紙 %1$d</string>
+    <string name="colors_ready_made">用意された色</string>
+    <string name="colors_own">自分の色</string>
+    <string name="color_code">カラーコード</string>
+    <string name="color_style_balanced">バランス</string>
+    <string name="color_style_calm">やわらかい</string>
+    <string name="color_style_true_to_color">元の色に忠実</string>
+    <string name="color_style_black_and_white">白黒</string>
+
+    <!-- Fonts -->
+    <string name="fonts_label">フォント</string>
+    <string name="font_main">フォント</string>
+    <string name="fonts_several_label">別々のフォントを使う</string>
+    <string name="fonts_several_description">文字の種類ごとにフォントを選択します</string>
+    <string name="font_for_names">アプリ名</string>
+    <string name="font_for_headings">見出し</string>
+    <string name="font_for_buttons">ボタンとタブ</string>
+    <string name="font_for_text">本文</string>
+    <string name="font_for_important_text">重要な文字</string>
+    <string name="font_search">フォントを検索</string>
+    <string name="font_thickness">太さ</string>
+    <string name="font_width">幅</string>
+    <string name="font_roundness">丸み</string>
+    <string name="fonts_own">自分のフォント</string>
+    <string name="font_files">TTF ファイルと OTF ファイル</string>
+    <string name="font_invalid">このファイルはフォントではありません</string>
+    <string name="fonts_phone">スマートフォン内</string>
+    <string name="font_of_phone">スマートフォンのフォント</string>
+    <string name="font_condensed">幅の狭い文字</string>
+    <string name="font_serif">セリフ</string>
+    <string name="font_monospace">等幅</string>
+    <string name="font_casual">カジュアル</string>
+    <string name="font_cursive">手書き風</string>
+    <string name="fonts_popular">人気の Google フォント</string>
+    <string name="fonts_google">すべての Google フォント</string>
+    <string name="font_preview_text">おはようございます！今日は晴れで、気温は 24 度です。</string>
+    <string name="font_preview_camera">カメラ</string>
+    <string name="font_preview_music">音楽</string>
+    <string name="font_preview_photos">写真</string>
+    <string name="font_preview_mail">メール</string>
+
+    <!-- Settings: areas -->
+    <string name="settings_map">画面の一部をタップして変更します</string>
+    <string name="settings_step_less">減らす</string>
+    <string name="settings_step_more">増やす</string>
+    <string name="settings_reset_one">デフォルトに戻す: %1$s</string>
+    <string name="sections_look">外観</string>
+    <string name="sections_places">画面に表示されるもの</string>
+    <string name="sections_use">使い方</string>
+    <string name="sections_launcher">ランチャー自体</string>
+    <string name="support_title">プロジェクトを支援</string>
+    <string name="themes_label">テーマ</string>
+    <string name="themes_now">現在の外観</string>
+    <string name="themes_now_description">アイコン、色、フォント、ガラス、壁紙。ここで何を選択しても、アプリとウィジェットの位置は変わりません。</string>
+    <string name="themes_wallpaper">壁紙から作るテーマ</string>
+    <string name="themes_wallpaper_description">現在の画像やお好みの画像に合う色、アイコン、ガラスを見つけます</string>
+    <string name="themes_wallpaper_in_current">現在の壁紙</string>
+    <string name="themes_wallpaper_in_picture">選んだ画像</string>
+    <string name="themes_wallpaper_more">他のアイデア</string>
+    <string name="themes_wallpaper_pick">別の画像を選択</string>
+    <string name="themes_wallpaper_current">現在の壁紙に戻る</string>
+    <string name="themes_wallpaper_error">ランチャーはこの画像を読み取れませんでした</string>
+    <string name="themes_wallpaper_hidden">ランチャーは壁紙を参照できません</string>
+    <string name="themes_wallpaper_hidden_description">わかるのは主な色だけです。画像も参照できると、より合うテーマを提案でき、プレビューも実際の見た目に近くなります。Android は、すべてのファイルへのアクセスがあるアプリにだけ画像を表示します。</string>
+    <string name="themes_wallpaper_live">ライブ壁紙をお使いのため、ランチャーには主な色しかわかりません。</string>
+    <string name="wallpaper_gray">白黒</string>
+    <string name="wallpaper_detail_little">落ち着いた、余白の多い画像</string>
+    <string name="wallpaper_detail_some">ある程度の細かさ</string>
+    <string name="wallpaper_detail_much">とても細かい画像</string>
+    <string name="themes_ready">既製テーマ</string>
+    <string name="themes_ready_description">壁紙を含めて調和のとれた外観</string>
+    <string name="themes_random">ランダムテーマ</string>
+    <string name="themes_random_description">色、アイコン、ガラス、フォントの意外な組み合わせ</string>
+    <string name="daily_theme">毎日新しいテーマ</string>
+    <string name="daily_theme_description">早朝、画面がオフの間に変わります</string>
+    <string name="daily_theme_source">テーマの種類</string>
+    <string name="daily_theme_source_description">すべてのテーマと壁紙が使われるまで、同じものは再び出てきません</string>
+    <string name="daily_theme_random">ランダム</string>
+    <string name="daily_theme_keep">そのまま残す項目</string>
+    <string name="daily_theme_no_own">保存したテーマはまだありません。</string>
+    <string name="daily_theme_now">今すぐ変更</string>
+    <string name="daily_theme_now_description">明日まで待たずに、次のテーマを表示します</string>
+    <string name="daily_theme_before">自分の外観、%1$s</string>
+    <string name="daily_theme_look_saved">現在の外観を「マイテーマ」に保存しました</string>
+    <string name="themes_own">マイテーマ</string>
+    <string name="themes_own_description">自分で保存した外観や、他の人からもらった外観</string>
+    <string name="themes_own_empty">上で現在の外観を保存すると、ここに表示されます。</string>
+    <string name="themes_colors">クイックカラー</string>
+    <string name="themes_colors_footer">アイコン、ドット、フォルダなど、すべてがこの色に合わせて変わります。個別に選択した色は置き換えられます。</string>
+    <string name="themes_colors_from">色の取得元</string>
+    <string name="themes_colors_own_description">ランチャーの色を使うすべての場所で同じになります</string>
+    <string name="theme_save">保存</string>
+    <string name="theme_share">共有</string>
+    <string name="theme_undo">元に戻す</string>
+    <string name="theme_undone">以前の外観に戻しました</string>
+    <string name="theme_apply">このテーマを使う</string>
+    <string name="theme_applied">完了しました。「元に戻す」をタップすると、以前の外観に戻ります。</string>
+    <string name="theme_name">テーマの名前</string>
+    <string name="theme_default_name">マイテーマ %1$d</string>
+    <string name="theme_saved">「マイテーマ」に保存しました</string>
+    <string name="theme_save_file">ファイルに保存</string>
+    <string name="theme_saved_to_file">テーマを保存しました</string>
+    <string name="theme_file_error">テーマを保存できませんでした</string>
+    <string name="theme_rename">名前を変更</string>
+    <string name="theme_delete_question">「%1$s」を削除しますか？</string>
+    <string name="theme_delete_description">ホーム画面の外観は変わりません。</string>
+    <string name="theme_open">テーマのファイルを開く</string>
+    <string name="theme_open_description">友だちや別のスマートフォンからのファイル。ファイル名の末尾は「launchertheme」です。</string>
+    <string name="theme_open_error">これはテーマではないか、ファイルが壊れています</string>
+    <string name="theme_follows_phone">スマートフォンに合わせて切り替える</string>
+    <string name="theme_follows_phone_description">スマートフォンがライトのときはライト、ダークのときはダークになります</string>
+    <string name="theme_with_wallpaper">壁紙も適用</string>
+    <string name="theme_with_wallpaper_description">オフにすると、現在の壁紙が残ります</string>
+    <string name="theme_lock_screen">ロック画面にも適用</string>
+    <string name="theme_lock_screen_description">オフにすると、ロック画面の壁紙が残ります</string>
+    <string name="daily_theme_lock_screen_description">新しいテーマのたびに、ロック画面の壁紙も変わります</string>
+    <string name="theme_lock_screen_lost">ロック画面の壁紙は今後も必要ですか？</string>
+    <string name="theme_wallpaper_lost">壁紙は今後も必要ですか？</string>
+    <string name="theme_wallpaper_blocked">ランチャーは壁紙を参照できないため、「元に戻す」で復元できません。Android は、すべてのファイルへのアクセスがあるアプリにだけ壁紙を表示します。</string>
+    <string name="theme_wallpaper_live">ライブ壁紙または動画をお使いです。「元に戻す」では復元できないため、もう一度選択する必要があります。</string>
+    <string name="theme_wallpaper_error">外観は変わりましたが、お使いのスマートフォンでは別の壁紙が許可されませんでした</string>
+    <string name="theme_not_applied">何も変更されませんでした。スマートフォンの空き容量が不足している可能性があります。</string>
+    <string name="theme_needs_icon_pack">このテーマはアイコンパック「%1$s」を使いますが、このスマートフォンにはありません。代わりに通常のアイコンを使います。</string>
+    <string name="theme_shuffle">シャッフル</string>
+    <string name="setup_label">ドックの周り</string>
+    <string name="setup_glass_pieces">浮かぶガラス</string>
+    <string name="setup_plain_pieces">シンプルなカード</string>
+    <string name="setup_outlines">細い線</string>
+    <string name="setup_bare">アイコンのみ</string>
+    <string name="setup_panel">ガラスのドック</string>
+    <string name="setup_tray">トレイ</string>
+    <string name="setup_gradient">色付きのドック</string>
+    <string name="setup_colorful_pieces">カラフルなカード</string>
+    <string name="setup_colorful">どこでもカラー</string>
+    <string name="theme_keep">シャッフル時に残す項目</string>
+    <string name="theme_part_colors">色</string>
+    <string name="theme_part_icons">アイコン</string>
+    <string name="theme_part_glass">ドックとガラス</string>
+    <string name="theme_part_font">フォント</string>
+    <string name="theme_aurora">オーロラ</string>
+    <string name="theme_dunes">砂丘</string>
+    <string name="theme_midnight">真夜中</string>
+    <string name="theme_paper">紙</string>
+    <string name="theme_candy">キャンディ</string>
+    <string name="theme_peaks">山</string>
+    <string name="theme_mosaic">モザイク</string>
+    <string name="theme_orbit">軌道</string>
+    <string name="theme_ocean">海</string>
+    <string name="theme_koi">鯉の池</string>
+    <string name="theme_prism">プリズム</string>
+    <string name="theme_rain">雨</string>
+    <string name="theme_saturn">土星</string>
+    <string name="theme_neon">ネオン</string>
+    <string name="theme_marble">金色の大理石</string>
+    <string name="theme_lotus">蓮</string>
+    <string name="theme_galaxy">銀河</string>
+    <string name="theme_sunset">日没</string>
+    <string name="theme_forest">霧の森</string>
+    <string name="theme_skyline">街並み</string>
+    <string name="theme_silk">シルク</string>
+    <string name="theme_jungle">ジャングル</string>
+    <string name="theme_lake">山の湖</string>
+    <string name="theme_balloons">気球</string>
+    <string name="theme_window">ステンドグラス</string>
+    <string name="theme_crystal">クリスタル</string>
+    <string name="theme_standard">標準</string>
+    <string name="themes_description">1 回のタップで全体の外観を変更したり、自分の外観を保存して共有したりできます</string>
+    <string name="language_label">言語</string>
+    <string name="language_summary">ランチャーの言語。スマートフォンとは別の言語にできます</string>
+    <string name="language_phone">スマートフォンと同じ</string>
+    <string name="look_label">色とフォント</string>
+    <string name="look_description">ライトまたはダーク、メインカラー、フォント、アニメーション</string>
+    <string name="icons_description">アイコンパック、形状、テーマアイコン</string>
+    <string name="glass_description">ドック、フォルダ、ウィジェットなどを同じ外観にします</string>
+    <string name="menus_label">ポップアップメニュー</string>
+    <string name="menus_description">アイコンや壁紙を長押ししたときに開くメニュー</string>
+    <string name="home_screen_summary">グリッド、アイコンのサイズ、壁紙、ステータスバー、ページ</string>
+    <string name="widgets_summary">ウィジェットの背景、角、サイズ</string>
+    <string name="dock_summary">アイコンと検索バーがある下部のバー</string>
+    <string name="side_dock_summary">横から開くアプリのパネル</string>
+    <string name="app_drawer_summary">すべてのアプリの一覧</string>
+    <string name="folders_summary">フォルダの形状、背景、サイズ</string>
+    <string name="smartspace_summary">最初のページの上部に表示される日付や天気など</string>
+    <string name="gestures_summary">タップ、スワイプ、ピンチの操作</string>
+    <string name="notification_dots_summary">新着があるアプリにドットや数字を表示します</string>
+    <string name="quickstep_summary">最近使ったアプリの画面</string>
+    <string name="backup_and_restore_summary">設定を保存するか、他のランチャーからコピーします</string>
+    <string name="about_summary">バージョン、新機能、ライセンス</string>
+
+    <!-- Settings: groups -->
+    <string name="icons_look">アイコンの外観</string>
+    <string name="icons_calendar">カレンダー</string>
+    <string name="icons_more">その他</string>
+    <string name="home_pages">ページ</string>
+    <string name="home_movement">傾き</string>
+    <string name="sideways">横向き</string>
+    <string name="sideways_description">ホーム画面がスマートフォンと一緒に回転します</string>
+    <string name="names_beside_icons">名前をアイコンの横に表示</string>
+    <string name="names_beside_icons_description">スマートフォンを横向きにすると、アイコンの下に名前を表示するスペースがありません。オフにすると、アイコンだけが表示されます。</string>
+    <string name="drawer_columns_sideways">横向きの列数</string>
+    <string name="drawer_columns_sideways_description">スマートフォンを横向きにしたときに横に並ぶアプリの数</string>
+    <string name="widgets_background">背景</string>
+    <string name="widgets_shape">形状とサイズ</string>
+    <string name="folder_background">背景</string>
+    <string name="folders_in_folders">フォルダの中のフォルダ</string>
+    <string name="folders_in_folders_allow">フォルダにフォルダを入れられるようにする</string>
+    <string name="folders_in_folders_description">フォルダを別のフォルダの上にドラッグして少し待つか、長押しして「フォルダに移動」をタップします。オフにしても、すでに入っているフォルダはそのまま残ります。</string>
+    <string name="move_into_folder">フォルダに移動</string>
+    <string name="dock_margins">背景の周りの余白</string>
+    <string name="dock_margins_description">画面の端やアイコンと背景の間隔</string>
+    <string name="dock_margin_left_description">画面の左端までの間隔。0 が通常の間隔で、最小にすると端に付きます。</string>
+    <string name="dock_margin_right_description">画面の右端までの間隔。0 が通常の間隔で、最小にすると端に付きます。</string>
+    <string name="dock_side_space">アイコンの左右の余白</string>
+    <string name="dock_side_space_description">ドックのアイコンだけに適用されます。小さくするとアイコンが画面の端に近づき、大きくすると中央に寄ります。</string>
+    <string name="dock_margin_top_description">背景の上の余白</string>
+    <string name="dock_margin_bottom_description">画面の下端までの間隔</string>
+    <string name="drawer_apps">アプリ</string>
+    <string name="drawer_scrolling">スクロール</string>
+    <string name="gestures_more_fingers">3～5 本指</string>
+    <string name="search_how">検索の方法</string>
+    <string name="menus_arrangement">並べ方</string>
+    <string name="menus_arrangement_description">ホーム画面のアイコンや何もない場所を長押しすると確認できます</string>
+    <string name="menu_of_icons">アイコン、フォルダ、ウィジェットのメニュー</string>
+    <string name="menu_of_home">ホーム画面のメニュー</string>
+    <string name="menu_style_cards">複数のカード</string>
+    <string name="menu_style_one">1 枚のカード</string>
+    <string name="menu_style_compact">コンパクトなリスト</string>
+    <string name="menu_style_tiles">タイル</string>
+    <string name="menu_color">メニューの色</string>
+    <string name="menu_color_description">メニューの各行の後ろ</string>
+    <string name="menu_own_transparency">透明度を変更</string>
+    <string name="menu_own_transparency_description">「すべて同じ外観にする」がオンのときも、ポップアップメニューの透明度を個別に設定します</string>
+    <string name="menu_transparency_description">メニューを通してホーム画面がどれだけ見えるか</string>
+    <string name="menus_contents">メニューの項目</string>
+    <string name="menu_entries">必要な項目をオンにして、ドラッグで並べ替えます</string>
+    <string name="menu_of_apps">アイコンのメニュー</string>
+    <string name="menu_of_apps_description">アイコンを長押ししたときに表示される項目と順序を選択します</string>
+    <string name="menu_of_apps_footer">アイコンには、使用できる項目だけが表示されます。たとえば、スマートフォンに最初から入っているアプリはアンインストールできません。</string>
+    <string name="icon_menu_info_description">スマートフォンの設定でアプリのページを開きます</string>
+    <string name="icon_menu_edit_description">名前、アイコン、ロック、スワイプなどを 1 つのシートで設定します</string>
+    <string name="icon_menu_widgets_description">アプリのウィジェット</string>
+    <string name="icon_menu_group">フォルダまたはカテゴリ</string>
+    <string name="icon_menu_group_description">アプリドロワー内でのアプリの場所</string>
+    <string name="icon_menu_remove_description">ホーム画面からアイコンを削除します。アプリはスマートフォンに残ります。</string>
+    <string name="icon_menu_uninstall_description">スマートフォンからアプリを削除します</string>
+    <string name="icon_menu_store_description">アプリの入手元ストアでアプリのページを開きます</string>
+    <string name="icon_menu_never_suggest_description">このアプリをサジェストに表示しません</string>
+    <string name="icon_menu_change_icon">アイコンを変更</string>
+    <string name="icon_menu_change_icon_description">アイコンの選択画面を直接開きます</string>
+    <string name="icon_menu_hide">アプリを隠す</string>
+    <string name="icon_menu_hide_description">アプリドロワーにこのアプリを表示しません</string>
+    <string name="icon_menu_hidden">%1$s を隠しました</string>
+    <string name="icon_menu_locked">%1$s をロックしました</string>
+    <string name="icon_menu_unlock">ロックを解除</string>
+    <string name="icon_menu_panel">パネルに追加</string>
+    <string name="icon_menu_panel_description">ダイナミックパネルがオンの場合、アプリをパネルに入れます</string>
+    <string name="icon_menu_in_panel">%1$s はすでにパネルにあります</string>
+    <string name="icon_menu_share">アプリを共有</string>
+    <string name="icon_menu_share_description">ストアにあるアプリのページのリンクを送信します</string>
+    <string name="home_menu_carousel_description">最近の壁紙。1 回のタップで元に戻せます</string>
+    <string name="home_menu_lock_description">ロックを解除するまで、移動も削除もできません</string>
+    <string name="home_menu_arrange_description">縮小してすべてのページを表示し、並べ替えます</string>
+    <string name="home_menu_wallpaper_description">スマートフォンの壁紙を開きます</string>
+    <string name="home_menu_themes_description">1 回のタップで全体の外観を変更します</string>
+    <string name="home_menu_widgets_description">すべてのウィジェットの一覧</string>
+    <string name="home_menu_apps_description">アプリドロワーを開きます</string>
+    <string name="home_menu_settings_description">ランチャーの設定です。この項目は常にメニューに表示されます。</string>
+    <string name="home_menu_modes_description">複数のモードがある場合にのみ表示されます</string>
+    <string name="home_menu_pages_description">ページの追加、移動、非表示、削除</string>
+    <string name="home_menu_phone_settings_description">スマートフォンの設定</string>
+    <string name="home_menu_main_page_description">ホームボタンで戻るページ</string>
+    <string name="app_sheet_name">名前</string>
+    <string name="app_sheet_folder_description">アプリドロワーで入っているフォルダ</string>
+    <string name="app_sheet_category_description">アプリドロワーでのカテゴリ</string>
+    <string name="app_sheet_opening">アプリを開くとき</string>
+    <string name="app_sheet_pause">開く前にひと呼吸おく</string>
+    <string name="app_sheet_pause_description">少し待つ間に、今日の利用時間を表示します</string>
+    <string name="app_sheet_never_suggest">サジェストしない</string>
+    <string name="app_sheet_panel">ダイナミックパネルに表示</string>
+    <string name="app_sheet_panel_description">画面の横からも開けます</string>
+    <string name="folder_cover">タップで最初のアプリを開く</string>
+    <string name="folder_cover_description">フォルダが最初のアプリのように見えます。上にスワイプするとフォルダが開きます。</string>
+
+    <!-- Settings: what each of them does -->
+    <string name="theme_description">ランチャーをライト、ダーク、またはスマートフォンと同じにします</string>
+    <string name="accent_color_description">ボタン、メニュー、テーマアイコンに色を付けます</string>
+    <string name="font_main_description">ランチャー全体の文字</string>
+    <string name="animation_speed_description">アプリやフォルダが開閉する速さ</string>
+    <string name="app_closing_animation_description">アプリがホーム画面に戻るときの見え方</string>
+    <string name="icon_pack_description">アプリのアイコンをアイコンパックのものに置き換えます</string>
+    <string name="icon_shape_description">すべてのアイコンを同じ形に切り抜きます</string>
+    <string name="themed_icon_description">アイコンをランチャーの色で描きます</string>
+    <string name="shadow_bg_icons_description">各アイコンの下にやわらかい影を付けます</string>
+    <string name="background_lightness_description">これらのアイコンに付く背景の明るさ</string>
+    <string name="reset_custom_icons_description">すべてのアプリを、変更する前のアイコンに戻します</string>
+    <string name="show_notification_count_description">ドットの代わりに、アプリの通知の数を表示します</string>
+    <string name="notification_dots_color_description">アイコンやフォルダのドットと数字の色</string>
+    <string name="notification_dots_text_color_description">数字そのものの色</string>
+    <string name="home_screen_grid_description">縦と横に並ぶアイコンの数</string>
+    <string name="horizontal_padding_description">アイコンの左右のスペース</string>
+    <string name="vertical_padding_description">アイコンの上下のスペース</string>
+    <string name="auto_add_shortcuts_description">アプリをインストールすると、ホーム画面にアイコンを追加します</string>
+    <string name="home_icon_size_description">ホーム画面とドックのアイコンとフォルダのサイズ</string>
+    <string name="home_labels_description">ホーム画面の各アイコンの下に名前を表示します</string>
+    <string name="label_size_description">アイコンの下の名前の大きさ</string>
+    <string name="home_screen_text_color_description">ホーム画面のすべての文字を明るい色または暗い色にします。「自動」にすると、壁紙の大部分で読みやすい色を選びます。</string>
+    <string name="video_wallpaper_hint">動画は音なしで、ホーム画面が表示されている間だけ再生されます。画像よりもバッテリーを消費します。</string>
+    <string name="categories_hint">違う場所にあるアプリを移動します。アプリドロワーでアプリを長押しすることもできます。</string>
+    <string name="video_wallpaper_description">自分の動画を壁紙として再生します</string>
+    <string name="wallpaper_scrolling_description">別のページに移動すると、壁紙が少し動きます</string>
+    <string name="show_sys_ui_scrim_description">ステータスバーが読みやすいように、壁紙の上部を暗くします</string>
+    <string name="dark_status_bar_description">壁紙が十分に明るい場所で、上部の時計と記号を黒で表示します</string>
+    <string name="page_effect_description">左右にスワイプしたときのページの動きと、Discover や情報ページの開き方</string>
+    <string name="page_indicator_height_description">現在のページを示すドットのスペース</string>
+    <string name="left_page_description">最初のページで右にスワイプすると別のページを表示します</string>
+    <string name="left_page_shows_description">そのページに表示される内容</string>
+    <string name="pan_to_move_sensitivity_description">スマートフォンを傾ける角度</string>
+    <string name="remove_all_views_description">すべてのページを空にします。アプリはスマートフォンに残ります。</string>
+    <string name="force_rounded_widgets_description">すべてのウィジェットの角を同じにします。オフにすると、アプリが指定した形のままになります。</string>
+    <string name="readable_widget_texts">読みやすい文字</string>
+    <string name="readable_widget_texts_description">背景に埋もれて見えにくいウィジェットの文字と記号の色を変更します</string>
+    <string name="widget_corners_description">四角からとても丸い形まで調整できます。角を画像として描いているウィジェットもあり、それらは丸みを増すことしかできません。</string>
+    <string name="widget_padding_description">各ウィジェットの周りのスペース</string>
+    <string name="allow_widget_overlap_description">アイコンや他のウィジェットの上にウィジェットを置けるようにします</string>
+    <string name="show_hotseat_description">どのページでも下部に表示されるアイコンの列</string>
+    <string name="hotseat_background_description">ドックのアイコンの後ろにバーを表示します</string>
+    <string name="hotseat_bg_color_description">そのバーの色</string>
+    <string name="dock_shadow_description">バーが壁紙から少し浮いて見えるようにします</string>
+    <string name="hotseat_bg_corner_radius_description">バーの角の丸み</string>
+    <string name="background_opacity_description">値を小さくすると壁紙が透けて見えます</string>
+    <string name="dock_search_bar_description">開く内容と外観</string>
+    <string name="dock_icons_description">ドックに横に並ぶアイコンの数</string>
+    <string name="dock_rows_description">2 行目を追加すると、より多くのアイコンを置けます</string>
+    <string name="dock_pages_description">ドックを左右にスワイプすると、他のページを表示できます</string>
+    <string name="hotseat_bottom_space_description">ドックと画面の下端との間隔</string>
+    <string name="dock_labels_description">ドックの各アイコンの下に名前を表示します</string>
+    <string name="drawer_layout_description">すべてのアプリの一覧、またはカテゴリごとのタイル</string>
+    <string name="app_drawer_folder_description">アプリドロワーのアプリをフォルダにまとめます</string>
+    <string name="categories_description">どのアプリをどのカテゴリに入れるかを選択します</string>
+    <string name="categories_per_row_description">横に並ぶタイルの数</string>
+    <string name="drawer_search_place_description">アプリドロワーの検索バーの位置</string>
+    <string name="auto_show_keyboard_description">アプリドロワーを開くと、すぐに入力できます</string>
+    <string name="drawer_search_background_description">検索テキストの後ろに丸いバーを表示します</string>
+    <string name="drawer_sort_description">名前、使用状況、またはインストールした時期で並べ替えます</string>
+    <string name="hidden_apps_description">アプリドロワーに表示されないアプリ</string>
+    <string name="app_lock_short_description">指紋または PIN でのみ開くアプリ</string>
+    <string name="suggestions_description">次に必要になりそうなアプリを提案します</string>
+    <string name="work_apps">仕事用アプリ</string>
+    <string name="work_tab">仕事用アプリの専用タブ</string>
+    <string name="work_tab_description">オフにすると、自分のアプリの間に小さなブリーフケースのマーク付きで表示されます</string>
+    <string name="work_apps_none">このスマートフォンに仕事用アプリはありません</string>
+    <string name="action_work_apps">仕事用アプリを一時停止または再開</string>
+    <string name="mode_pauses_work">仕事用アプリを一時停止</string>
+    <string name="mode_pauses_work_description">このモードの使用中は通知が届きません。別のモードが始まると再開します</string>
+    <string name="work_profile_tab_background_description">自分のアプリと仕事用アプリの切り替え部分の色</string>
+    <string name="work_profile_tab_container_description">2 つのタブの後ろにバーを表示します</string>
+    <string name="app_drawer_columns_description">横に並ぶアプリの数</string>
+    <string name="row_height_description">アプリの行の間隔</string>
+    <string name="app_drawer_indent_description">アプリの左右のスペース</string>
+    <string name="top_padding_description">最初の行の上のスペース</string>
+    <string name="drawer_icon_size_description">アプリドロワーのアイコンのサイズ</string>
+    <string name="drawer_labels_description">アプリドロワーの各アプリの下に名前を表示します</string>
+    <string name="twoline_description">長い名前が途中で切れないように、2 行で表示します</string>
+    <string name="show_scrollbar_description">一覧での現在の位置を示します</string>
+    <string name="app_drawer_haptic_feedback_description">スクロール中、文字が変わるたびに軽く振動します</string>
+    <string name="folder_shape_description">閉じたフォルダの輪郭</string>
+    <string name="folder_color_description">小さなアイコンの後ろの部分</string>
+    <string name="folder_preview_opacity_description">閉じたフォルダに適用されます。値を小さくすると壁紙が透けて見えます。</string>
+    <string name="folder_opacity_description">開いたフォルダに適用されます。値を小さくすると壁紙が透けて見えます。</string>
+    <string name="max_folder_columns_description">開いたフォルダに横に並ぶアプリの数</string>
+    <string name="max_folder_rows_description">開いたフォルダが 2 ページ目に分かれるまでの行数</string>
+    <string name="folder_labels_description">開いたフォルダのアプリの下に名前を表示します</string>
+    <string name="gesture_bottom_edge_swipe_description">画面の一番下から始めます</string>
+    <string name="gesture_swipe_up_description">ホーム画面のそれ以外の場所から始めます</string>
+    <string name="gesture_swipe_down_description">1 本の指で、ホーム画面のどこからでも</string>
+    <string name="gesture_double_tap_description">ホーム画面の何もない場所で</string>
+    <string name="gesture_two_finger_swipe_up_description">2 本の指で同時に</string>
+    <string name="gesture_two_finger_swipe_down_description">2 本の指で同時に</string>
+    <string name="gesture_pinch_in_description">2 本の指の間隔を狭めます</string>
+    <string name="gesture_pinch_out_description">2 本の指の間隔を広げます</string>
+    <string name="gesture_home_tap_description">すでにホーム画面が表示されているとき</string>
+    <string name="gesture_back_tap_description">ホーム画面で何も開いていないとき</string>
+    <string name="multi_finger_short_description">3 本以上の指でのタップ、スワイプ、ピンチ</string>
+    <string name="swipe_sensitivity_description">指を動かす距離</string>
+    <string name="sleep_mode_description">ランチャーが画面をオフにする方法</string>
+    <string name="gesture_vibration_description">ジェスチャーが認識されると振動します</string>
+    <string name="side_dock_edge_description">パネルが出てくる場所</string>
+    <string name="side_dock_height_description">パネルを開くためにスワイプする高さ</string>
+    <string name="side_dock_handle_length_description">長くすると指が届きやすくなります</string>
+    <string name="side_dock_handle_transparency_description">値を大きくすると、ハンドルはほとんど見えなくなります</string>
+    <string name="side_dock_shape_description">端から伸びる形状は、ライトモードでは白、ダークモードでは黒になります</string>
+    <string name="side_dock_color_description">アイコンの後ろの部分</string>
+    <string name="side_dock_icon_size_description">パネル内のアプリのサイズ</string>
+    <string name="side_dock_columns_description">横に並ぶアプリの数</string>
+    <string name="side_dock_names_description">パネルの各アプリの下に名前を表示します</string>
+    <string name="what_to_apply_first_description">両方にテーマアイコンがあるアプリで、どちらを使うか</string>
+    <string name="transparent_background_icons_description">後ろに色付きの形を付けずに、記号だけを表示します</string>
+    <string name="smartspace_size">サイズ</string>
+    <string name="smartspace_size_description">文字と記号を大きくしたり小さくしたりします。ホーム画面の 1 行、またはウィジェットの高さまで広げられます。</string>
+    <string name="position_center">中央</string>
+    <string name="smartspace_position_description">日付と天気を行のどちら側に置くか</string>
+    <string name="smartspace_mode_description">この場所に表示するアプリ</string>
+    <string name="smartspace_date_description">曜日、月、日を表示します</string>
+    <string name="smartspace_time_description">日付の横に時刻を表示します</string>
+    <string name="smartspace_time_format_description">12 時間または 24 時間</string>
+    <string name="maximum_number_of_targets_description">カードが多いほど、スワイプして見られる内容が増えます</string>
+    <string name="smartspace_weather_description">選択した場所の気温</string>
+    <string name="weather_from_google_description">Google 独自のウィジェットに表示される内容</string>
+    <string name="smartspace_torch_description">ライトがオンの間、お知らせします</string>
+    <string name="smartspace_battery_description">充電中またはバッテリー残量が少ないときに表示します</string>
+    <string name="smartspace_onboarding_description">このランチャーでできることを、確認するまで表示します</string>
+    <string name="smartspace_now_playing_description">再生中の曲と、一時停止とスキップのボタン</string>
+    <string name="speed_bumps_apps_description">開く回数を減らしたいアプリ</string>
+    <string name="speed_bumps_pause_description">アプリが開くまでの待ち時間</string>
+    <string name="recents_background_description">最近使ったアプリの後ろに壁紙をどれだけ見せるか選択できます</string>
+    <string name="override_window_corner_radius_description">開いたアプリの角が画面と合わないスマートフォン向けの設定</string>
+    <string name="enable_taskbar_description">別のアプリを開いている間、アプリのバーを表示します</string>
+    <string name="recents_screenshot_description">アプリの画像を保存します</string>
+    <string name="recents_share_description">アプリの画像を他の人に送信します</string>
+    <string name="recents_lens_description">画面に表示されているものを Google レンズで検索します</string>
+    <string name="recents_clear_all_description">最近使ったアプリをすべて閉じます</string>
+    <string name="prediction_mode_description">おすすめアプリを選ぶ方法</string>
+    <string name="dismissed_prediction_apps_description">おすすめに表示したくないアプリ</string>
+    <string name="folder_animation_speed_description">フォルダが開く速さ</string>
+    <string name="vibration_feedback_level_description">タップやドラッグのときの振動の強さ</string>
+    <string name="recent_apps_description">検索を開くと、最後に使ったアプリを表示します</string>
+    <string name="recent_apps_rows_description">1 行には、横に並ぶ数だけアプリが表示されます</string>
+    <string name="search_apps_description">アプリとアプリ内のショートカットを検索します</string>
+    <string name="search_phone_settings_description">Wi-Fi など、スマートフォンの設定を検索します</string>
+    <string name="search_history_description">以前に検索した内容を候補に表示します</string>
+    <string name="search_calculator_description">12*7 のように入力した式を計算します</string>
+    <string name="search_mode_description">スマートフォン内のすべて、またはアプリのみ</string>
+    <string name="hidden_apps_in_search_description">隠したアプリを検索結果に表示するかどうか</string>
+    <string name="search_drawer_description">位置の変更、または非表示</string>
+    <string name="max_results_description">スクロールする前に表示される最大件数</string>
+    <string name="max_web_suggestion_delay_description">この時間を過ぎると、候補なしで他の結果を表示します</string>
+    <string name="web_engine_description">候補の取得元と検索先</string>
+    <string name="search_all_files_description">スマートフォンに保存されているものをすべて検索します</string>
+    <string name="search_photos_description">写真や動画を名前で検索します</string>
+    <string name="search_music_description">曲や録音を名前で検索します</string>
+    <string name="search_in_all_files">「すべてのファイル」に含まれています</string>
+    <string name="search_bar_show_description">ドックに検索バーを表示します</string>
+    <string name="search_part_opens_description">検索バーをタップしたときの動作</string>
+    <string name="search_part_left_description">左側をタップしたときの動作</string>
+    <string name="search_part_right_description">右側をタップしたときの動作</string>
+    <string name="search_part_share_description">左側が占める幅の割合</string>
+    <string name="search_part_swap_description">左側を右に、右側を左に移動します</string>
+    <string name="dock_search_style_description">検索バーの素材</string>
+    <string name="search_part_names_description">記号の横に名前を表示します</string>
+    <string name="apply_accent_color_description">記号の色をランチャーの他の部分と揃えます</string>
+    <string name="corner_radius_description">四角から完全な丸まで</string>
+    <string name="qsb_hotseat_stroke_width_description">検索バーの周りの細い線</string>
+    <string name="search_outline_color_description">その線の色</string>
+    <string name="max_people_description">検索で表示する連絡先の最大数</string>
+    <string name="glass_tone_description">ガラスの色</string>
+    <string name="glass_transparency_description">ガラスを通して壁紙がどれだけ見えるか</string>
+    <string name="weather_description">ホーム画面、ウィジェット、検索用</string>
+    <string name="own_shape_same_corners_description">オフにすると、角ごとにサイズを設定できます</string>
+    <string name="font_italic_description">右に傾いた文字</string>
+    <string name="font_thickness_description">細字から太字まで</string>
+    <string name="font_width_description">狭い文字から幅の広い文字まで</string>
+    <string name="font_roundness_description">文字の端の丸み</string>
+    <string name="restore_part_home_description">ページ、アイコン、フォルダ、ウィジェット</string>
+    <string name="edit_menu_items_description">何もない場所を長押ししたときに表示される項目と順序を選択します</string>
+
+    <!-- At a Glance -->
+    <string name="glance_on_home_description">最初の行に表示されます。ウィジェットとして好きな場所に追加することもできます。</string>
+    <string name="glance_weather_place">天気の場所</string>
+    <string name="glance_weather_place_description">気温と雨の情報はこの場所のものです</string>
+    <string name="glance_widget_description">日付、天気、今起きていること</string>
+    <string name="glance_style">スタイル</string>
+    <string name="glance_style_description">日付、天気、その他の内容の並べ方</string>
+    <string name="glance_style_two_lines">2 行</string>
+    <string name="glance_style_one_line">1 行</string>
+    <string name="glance_style_clock">大きな時計</string>
+    <string name="glance_style_day">大きな日付</string>
+    <string name="glance_style_weather">大きな天気</string>
+    <string name="glance_rain">雨と雪</string>
+    <string name="glance_rain_description">数時間以内に降り始めるときと、やむときをお知らせします</string>
+    <!-- For example "Rain until 3:00 PM" -->
+    <string name="glance_rain_until">%2$s まで%1$s</string>
+    <!-- For example "Light rain at 3:00 PM" -->
+    <string name="glance_rain_from">%2$s から%1$s</string>
+    <string name="glance_rain_dry">その後は降りません</string>
+    <string name="glance_rain_chance">降水確率 %1$d%%</string>
+    <string name="glance_events">カレンダーの予定</string>
+    <string name="glance_events_description">次の予定を、開始の 3 時間前から表示します</string>
+    <string name="glance_event_now">進行中</string>
+    <string name="glance_event_untitled">予定</string>
+    <string name="glance_alarm">次のアラーム</string>
+    <string name="glance_alarm_description">14 時間以内に鳴るアラームがあれば、スワイプして確認できます</string>
+    <string name="glance_alarm_at">%1$s にアラーム</string>
+    <string name="glance_music_previous">前の曲</string>
+    <string name="glance_music_pause">一時停止</string>
+    <string name="glance_music_play">再生</string>
+    <string name="glance_music_next">次の曲</string>
+    <string name="glance_tips">ヒント</string>
+    <string name="glance_tip_setup">オンにした機能に許可が必要です</string>
+    <string name="glance_google_settings">Google の設定</string>
+    <string name="glance_access_title">スマートフォンでまだ許可されていません</string>
+    <string name="glance_access_calendar">ランチャーがカレンダーを読み取る必要があります。カレンダーの内容がスマートフォンの外に出ることはありません。</string>
+    <string name="glance_access_music">再生中の内容を確認するために、ランチャーが通知を参照する必要があります。</string>
+    <string name="glance_access_google">Google のウィジェットを一度許可する必要があります。ホーム画面には追加されません。</string>
+
+    <!-- Quick setup: ready-made launchers to start with -->
+    <string name="quick_setup_label">かんたん設定</string>
+    <string name="quick_setup_summary">グリッド、ドック、アプリドロワー、ジェスチャー、外観を一度に設定します</string>
+    <string name="preset_classic">クラシック</string>
+    <string name="preset_classic_description">おなじみの Android ランチャー。すっきりしていて、すばやく使えます。</string>
+    <string name="preset_sides">横にめくる</string>
+    <string name="preset_sides_description">ホーム画面でもアプリドロワーでも、ページをめくって使います。</string>
+    <string name="preset_liquid">リキッドガラス</string>
+    <string name="preset_liquid_description">壁紙をゆがめる透明なガラスと、用途別に整理されたアプリ。</string>
+    <string name="preset_minimal">ミニマル</string>
+    <string name="preset_minimal_description">時計といくつかの記号だけ。他のものはすべて 1 回のスワイプで開けます。</string>
+    <string name="preset_everything">すべてを手元に</string>
+    <string name="preset_everything_description">小さなアイコン、より多くのアプリの場所とジェスチャー。一度にたくさん使う方に。</string>
+    <string name="preset_large">大きくシンプル</string>
+    <string name="preset_large_description">読みやすく、タップしやすい設定。ご両親や祖父母、目が疲れている方に。</string>
+    <string name="preset_grid">アイコン %1$d \u00d7 %2$d、ドックに %3$d 個</string>
+    <string name="preset_drawer_list">横に文字の並んだ、すべてのアプリの長い一覧</string>
+    <string name="preset_dock_search">ドックの検索バー</string>
+    <string name="preset_own_icons">名前付きの、元の色のアイコン</string>
+    <string name="preset_drawer_pages">ページをめくるアプリドロワー</string>
+    <string name="preset_drawer_pill">アプリドロワーの下部にある小さな検索バー</string>
+    <string name="preset_free_dock">壁紙に直接置かれたドックのアイコン</string>
+    <string name="preset_drawer_categories">ゲームや写真などのグループに分かれたアプリドロワー</string>
+    <string name="preset_swipe_search">どこでも下にスワイプして検索</string>
+    <string name="preset_glass_dock">同じガラスのドック、フォルダ、ウィジェット、メニュー</string>
+    <string name="preset_no_names">名前や背景のない記号</string>
+    <string name="preset_clock">中央に細い文字の時刻</string>
+    <string name="preset_double_tap">ダブルタップで画面をオフ</string>
+    <string name="preset_two_search">ドックの 2 ページ目と、横に並んだ 2 つの検索バー</string>
+    <string name="preset_panel">画面の横のダイナミックパネル</string>
+    <string name="preset_multi_finger">3～5 本の指を使うジェスチャー</string>
+    <string name="preset_big_icons">大きなアイコン、名前、フォルダ</string>
+    <string name="preset_big_clock">大きな数字の時刻</string>
+    <string name="preset_locked">誤って動かないようにロックされたホーム画面</string>
+    <string name="preset_use">このセットアップを使う</string>
+    <string name="preset_done">設定が完了しました。ホーム画面をご覧ください</string>
+    <string name="preset_undo">前回のかんたん設定の前に戻す</string>
+    <string name="preset_undo_description">%1$s の時点の状態に戻します</string>
+    <string name="preset_undo_question">ホーム画面とすべての設定が、その時点の状態に戻ります。その後に変更した内容は失われます。ランチャーが再起動します。</string>
+    <string name="preset_parts">変更する項目</string>
+    <string name="preset_parts_footer">ドック、検索バー、アプリドロワーは常に変更されます。アプリ、フォルダ、ウィジェットは残り、後でこの画面から元に戻せます。</string>
+    <string name="preset_part_look">外観</string>
+    <string name="preset_part_look_description">色、ガラス、アイコンの形状、メニュー、フォント</string>
+    <string name="preset_part_wallpaper">壁紙</string>
+    <string name="preset_part_wallpaper_description">画像に表示されている壁紙。ダークテーマに合わせて変わります</string>
+    <string name="preset_part_grid">グリッド</string>
+    <string name="preset_part_grid_description">列数と行数。一部のアイコンの場所が変わることがあります。</string>
+    <string name="preset_part_gestures">ジェスチャー</string>
+    <string name="preset_part_gestures_description">スワイプ、ダブルタップ、ピンチ。オフにすると、現在のジェスチャーが残ります。</string>
+    <string name="layout_history_before_preset">かんたん設定の前に保存</string>
+
+    <!-- The setup guide for new users -->
+    <string name="welcome_again">設定ガイドを開く</string>
+    <string name="welcome_again_description">最初の手順を始めから順番に進めます</string>
+    <string name="welcome_position">ステップ %1$d / %2$d</string>
+    <string name="welcome_skip">スキップ</string>
+    <string name="welcome_hello">%1$s へようこそ</string>
+    <string name="welcome_hello_description">このスマートフォンを自分好みにしましょう。手順は少しだけです。後からすべて変更できます。</string>
+    <string name="welcome_start">始める</string>
+    <string name="welcome_home">ホーム画面</string>
+    <string name="welcome_home_description">アイコン、フォルダ、ウィジェットを取り込むか、新しいホーム画面から始めます。</string>
+    <string name="welcome_backup">バックアップがある</string>
+    <string name="welcome_backup_description">このランチャー、または Nova Launcher などの他のランチャーのもの</string>
+    <string name="welcome_fresh">新しく始める</string>
+    <string name="welcome_preset">セットアップを選択</string>
+    <string name="welcome_preset_description">スワイプしてすべて見られます。これは出発点にすぎません。各部分は後から個別に設定できます。</string>
+    <string name="welcome_keep">今のままにする</string>
+    <string name="welcome_access">Android で必要な許可</string>
+    <string name="welcome_access_description">すべて任意です。後から設定で許可することもできます。</string>
+    <string name="welcome_access_footer">ランチャーが参照する内容は、スマートフォンの外に出ません。</string>
+    <string name="welcome_default">デフォルトのホームアプリ</string>
+    <string name="welcome_default_description">ホームボタンを押したときや、アプリから上にスワイプしたときに開きます</string>
+    <string name="welcome_dots_description">新着があるアプリをアイコン上に表示します</string>
+    <string name="welcome_usage_description">より適切なアプリをサジェストし、使っていないアプリを見つけるために使います</string>
+    <string name="welcome_reports">新しいバージョンとクラッシュレポート</string>
+    <string name="welcome_reports_description">新しいバージョンがあるときの通知と、ランチャーがクラッシュしたときに共有できるレポート付きの通知</string>
+    <string name="welcome_allow">許可</string>
+    <string name="welcome_allowed">許可済み</string>
+    <string name="welcome_next">次へ</string>
+    <string name="welcome_moves">準備ができました</string>
+    <string name="welcome_moves_description">覚える操作はこれだけです。</string>
+    <string name="welcome_moves_footer">設定の「ジェスチャー」で、スワイプごとに別の操作を選択できます。設定の使い方ガイドには、さらにヒントがあります。</string>
+    <string name="welcome_move_up">その他の場所で上にスワイプ</string>
+    <string name="welcome_move_hold">何もない場所を長押し</string>
+    <string name="welcome_move_hold_description">ウィジェット、壁紙、テーマ、すべての設定</string>
+    <string name="welcome_move_icon">アイコンを長押し</string>
+    <string name="welcome_move_icon_description">アプリのショートカット、移動、名前の変更、アプリを隠す、ロック</string>
+    <string name="welcome_finish">ホーム画面へ移動</string>
+
+    <!-- Check-up -->
+    <string name="checkup_label">診断</string>
+    <string name="checkup_summary">スピードテスト、メモリ、負荷の大きい機能</string>
+    <string name="figure_unknown">まだ測定されていません</string>
+    <string name="figure_none">\u2013</string>
+    <string name="figure_seconds">%1$s 秒</string>
+    <string name="figure_start">起動</string>
+    <string name="figure_start_description">Android がランチャーを終了した後、すべてのアイコンを含むホーム画面が表示されるまでの時間</string>
+    <string name="figure_smoothness">滑らかさ</string>
+    <string name="figure_smoothness_description">前回のスピードテストで、時間どおりに表示された画面の割合</string>
+    <string name="figure_memory">メモリ</string>
+    <string name="figure_memory_description">ランチャーの現在の使用量。このスマートフォンの容量は %1$s です</string>
+    <string name="figure_work">処理の量</string>
+    <string name="figure_work_description">プロセッサを使用していた時間の割合。起動: %1$s</string>
+    <string name="figure_work_early">プロセッサを使用していた時間の割合。起動してから 10 分後に表示されます</string>
+    <string name="speed_test_label">スピードテスト</string>
+    <string name="speed_test_start">スピードテストを開始</string>
+    <string name="speed_test_description">約 15 秒間、自動でページをめくり、アプリドロワーとフォルダを開きます</string>
+    <string name="speed_test_footer">テスト中は画面に触れないでください。触れると停止します。たとえば、リキッドガラスありとなしで試すと、お使いのスマートフォンに合う設定がわかります。</string>
+    <string name="speed_test_running">スピードテスト中\u2026 停止するには画面に触れてください</string>
+    <string name="speed_tests_label">テストの記録</string>
+    <string name="speed_tests_footer">直近 %1$d 回のテストが保存されます。新しいテストを行うと、一番古いものが削除されます。</string>
+    <string name="speed_test_time">%1$s（%2$s）</string>
+    <string name="speed_test_with">オンの機能: %1$s</string>
+    <string name="speed_test_without">特別な機能はオフでした</string>
+    <string name="speed_test_delete">テストを削除: %1$s</string>
+    <string name="speed_tests_delete">すべてのテストを削除</string>
+    <string name="speed_tests_delete_question">すべてのテストの数値が削除されます。設定は変わりません。</string>
+    <string name="speed_test_pages">ページ</string>
+    <string name="speed_test_drawer">アプリドロワー</string>
+    <string name="speed_test_folders">フォルダ</string>
+    <string name="costs_label">負荷の大きい機能</string>
+    <string name="costs_footer">高速なスマートフォンでは、どれも問題ありません。動作が遅い、熱くなる、バッテリーの減りが速いと感じたら、ここから確認してください。</string>
+    <string name="costs_none">特にありません</string>
+    <string name="costs_none_description">電力やメモリを多く使う機能はオンになっていません</string>
+    <string name="cost_video">動画の壁紙</string>
+    <string name="cost_video_description">ホーム画面が表示されている間、常に電力を使います</string>
+    <string name="cost_live_wallpaper">ライブ壁紙</string>
+    <string name="cost_live_wallpaper_description">他のアプリのもので、ホーム画面が表示されている間、常に電力を使うことがあります</string>
+    <string name="cost_liquid_glass">リキッドガラス</string>
+    <string name="cost_liquid_glass_description">何かが動くとき、画面ごとの処理が最も多くなります。すりガラスの方が負荷が小さくなります</string>
+    <string name="cost_widgets">多数のウィジェット</string>
+    <string name="cost_widgets_description">メモリを使い、起動に少し長くかかります</string>
+    <string name="cost_panel">他のアプリでのダイナミックパネル</string>
+    <string name="cost_panel_description">他のアプリの使用中も、ランチャーがメモリに残ります</string>
+    <string name="cost_slow_animations">遅いアニメーション</string>
+    <string name="cost_slow_animations_description">ご自分で選択したものですが、ランチャーが実際より遅く感じられます</string>
+    <string name="code_label">Android による準備</string>
+    <string name="code_title">ランチャーのコード</string>
+    <string name="code_ready">準備ができています。Android が特によく使う部分を変換したため、ランチャーが速く起動します</string>
+    <string name="code_planned">まだ準備ができていません。スマートフォンの充電中で使用していないときに Android が自動で行い、その後はランチャーが速く起動します</string>
+    <string name="code_unknown">Android から情報が得られません</string>
+    <string name="checkup_share">数値を共有</string>
+    <string name="checkup_share_description">数値、バージョン、スマートフォンの機種を記した短いテキストです。ご自分やアプリに関する情報は含まれません</string>
+
+    <!-- Easy to see and use -->
+    <string name="ease_label">見やすく使いやすく</string>
+    <string name="ease_summary">大きなアイコン、単色の背景、少ない動き、スクリーン リーダー</string>
+    <string name="ease_see">見る</string>
+    <string name="ease_size">アイコンと名前のサイズ</string>
+    <string name="ease_size_description">ホーム画面、ドック、フォルダ、アプリドロワーに、スペースの許す範囲で適用されます。場所ごとに選択したサイズは保持されます</string>
+    <string name="ease_grid_description">列数を減らすと、大きなアイコンと名前のためのスペースが増えます</string>
+    <string name="ease_size_normal">標準</string>
+    <string name="ease_size_large">大</string>
+    <string name="ease_size_very_large">特大</string>
+    <string name="ease_bold">太字の名前</string>
+    <string name="ease_bold_description">どのフォントでも、アプリとフォルダの名前を太くします</string>
+    <string name="ease_solid">単色の背景</string>
+    <string name="ease_solid_description">すべての後ろをガラスではなく 1 色にします。ガラスの設定は保持され、オフにすると元に戻ります</string>
+    <string name="ease_solid_is_on">この設定がオンのため、ガラスや透明の効果は表示されません</string>
+    <string name="ease_move">動き</string>
+    <string name="ease_motion">動きを減らす</string>
+    <string name="ease_motion_description">ページ、フォルダ、メニュー、アプリドロワー、アプリが、飛んだり跳ねたり拡大したりする代わりに、フェードで表示されます。壁紙は動きません</string>
+    <string name="ease_touch">タッチ</string>
+    <string name="ease_buttons">スワイプの代わりにボタンを使う</string>
+    <string name="ease_buttons_description">ページのドットの横にある丸いボタンで、検索とアプリドロワーを開けます。ダイナミックパネルを使っている場合は、それも開けます</string>
+    <string name="ease_gestures_description">ホーム画面のダブルタップなど、タップにもスワイプと同じ操作を割り当てられます</string>
+    <string name="ease_reader">スクリーン リーダー</string>
+    <string name="ease_reader_footer">これらの操作は、スクリーン リーダーの操作用メニューにあります。TalkBack では、3 本の指でタップしてメニューを開き、「操作」を選択します。</string>
+    <string name="ease_reader_state">スクリーン リーダー</string>
+    <string name="ease_reader_on">現在オンです</string>
+    <string name="ease_reader_off">現在オフです</string>
+    <string name="ease_reader_home">ホーム画面の空いている場所</string>
+    <string name="ease_reader_home_description">検索、アプリドロワー、ダイナミックパネル、ウィジェット、壁紙、設定の操作です。スワイプは一切必要ありません</string>
+    <string name="ease_reader_icons">アイコン、フォルダ、ウィジェット</string>
+    <string name="ease_reader_icons_description">移動、フォルダの作成、サイズの変更、削除、メニューを開く操作です</string>
+    <string name="ease_android">Android の設定</string>
+    <string name="ease_android_description">スマートフォン全体のスクリーン リーダー、文字サイズ、コントラスト、拡大</string>
+
+    <!-- The guide in the settings. Each line of the steps gets a number -->
+    <string name="guide_label">使い方ガイド</string>
+    <string name="guide_summary">ランチャーでできることと、その方法</string>
+    <string name="guide_moves">最も大切な操作</string>
+    <string name="guide_moves_change">別の操作を選択</string>
+    <string name="guide_open">開く: %1$s</string>
+    <string name="guide_home_app">ホームアプリ</string>
+    <string name="guide_look">自分好みにする</string>
+    <string name="guide_themes">1 回のタップで新しい外観に</string>
+    <string name="guide_themes_summary">既製テーマ、ランダムテーマ、そして自分の壁紙から作るテーマ</string>
+    <string name="guide_themes_steps">テーマをタップして確認し、「このテーマを使う」をタップします。アプリとウィジェットの場所は変わりません。\n「ランダムテーマ」では、「シャッフル」をタップするたびに新しいテーマができます。\n「壁紙から作るテーマ」は、自分の画像に合う色を見つけます。\n以前の外観の方がよければ、「元に戻す」をタップします。</string>
+    <string name="guide_pages">ページを追加、移動、隠す</string>
+    <string name="guide_pages_summary">ページ管理にすべてのページが一度に表示されます</string>
+    <string name="guide_pages_steps">ホーム画面の何もない場所を長押しして「ページ管理」をタップします。\nページを長押しすると移動できます。ページの下で、隠す、削除する、ホームボタンで開くページにする、を選べます。\nアイコンの場所を増やすには、列数と行数を増やします。</string>
+    <string name="guide_folders">フォルダと大きなアイコン</string>
+    <string name="guide_folders_summary">大きなフォルダのアプリは 1 回のタップで開きます</string>
+    <string name="guide_folders_steps">アプリを別のアプリの上にドラッグすると、フォルダができます。\nフォルダを長押しして「サイズ」をタップすると、大きく、横長、または縦長にできます。アプリでも同じです。\n同じメニューの「カスタマイズ」では、名前と、開いたフォルダと一緒に表示するウィジェットを設定できます。</string>
+    <string name="guide_icons">アイコンを変更</string>
+    <string name="guide_icons_summary">1 つのアプリ、またはすべてのアプリ</string>
+    <string name="guide_icons_steps">アプリを長押しして「カスタマイズ」をタップし、「アイコンを変更」をタップします。\nすべてのアプリを一度に変更するには、アイコンパック、形状、またはテーマの色のアイコンを選択します。</string>
+    <string name="guide_widgets">ウィジェットとスタック</string>
+    <string name="guide_widgets_summary">1 つの場所に複数のウィジェットを置けます</string>
+    <string name="guide_widgets_steps">ホーム画面の何もない場所を長押しして「ウィジェット」をタップします。\nウィジェットを長押しすると、編集、サイズ変更、削除ができます。\n同じメニューの「ウィジェットを重ねる」をタップすると、同じ場所にウィジェットを追加できます。左右にスワイプして切り替えます。</string>
+    <string name="guide_glass">ガラス</string>
+    <string name="guide_glass_summary">ドック、フォルダ、ウィジェット、メニューを、透明、すりガラス、リキッドガラスに</string>
+    <string name="guide_glass_steps">「すべて同じ外観にする」をオンにすると、すべてが同じガラスになります。\n1 つのウィジェットだけ除外するには、長押しして「ガラスをオフにする」をタップします。</string>
+    <string name="guide_quick">毎日をもっとすばやく</string>
+    <string name="guide_search">何でも検索</string>
+    <string name="guide_search_summary">アプリ、連絡先、ファイル、設定、計算、コマンド</string>
+    <string name="guide_search_steps">検索を開いて入力を始めます。入力する前には、最近使ったアプリが表示されます。\nキーボードの Enter キーで、最も一致する結果が開きます。\n「タイマー 10」、「母に電話」、「12*7」などをお試しください。</string>
+    <string name="guide_panel">ダイナミックパネル</string>
+    <string name="guide_panel_summary">お気に入りのアプリを画面の横に</string>
+    <string name="guide_panel_steps">オンにして、パネルの内容を選択します。\n画面の横のハンドルから内側にスワイプすると開きます。\n「他のアプリでも使う」をオンにすると、どこからでも開けます。</string>
+    <string name="guide_icon_menu">1 つのアイコンをもっと活用</string>
+    <string name="guide_icon_menu_summary">スワイプ、アプリのペア、ロック</string>
+    <string name="guide_icon_menu_steps">アプリを長押しして「カスタマイズ」をタップします。アイコンをスワイプしたときの操作を選択したり、アプリをロックしたり隠したりできます。\n同じメニューの「アプリのペア」では、2 つのアプリを並べて開くアイコンを作成できます。\nこのメニューの内容は自分で選択できます。</string>
+    <string name="guide_modes">モード</string>
+    <string name="guide_modes_summary">仕事、車、夜などに合わせた別のホーム画面</string>
+    <string name="guide_modes_steps">「モードを追加」をタップし、そのホーム画面を好きなように並べます。もう一方のホーム画面は変わりません。\n自動で始まるタイミングを選択します。設定した時間、Bluetooth デバイスへの接続中、Wi-Fi ネットワークへの接続中から選べます。</string>
+    <string name="guide_glance">日付と天気</string>
+    <string name="guide_glance_summary">最初のページの上部に表示されます</string>
+    <string name="guide_glance_steps">天気、予定、アラーム、音楽など、表示したいものをオンにします。\n「天気の場所」をタップして、お住まいの市区町村を選択します。\nスタイル、サイズ、位置は自由に選べます。</string>
+    <string name="guide_safe">データを守る</string>
+    <string name="guide_backup">すべてを保存</string>
+    <string name="guide_backup_summary">1 つのファイルに、手動または自動で</string>
+    <string name="guide_backup_steps">「バックアップを作成」で、ホーム画面、設定、壁紙を保存します。\n「フォルダにバックアップ」は自動で保存し、最新の 5 件を保持します。</string>
+    <string name="guide_new_phone">新しいスマートフォンに移行</string>
+    <string name="guide_new_phone_summary">ホーム画面も一緒に移行できます</string>
+    <string name="guide_new_phone_steps">古いスマートフォンでバックアップを作成し、ファイルを新しいスマートフォンに送ります。\n新しいスマートフォンにランチャーをインストールします。最初の手順で「バックアップがある」をタップし、ファイルを選択します。\nまだインストールされていないアプリは、灰色のアイコンで表示されます。タップするとアプリをインストールできます。</string>
+    <string name="guide_earlier">間違えた操作を元に戻す</string>
+    <string name="guide_earlier_summary">直近 20 件のホーム画面が保存されています</string>
+    <string name="guide_earlier_steps">アイコン、ウィジェット、またはページ全体がなくなりましたか？その前のホーム画面を選択してください。</string>
+    <string name="guide_help">うまく動作しないとき</string>
+    <string name="guide_restricted">Android が権限をブロックする</string>
+    <string name="guide_restricted_summary">「制限付き設定」と表示される、またはスイッチが灰色のまま</string>
+    <string name="guide_restricted_steps">メッセージが表示されるように、一度スイッチをオンにしてみます。\n下のボタンでアプリ情報を開きます。上部のその他アイコン（点が 3 つ並んだもの）をタップし、「制限付き設定を許可」をタップします。\n前の画面に戻り、スイッチをオンにします。</string>
+    <string name="guide_no_glass">ガラスが普通の色に見える</string>
+    <string name="guide_no_glass_summary">壁紙を参照できていません</string>
+    <string name="guide_no_glass_steps">必要な許可がない場合は、ガラスのページに表示されます。タップして許可してください。\nAndroid はライブ壁紙を他のアプリに表示しません。代わりに画像をお使いください。</string>
+    <string name="guide_no_dots">アイコンにドットが表示されない</string>
+    <string name="guide_no_dots_summary">通知へのアクセスが必要です</string>
+    <string name="guide_no_dots_steps">ランチャーの通知へのアクセスをオンにします。\n1 つのアプリだけにドットが表示されない場合は、アプリ情報で通知が許可されているか確認してください。</string>
+    <string name="guide_no_feed">左側のページにニュースが表示されない</string>
+    <string name="guide_no_feed_summary">ニュースを表示できるアプリは Google が決めています</string>
+    <string name="guide_no_feed_steps">Google は、スマートフォンに最初から入っているランチャーにのみ、ホーム画面のすぐ横に Discover を表示することを許可しています。そのため、代わりに Google アプリが開きます。\nこのページには、情報ページや別のアプリを選択することもできます。</string>
+    <string name="guide_other_home">元のホーム画面に戻ってしまった</string>
+    <string name="guide_other_home_summary">別のランチャーがホームアプリになっています</string>
+    <string name="guide_other_home_steps">スマートフォンの設定で、ホームアプリとして Ultimate Launcher を選択します。</string>
+    <string name="guide_slow">ランチャーが遅い、または動かなくなった</string>
+    <string name="guide_slow_summary">負荷の大きい機能を確認してください</string>
+    <string name="guide_slow_steps">診断では、動作の滑らかさを測定し、オフにできる機能をお知らせします。\nフリーズした後は、診断の「問題レポートを共有」をタップしてください。アプリ、フォルダ、メッセージは含まれません。</string>
+</resources>

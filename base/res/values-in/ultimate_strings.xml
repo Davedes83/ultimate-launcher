@@ -1,0 +1,1851 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Texts of Ultimate Launcher's own features -->
+<resources>
+    <!-- Search -->
+    <string name="recent_apps_label">Aplikasi terbaru</string>
+    <string name="recent_apps_usage_access_title">Lihat semua aplikasi terbaru</string>
+    <string name="recent_apps_usage_access_subtitle">Ketuk untuk mengaktifkan akses penggunaan</string>
+    <string name="recent_apps_usage_access_description">Tanpa akses penggunaan, hanya aplikasi yang dibuka dari peluncur yang ditampilkan</string>
+    <string name="recent_apps_rows">Baris aplikasi terbaru</string>
+
+    <!-- Gestures -->
+    <string name="gesture_pinch_in">Cubit ke dalam</string>
+    <string name="gesture_pinch_out">Cubit ke luar</string>
+    <string name="action_home_menu">Buka menu layar utama</string>
+    <string name="action_launcher_settings">Buka setelan peluncur</string>
+
+    <!-- Home screen scroll effects -->
+    <string name="page_effect_label">Efek scroll</string>
+    <string name="page_effect_slide">Geser</string>
+    <string name="page_effect_cube">Kubus</string>
+    <string name="page_effect_stack">Tumpukan kartu</string>
+    <string name="page_effect_zoom">Zoom</string>
+    <string name="page_effect_fade">Memudar</string>
+    <string name="page_effect_tilt">Miring</string>
+    <string name="page_effect_flip">Balik</string>
+    <string name="page_effect_wheel">Roda</string>
+    <string name="page_effect_accordion">Akordeon</string>
+
+    <!-- App drawer order -->
+    <string name="drawer_sort_label">Urutkan aplikasi menurut</string>
+    <string name="drawer_sort_name">Nama (A ke Z)</string>
+    <string name="drawer_sort_name_reversed">Nama (Z ke A)</string>
+    <string name="drawer_sort_most_used">Paling sering digunakan</string>
+    <string name="drawer_sort_last_installed">Terbaru lebih dulu</string>
+    <string name="drawer_sort_last_updated">Terakhir diupdate</string>
+    <string name="drawer_sort_usage_access_description">Aktifkan akses penggunaan untuk mengurutkan menurut waktu yang dihabiskan di setiap aplikasi. Sebelum itu, aplikasi yang paling sering dibuka dari peluncur muncul lebih dulu.</string>
+
+    <!-- Animations -->
+    <string name="animations_label">Animasi</string>
+    <string name="animation_speed_label">Kecepatan animasi</string>
+    <string name="animation_speed_very_fast">Sangat cepat</string>
+    <string name="animation_speed_fast">Cepat</string>
+    <string name="animation_speed_normal">Normal</string>
+    <string name="animation_speed_slow">Lambat</string>
+    <string name="animation_speed_very_slow">Sangat lambat</string>
+
+    <!-- Settings home -->
+    <string name="usage_access_label">Akses penggunaan</string>
+    <string name="crash_notifications_tip">Ketuk untuk mengizinkan notifikasi, agar Anda tahu saat ada versi baru dan mendapat laporan jika peluncur error</string>
+
+    <!-- Usage access steps -->
+    <string name="usage_access_reason">Dengan akses penggunaan, pencarian dapat menampilkan semua aplikasi yang baru Anda gunakan, dan laci aplikasi dapat mengurutkan menurut yang paling sering digunakan. Informasi ini tetap berada di ponsel Anda.</string>
+    <string name="usage_access_on">Akses penggunaan aktif. Anda dapat kembali sekarang.</string>
+    <string name="usage_access_step_switch">Aktifkan akses penggunaan</string>
+    <string name="usage_access_step_switch_description">Ketuk tombol akses di layar berikutnya</string>
+    <string name="usage_access_blocked">Jika Android menyatakan akses ditolak</string>
+    <string name="usage_access_step_app_info">1. Buka info aplikasi</string>
+    <string name="usage_access_step_app_info_description">Ketuk tiga titik di kanan atas, lalu \u201cIzinkan setelan terbatas\u201d. Tiga titik itu baru muncul setelah Anda mencoba tombol akses satu kali.</string>
+    <string name="usage_access_step_retry">2. Coba lagi tombol aksesnya</string>
+    <string name="usage_access_step_retry_description">Sekarang berfungsi, dan Anda hanya perlu melakukannya sekali</string>
+
+    <!-- Widget popups -->
+    <string name="action_widget">Tampilkan widget</string>
+    <string name="action_widget_named">Tampilkan widget: %1$s</string>
+    <string name="pick_widget">Pilih widget</string>
+    <string name="widget_size_in_cells">%1$d \u00d7 %2$d</string>
+    <string name="show_widget_not_found">Widget ini tidak tersedia lagi</string>
+
+    <!-- Info page -->
+    <string name="action_info_page">Buka halaman info</string>
+    <string name="info_page_alarm">Alarm berikutnya</string>
+    <string name="info_page_no_alarm">Tidak ada alarm</string>
+    <string name="info_page_battery">Baterai %1$d%%</string>
+    <string name="info_page_battery_details">%1$s, %2$d \u00b0C</string>
+    <string name="info_page_charging">Mengisi daya</string>
+    <string name="info_page_charged">Terisi penuh</string>
+    <string name="info_page_not_charging">Tidak mengisi daya</string>
+    <string name="info_page_storage">Penyimpanan</string>
+    <string name="info_page_memory">Memori</string>
+    <string name="info_page_free">%1$s kosong dari %2$s</string>
+    <string name="info_page_screen_time">Waktu pemakaian hari ini: %1$s</string>
+    <plurals name="info_page_opens">
+        <item quantity="other">Aplikasi dibuka %d kali</item>
+    </plurals>
+    <string name="info_page_screen_time_off">Waktu pemakaian hari ini</string>
+    <string name="info_page_screen_time_off_description">Ketuk untuk mengizinkan akses penggunaan. Informasi ini tetap berada di ponsel Anda.</string>
+    <string name="duration_minutes">%1$d mnt</string>
+    <string name="duration_hours_minutes">%1$d j %2$d mnt</string>
+
+    <!-- Notifications widget -->
+    <string name="notifications_widget_label">Notifikasi</string>
+    <string name="notifications_widget_description">Notifikasi terbaru Anda di layar utama. Ketuk salah satu untuk membukanya.</string>
+    <string name="notifications_widget_empty">Tidak ada notifikasi</string>
+    <string name="notifications_widget_no_access">Ketuk untuk mengizinkan akses notifikasi</string>
+    <string name="notifications_widget_dismiss">Tutup</string>
+
+    <!-- Widgets in folders -->
+    <string name="folder_widget_label">Widget</string>
+    <string name="folder_widget_description">Pilih widget untuk ditampilkan bersama folder yang terbuka</string>
+    <string name="folder_widget_remove">Jangan tampilkan widget</string>
+
+    <!-- The menu of a widget -->
+    <string name="widget_edit">Edit</string>
+
+    <!-- Widget stacks -->
+    <string name="recent_wallpaper">Wallpaper terbaru %1$d</string>
+    <string name="wallpaper_error">Ponsel Anda tidak mengizinkan wallpaper lain</string>
+    <string name="stack_widgets">Tumpuk widget</string>
+    <string name="stack_widgets_settings">Widget ini meminta setelannya sekali lagi, untuk tempatnya di tumpukan</string>
+    <string name="widget_stack_label">Tumpukan widget</string>
+    <string name="widget_stack_description">Beberapa widget di satu tempat. Geser ke samping untuk berpindah.</string>
+    <string name="widget_stack_empty">Ketuk untuk menambahkan widget</string>
+    <string name="widget_stack_widgets">Widget</string>
+    <string name="widget_stack_add">Tambahkan widget</string>
+    <string name="widget_stack_add_description">Anda dapat menaruh sebanyak mungkin di tempat yang sama</string>
+    <string name="widget_stack_remove">Hapus %1$s</string>
+    <string name="widget_stack_rotation">Ganti widget secara otomatis</string>
+    <string name="widget_stack_rotation_description">Kapan widget berikutnya muncul tanpa digeser</string>
+    <string name="widget_stack_rotation_off">Tidak pernah</string>
+    <string name="widget_stack_rotation_on_return">Setiap kali Anda kembali ke layar utama</string>
+    <string name="widget_stack_rotation_timer">Setiap 30 detik</string>
+    <string name="widget_stack_position">Widget %1$d dari %2$d</string>
+    <string name="widget_stack_next">Widget berikutnya</string>
+    <string name="widget_stack_previous">Widget sebelumnya</string>
+    <string name="widget_stack_edit">Edit tumpukan</string>
+    <string name="widget_not_available">Widget ini tidak tersedia lagi</string>
+
+    <!-- App drawer tabs, letters and categories -->
+    <string name="drawer_navigation_heading">Menemukan aplikasi</string>
+    <string name="drawer_pages_label">Halaman berdampingan</string>
+    <string name="drawer_pages_description">Geser ke kiri atau kanan dari halaman ke halaman, bukan scroll ke atas dan ke bawah</string>
+    <string name="drawer_tabs_label">Tampilkan folder sebagai tab</string>
+    <string name="drawer_tabs_description">Folder atau kategori laci menjadi tab di bagian bawah. Geser ke samping untuk berganti tab.</string>
+    <string name="drawer_tab_all">Semua</string>
+    <string name="drawer_letters_label">Huruf di tepi</string>
+    <string name="drawer_letters_description">Geser ibu jari pada huruf untuk melompat di antara aplikasi. Berfungsi jika aplikasi diurutkan menurut nama.</string>
+    <string name="drawer_folders_by_category">Kelompokkan aplikasi ke folder</string>
+    <string name="drawer_folders_by_category_description">Membuat satu folder untuk setiap kategori. Anda dapat mengubah foldernya setelah itu.</string>
+    <string name="drawer_folders_by_category_confirmation">Aplikasi yang belum berada di folder akan dikelompokkan menurut kategori. Ini dilakukan di ponsel Anda. Folder buatan Anda tidak berubah.</string>
+    <plurals name="drawer_folders_by_category_done">
+        <item quantity="other">%d aplikasi dikelompokkan</item>
+    </plurals>
+
+    <!-- The layouts of the app drawer -->
+    <string name="drawer_search_place">Posisi</string>
+    <string name="drawer_search_bottom">Bilah kecil di bawah</string>
+    <string name="drawer_search_top">Di atas</string>
+    <string name="drawer_search_hidden">Disembunyikan</string>
+    <string name="drawer_search_like_dock">Ikon yang sama seperti di Dock</string>
+    <string name="drawer_search_like_dock_description">Menampilkan logo dan tombol bilah pencarian di Dock</string>
+    <string name="drawer_search_finds">Yang ditemukan pencarian</string>
+    <string name="drawer_layout_label">Tata letak</string>
+    <string name="drawer_layout_list">Semua aplikasi</string>
+    <string name="drawer_layout_categories">Kategori</string>
+    <string name="drawer_folder">Folder</string>
+    <string name="drawer_folder_apps">Pilih aplikasi</string>
+    <string name="drawer_folder_choice">Di folder laci aplikasi mana aplikasi ini akan ditaruh?</string>
+    <string name="drawer_folder_to_home">Tambahkan ke layar utama</string>
+    <string name="drawer_folder_on_home">Folder ada di layar utama Anda</string>
+    <string name="category_label">Kategori</string>
+    <string name="category_choice">Di mana aplikasi ini akan ditaruh di laci aplikasi?</string>
+    <string name="categories_label">Aplikasi di setiap kategori</string>
+    <string name="categories_reset">Urungkan perubahan saya</string>
+    <string name="category_automatic">Aplikasi baru mendapat tempatnya secara otomatis. Ini dilakukan di ponsel Anda, dan tidak ada yang dikirim ke mana pun.</string>
+    <string name="categories_per_row">Kategori per baris</string>
+    <string name="category_new_label">Tampilkan aplikasi baru</string>
+    <string name="category_new_description">Aplikasi yang Anda instal dalam 30 hari terakhir mendapat petak tersendiri di bagian atas.</string>
+    <string name="category_new">Baru</string>
+    <string name="category_social">Sosial</string>
+    <string name="category_work">Kerja dan catatan</string>
+    <string name="category_photos">Foto</string>
+    <string name="category_video">Video</string>
+    <string name="category_music">Musik dan audio</string>
+    <string name="category_games">Game</string>
+    <string name="category_money">Uang</string>
+    <string name="category_shopping">Belanja dan makanan</string>
+    <string name="category_travel">Perjalanan</string>
+    <string name="category_health">Kesehatan dan olahraga</string>
+    <string name="category_reading">Berita dan buku</string>
+    <string name="category_learning">Belajar</string>
+    <string name="category_home">Rumah dan keluarga</string>
+    <string name="category_tools">Alat</string>
+    <string name="category_other">Lainnya</string>
+    <string name="all_on_home_label">Tanpa laci aplikasi</string>
+    <string name="all_on_home_description">Menaruh semua aplikasi di layar utama, dalam satu folder untuk setiap kategori. Geser ke atas untuk membuka pencarian. Layar utama Anda yang biasa kembali saat ini dinonaktifkan.</string>
+
+    <!-- Nicknames -->
+    <string name="app_nicknames_label">Nama panggilan untuk pencarian</string>
+    <string name="app_nicknames_example">Misalnya: ff, browser</string>
+
+    <!-- Earlier layouts and scheduled backups -->
+    <string name="layout_history_label">Layar utama sebelumnya</string>
+    <string name="layout_history_subtitle">Kembalikan layar utama seperti sebelum ada perubahan</string>
+    <string name="layout_history_description">Salinan disimpan di ponsel ini setiap kali Anda mengubah ikon, widget, atau folder. 20 salinan terbaru disimpan.</string>
+    <string name="layout_history_empty">Belum ada yang disimpan. Salinan disimpan beberapa detik setelah Anda mengubah sesuatu dan meninggalkan layar utama.</string>
+    <string name="layout_history_before_restore">Disimpan sebelum memulihkan cadangan</string>
+    <string name="layout_history_before_delete">Disimpan sebelum menghapus halaman</string>
+    <string name="backup_create_description">Simpan layar utama, setelan, dan wallpaper dalam satu file</string>
+    <string name="backup_restore_description">Dari file peluncur ini</string>
+    <string name="backup_unreadable">File ini tidak berisi cadangan yang dapat dibaca peluncur</string>
+    <string name="other_launcher_restore">Pulihkan dari peluncur lain</string>
+    <string name="other_launcher_restore_description">Bawa layar utama Anda dari One UI, Nova Launcher, dan lainnya</string>
+    <string name="other_launcher_from_backup">Dari file cadangan</string>
+    <string name="other_launcher_create">Buat cadangan di peluncur Anda yang lain</string>
+    <string name="other_launcher_create_description">Cari \u201cCadangan\u201d atau \u201cEkspor\u201d di setelannya, lalu simpan filenya di ponsel ini.</string>
+    <string name="other_launcher_choose">Pilih cadangan</string>
+    <string name="other_launcher_choose_description">Anda melihat isinya sebelum ada yang berubah.</string>
+    <string name="other_launcher_what">Membawa halaman, folder, widget, dan Dock Anda. Setelan Anda di sini tidak berubah.</string>
+    <string name="other_launcher_works_with">Mendukung</string>
+    <string name="other_launcher_nova">Juga mengambil alih paket ikon, jika ada di ponsel ini</string>
+    <string name="other_launcher_others">Peluncur yang dibuat dari peluncur bawaan Android</string>
+    <string name="other_launcher_others_description">Banyak peluncur menyimpan layar utama dengan cara yang sama. Coba saja file Anda. Jika tidak dapat dibaca, tidak ada yang berubah.</string>
+
+    <!-- Copying the home screen of another launcher from the screen. For example: Copy from One UI Home -->
+    <string name="copy_screen_title">Salin dari %1$s</string>
+    <string name="copy_screen_from">Dari peluncur di ponsel ini</string>
+    <string name="copy_screen_from_description">Menyalin layar utamanya persis seperti sekarang. Anda tidak memerlukan cadangan.</string>
+    <!-- The name in the accessibility settings of the phone -->
+    <string name="copy_screen_label">Salin layar utama</string>
+    <string name="copy_screen_service_description">Membaca layar utama peluncur lain satu kali agar Ultimate Launcher dapat menyalinnya. Halamannya dibalik dan foldernya dibuka secara otomatis.\n\nIni hanya bekerja setelah Anda memilih peluncur di Ultimate Launcher, di \u201cPulihkan dari peluncur lain\u201d. Layanan ini nonaktif sendiri begitu selesai. Yang dibaca tetap berada di ponsel Anda.</string>
+    <string name="copy_screen_steps">Cara kerjanya</string>
+    <string name="copy_screen_step_access">1. Aktifkan aksesnya</string>
+    <!-- %1$s is the name in the accessibility settings -->
+    <string name="copy_screen_step_access_description">Android membuka setelan aksesibilitasnya. Pilih \u201c%1$s\u201d di sana, lalu aktifkan. Di ponsel Samsung, ini ada di \u201cAplikasi terinstal\u201d.</string>
+    <string name="copy_screen_step_wait">2. Tunggu sebentar</string>
+    <string name="copy_screen_step_wait_description">%1$s terbuka. Halamannya berganti dan foldernya terbuka sendiri. Jangan sentuh layar sampai selesai.</string>
+    <string name="copy_screen_step_check">3. Lihat yang ditemukan</string>
+    <string name="copy_screen_step_check_description">Tidak ada yang berubah sebelum Anda mengetuk \u201cPulihkan\u201d. Aksesnya nonaktif sendiri.</string>
+    <string name="copy_screen_private">Aplikasi, folder, widget, dan Dock disalin. Pintasan ke kontak atau situs tidak disalin. Semuanya tetap berada di ponsel ini.</string>
+    <string name="copy_screen_start">Buka setelan aksesibilitas</string>
+    <string name="copy_screen_running">Menyalin %1$s</string>
+    <string name="copy_screen_wait">Jangan sentuh layar</string>
+    <string name="copy_screen_stop">Hentikan</string>
+    <string name="copy_screen_stopped">Anda menghentikannya, jadi tidak ada yang disalin dari %1$s.</string>
+    <string name="copy_screen_nothing">Tidak ada yang dapat dibaca dari %1$s. Coba lagi, dan jangan sentuh layar selama proses.</string>
+    <string name="copy_screen_missing">Jika ada yang kurang</string>
+    <string name="copy_screen_report">Bagikan laporan</string>
+    <string name="copy_screen_report_description">Teks berisi nama dan posisi semua yang ada di layar utama tersebut. Tidak ada isi widget Anda di dalamnya.</string>
+    <string name="backup_part_home">Layar utama dan setelan</string>
+    <string name="backup_part_home_description">Juga mode, tema, folder, ikon buatan sendiri, dan font Anda</string>
+    <string name="backup_live_wallpaper">Wallpaper animasi dari aplikasi lain tidak dapat disimpan</string>
+    <string name="backup_wallpaper_access">Peluncur belum dapat melihat wallpaper Anda</string>
+    <string name="backup_wallpaper_access_description">Jadi peluncur tidak dapat menyimpannya. Android hanya menampilkan wallpaper ke aplikasi yang memiliki akses ke semua file.</string>
+    <string name="backup_private">Cadangan menunjukkan aplikasi mana yang Anda gunakan, jadi bagikan hanya kepada orang yang Anda percaya.</string>
+    <string name="backup_save">Simpan ke file</string>
+    <string name="backup_share">Bagikan</string>
+    <string name="backup_unknown_time">Cadangan</string>
+    <!-- For example: Home screen of Nova Launcher -->
+    <string name="backup_from">Layar utama %1$s</string>
+    <string name="backup_from_other">Layar utama peluncur lain</string>
+    <!-- For example: Pixel 9, version 0.16.0 -->
+    <string name="backup_origin">%1$s, versi %2$s</string>
+    <string name="backup_part_other">Layar utama</string>
+    <string name="backup_part_other_description">Halaman, folder, widget, dan Dock. Setelan Anda tidak berubah.</string>
+    <string name="backup_without_wallpaper">Cadangan ini tidak memiliki wallpaper</string>
+    <string name="backup_restore_undo">Peluncur dimulai ulang. Layar utama Anda saat ini disimpan lebih dulu di \u201cLayar utama sebelumnya\u201d.</string>
+    <string name="backup_restoring">Memulihkan\u2026</string>
+    <string name="backup_too_new">Cadangan ini berasal dari versi peluncur yang lebih baru. Update peluncur terlebih dahulu.</string>
+    <string name="backup_missing_apps_description">Tinggalkan ikon abu-abu di tempatnya. Ketuk ikon itu untuk menginstal aplikasinya.</string>
+    <plurals name="backup_missing_apps">
+        <item quantity="other">%d aplikasi tidak ada di ponsel ini</item>
+    </plurals>
+    <plurals name="backup_pages">
+        <item quantity="other">%d halaman</item>
+    </plurals>
+    <plurals name="backup_apps">
+        <item quantity="other">%d aplikasi</item>
+    </plurals>
+    <plurals name="backup_folders">
+        <item quantity="other">%d folder</item>
+    </plurals>
+    <plurals name="backup_widgets">
+        <item quantity="other">%d widget</item>
+    </plurals>
+    <plurals name="widget_stack_missing">
+        <item quantity="other">%d widget dari cadangan Anda tidak ada</item>
+    </plurals>
+    <string name="widget_stack_missing_description">Android bertanya kepada Anda sebelum peluncur dapat menambahkannya.</string>
+    <string name="widget_stack_missing_add">Tambahkan</string>
+    <string name="scheduled_backup_heading">Pencadangan otomatis</string>
+    <string name="scheduled_backup_label">Cadangkan ke folder</string>
+    <string name="scheduled_backup_description">Menyimpan semuanya secara otomatis, sehingga Anda selalu punya cadangan terbaru</string>
+    <string name="scheduled_backup_off">Nonaktif</string>
+    <string name="scheduled_backup_daily">Setiap hari</string>
+    <string name="scheduled_backup_weekly">Setiap minggu</string>
+    <string name="scheduled_backup_folder">Folder</string>
+    <string name="scheduled_backup_no_folder">Ketuk untuk memilih tempat menyimpan cadangan</string>
+    <string name="scheduled_backup_folder_lost">Peluncur tidak dapat menggunakan folder ini lagi. Ketuk untuk memilihnya kembali.</string>
+    <string name="scheduled_backup_now">Cadangkan sekarang</string>
+    <string name="scheduled_backup_running">Mencadangkan\u2026</string>
+    <string name="scheduled_backup_last">Pencadangan terakhir: %1$s. 5 cadangan terbaru disimpan.</string>
+    <string name="scheduled_backup_never">Belum ada cadangan. 5 cadangan terbaru disimpan.</string>
+    <string name="scheduled_backup_failed">Tidak dapat menyimpan cadangan</string>
+
+    <!-- Modes -->
+    <string name="modes_label">Mode</string>
+    <string name="modes_summary">Layar utama yang berbeda untuk kerja, rumah, mobil, dan lainnya</string>
+    <string name="modes_description">Setiap mode memiliki ikon, widget, folder, dan Dock sendiri. Jika lebih dari satu cocok pada saat yang sama, yang pertama dalam daftar akan digunakan. Tarik untuk mengubah urutannya.</string>
+    <string name="modes_edit">Siapkan mode</string>
+    <string name="mode_first_name">Normal</string>
+    <string name="mode_add">Tambahkan mode</string>
+    <string name="mode_add_copy">Salin layar utama ini</string>
+    <string name="mode_add_empty">Hanya Dock</string>
+    <string name="mode_name">Nama</string>
+    <string name="mode_in_use">Sedang digunakan</string>
+    <string name="mode_by_hand">Anda yang mengaktifkannya</string>
+    <string name="mode_use_now">Gunakan mode ini sekarang</string>
+    <string name="mode_wallpaper">Wallpaper</string>
+    <string name="mode_wallpaper_description">Wallpaper Anda yang biasa. Ketuk untuk memilih gambar untuk mode ini.</string>
+    <string name="mode_wallpaper_description_needed">Mode lain memiliki gambar sendiri. Pilih gambar di sini juga, atau gambar itu tetap ada saat Anda beralih ke mode ini.</string>
+    <string name="mode_wallpaper_set">Mode ini memiliki gambar sendiri. Ketuk untuk mengubahnya.</string>
+    <string name="mode_wallpaper_set_needs_others">Mode ini memiliki gambar sendiri. Pilih gambar untuk mode Anda yang lain juga, atau gambar ini tetap ada saat Anda keluar dari mode ini.</string>
+    <string name="mode_wallpaper_failed">Tidak dapat menggunakan gambar ini</string>
+    <string name="mode_automatic">Beralih secara otomatis</string>
+    <string name="mode_automatic_description">Salah satu saja sudah cukup. Peluncur memeriksanya saat Anda melihat layar utama, dan kembali ke mode sebelumnya jika tidak ada lagi yang cocok.</string>
+    <string name="mode_time">Pada waktu tertentu</string>
+    <string name="mode_time_description">Misalnya pada hari kerja dari pukul 9 sampai 17</string>
+    <string name="mode_time_start">Dari</string>
+    <string name="mode_time_end">Sampai</string>
+    <string name="mode_bluetooth">Dengan perangkat Bluetooth</string>
+    <string name="mode_bluetooth_description">Misalnya mobil atau headphone Anda. Hubungkan terlebih dahulu, lalu ketuk di sini.</string>
+    <string name="mode_bluetooth_none">Saat ini tidak ada mobil, headphone, atau speaker yang terhubung. Hubungkan, lalu kembali ke sini.</string>
+    <string name="mode_wifi">Di jaringan Wi-Fi</string>
+    <string name="mode_wifi_description">Ketuk untuk memakai jaringan yang Anda gunakan sekarang. Android meminta lokasi Anda, karena hanya dengan itu nama jaringan diberikan.</string>
+    <string name="mode_wifi_unknown">Tidak dapat menemukan nama jaringan. Pastikan Wi-Fi terhubung dan lokasi aktif.</string>
+    <string name="mode_wifi_no_permission">Ini memerlukan akses ke lokasi akurat Anda. Peluncur hanya menggunakannya untuk membaca nama jaringan Wi-Fi.</string>
+    <string name="mode_trigger_remove">Hapus</string>
+    <string name="mode_delete">Hapus mode ini</string>
+    <string name="mode_delete_confirmation">Layar utama \u201c%1$s\u201d akan hilang.</string>
+    <string name="action_switch_mode">Ganti mode</string>
+
+    <!-- Reach mode -->
+    <string name="action_reach_mode">Turunkan layar utama (mode satu tangan)</string>
+
+    <!-- Commands in the search -->
+    <string name="commands_label">Perintah dan konversi satuan</string>
+    <string name="commands_description">Ketik \u201ctimer 10\u201d, \u201calarm 7:30\u201d, \u201ctelepon ibu\u201d, \u201csms ibu halo\u201d, \u201cnavigasi ke bandara\u201d, \u201cuninstal\u201d atau \u201cinfo aplikasi\u201d dengan aplikasi, nama mode, atau \u201c10 km in mi\u201d</string>
+    <string name="command_timer">Mulai timer: %1$s</string>
+    <string name="command_timers">Tampilkan timer</string>
+    <string name="command_timers_hint">Atau ketik durasi, misalnya \u201ctimer 10\u201d</string>
+    <string name="command_alarm">Setel alarm: %1$s</string>
+    <string name="command_alarms">Tampilkan alarm</string>
+    <string name="command_alarms_hint">Atau ketik waktu, misalnya \u201calarm 7:30\u201d</string>
+    <string name="command_call">Telepon %1$s</string>
+    <string name="command_text">Kirim SMS ke %1$s</string>
+    <string name="command_contacts_permission">Izinkan akses ke kontak</string>
+    <string name="command_contacts_permission_hint">Aktifkan \u201cOrang\u201d di setelan pencarian untuk menggunakan nama di sini</string>
+    <string name="command_navigate">Navigasi ke %1$s</string>
+    <string name="command_app_info">Info aplikasi: %1$s</string>
+    <string name="command_uninstall">Uninstal %1$s</string>
+    <string name="command_mode">Beralih ke \u201c%1$s\u201d</string>
+
+    <!-- App care -->
+    <string name="app_care_label">Perawatan aplikasi</string>
+    <string name="app_care_summary">Jeda sebelum beberapa aplikasi, aplikasi yang tidak Anda gunakan</string>
+    <string name="speed_bumps_label">Jeda sebelum dibuka</string>
+    <string name="speed_bumps_description">Aplikasi ini terbuka setelah jeda singkat yang menampilkan berapa lama Anda menggunakannya hari ini. Setelah itu, aplikasi langsung terbuka selama 5 menit. Aplikasi yang dibuka dari notifikasi tidak memiliki jeda.</string>
+    <string name="speed_bumps_apps">Aplikasi dengan jeda</string>
+    <string name="speed_bumps_none">Ketuk untuk memilih aplikasi</string>
+    <plurals name="speed_bumps_count">
+        <item quantity="other">%1$d aplikasi</item>
+    </plurals>
+    <string name="speed_bumps_pause">Lama jeda</string>
+    <plurals name="speed_bumps_seconds">
+        <item quantity="other">%1$d detik</item>
+    </plurals>
+    <string name="speed_bump_title">Buka %1$s?</string>
+    <string name="speed_bump_text">Tarik napas dulu.</string>
+    <string name="speed_bump_not_used">Anda belum membukanya hari ini.</string>
+    <plurals name="speed_bump_usage">
+        <item quantity="other">Anda membukanya %1$d kali hari ini, selama %2$s.</item>
+    </plurals>
+    <string name="speed_bump_less_than_minute">kurang dari satu menit</string>
+    <string name="speed_bump_minutes">%1$d mnt</string>
+    <string name="speed_bump_hours">%1$d j %2$d mnt</string>
+    <string name="speed_bump_open">Buka</string>
+    <string name="speed_bump_open_in">Buka dalam %1$d</string>
+    <string name="speed_bump_cancel">Lain kali</string>
+    <string name="app_janitor_label">Pembersih aplikasi</string>
+    <string name="app_janitor_open">Cari aplikasi untuk dihapus</string>
+    <string name="app_janitor_summary">Aplikasi yang sudah lama tidak Anda gunakan, dan aplikasi terbesar</string>
+    <string name="app_janitor_access">Izinkan akses penggunaan</string>
+    <string name="app_janitor_access_description">Hanya dengan itu Android memberitahukan kapan Anda terakhir menggunakan aplikasi dan seberapa besar ukurannya. Tidak ada yang keluar dari ponsel Anda.</string>
+    <string name="app_janitor_none">Tidak ada aplikasi yang dapat Anda uninstal.</string>
+    <string name="app_janitor_all_used">Anda menggunakan atau menginstal semua aplikasi ini dalam %1$d hari terakhir.</string>
+    <plurals name="app_janitor_unused">
+        <item quantity="other">%1$d aplikasi tidak digunakan selama %2$d hari. Total ukurannya %3$s.</item>
+    </plurals>
+    <string name="app_janitor_by_use">Paling lama tidak digunakan</string>
+    <string name="app_janitor_by_size">Terbesar</string>
+    <string name="app_janitor_last_used">Terakhir digunakan: %1$s</string>
+    <string name="app_janitor_never_used">Tidak pernah digunakan, sejauh catatan Android</string>
+
+    <!-- Add-ons -->
+    <!-- Internet -->
+    <string name="online_label">Internet</string>
+    <string name="online_summary">Cuaca, kurs, saran web, dan versi baru</string>
+    <string name="online_switch">Gunakan internet</string>
+    <string name="online_description">Peluncur hanya online untuk yang Anda lihat di sini. Jika ini nonaktif, peluncur tidak pernah online.</string>
+    <string name="online_needed">Akses internet dinonaktifkan di setelan peluncur</string>
+    <string name="online_exchange_rates">Kurs</string>
+    <string name="online_exchange_rates_description">Ketik \u201c45 usd\u201d atau \u201c45 usd in eur\u201d di pencarian. Kurs dari Bank Sentral Eropa oleh frankfurter.dev.</string>
+    <string name="online_suggestions_description">Mesin telusur menerima yang Anda ketik di pencarian</string>
+    <string name="online_search_engine">Mesin telusur</string>
+    <string name="online_loading">Memuat\u2026</string>
+    <string name="online_no_connection">Tidak ada koneksi</string>
+    <string name="updates_label">Versi baru</string>
+    <string name="updates_description">Bertanya ke GitHub sekali sehari, dan menampilkan notifikasi jika ada versi baru</string>
+    <!-- %1$s is a version like 1.0.2 -->
+    <string name="updates_ready">Ultimate Launcher %1$s sudah tersedia</string>
+    <string name="updates_ready_description">Ketuk untuk melihat yang baru dan mendownloadnya</string>
+    <string name="updates_check">Periksa versi baru</string>
+    <string name="updates_checking">Memeriksa\u2026</string>
+    <string name="updates_none">Anda memiliki versi terbaru</string>
+    <string name="online_try_again">Ketuk untuk mencoba lagi</string>
+    <string name="online_old_add_on">Ultimate Online tidak diperlukan lagi</string>
+    <string name="online_old_add_on_description">Peluncur kini melakukannya sendiri. Ketuk untuk menguninstal aplikasinya.</string>
+    <string name="add_ons_label">Add-on</string>
+    <string name="add_ons_description">Add-on yang aktif menerima semua yang Anda ketik di pencarian. Aktifkan hanya aplikasi yang Anda percaya.</string>
+
+    <!-- Weather -->
+    <string name="weather_label">Cuaca</string>
+    <string name="weather_choose_place">Pilih tempat untuk cuaca</string>
+    <string name="weather_choose_place_description">Setelah itu, cuaca juga tampil di layar utama</string>
+    <string name="weather_now">%1$s, %2$s</string>
+    <string name="weather_in_place">%1$s: %2$s</string>
+    <string name="weather_high_low">Tertinggi %1$s, terendah %2$s</string>
+    <string name="weather_feels_like">Terasa seperti %1$s</string>
+    <string name="weather_wind_humidity">Angin %1$s, kelembapan %2$d%%</string>
+    <string name="weather_sun">Matahari terbit %1$s, terbenam %2$s</string>
+    <string name="weather_updated">Diupdate pukul %1$s</string>
+    <string name="weather_kmh">%1$d km/jam</string>
+    <string name="weather_mph">%1$d mil/jam</string>
+    <string name="weather_percent">%1$d%%</string>
+    <string name="weather_today">Hari ini</string>
+    <string name="weather_next_hours">Beberapa jam ke depan</string>
+    <string name="weather_next_days">Beberapa hari ke depan</string>
+    <string name="weather_place">Tempat</string>
+    <string name="weather_use_location">Gunakan lokasi saya</string>
+    <string name="weather_use_location_description">Cuaca mengikuti Anda saat berpindah. Hanya perkiraan lokasi yang digunakan.</string>
+    <string name="weather_my_location">Lokasi saya</string>
+    <string name="weather_location_failed">Lokasi Anda tidak ditemukan. Pastikan Lokasi aktif, atau ketik kota Anda di bawah.</string>
+    <string name="weather_location_denied">Tanpa akses ke lokasi Anda, ketik kota Anda di bawah</string>
+    <string name="weather_town">Kota</string>
+    <string name="weather_search">Cari</string>
+    <string name="weather_no_places">Tidak ada tempat dengan nama ini</string>
+    <string name="weather_show_at_home">Tampilkan di layar utama</string>
+    <string name="weather_show_at_home_description">Di bawah tanggal di At a Glance</string>
+    <string name="weather_remove_place">Hapus %1$s</string>
+    <string name="weather_use_place">Gunakan %1$s untuk cuaca</string>
+    <string name="weather_use_place_description">Menggantikan tempat yang Anda pilih sebelumnya</string>
+    <string name="weather_source">Cuaca oleh %1$s. Layanan ini menerima koordinat tempat, dibulatkan hingga sekitar satu kilometer.</string>
+    <string name="weather_service">Layanan cuaca</string>
+    <string name="weather_service_label">Ambil cuaca dari</string>
+    <!-- For example: Open-Meteo (free, no key) -->
+    <string name="weather_service_free">%1$s (gratis, tanpa kunci)</string>
+    <string name="weather_key">Kunci API Anda</string>
+    <string name="weather_key_of">Kunci Anda untuk %1$s</string>
+    <string name="weather_key_missing">Ketuk untuk menambahkannya. Sebelum itu, cuaca berasal dari Open-Meteo.</string>
+    <string name="weather_key_hint">Salin kunci API dari akun Anda, lalu tempelkan di sini. Kunci baru mungkin perlu beberapa jam sebelum berfungsi.</string>
+    <string name="weather_get_key">Dapatkan kunci</string>
+    <string name="weather_get_key_description">Membuka situs %1$s</string>
+    <string name="weather_key_private">Kunci Anda tetap berada di ponsel ini dan hanya dikirim ke %1$s. Kunci tidak termasuk dalam cadangan Anda.</string>
+    <string name="weather_wrong_key">%1$s tidak menerima kunci Anda, atau paket Anda tidak mencakup ini. Kunci baru mungkin perlu beberapa jam sebelum berfungsi.</string>
+    <string name="weather_limit">Batas paket Anda di %1$s sudah habis untuk saat ini</string>
+    <string name="weather_unknown_answer">%1$s saat ini tidak memiliki cuaca untuk tempat ini</string>
+    <string name="weather_clear">Cerah</string>
+    <string name="weather_partly_cloudy">Cerah berawan</string>
+    <string name="weather_cloudy">Berawan</string>
+    <string name="weather_fog">Kabut</string>
+    <string name="weather_haze">Kabut asap</string>
+    <string name="weather_drizzle">Gerimis</string>
+    <string name="weather_rain">Hujan</string>
+    <string name="weather_snow">Salju</string>
+    <string name="weather_thunder">Badai petir</string>
+
+    <!-- Crash reports -->
+    <string name="crash_channel">Error</string>
+    <string name="crash_title">Peluncur berhenti</string>
+    <string name="crash_text">Ketuk untuk membagikan laporan. Tidak ada yang dikirim tanpa Anda.</string>
+    <string name="crash_heading">Error terakhir</string>
+    <string name="crash_description">Laporan berisi versi, model ponsel Anda, dan letaknya di dalam kode. Laporan tetap berada di ponsel Anda sampai Anda membagikannya.</string>
+    <string name="crash_report_share">Bagikan laporan error</string>
+    <string name="crash_report_delete">Hapus laporan error</string>
+    <string name="trouble_title">Peluncur tidak merespons</string>
+    <string name="trouble_heading">Jika ada masalah</string>
+    <string name="trouble_share">Bagikan laporan masalah</string>
+    <string name="trouble_share_description">Setelah macet, atau jika layar utama tidak kembali</string>
+    <string name="trouble_footer">Laporan ini menunjukkan kapan dan di mana peluncur macet atau berhenti, beserta versinya, model ponsel Anda, dan tampilan yang Anda pilih. Aplikasi, folder, dan pesan Anda tidak ada di dalamnya, dan tidak ada yang dikirim tanpa Anda.</string>
+    <string name="currency_from">%1$s (kurs %2$s)</string>
+
+    <!-- First use -->
+    <string name="ultimate_onboarding_welcome">Selamat datang di Ultimate Launcher</string>
+    <string name="ultimate_onboarding_swipe_up">Geser ke atas dari tepi bawah untuk mencari, atau dari tempat lain untuk melihat semua aplikasi</string>
+    <string name="ultimate_onboarding_settings">Siapkan Ultimate Launcher</string>
+    <string name="ultimate_default_launcher_tip">Ketuk untuk menjadikan Ultimate Launcher aplikasi layar utama Anda</string>
+
+    <!-- Big icons and folders -->
+    <string name="item_size">Ukuran</string>
+    <string name="item_size_normal">Normal</string>
+    <string name="item_size_wide">Lebar</string>
+    <string name="item_size_tall">Tinggi</string>
+    <string name="item_size_large">Besar</string>
+    <string name="item_size_no_room">Tidak ada ruang untuk ukuran ini di sini. Kosongkan sedikit ruang di halaman ini terlebih dahulu.</string>
+    <string name="item_size_shortcuts">Tampilkan pintasan</string>
+    <string name="item_size_shortcuts_description">Tindakan aplikasi yang dapat Anda ketuk di ikon</string>
+
+    <string name="item_size_menu_description">Membuat ikon lebih besar</string>
+    <string name="item_size_sheet_description">Seberapa banyak ruang yang digunakan di layar utama</string>
+
+    <!-- App pairs -->
+    <string name="app_pair_create">Pasangan aplikasi</string>
+    <string name="app_pair_menu_description">Menyatukan dua aplikasi dalam satu ikon yang membukanya di layar terpisah</string>
+    <string name="app_pair_pick">Pilih aplikasi kedua</string>
+    <string name="app_pair_same_app">Pilih aplikasi lain dari profil pribadi Anda</string>
+    <string name="app_pair_no_split">Ponsel Anda tidak membuka aplikasi ini di layar terpisah</string>
+
+    <!-- Folder styles -->
+    <string name="folder_style">Gaya ikon</string>
+    <string name="folder_style_grid">Kisi 4</string>
+    <string name="folder_style_grid_nine">Kisi 9</string>
+    <string name="folder_style_hero">Satu aplikasi besar</string>
+    <string name="folder_style_honeycomb">Sarang lebah</string>
+    <string name="folder_style_diamond">Berlian</string>
+    <string name="folder_style_stack">Tumpukan</string>
+    <string name="folder_style_fan">Kipas</string>
+
+    <string name="open_folder_style">Buka folder sebagai</string>
+    <string name="open_folder_grid">Kisi</string>
+    <string name="open_folder_circle">Lingkaran</string>
+    <string name="open_folder_arc">Busur untuk ibu jari</string>
+    <string name="open_folder_edit">Edit folder</string>
+
+    <!-- Video wallpaper -->
+    <string name="dim_wallpaper">Wallpaper lebih gelap dalam mode gelap</string>
+    <string name="dim_wallpaper_description">Jika ponsel Anda sudah melakukannya, nonaktifkan salah satu</string>
+    <string name="soft_wallpaper">Wallpaper buram</string>
+    <string name="soft_wallpaper_description">Melembutkan wallpaper layar utama agar ikon dan teks lebih menonjol</string>
+    <string name="soft_wallpaper_strength">Buram</string>
+    <string name="soft_wallpaper_strength_description">Seberapa lembut wallpaper dibuat</string>
+    <string name="soft_wallpaper_access">Peluncur belum dapat melihat wallpaper Anda</string>
+    <string name="soft_wallpaper_access_description">Jadi wallpaper tidak dapat diburamkan. Android hanya menampilkan wallpaper ke aplikasi yang memiliki akses ke semua file.</string>
+    <string name="soft_wallpaper_live">Android tidak menampilkan wallpaper animasi ke aplikasi lain, jadi wallpaper Anda tidak dapat diburamkan. Dengan gambar, ini berfungsi.</string>
+    <string name="video_wallpaper_label">Wallpaper video</string>
+    <string name="video_wallpaper_modes">Mode yang memiliki gambar sendiri menggantikan video. Setelah mode berakhir, Anda melihat gambar pertama video. Ketuk \u201cSetel sebagai wallpaper\u201d untuk memutarnya lagi.</string>
+    <string name="video_wallpaper_choose">Pilih video</string>
+    <string name="video_wallpaper_choose_other">Pilih video lain</string>
+    <string name="video_wallpaper_copying">Menyalin video\u2026</string>
+    <string name="video_wallpaper_set">Setel sebagai wallpaper</string>
+    <string name="video_wallpaper_in_use">Sedang digunakan. Pilih wallpaper lain untuk menonaktifkannya.</string>
+    <string name="video_wallpaper_play">Putar</string>
+    <string name="video_wallpaper_loop">Berulang-ulang</string>
+    <string name="video_wallpaper_once">Sekali setiap kali layar utama muncul</string>
+    <string name="video_wallpaper_save_power">Hentikan saat penghemat baterai aktif</string>
+    <string name="video_wallpaper_save_power_description">Menampilkan gambar diam selama penghemat baterai aktif</string>
+    <string name="video_wallpaper_not_playable">Video ini tidak dapat diputar</string>
+    <string name="video_wallpaper_no_space">Ruang kosong tidak cukup untuk video ini</string>
+    <string name="video_wallpaper_not_supported">Ponsel Anda tidak mendukung wallpaper animasi</string>
+
+    <!-- Glass -->
+    <string name="glass_label">Kaca</string>
+    <string name="glass_none">Tanpa kaca</string>
+    <string name="glass_clear">Bening</string>
+    <string name="glass_frosted">Kaca buram</string>
+    <string name="glass_liquid">Kaca cair</string>
+    <string name="glass_tone">Terang atau gelap</string>
+    <string name="glass_tone_auto">Sama seperti tema</string>
+    <string name="glass_tone_light">Terang</string>
+    <string name="glass_tone_dark">Gelap</string>
+    <string name="glass_transparency">Transparansi</string>
+    <string name="glass_replaces_background">Hapus latar belakang bawaan widget</string>
+    <string name="glass_replaces_background_description">Jika tidak, kaca berada di belakangnya</string>
+    <string name="glass_access">Kaca belum dapat melihat wallpaper Anda</string>
+    <string name="glass_access_description">Jadi kaca tidak dapat memburamkan atau membengkokkannya. Android hanya menampilkan wallpaper ke aplikasi yang memiliki akses ke semua file.</string>
+    <string name="glass_access_allow">Izinkan</string>
+    <string name="glass_access_question">Izinkan kaca melihat wallpaper Anda?</string>
+    <string name="glass_access_steps">Android hanya menampilkan wallpaper ke aplikasi yang memiliki akses ke semua file. Tanpa akses itu, kaca ini tidak dapat memburamkan atau membengkokkan wallpaper Anda.\n\nAktifkan tombol untuk %1$s di layar berikutnya, lalu kembali.</string>
+    <string name="glass_live_wallpaper">Android tidak menampilkan wallpaper animasi ke aplikasi lain, jadi kaca tidak dapat memburamkan atau membengkokkannya. Dengan gambar, ini berfungsi.</string>
+    <string name="glass_color">Warna</string>
+    <string name="glass_color_description">Warna yang dipakai semua yang ada di sini</string>
+    <string name="glass_more">Tempat lainnya</string>
+    <string name="glass_dock_description">Di belakang ikon di bagian bawah</string>
+    <string name="glass_search_description">Di Dock</string>
+    <string name="glass_drawer_description">Di belakang daftar semua aplikasi</string>
+    <string name="glass_menus_description">Saat Anda menekan lama ikon atau wallpaper</string>
+    <string name="glass_side_dock_description">Dengan bentuk \u201cMelayang\u201d</string>
+    <string name="same_look_title">Tampilan sama di semua tempat</string>
+    <string name="same_look">Gunakan satu tampilan di semua tempat</string>
+    <string name="same_look_description">Untuk widget, folder, Dock, laci aplikasi, dan menu sekaligus</string>
+    <string name="same_look_footer">Nonaktifkan, dan semuanya kembali seperti sebelumnya.</string>
+    <string name="same_look_is_on">Anda memilih satu tampilan untuk semuanya. Ketuk untuk mengubahnya.</string>
+    <string name="same_look_short">Sama di semua tempat</string>
+    <string name="everywhere_color">Warna semuanya</string>
+    <string name="widget_color">Warna widget</string>
+    <string name="app_drawer_color_description">Di belakang daftar semua aplikasi</string>
+    <string name="glass_widgets">Widget dengan kaca</string>
+    <string name="glass_widgets_description">Anda juga dapat menekan lama widget di layar utama, lalu mengetuk \u201cNonaktifkan kaca\u201d. Beberapa widget digambar sebagai satu gambar, jadi latar belakangnya tidak dapat dihapus. Widget seperti itu terlihat lebih bagus tanpa kaca.</string>
+    <string name="glass_widget_turn_on">Aktifkan kaca</string>
+    <string name="glass_widget_turn_off">Nonaktifkan kaca</string>
+
+    <string name="search_bar_like_dock">Sama seperti Dock</string>
+    <string name="search_bar_glass">Kaca untuk bilah pencarian</string>
+
+    <!-- Dock styles -->
+    <string name="dock_style">Tampilan</string>
+    <string name="dock_style_color">Satu warna</string>
+    <string name="dock_style_glass">Kaca</string>
+    <string name="dock_style_mint">Mint</string>
+    <string name="dock_style_blush">Merona</string>
+    <string name="dock_style_sunset">Matahari terbenam</string>
+    <string name="dock_style_night">Malam</string>
+    <string name="dock_style_metal">Logam</string>
+    <string name="dock_style_theme">Warna tema</string>
+    <string name="dock_style_shelf">Rak</string>
+    <string name="dock_style_picture">Gambar sendiri</string>
+    <string name="dock_shadow">Bayangan</string>
+    <string name="side_dock_label">Panel dinamis</string>
+    <string name="side_dock_switch">Gunakan panel dinamis</string>
+    <string name="side_dock_description">Geser ke dalam dari sisi layar untuk membuka panel berisi aplikasi pilihan Anda sendiri</string>
+    <string name="side_dock_on">Aktif</string>
+    <string name="side_dock_off">Nonaktif</string>
+    <string name="side_dock_open">Buka panel dinamis</string>
+    <string name="side_dock_edit">Pilih isi panel dinamis</string>
+    <string name="side_dock_removed">%1$s tidak lagi berada di panel dinamis</string>
+    <string name="side_dock_contents">Isi panel</string>
+    <string name="side_dock_contents_description">Di panel yang terbuka, tekan lama ikon untuk memindahkannya, atau tarik ke luar untuk menghapusnya.</string>
+    <string name="side_dock_choose_apps">Pilih aplikasi</string>
+    <string name="side_dock_add_action">Tambahkan yang lain</string>
+    <string name="side_dock_add_action_description">Misalnya situs, chat baru di aplikasi, widget, atau lampu senter</string>
+    <string name="side_dock_place">Tempat</string>
+    <string name="side_dock_edge">Sisi layar</string>
+    <string name="side_dock_left">Kiri</string>
+    <string name="side_dock_right">Kanan</string>
+    <string name="side_dock_height">Jarak dari atas</string>
+    <string name="side_dock_handle">Tampilkan strip di tepi</string>
+    <string name="side_dock_handle_description">Tekan lama strip untuk memindahkannya. Tanpa strip, Anda tetap dapat menggeser ke dalam dari tempat yang sama.</string>
+    <string name="side_dock_handle_length">Panjang strip</string>
+    <string name="side_dock_handle_transparency">Transparansi strip</string>
+    <string name="side_dock_shape">Bentuk</string>
+    <string name="side_dock_shape_edge">Muncul dari tepi</string>
+    <string name="side_dock_shape_floating">Melayang</string>
+    <string name="side_dock_everywhere">Juga di aplikasi lain</string>
+    <string name="side_dock_everywhere_description">Membuka panel dari aplikasi apa pun, tidak hanya dari layar utama</string>
+    <string name="side_dock_everywhere_purpose">membuka panel dari aplikasi lain</string>
+    <string name="side_dock_color">Warna panel dinamis</string>
+    <string name="side_dock_icon_size">Ukuran ikon</string>
+    <string name="side_dock_columns">Kolom</string>
+    <string name="action_side_dock">Buka panel dinamis</string>
+    <string name="calendar_day">Tanggal hari ini di kalender</string>
+    <string name="calendar_day_description">Juga untuk kalender yang ikonnya selalu menampilkan hari yang sama</string>
+    <string name="dock_suggestions">Aplikasi yang disarankan di Dock</string>
+    <string name="suggestions_places">Tempat munculnya</string>
+    <string name="suggestions_in_drawer">Satu baris di atas semua aplikasi lain</string>
+    <string name="suggestions_in_search">Satu baris di bawah aplikasi terbaru</string>
+    <string name="suggestions_clues">Dasar saran</string>
+    <string name="suggestions_private">Semua yang dipelajari tetap berada di ponsel Anda. Data itu juga tidak ada di cadangan.</string>
+    <string name="suggest_by_time">Waktu dan hari</string>
+    <string name="suggest_by_time_description">Yang Anda buka pada jam ini, pada hari ini, atau di akhir pekan</string>
+    <string name="suggest_by_sound">Headphone dan speaker</string>
+    <string name="suggest_by_sound_description">Yang Anda buka saat perangkat itu terhubung</string>
+    <string name="suggest_by_power">Pengisian daya</string>
+    <string name="suggest_by_power_description">Yang Anda buka saat ponsel mengisi daya</string>
+    <string name="suggest_by_order">Aplikasi sebelumnya</string>
+    <string name="suggest_by_order_description">Yang biasanya Anda buka tepat setelah aplikasi terakhir</string>
+    <string name="suggestions_usage_description">Juga menghitung aplikasi yang Anda buka dari notifikasi, aplikasi terbaru, atau aplikasi lain</string>
+    <string name="suggestions_forget">Mulai dari awal</string>
+    <string name="suggestions_forget_description">Melupakan kapan dan seberapa sering Anda membuka aplikasi</string>
+    <string name="suggestions_forget_question">Saran akan memerlukan beberapa hari sampai cocok lagi.</string>
+    <string name="suggestions_now">Saat ini</string>
+    <string name="suggestions_never">Jangan pernah sarankan %1$s</string>
+    <string name="suggestion_source_own">Ultimate Launcher</string>
+    <string name="suggestion_often">Anda sering membukanya</string>
+    <string name="suggestion_time">Sering pada jam ini</string>
+    <!-- The day is a weekday, like Monday -->
+    <string name="suggestion_day">Sering pada hari %1$s</string>
+    <string name="suggestion_weekend">Sering di akhir pekan</string>
+    <string name="suggestion_power">Sering saat mengisi daya</string>
+    <string name="suggestion_after">Sering setelah %1$s</string>
+    <string name="suggestion_new">Baru di ponsel Anda</string>
+    <string name="suggestion_headphones">Dengan headphone</string>
+    <!-- The name of headphones or speakers -->
+    <string name="suggestion_sound">Dengan %1$s</string>
+    <string name="suggested_apps_widget">Aplikasi yang disarankan</string>
+    <string name="suggested_apps_widget_description">Aplikasi yang mungkin Anda perlukan berikutnya, dalam satu baris atau lebih</string>
+    <string name="suggested_apps_off">Saran nonaktif. Ketuk untuk mengaktifkannya.</string>
+    <string name="dock_suggestions_description">Mengisi tempat kosong dengan aplikasi yang sering Anda gunakan</string>
+    <string name="dock_folders">Tumpuk aplikasi untuk membuat folder</string>
+    <string name="dock_folders_description">Jika ini nonaktif, aplikasi lain di Dock selalu memberi ruang</string>
+    <string name="dock_choose_picture">Pilih gambar</string>
+    <string name="dock_picture_failed">Gambar ini tidak dapat dibaca</string>
+
+    <!-- Locked apps -->
+    <string name="app_lock_label">Aplikasi terkunci</string>
+    <string name="app_lock_description">Aplikasi ini meminta sidik jari, wajah, atau PIN Anda saat dibuka dari peluncur. Notifikasi dan ringkasan aplikasi terbaru tetap membukanya langsung.</string>
+    <string name="app_lock_app">Kunci aplikasi</string>
+    <string name="app_lock_app_description">Meminta sidik jari, wajah, atau PIN sebelum aplikasi terbuka</string>
+    <string name="app_lock_hidden">Kunci juga aplikasi tersembunyi</string>
+    <string name="app_lock_hidden_description">Juga meminta sebelum daftar aplikasi tersembunyi ditampilkan</string>
+    <string name="app_lock_every_time">Selalu tanyakan</string>
+    <string name="app_lock_every_time_description">Jika tidak, aplikasi yang sudah dibuka kuncinya tetap terbuka sampai layar mati</string>
+    <string name="app_lock_open">Buka %1$s</string>
+    <string name="app_lock_settings">Aplikasi terkunci dan aplikasi tersembunyi</string>
+    <string name="app_lock_unlock">Buka kunci</string>
+    <string name="app_lock_no_screen_lock">Ponsel Anda tidak memiliki kunci layar</string>
+    <string name="app_lock_no_screen_lock_description">Siapkan PIN, pola, atau sandi terlebih dahulu. Tanpa itu, aplikasi terkunci terbuka seperti aplikasi lainnya.</string>
+
+    <!-- Gestures with three to five fingers -->
+    <string name="multi_finger_label">Isyarat dengan 3 sampai 5 jari</string>
+    <string name="multi_finger_switch">Gunakan 3 sampai 5 jari</string>
+    <string name="multi_finger_description">Isyarat ini berfungsi di mana saja di layar utama, juga di atas ikon dan widget.</string>
+    <string name="multi_finger_off">Nonaktif</string>
+    <string name="multi_finger_on">Aktif</string>
+    <string name="multi_finger_3">Tiga jari</string>
+    <string name="multi_finger_4">Empat jari</string>
+    <string name="multi_finger_5">Lima jari</string>
+    <string name="gesture_bottom_edge_swipe">Geser ke atas dari tepi bawah</string>
+    <string name="multi_finger_swipe_up">Geser ke atas</string>
+    <string name="multi_finger_swipe_down">Geser ke bawah</string>
+    <string name="multi_finger_swipe_left">Geser ke kiri</string>
+    <string name="multi_finger_swipe_right">Geser ke kanan</string>
+    <string name="multi_finger_tap">Ketuk</string>
+    <string name="multi_finger_double_tap">Ketuk dua kali</string>
+    <string name="multi_finger_touch">Sentuhan</string>
+    <string name="gesture_sensitivity">Sensitivitas</string>
+    <string name="gesture_sensitivity_low">Rendah, gerakan panjang</string>
+    <string name="gesture_sensitivity_normal">Normal</string>
+    <string name="gesture_sensitivity_high">Tinggi, gerakan pendek</string>
+    <string name="gesture_vibration">Bergetar</string>
+
+    <!-- Actions for gestures -->
+    <string name="action_group_apps">Aplikasi</string>
+    <string name="action_group_phone">Ponsel</string>
+    <string name="action_group_sound">Suara dan musik</string>
+    <string name="action_shortcut">Buka sesuatu di aplikasi</string>
+    <string name="action_shortcut_description">Misalnya chat baru atau catatan baru</string>
+    <string name="action_shortcut_named">%1$s: %2$s</string>
+    <string name="action_website">Buka situs</string>
+    <string name="action_left_page">Buka halaman di sebelah kiri</string>
+    <string name="action_wallpaper">Tampilkan wallpaper saja</string>
+    <string name="action_previous_app">Buka aplikasi sebelumnya</string>
+    <string name="action_previous_app_none">Belum ada aplikasi sebelumnya</string>
+    <string name="action_internet">Tampilkan Wi-Fi dan data seluler</string>
+    <string name="action_vibrate">Beralih antara dering dan getar</string>
+    <string name="action_vibrate_on">Ponsel sekarang bergetar</string>
+    <string name="action_vibrate_off">Ponsel sekarang berdering</string>
+    <string name="action_vibrate_blocked">Ini tidak dapat dilakukan saat \u201cJangan Ganggu\u201d aktif</string>
+    <string name="action_previous_track">Lagu sebelumnya</string>
+    <string name="gestures_one_finger">Satu jari</string>
+    <string name="gestures_two_fingers">Dua jari</string>
+    <string name="gestures_buttons">Tombol</string>
+    <string name="gestures_touch">Sentuhan</string>
+    <string name="swipe_sensitivity">Sensitivitas geser</string>
+    <string name="icon_swipes">Geseran pada ikon ini</string>
+    <string name="folder_swipe_opens">Buka folder</string>
+    <string name="action_screenshot">Ambil screenshot</string>
+    <string name="action_screenshot_hint">mengambil screenshot</string>
+    <string name="action_volume">Tampilkan penggeser volume</string>
+    <string name="action_brightness">Kecerahan</string>
+    <string name="action_brightness_automatic">Kecerahan otomatis</string>
+    <string name="action_brightness_permission">Untuk mengubah kecerahan, izinkan Ultimate Launcher mengubah setelan sistem. Ketuk \u201cBuka setelan\u201d, lalu aktifkan tombolnya.</string>
+    <string name="action_flashlight">Nyalakan atau matikan lampu senter</string>
+    <string name="action_flashlight_busy">Kamera sedang digunakan, jadi lampu senter tidak dapat dinyalakan</string>
+    <string name="action_play_pause">Putar atau jeda musik</string>
+    <string name="action_next_track">Lagu berikutnya</string>
+    <string name="action_power_menu">Buka menu daya</string>
+    <string name="action_power_menu_hint">membuka menu daya</string>
+    <string name="action_not_supported">Ponsel ini tidak mendukung tindakan ini</string>
+
+    <!-- Page manager -->
+    <string name="pages_label">Halaman</string>
+    <string name="pages_open">Pengelola halaman</string>
+    <string name="page_strip_tip">Ketuk halaman untuk membukanya, atau tekan lama dan tarik ke tempat lain. Tanda rumah menandai halaman utama Anda.</string>
+    <string name="pages_hint">Tekan lama halaman untuk memindahkannya</string>
+    <string name="pages_done">Selesai</string>
+    <string name="pages_add">Tambahkan halaman</string>
+    <string name="pages_number">Halaman %1$d</string>
+    <string name="pages_number_home">Halaman %1$d, halaman utama</string>
+    <string name="pages_is_home">Halaman utama</string>
+    <string name="pages_make_home">Jadikan halaman utama</string>
+    <string name="pages_hide">Sembunyikan halaman</string>
+    <string name="pages_show">Tampilkan lagi halaman</string>
+    <string name="pages_delete">Hapus halaman</string>
+    <string name="pages_deleted">Halaman dihapus</string>
+    <string name="pages_move_back">Pindahkan ke depan</string>
+    <string name="pages_move_forward">Pindahkan ke belakang</string>
+    <string name="pages_hidden">Halaman tersembunyi</string>
+    <string name="pages_hidden_description">Ketuk halaman untuk menampilkannya lagi. Ikon dan widgetnya tetap ada.</string>
+    <string name="pages_at_a_glance">At a Glance ada di halaman ini. Nonaktifkan terlebih dahulu untuk menyembunyikan atau menghapus halaman.</string>
+    <string name="pages_last">Layar utama memerlukan setidaknya satu halaman</string>
+
+    <!-- About -->
+    <string name="whats_new_label">Baru di versi ini</string>
+    <string name="whats_new_earlier">Tampilkan perubahan sebelumnya</string>
+    <!-- The first line is the title. -->
+    <string-array name="whats_new">
+        <item>Launcher kini berbicara empat belas bahasa lagi\nJerman, Italia, Prancis, Portugis, Belanda, Spanyol, Rusia, Norwegia, Tionghoa, Jepang, Korea, Indonesia, Hindi, dan Bengali. Launcher memakai bahasa ponsel Anda. Mulai Android 13, Anda dapat memilih bahasa lain khusus untuk launcher di setelan, pada \u201cBahasa\u201d. Jika ada teks yang terdengar aneh, laporkan di GitHub.</item>
+        <item>Ketik perintah dalam bahasa Anda\nPencarian memahami \u201ctimer 10\u201d, \u201calarm 7:30\u201d, atau \u201ctelepon ibu\u201d, juga waktu seperti \u201cjam 8 malam\u201d. Perintah dalam bahasa Inggris tetap berfungsi.</item>
+        <item>Folder di dalam folder\nTaruh folder di dalam folder lain: tarik ke sana dan tahan sebentar, atau tekan lama lalu ketuk \u201cPindahkan ke folder\u201d. Folder terbuka di tempat yang sama, dan tombol kembali membawa Anda ke folder yang memuatnya. Anda dapat mengaktifkannya di \u201cFolder\u201d.</item>
+        <item>Ikon gelap\nIkon Anda dapat memakai latar belakang hitam dan tetap terlihat sama: simbol mempertahankan warnanya, dan simbol putih mendapat warna yang ada di belakangnya. Ikon berubah bersama mode gelap, atau selalu gelap. Anda menemukannya di \u201cIkon\u201d.</item>
+        <item>Sembunyikan bilah navigasi\nGaris atau tombol di bagian bawah kini dapat hilang dari layar utama, dan Dock menggunakan ruangnya. Geser ke atas dari tepi bawah untuk memunculkannya sebentar. Anda menemukannya di \u201cLayar utama\u201d.</item>
+        <item>Lebih banyak ruang untuk Dock Anda\nLatar belakangnya kini dapat mencapai tepi layar, dan ikonnya memiliki jarak sendiri di sampingnya. Jarak di sisi layar utama tidak lagi mengubah laci aplikasi, yang memiliki jarak sendiri.</item>
+        <item>Latar belakang Dock lebih mudah ditemukan\nTombolnya kini selalu ada di halaman \u201cDock\u201d, juga saat semuanya memiliki tampilan yang sama, dan di sana pun dapat dinonaktifkan.</item>
+        <item>Paket ikon dengan simbol kecil\nBeberapa paket ikon, seperti Monocons, menyisakan banyak ruang di sekitar simbolnya, sehingga terlihat lebih kecil daripada ikon Anda yang lain. Peluncur kini mengenalinya dan memperbesarnya. Penggeser baru di bawah paket ikon mengatur ukurannya lebih lanjut.</item>
+        <item>Smartspacer cocok di semua kisi\nTeksnya terpotong di awal pada layar utama dengan banyak baris.</item>
+        <item>Anda tahu saat ada versi baru\nSekali sehari, peluncur bertanya ke GitHub apakah ada versi baru, dan menampilkan notifikasi yang membuka downloadnya. Anda juga dapat memeriksanya sendiri di \u201cTentang\u201d, atau menonaktifkannya di \u201cInternet\u201d.</item>
+        <item>Discover terbuka dengan efek scroll Anda\nSaat Anda menggeser ke Google Discover, layar utama kini mengikuti jari Anda seperti halaman lain, dengan efek scroll yang Anda pilih di \u201cLayar utama\u201d, dan halaman berikutnya muncul dengan cara yang sama. Setelah itu Google terbuka di atasnya. Halaman info juga begitu, termasuk saat kembali.</item>
+        <item>Versi 1.0\nVersi lengkap pertama. Terima kasih kepada semua orang yang mencoba peluncur ini selama perjalanan sampai di sini!</item>
+        <item>Panduan di setelan\nLangkah singkat untuk semua yang dapat dilakukan peluncur, dari geseran pertama sampai pindah ke ponsel baru, dan solusi jika Android memblokir izin. Masing-masing memiliki tombol ke setelan yang tepat, dan pencarian di setelan juga menemukannya.</item>
+        <item>Cadangan menampilkan halaman utama Anda\nGambar cadangan dan layar utama sebelumnya kini menampilkan halaman yang dibuka tombol layar utama, juga setelah Anda mengubah urutan halaman.</item>
+        <item>Nama folder besar kembali\nSejak versi 0.25.0, folder lebar, tinggi, atau besar tidak memiliki nama, dan namanya juga tidak kembali pada ukuran normal. Pasangan aplikasi kehilangan namanya setelah ponsel dipegang mendatar.</item>
+        <item>Aplikasi yang tidak ada mudah terlihat\nSetelah Anda memulihkan cadangan, tempat aplikasi yang tidak ada di ponsel Anda hampir tidak terlihat dan tidak memiliki nama. Kini ada ikon abu-abu dengan namanya dan tanda download kecil, juga dengan ikon bertema. Ketuk untuk mendapatkan aplikasinya atau menghapus ikonnya. Halaman pemulihan memberitahukan nama aplikasi ini sebelum Anda mulai.</item>
+        <item>\u201cKembalikan\u201d kini aman\nMengetuknya untuk kedua kali saat masih bekerja dapat menutup peluncur dan menghilangkan wallpaper layar kunci Anda. Kini terlihat bahwa prosesnya sedang berjalan, dan tema saling menunggu. Layar kunci juga kembali jika Anda sebelumnya mencoba tema tanpa wallpaper.</item>
+        <item>Banyak tema berturut-turut\nSetiap tema baru meninggalkan layar utama lama di memori, sehingga peluncur memerlukan semakin banyak memori dan dapat macet. Yang lama kini langsung dihapus. Tema juga hanya menunggu beberapa detik sampai Android mengganti wallpaper, bukan sampai setengah menit, dan layar utama dimulai ulang satu kali, bukan sampai lima kali. Jika suatu saat macet lagi, \u201cBagikan laporan masalah\u201d di pemeriksaan menunjukkan di mana.</item>
+        <item>Nyaman digunakan mendatar\nNama aplikasi, folder, dan pasangan aplikasi Anda kini berada di samping ikon saat ponsel dipegang mendatar, tidak lagi hilang. Laci aplikasi menampilkan lebih banyak aplikasi per baris di seluruh lebar layar, dan pengeditan halaman memakai layar penuh. Aktifkan di \u201cMendatar\u201d dalam setelan layar utama.</item>
+        <item>Setelan dengan dua sisi\nDi tablet, ponsel yang dibuka lipatannya, atau ponsel yang dipegang mendatar, semua bagian tetap di kiri, sedangkan halaman yang terbuka ada di kanan.</item>
+        <item>Aplikasi kerja sesuai keinginan Anda\nTaruh di tab sendiri atau di antara aplikasi Anda yang lain. Isyarat, panel dinamis, atau mode dapat menjeda dan melanjutkannya, dan aplikasi itu memiliki tanda koper kecil di setiap daftar setelan.</item>
+        <item>Halaman yang lebih jelas untuk aplikasi kerja yang dijeda\nHalaman itu kini memiliki tampilan laci aplikasi Anda, dan tombolnya tidak lagi berada di belakang bilah pencarian.</item>
+        <item>Mudah dilihat dan digunakan\nHalaman baru di setelan untuk semua yang ingin lebih sederhana: ikon dan nama yang lebih besar di semua tempat sekaligus, nama tebal, latar belakang polos sebagai pengganti kaca, serta tombol untuk pencarian dan laci aplikasi di samping titik halaman.</item>
+        <item>Lebih sedikit gerakan\nHalaman, folder, menu, laci aplikasi, dan aplikasi muncul dan memudar, bukan terbang, melompat, dan membesar. Anda dapat mengaktifkannya di \u201cMudah dilihat dan digunakan\u201d.</item>
+        <item>Warna tema untuk semuanya\nWidget, folder, menu, laci aplikasi, panel dinamis, dan bilah pencarian kini dapat memiliki warna tema Anda, seperti yang sudah bisa dilakukan Dock. Tema acak dan tema dari wallpaper Anda juga menggunakannya, dengan dua layar utama baru: \u201cKartu warna-warni\u201d dan \u201cWarna di semua tempat\u201d.</item>
+        <item>Tes kecepatan Anda\nPemeriksaan menampilkan 10 tes terakhir beserta yang aktif selama setiap tes. Anda dapat menghapusnya satu per satu atau semuanya.</item>
+        <item>Lebih baik dengan pembaca layar dan teks besar\nPencarian, laci aplikasi, dan panel dinamis terbuka tanpa geseran, pratinjau tidak lagi membacakan ikon yang tidak dapat Anda ketuk, dan menu serta setelan memberi ruang untuk teks yang sangat besar.</item>
+        <item>Pemeriksaan: seberapa cepat peluncur Anda?\nHalaman baru di bagian bawah setelan menunjukkan berapa lama peluncur memerlukan waktu untuk dimulai, seberapa banyak memori yang digunakannya, dan seberapa banyak kerjanya. Tes kecepatan menggerakkan halaman, laci aplikasi, dan folder secara otomatis, lalu memberi tahu seberapa lancar hasilnya, sehingga Anda dapat membandingkannya dengan setelan lain. Di bawahnya, Anda melihat fitur aktif mana yang paling membebani.</item>
+        <item>Mulai lebih cepat\nAndroid kini menyiapkan bagian peluncur yang tepat saat diinstal, dan ikon Anda muncul sebelum semua yang dapat menunggu.</item>
+        <item>Izin jauh lebih sedikit\n30 izin yang tidak pernah diberikan Android kepada aplikasi biasa telah dihapus dari daftar. Tidak ada fitur yang Anda gunakan yang memerlukannya.</item>
+        <item>Enam penyiapan lengkap untuk memulai\n\u201cPenyiapan cepat\u201d di bagian atas setelan mengubah kisi, Dock, laci aplikasi, isyarat, dan tampilan sekaligus: Klasik, Berdampingan, Kaca cair, Minimalis, Semua dalam jangkauan, atau Besar dan sederhana. Anda memilih mana yang boleh diubah, aplikasi, folder, dan widget Anda tetap ada, dan satu ketukan mengembalikan layar utama sebelumnya.</item>
+        <item>Panduan penyiapan untuk pengguna baru\nSiapa pun yang menginstal peluncur kini dibantu dengan langkah pertama: membawa cadangan dari peluncur ini atau peluncur lain, memilih penyiapan, mengizinkan yang diperlukan, dan mempelajari gerakan terpenting. Anda dapat membukanya lagi di \u201cPenyiapan cepat\u201d.</item>
+        <item>Kisi baru menjaga semuanya di tempatnya\nSaat Anda mengubah jumlah baris dan kolom, yang masih muat tetap di tempatnya, dan widget mempertahankan ukurannya jika ada ruang. Aplikasi dan widget yang tidak muat lagi di Dock yang lebih kecil pindah ke layar utama, tidak lagi menghilang. Dengan banyak kolom, ikon tidak lagi saling bersentuhan.</item>
+        <item>Menu ikon Anda sendiri\nPilih yang Anda lihat saat menekan lama ikon, dan urutannya. Ada juga entri baru: ubah ikon, sembunyikan aplikasi, kunci, tambahkan ke panel dinamis, dan bagikan. Anda menemukannya di setelan, di \u201cMenu pop-up\u201d.</item>
+        <item>Semua tentang aplikasi di satu lembar\nTekan lama ikon lalu ketuk \u201cKustomisasi\u201d: nama, ikon, kunci, geseran, folder, saran, dan jeda sebelum dibuka ada di satu tempat. Folder memiliki lembar sendiri dengan tampilannya, dan perubahan langsung terlihat.</item>
+        <item>Tema di menu layar utama\nTekan lama tempat kosong lalu ketuk \u201cTema\u201d untuk mengubah seluruh tampilan. Setelan kini menunjukkan fungsi setiap entri menu ini, dan Anda dapat menarik entri ke tempatnya.</item>
+        <item>Urungkan saat Anda menyembunyikan aplikasi\nSaat Anda menyembunyikan aplikasi dari menunya, Anda dapat langsung mengembalikannya dengan satu ketukan.</item>
+        <item>Pindahkan halaman dengan gambar kecil\nAktifkan \u201cEdit Layar Utama\u201d di setelan menu layar utama. Saat menggunakannya, Anda melihat gambar kecil halaman Anda di bawahnya. Ketuk salah satu untuk membukanya, atau tekan lama dan tarik ke tempat lain. Tanda rumah menandai halaman utama Anda.</item>
+        <item>Petunjuk dalam warna tema Anda\nPetunjuk kecil di layar utama, misalnya tentang mengubah ukuran widget, kini cocok dengan tema Anda dan dapat dibaca dalam mode terang dan gelap.</item>
+        <item>Saran yang tahu kapan Anda memerlukan aplikasi\nAplikasi yang disarankan kini didasarkan pada waktu dan hari, headphone Anda, apakah ponsel sedang mengisi daya, dan aplikasi yang Anda buka sebelumnya. Setelan di \u201cSaran\u201d menunjukkan yang terbaik untuk saat ini beserta alasannya, dan setiap petunjuk dapat dinonaktifkan. Semuanya tetap berada di ponsel Anda.</item>
+        <item>Widget baru: aplikasi yang disarankan\nTaruh aplikasi yang mungkin Anda perlukan berikutnya di layar utama, dalam satu baris atau sebanyak yang Anda mau. Tampilannya seperti ikon Anda yang lain, dan aplikasi yang sudah ada di halaman itu atau di Dock tidak ditampilkan.</item>
+        <item>Saran di pencarian\nDi bawah aplikasi terbaru, pencarian kini memiliki satu baris berisi aplikasi untuk saat ini. Saat Anda menghubungkan headphone, baris itu menampilkan yang biasa Anda buka dengannya.</item>
+        <item>Wallpaper buram\nLembutkan wallpaper di belakang ikon, sedikit atau banyak. Kini lebih cepat dan mengikuti wallpaper saat Anda membalik halaman. Anda menemukannya di setelan, di \u201cLayar utama\u201d.</item>
+        <item>At a Glance dalam lima gaya\nDua baris, satu baris, jam besar, hari besar, atau cuaca besar. Pilih salah satu di setelan, di \u201cAt a Glance\u201d. Tema acak juga memilih satu, dan beberapa tema siap pakai memiliki gayanya sendiri.</item>
+        <item>Lebih banyak yang terlihat sekilas\nHujan dan salju sebelum mulai turun, alarm berikutnya, dan janji berikutnya jika Anda mengaktifkan \u201cAcara kalender\u201d. Lagu yang sedang diputar kini memiliki tombol untuk menjeda dan melompatinya. Yang terjadi dalam satu jam muncul lebih dulu, dan geseran menampilkan sisanya.</item>
+        <item>At a Glance tidak lagi menghalangi pergantian halaman\nJika tidak ada hal lain untuk dilihat di sana, geseran di atasnya mengganti halaman layar utama seperti di tempat lain. \u201cKetuk untuk menyiapkan\u201d hilang setelah Anda membuka setelannya.</item>
+        <item>Lebih hemat baterai dengan widget bertumpuk\nWidget bertumpuk digambar ulang terus-menerus jika Anda memilih sudut sendiri untuk widget. Kini itu hanya terjadi saat ada yang berubah.</item>
+        <item>Tema dari wallpaper saya\nPeluncur melihat warna di wallpaper Anda dan seberapa ramai isinya, lalu menampilkan tema yang cocok. Ketuk \u201cIde lainnya\u201d untuk melihat yang lain, atau pilih gambar yang Anda suka dan lihat seperti apa ponsel Anda dengannya. Anda menemukannya di setelan, di \u201cTema\u201d.</item>
+        <item>Folder bulat dengan jumlah aplikasi berapa pun\nLingkaran dan busur kini berfungsi berapa pun jumlah aplikasi di dalam folder. Dengan lebih banyak aplikasi, ikon sedikit mengecil atau ada cincin kedua, dan folder yang sangat penuh memiliki lebih banyak halaman: geser untuk beralih ke halaman berikutnya. Pasangan aplikasi juga dapat berada di folder bulat.</item>
+        <item>Titik notifikasi mengikuti tema\nTitik dan angka kini memakai warna utama tema Anda, dan mencoba tema tidak lagi menonaktifkan angka.</item>
+        <item>Tema acak dengan lebih banyak ide\nKini hanya sekitar setengahnya yang memiliki Dock. Yang lain memakai kaca melayang, kartu polos, garis halus, atau hanya ikon. Efek scroll, ukuran ikon, folder, menu, dan tempat At a Glance juga berubah, dan semuanya cocok dengan wallpaper. Di bawah gambar, Anda melihat isi tema.</item>
+        <item>Dock dengan warna tema\nTampilan baru untuk Dock yang selalu cocok dengan warna Anda, dalam mode terang dan gelap. Anda menemukannya di setelan Dock.</item>
+        <item>Warna baru untuk Prisma\nBiru, pirus, dan ungu dengan goresan tembaga, serta garis halus seperti kaca potong yang menunjukkan bagaimana kaca cair membengkokkannya.</item>
+        <item>Bilah status dalam tema gelap\nJam dan simbol di bagian atas kini menyesuaikan dengan bagian wallpaper tepat di belakangnya. Jadi, warnanya tidak pernah hitam di atas sesuatu yang gelap, dengan tema apa pun.</item>
+        <item>Tiga tema untuk kaca cair\nKolam koi, Prisma, dan Hujan memiliki wallpaper yang penuh garis dan tepi. Jadi, Anda dapat melihat bagaimana Dock, folder, dan widget membengkokkannya. Tema acak juga dapat memakai wallpaper ini.</item>
+        <item>Tema untuk layar kunci\nAktifkan \u201cJuga di layar kunci\u201d saat Anda membuka tema, dan wallpapernya ada di keduanya. Ini juga berfungsi dengan tema acak dan tema baru setiap hari.</item>
+        <item>14 tema baru\nSaturnus, neon, marmer emas, teratai, pemandangan kota di malam hari, dan lainnya. Semuanya memiliki versi terang dan gelap, dan peluncur menggambar sendiri wallpapernya.</item>
+        <item>Lebih banyak kejutan dalam tema acak\nAda 17 jenis wallpaper baru, dan tidak ada yang muncul lagi sebelum semua yang lain mendapat giliran.</item>
+        <item>Tema baru setiap hari\nAktifkan di \u201cTema\u201d, dan ponsel Anda terlihat berbeda setiap pagi. Anda memilih yang tetap sama, misalnya ikon Anda.</item>
+        <item>Satu warna teks di semua tempat\nNama di bawah semua ikon, At a Glance, bilah status, dan teks di atas kaca kini memiliki warna yang sama: gelap di atas wallpaper terang, terang di atas wallpaper gelap. Di tempat yang sulit dibaca, ada cahaya atau bayangan lembut di sekitar teks.</item>
+        <item>Transparansi menu pop-up\nBuat menu yang terbuka saat Anda menekan lama ikon atau wallpaper menjadi lebih atau kurang transparan. Anda menemukannya di setelan, di \u201cMenu pop-up\u201d.</item>
+        <item>Tema mengikuti mode gelap\nSetiap tema siap pakai dan tema acak kini memiliki versi terang dan gelap dengan wallpaper masing-masing, dan berubah bersama ponsel Anda. Jika Anda lebih suka salah satunya, ketuk untuk mempertahankannya.</item>
+        <item>Semua ikon dengan warna tema\nTema dengan ikon bertema kini mengubah semua ikon, juga ikon aplikasi yang tidak memiliki ikon bertema, dan ikon yang Anda pilih sendiri.</item>
+        <item>Ukuran dan posisi At a Glance\nPerbesar atau perkecil tanggal dan cuaca di bagian atas halaman pertama, lalu taruh di kiri, tengah, atau kanan. Anda menemukannya di setelan, di \u201cAt a Glance\u201d.</item>
+        <item>Perbaikan\nPeluncur tidak lagi error jika layar tertutup saat Anda menggeser untuk kembali. Dock satu warna tidak lagi hitam saat yang lain terang. Panel dinamis berwarna putih dalam mode terang. Mengaktifkan At a Glance memindahkan ikon di baris pertama ke tempat kosong, dan tidak lagi menghapusnya.</item>
+        <item>Menu setelan baru\nSemuanya diurutkan menurut bagian peluncur yang diubahnya. Ketuk bagian ponsel kecil di atas untuk membukanya, atau gunakan pencarian. Setiap setelan kini menjelaskan fungsinya.</item>
+        <item>Tema\nUbah seluruh tampilan dengan satu ketukan: sepuluh tema siap pakai, atau satu tema acak. Simpan tampilan Anda sendiri, bagikan sebagai file, dan buka tema orang lain. \u201cKembalikan\u201d mengembalikan tampilan sebelumnya.</item>
+        <item>Satu tampilan di semua tempat\nSatu tombol memberi widget, folder, Dock, bilah pencariannya, laci aplikasi, dan menu kaca atau warna yang sama. Anda menemukannya di setelan, di \u201cKaca\u201d.</item>
+        <item>Kaca untuk laci aplikasi dan menu\nLaci aplikasi serta menu ikon, widget, dan layar utama juga dapat terbuat dari kaca, atau memiliki warnanya sendiri.</item>
+        <item>Empat gaya menu\nMenu yang terbuka saat Anda menekan lama ikon atau wallpaper dapat berupa beberapa kartu, satu kartu, daftar ringkas, atau petak. Anda menemukannya di setelan, di \u201cMenu pop-up\u201d.</item>
+        <item>Tumpuk widget\nTekan lama widget lalu ketuk \u201cTumpuk widget\u201d untuk menaruh lebih banyak widget di tempat yang sama. Lalu geser ke samping untuk berpindah.</item>
+        <item>Sudut widget\nTombol \u201cSudut lengkung\u201d kini berfungsi seperti namanya, dan Anda dapat memilih seberapa lengkung sudutnya. Anda menemukan keduanya di setelan, di \u201cWidget\u201d.</item>
+        <item>Salin layar utama Anda dari peluncur apa pun\nPindah dari One UI Home atau peluncur lain di ponsel ini? Ultimate Launcher kini dapat membaca halaman, folder, widget, dan Dock-nya dari layar, lalu menyiapkannya di sini. Anda tidak memerlukan cadangan. Anda menemukannya di setelan, di \u201cPencadangan dan pemulihan\u201d, \u201cPulihkan dari peluncur lain\u201d.</item>
+        <item>Panel dinamis terbuka lagi di aplikasi lain\nIni nama baru untuk Dock tersembunyi. Setelah ponsel dikunci satu kali, panel hanya terbuka di layar utama. Kini panel tetap tersedia di semua aplikasi lain juga.</item>
+        <item>Lihat di mana sebuah huruf dimulai\nBerhenti pada huruf di tepi laci aplikasi, dan aplikasi pertama dengan huruf itu akan melompat.</item>
+        <item>Laci aplikasi dalam halaman\nGeser aplikasi Anda dari sisi ke sisi, bukan ke atas dan ke bawah. Aktifkan \u201cHalaman berdampingan\u201d di setelan, di \u201cLaci aplikasi\u201d.</item>
+        <item>Panel dinamis seperti notch\nPanel dinamis kini muncul dari tepi layar dengan warna hitam pekat. Pindahkan stripnya ke ketinggian mana pun, dan pilih panjang serta transparansinya. Jika Anda lebih suka tampilan kaca, pilih bentuk \u201cMelayang\u201d.</item>
+        <item>Folder terbuka mudah dibaca\nIkon dan nama di folder kaca yang terbuka kini menjadi terang saat wallpaper di belakangnya gelap, juga dalam mode terang. Logo Google di bilah pencarian Dock juga begitu.</item>
+        <item>Bilah status kembali\nBilah dengan waktu dan baterai tampil lagi di layar utama, dan tetap ada setelah Anda membuka laci aplikasi. Jika ingin menyembunyikannya, nonaktifkan \u201cTampilkan bilah status\u201d di setelan, di \u201cLayar utama\u201d.</item>
+        <item>Terang dan gelap terlihat berbeda\nIkon bertema dan kaca kini mengikuti tema: simbol cerah dan kaca putih susu dalam mode terang, warna lebih pekat dan kaca asap dalam mode gelap. Dalam mode gelap, wallpaper juga menjadi sedikit lebih gelap. Anda dapat menonaktifkannya di setelan, di \u201cLayar utama\u201d.</item>
+        <item>Panel dinamis\nGeser ke dalam dari sisi layar untuk membuka panel berisi aplikasi, pintasan, dan tindakan yang Anda pilih, juga saat Anda menggunakan aplikasi lain. Aktifkan di setelan, di \u201cDock\u201d, \u201cPanel dinamis\u201d.</item>
+        <item>Widget tetap di tempatnya\nWidget tidak lagi menghilang untuk sementara setelah beberapa setelan diubah.</item>
+        <item>Cadangan yang lebih baik\nCadangan kini juga berisi ikon, font, dan gambar Anda sendiri, serta wallpaper video. Sebelum memulihkan cadangan, Anda melihat isinya. Widget mempertahankan setelannya, dan aplikasi yang tidak ada di ponsel meninggalkan ikon untuk menginstalnya. Anda juga dapat membagikan cadangan.</item>
+        <item>Datang dari peluncur lain?\nBawa layar utama Anda dengan cadangan dari Nova Launcher atau peluncur lain. Anda menemukannya di setelan, di \u201cPencadangan dan pemulihan\u201d.</item>
+        <item>Gunakan layanan cuaca Anda sendiri\nApakah Anda berlangganan AccuWeather, OpenWeather, atau layanan lain? Tambahkan kunci Anda di setelan, di \u201cInternet\u201d, \u201cCuaca\u201d.</item>
+        <item>Angka pada folder\nJika penghitung notifikasi aktif, folder kini juga menampilkan angkanya, tidak hanya titik. Titik dan angka dapat disesuaikan dengan sistem atau wallpaper Anda: kedua warnanya ada di setelan, di \u201cUmum\u201d, \u201cTitik notifikasi\u201d.</item>
+        <item>Ikon bertema tanpa latar belakang mudah terlihat\nIkon itu kini terang di atas wallpaper, Dock, folder, atau laci aplikasi yang gelap, dan gelap di atas yang terang, apa pun tema peluncurnya.</item>
+        <item>Mudah dibaca di atas kaca\nTeks dan ikon di atas kaca, seperti bilah pencarian dan widget, menjadi terang atau gelap sehingga dapat Anda baca di atas wallpaper apa pun.</item>
+        <item>Setelan yang diperbaiki\n\u201cSetelan ikon lanjutan\u201d terbuka lagi, dan opasitas folder yang tertutup berfungsi lagi.</item>
+        <item>Folder kembali ke ukuran normal\nFolder tinggi yang Anda kembalikan ke ukuran normal terpotong setengah. Kini tampilannya benar lagi.</item>
+        <item>Widget memiliki menu\nTekan lama widget untuk mengedit, mengubah ukuran, atau menghapusnya, atau untuk mengaktifkan atau menonaktifkan kacanya. Anda tidak perlu lagi menariknya ke atas. Tekan lama dan pindahkan untuk menaruhnya di tempat lain.</item>
+        <item>Bilah pencarian serasi dengan Dock\nSaat Anda mengubah kaca Dock, bilah pencariannya juga berubah. Agar bilah pencarian tetap tanpa kaca, nonaktifkan \u201cKaca untuk bilah pencarian\u201d di setelan, di \u201cDock\u201d.</item>
+        <item>Memindahkan aplikasi di Dock itu mudah\nAplikasi lain memberi ruang begitu Anda menarik aplikasi ke atasnya. Untuk membuat folder dengan cara itu lagi, aktifkan \u201cTumpuk aplikasi untuk membuat folder\u201d di setelan, di \u201cDock\u201d.</item>
+        <item>Hanya aplikasi Anda sendiri di Dock\nAplikasi yang disarankan tidak lagi mengisi tempat kosong. Anda dapat mengaktifkannya lagi di setelan, di \u201cDock\u201d.</item>
+        <item>Kalender menampilkan tanggal hari ini\nIni kini juga berfungsi untuk kalender seperti kalender Samsung.</item>
+        <item>Pencarian langsung terbuka\nKetukan pada bilah pencarian tidak lagi menampilkan laci aplikasi terlebih dahulu. Google membuka kolom pencariannya dengan keyboard, bukan browser atau halaman beranda Google.</item>
+        <item>Lebih banyak tindakan untuk isyarat\nKembali ke aplikasi sebelumnya, mulai sesuatu di dalam aplikasi seperti chat baru, buka situs, beralih antara dering dan getar, tampilkan Wi-Fi dan data seluler, atau lihat wallpaper saja.</item>
+        <item>Geseran pada folder\nTekan lama folder lalu ketuk \u201cKustomisasi\u201d untuk memilih fungsi geseran ke atas, bawah, kiri, atau kanan pada folder itu. Ikon aplikasi sudah dapat melakukannya, dan kini geseran lambat juga berfungsi.</item>
+        <item>Ikon untuk tindakan\nTaruh tindakan apa pun di layar utama sebagai ikon: buka widget, ketuk \u201cUltimate Launcher\u201d, lalu tambahkan \u201cAksi\u201d.</item>
+        <item>Anda memilih seberapa jauh menggeser\n\u201cSensitivitas geser\u201d ada di bagian akhir halaman \u201cIsyarat\u201d.</item>
+    </string-array>
+    <string name="open_source_licenses">Lisensi</string>
+    <string name="license_libraries">Library</string>
+    <string name="license_own">Kode kami sendiri</string>
+    <string name="license_base">Android dan proyek lainnya</string>
+    <string name="license_base_notice">Apache License 2.0</string>
+
+    <!-- Settings -->
+    <string name="weather_from_google">Cuaca dari Google</string>
+    <string name="settings_back">Kembali</string>
+    <string name="settings_more">Lainnya</string>
+    <string name="settings_search">Cari di semua setelan</string>
+    <string name="settings_search_clear">Hapus</string>
+    <string name="settings_search_nothing">Setelan tidak ditemukan</string>
+    <string name="search_settings_label">Pencarian</string>
+    <string name="search_settings_summary">Aplikasi terbaru, yang ditemukan, bilah pencarian</string>
+    <string name="search_bars">Bilah pencarian</string>
+    <string name="search_drawer_label">Bilah pencarian di laci aplikasi</string>
+    <string name="search_dock_label">Bilah pencarian di Dock</string>
+    <string name="search_bar_show">Tampilkan bilah pencarian</string>
+    <string name="search_two_parts">Dua bagian</string>
+    <string name="search_two_parts_description">Dua pencarian, aplikasi, atau widget bersebelahan</string>
+    <string name="search_part_opens">Membuka</string>
+    <string name="search_part_left">Bagian kiri</string>
+    <string name="search_part_right">Bagian kanan</string>
+    <string name="search_part_share">Lebar bagian kiri</string>
+    <string name="search_part_swap">Tukar kiri dan kanan</string>
+    <string name="search_part_names">Tampilkan nama</string>
+    <string name="search_part_searches">Cari</string>
+    <string name="search_part_apps">Aplikasi</string>
+    <string name="search_part_websites">Situs</string>
+    <string name="search_part_website_description">Terbuka di browser Anda</string>
+    <string name="search_part_other_app">Pilih aplikasi lain</string>
+    <string name="search_part_widget">Pilih widget</string>
+    <string name="search_part_widget_description">Menampilkan widget aplikasi, dengan tombol bawaannya</string>
+    <!-- The name of a widget -->
+    <string name="search_part_widget_name">Widget: %1$s</string>
+    <string name="search_part_open_app">Buka aplikasi</string>
+    <string name="google_search_allow_widget">Izinkan ini agar Google membuka kolom pencariannya</string>
+    <string name="search_target_launcher_description">Menemukan aplikasi, orang, file, dan web di pencarian milik peluncur</string>
+    <string name="settings_search_apps">Cari aplikasi</string>
+    <string name="move_up">Pindahkan ke atas</string>
+    <string name="move_down">Pindahkan ke bawah</string>
+    <string name="drag_to_move">Tarik untuk memindahkan</string>
+    <string name="choose_all">Pilih semua</string>
+    <string name="choose_none">Jangan pilih apa pun</string>
+    <string name="choose_others">Balikkan pilihan</string>
+    <string name="folder_rename">Ganti nama folder</string>
+    <string name="folder_delete">Hapus folder</string>
+    <string name="folder_delete_question">Aplikasi di \u201c%1$s\u201d tetap ada di ponsel Anda.</string>
+    <string name="folder_in_it">Di folder ini</string>
+    <string name="folder_show_used">Tampilkan aplikasi dari folder lain</string>
+    <string name="folder_hide_used">Sembunyikan aplikasi dari folder lain</string>
+    <string name="dark_icons">Ikon gelap</string>
+    <string name="dark_icons_description">Simbol dan warna yang sama di atas latar belakang hitam. Tidak berlaku untuk ikon bertema dan ikon yang Anda pilih sendiri.</string>
+    <string name="dark_icons_off">Nonaktif</string>
+    <string name="dark_icons_in_dark_mode">Dalam mode gelap</string>
+    <string name="dark_icons_always">Selalu</string>
+    <string name="themed_icons_group">Ikon mana</string>
+    <string name="show_component_names">Tampilkan nama teknis aplikasi</string>
+    <string name="show_component_names_description">Saat Anda mengubah nama atau ikon aplikasi</string>
+
+
+    <!-- Page left of the home screen -->
+    <string name="left_page">Halaman kiri</string>
+    <string name="left_page_swipe">Geser ke kanan di halaman pertama</string>
+    <string name="left_page_shows">Tampilkan</string>
+    <string name="left_page_google">Google (Discover)</string>
+    <string name="left_page_google_opens">Membuka aplikasi Google dengan feed Discover Anda. Google hanya mengizinkan peluncur bawaan ponsel menampilkannya tepat di samping layar utama</string>
+    <string name="left_page_info">Halaman info</string>
+    <string name="left_page_info_description">Membuka halaman peluncur dengan waktu, baterai, dan penyimpanan</string>
+    <string name="left_page_missing">Aplikasi ini tidak terinstal atau dinonaktifkan. Pilih yang lain di bawah</string>
+
+    <!-- What the search finds -->
+    <string name="search_mode">Pencarian menemukan</string>
+    <string name="search_mode_everything">Semua yang dipilih di atas</string>
+    <string name="search_mode_apps">Hanya aplikasi</string>
+    <string name="search_typos">Terima salah ketik</string>
+    <string name="search_typos_description">Menemukan \u201cKalender\u201d juga saat Anda mengetik \u201ckalneder\u201d</string>
+    <string name="search_settings_found">Setelan ponsel dan peluncur</string>
+    <string name="recent_searches">Pencarian terakhir</string>
+    <string name="recent_searches_remove">Hapus dari pencarian terakhir</string>
+    <string name="search_start_title">Mulai mencari</string>
+    <string name="search_start_text">Temukan aplikasi, kontak, setelan, dan lainnya</string>
+    <string name="search_nothing_found">Tidak ada hasil untuk \u201c%1$s\u201d</string>
+    <string name="search_show_all">Tampilkan semua (%1$d lagi)</string>
+    <string name="search_action">Tindakan peluncur</string>
+    <string name="search_chat">Chat dengan %1$s</string>
+    <string name="search_fill">Masukkan \u201c%1$s\u201d ke kolom pencarian</string>
+    <string name="search_open_website">Buka %1$s</string>
+    <string name="search_settings_title">Setelan</string>
+    <string name="search_phone_setting">Setelan ponsel</string>
+    <string name="search_launcher_setting">Setelan peluncur \u203a %1$s</string>
+
+    <!-- Settings of the phone, and other words for them -->
+    <string name="phone_setting_wifi">Wi-Fi</string>
+    <string name="phone_setting_wifi_words">internet, nirkabel, wifi, wlan, jaringan</string>
+    <string name="phone_setting_bluetooth">Bluetooth</string>
+    <string name="phone_setting_bluetooth_words">headphone, sambungkan, penyandingan, perangkat terhubung</string>
+    <string name="phone_setting_mobile_network">Jaringan seluler</string>
+    <string name="phone_setting_mobile_network_words">sim, kartu sim, roaming, data seluler, 4g, 5g</string>
+    <string name="phone_setting_data_usage">Penggunaan data</string>
+    <string name="phone_setting_data_usage_words">data seluler, kuota, batas data, penghemat data</string>
+    <string name="phone_setting_hotspot">Hotspot &amp; tethering</string>
+    <string name="phone_setting_hotspot_words">hotspot wifi, berbagi internet, titik akses</string>
+    <string name="phone_setting_airplane_mode">Mode pesawat</string>
+    <string name="phone_setting_airplane_mode_words">mode terbang, offline</string>
+    <string name="phone_setting_nfc">NFC</string>
+    <string name="phone_setting_nfc_words">nirsentuh, pembayaran ponsel</string>
+    <string name="phone_setting_vpn">VPN</string>
+    <string name="phone_setting_vpn_words">jaringan pribadi virtual</string>
+    <string name="phone_setting_cast">Transmisi</string>
+    <string name="phone_setting_cast_words">pencerminan layar, cast, smart view, tv</string>
+    <string name="phone_setting_display">Layar</string>
+    <string name="phone_setting_display_words">tampilan, kecerahan, resolusi, kecepatan refresh, waktu tunggu layar, ukuran font</string>
+    <string name="phone_setting_dark_theme">Tema gelap</string>
+    <string name="phone_setting_dark_theme_words">mode gelap, mode malam, hitam</string>
+    <string name="phone_setting_night_light">Cahaya Malam</string>
+    <string name="phone_setting_night_light_words">filter cahaya biru, pelindung mata</string>
+    <string name="phone_setting_sound">Suara</string>
+    <string name="phone_setting_sound_words">volume, nada dering, getar, senyap</string>
+    <string name="phone_setting_do_not_disturb">Jangan Ganggu</string>
+    <string name="phone_setting_do_not_disturb_words">senyap, dnd, gangguan</string>
+    <string name="phone_setting_notifications">Notifikasi</string>
+    <string name="phone_setting_notifications_words">titik, badge, suara notifikasi</string>
+    <string name="phone_setting_battery">Baterai</string>
+    <string name="phone_setting_battery_words">daya, pengisian daya, penggunaan baterai</string>
+    <string name="phone_setting_battery_saver">Penghemat Baterai</string>
+    <string name="phone_setting_battery_saver_words">hemat daya, hemat energi</string>
+    <string name="phone_setting_storage">Penyimpanan</string>
+    <string name="phone_setting_storage_words">ruang, memori, kosongkan ruang</string>
+    <string name="phone_setting_apps">Kelola aplikasi</string>
+    <string name="phone_setting_apps_words">aplikasi, izin aplikasi, uninstal aplikasi, hapus cache</string>
+    <string name="phone_setting_default_apps">Aplikasi default</string>
+    <string name="phone_setting_default_apps_words">browser, aplikasi telepon, buka link</string>
+    <string name="phone_setting_home_app">Aplikasi layar utama default</string>
+    <string name="phone_setting_home_app_words">peluncur, launcher, layar beranda</string>
+    <string name="phone_setting_location">Lokasi</string>
+    <string name="phone_setting_location_words">gps, posisi</string>
+    <string name="phone_setting_security">Keamanan</string>
+    <string name="phone_setting_security_words">sidik jari, buka dengan wajah, pin, sandi, kunci layar</string>
+    <string name="phone_setting_privacy">Privasi</string>
+    <string name="phone_setting_privacy_words">izin, akses kamera, akses mikrofon</string>
+    <string name="phone_setting_accounts">Akun</string>
+    <string name="phone_setting_accounts_words">akun google, akun samsung, sinkronisasi</string>
+    <string name="phone_setting_accessibility">Aksesibilitas</string>
+    <string name="phone_setting_accessibility_words">talkback, pembesaran, pendengaran, penglihatan</string>
+    <string name="phone_setting_language">Bahasa</string>
+    <string name="phone_setting_language_words">wilayah, terjemahan</string>
+    <string name="phone_setting_keyboard">Keyboard</string>
+    <string name="phone_setting_keyboard_words">metode input, mengetik, koreksi otomatis</string>
+    <string name="phone_setting_date">Tanggal &amp; waktu</string>
+    <string name="phone_setting_date_words">jam, zona waktu, format 24 jam</string>
+    <string name="phone_setting_print">Pencetakan</string>
+    <string name="phone_setting_print_words">printer, cetak</string>
+    <string name="phone_setting_update">Update software</string>
+    <string name="phone_setting_update_words">update sistem, update android, update keamanan</string>
+    <string name="phone_setting_about">Tentang ponsel</string>
+    <string name="phone_setting_about_words">model ponsel, versi android, nomor seri, imei, nomor build</string>
+    <string name="phone_setting_developer">Opsi Developer</string>
+    <string name="phone_setting_developer_words">proses debug usb, skala animasi, opsi pengembang</string>
+
+    <!-- Donations -->
+    <string name="support_label">Dukung saya di Ko-fi</string>
+    <string name="support_paypal">Dukung saya dengan PayPal</string>
+    <string name="support_description">Jika Ultimate Launcher membuat ponsel Anda lebih baik, donasi kecil di Ko-fi atau PayPal membantu saya terus mengembangkannya. Jika Anda tidak dapat berdonasi, membagikannya kepada teman sama berartinya. Terima kasih atas dukungan Anda!</string>
+
+    <!-- Icons -->
+    <string name="icon_pack_frame_label">Satu gaya untuk semua ikon</string>
+    <string name="icon_pack_symbol_size">Ukuran simbol</string>
+    <string name="icon_pack_symbol_size_description">Hanya untuk ikon di paket yang memiliki simbol di atas latar belakang. Pada 100%, ukurannya sebesar ikon aplikasi lain.</string>
+    <string name="icon_pack_frame_description">Aplikasi yang tidak ada di paket ikon mendapat latar belakangnya</string>
+    <string name="suggested_icons">Saran</string>
+    <string name="own_icon">Gambar saya sendiri</string>
+    <string name="own_icon_description">Pilih gambar dari ponsel Anda</string>
+    <string name="own_icon_error">Tidak dapat membuka gambar ini</string>
+    <string name="icons_of_other_apps">Ikon aplikasi lain</string>
+    <string name="icon_search">Cari ikon</string>
+    <string name="icon_search_nothing">Ikon tidak ditemukan</string>
+    <string name="use_icon_pack">Gunakan paket ikon ini?</string>
+    <string name="own_shape">Bentuk sendiri</string>
+    <string name="own_shape_create">Buat bentuk sendiri</string>
+    <string name="own_shape_edit">Ubah bentuk sendiri</string>
+    <string name="own_shape_same_corners">Sudut yang sama di semua sisi</string>
+    <string name="own_shape_corner_size">Ukuran</string>
+    <string name="own_shape_copy">Salin bentuk</string>
+    <string name="own_shape_paste">Tempel bentuk</string>
+    <string name="own_shape_paste_error">Tidak ada bentuk untuk ditempel</string>
+
+    <!-- Status bar -->
+    <string name="navigation_bar">Bilah navigasi</string>
+    <string name="show_navigation_bar">Tampilkan bilah navigasi</string>
+    <string name="show_navigation_bar_description">Garis atau tombol di bagian bawah layar utama. Tanpa ini, Dock menggunakan ruangnya, dan geseran ke atas dari tepi bawah memunculkannya sebentar.</string>
+    <string name="show_status_bar_description">Waktu, notifikasi, dan baterai di bagian atas layar utama</string>
+
+    <!-- Colors -->
+    <string name="automatic">Otomatis</string>
+    <string name="pure_black_label">Hitam pekat</string>
+    <string name="pure_black_description">Latar belakang hitam sebagai pengganti abu-abu tua dalam tema gelap. Di sebagian besar ponsel, ini menghemat baterai.</string>
+    <string name="colors_following">Warna dari</string>
+    <string name="color_of_phone">Sistem</string>
+    <string name="colors_following_description">\u201cSistem\u201d menggunakan warna Material You dari ponsel Anda. \u201cWallpaper\u201d mengambil warna dari gambar. Keduanya berubah bersama wallpaper Anda.</string>
+    <string name="color_of_wallpaper">Wallpaper %1$d</string>
+    <string name="colors_ready_made">Warna siap pakai</string>
+    <string name="colors_own">Warna sendiri</string>
+    <string name="color_code">Kode warna</string>
+    <string name="color_style_balanced">Seimbang</string>
+    <string name="color_style_calm">Lembut</string>
+    <string name="color_style_true_to_color">Sesuai warna asli</string>
+    <string name="color_style_black_and_white">Hitam putih</string>
+
+    <!-- Fonts -->
+    <string name="fonts_label">Font</string>
+    <string name="font_main">Font</string>
+    <string name="fonts_several_label">Gunakan font yang berbeda</string>
+    <string name="fonts_several_description">Pilih font untuk setiap jenis teks</string>
+    <string name="font_for_names">Nama aplikasi</string>
+    <string name="font_for_headings">Judul</string>
+    <string name="font_for_buttons">Tombol dan tab</string>
+    <string name="font_for_text">Teks</string>
+    <string name="font_for_important_text">Teks penting</string>
+    <string name="font_search">Cari font</string>
+    <string name="font_thickness">Ketebalan</string>
+    <string name="font_width">Lebar</string>
+    <string name="font_roundness">Kebulatan</string>
+    <string name="fonts_own">Font Anda</string>
+    <string name="font_files">File TTF dan OTF</string>
+    <string name="font_invalid">File ini bukan font</string>
+    <string name="fonts_phone">Di ponsel Anda</string>
+    <string name="font_of_phone">Font ponsel</string>
+    <string name="font_condensed">Sempit</string>
+    <string name="font_serif">Berkait</string>
+    <string name="font_monospace">Monospace</string>
+    <string name="font_casual">Santai</string>
+    <string name="font_cursive">Tulisan tangan</string>
+    <string name="fonts_popular">Font Google populer</string>
+    <string name="fonts_google">Semua font Google</string>
+    <string name="font_preview_text">Selamat pagi! Hari ini cerah dan suhunya 24 derajat.</string>
+    <string name="font_preview_camera">Kamera</string>
+    <string name="font_preview_music">Musik</string>
+    <string name="font_preview_photos">Foto</string>
+    <string name="font_preview_mail">Email</string>
+
+    <!-- Settings: areas -->
+    <string name="settings_map">Ketuk bagian layar untuk mengubahnya</string>
+    <string name="settings_step_less">Kurangi</string>
+    <string name="settings_step_more">Tambah</string>
+    <string name="settings_reset_one">Kembali ke default: %1$s</string>
+    <string name="sections_look">Tampilan dan nuansa</string>
+    <string name="sections_places">Yang ada di layar</string>
+    <string name="sections_use">Cara Anda menggunakannya</string>
+    <string name="sections_launcher">Peluncur itu sendiri</string>
+    <string name="support_title">Dukung proyek ini</string>
+    <string name="themes_label">Tema</string>
+    <string name="themes_now">Tampilan Anda sekarang</string>
+    <string name="themes_now_description">Ikon, warna, font, kaca, dan wallpaper. Aplikasi dan widget Anda tetap di tempatnya, apa pun yang Anda pilih di sini.</string>
+    <string name="themes_wallpaper">Tema dari wallpaper saya</string>
+    <string name="themes_wallpaper_description">Menemukan warna, ikon, dan kaca yang cocok dengan gambar Anda sekarang atau gambar yang Anda suka</string>
+    <string name="themes_wallpaper_in_current">Wallpaper Anda</string>
+    <string name="themes_wallpaper_in_picture">Gambar Anda</string>
+    <string name="themes_wallpaper_more">Ide lainnya</string>
+    <string name="themes_wallpaper_pick">Pilih gambar lain</string>
+    <string name="themes_wallpaper_current">Kembali ke wallpaper saya</string>
+    <string name="themes_wallpaper_error">Peluncur tidak dapat membaca gambar ini</string>
+    <string name="themes_wallpaper_hidden">Peluncur tidak dapat melihat wallpaper Anda</string>
+    <string name="themes_wallpaper_hidden_description">Peluncur hanya mengetahui warna utamanya. Jika gambarnya juga dapat dilihat, idenya lebih cocok dan pratinjaunya lebih nyata. Android hanya menampilkan gambar ke aplikasi yang memiliki akses ke semua file.</string>
+    <string name="themes_wallpaper_live">Anda menggunakan wallpaper animasi, jadi peluncur hanya mengetahui warna utamanya.</string>
+    <string name="wallpaper_gray">Hitam dan putih</string>
+    <string name="wallpaper_detail_little">Tenang, dengan banyak ruang kosong</string>
+    <string name="wallpaper_detail_some">Beberapa detail</string>
+    <string name="wallpaper_detail_much">Penuh detail</string>
+    <string name="themes_ready">Tema siap pakai</string>
+    <string name="themes_ready_description">Tampilan lengkap yang serasi, dengan wallpaper</string>
+    <string name="themes_random">Tema acak</string>
+    <string name="themes_random_description">Campuran kejutan warna, ikon, kaca, dan font</string>
+    <string name="daily_theme">Tema baru setiap hari</string>
+    <string name="daily_theme_description">Berganti pagi-pagi, saat layar mati</string>
+    <string name="daily_theme_source">Tema dari</string>
+    <string name="daily_theme_source_description">Tidak ada yang muncul lagi sebelum semua tema dan wallpaper lain mendapat giliran</string>
+    <string name="daily_theme_random">Acak</string>
+    <string name="daily_theme_keep">Ini tetap seperti sekarang</string>
+    <string name="daily_theme_no_own">Anda belum menyimpan tema.</string>
+    <string name="daily_theme_now">Ganti sekarang</string>
+    <string name="daily_theme_now_description">Menampilkan tema berikutnya tanpa menunggu sampai besok</string>
+    <string name="daily_theme_before">Tampilan saya, %1$s</string>
+    <string name="daily_theme_look_saved">Tampilan Anda sekarang disimpan di \u201cTema saya\u201d</string>
+    <string name="themes_own">Tema saya</string>
+    <string name="themes_own_description">Tampilan yang Anda simpan atau dapatkan dari orang lain</string>
+    <string name="themes_own_empty">Simpan tampilan Anda di atas, dan tampilan itu muncul di sini.</string>
+    <string name="themes_colors">Warna cepat</string>
+    <string name="themes_colors_footer">Ikon, titik, folder, dan semua yang lain mengikuti warna ini. Warna ini menggantikan warna yang Anda pilih untuk masing-masing item.</string>
+    <string name="themes_colors_from">Warna dari</string>
+    <string name="themes_colors_own_description">Sama di semua tempat yang menggunakan warna peluncur</string>
+    <string name="theme_save">Simpan</string>
+    <string name="theme_share">Bagikan</string>
+    <string name="theme_undo">Kembalikan</string>
+    <string name="theme_undone">Tampilan Anda sebelumnya sudah kembali</string>
+    <string name="theme_apply">Gunakan tema ini</string>
+    <string name="theme_applied">Selesai. Ketuk \u201cKembalikan\u201d untuk mendapatkan kembali tampilan Anda sebelumnya.</string>
+    <string name="theme_name">Nama tema</string>
+    <string name="theme_default_name">Tema saya %1$d</string>
+    <string name="theme_saved">Disimpan di \u201cTema saya\u201d</string>
+    <string name="theme_save_file">Simpan file</string>
+    <string name="theme_saved_to_file">Tema disimpan</string>
+    <string name="theme_file_error">Tidak dapat menyimpan tema</string>
+    <string name="theme_rename">Ganti nama</string>
+    <string name="theme_delete_question">Hapus \u201c%1$s\u201d?</string>
+    <string name="theme_delete_description">Tampilan layar utama Anda tidak berubah.</string>
+    <string name="theme_open">Buka file tema</string>
+    <string name="theme_open_description">Dari teman atau ponsel lain. Nama filenya berakhiran \u201claunchertheme\u201d.</string>
+    <string name="theme_open_error">Ini bukan tema, atau filenya rusak</string>
+    <string name="theme_follows_phone">Berubah bersama ponsel</string>
+    <string name="theme_follows_phone_description">Terang saat ponsel Anda terang, gelap saat ponsel Anda gelap</string>
+    <string name="theme_with_wallpaper">Gunakan juga wallpapernya</string>
+    <string name="theme_with_wallpaper_description">Jika tidak, wallpaper Anda tetap</string>
+    <string name="theme_lock_screen">Juga di layar kunci</string>
+    <string name="theme_lock_screen_description">Jika tidak, layar kunci mempertahankan wallpapernya</string>
+    <string name="daily_theme_lock_screen_description">Setiap tema baru juga mengubah wallpaper layar kunci Anda</string>
+    <string name="theme_lock_screen_lost">Apakah Anda masih memerlukan wallpaper layar kunci Anda?</string>
+    <string name="theme_wallpaper_lost">Apakah Anda masih memerlukan wallpaper Anda?</string>
+    <string name="theme_wallpaper_blocked">Peluncur tidak dapat melihatnya, jadi \u201cKembalikan\u201d tidak dapat mengembalikannya. Android hanya menampilkan wallpaper ke aplikasi yang memiliki akses ke semua file.</string>
+    <string name="theme_wallpaper_live">Anda menggunakan wallpaper animasi atau video. \u201cKembalikan\u201d tidak dapat mengembalikannya, jadi Anda harus memilihnya lagi.</string>
+    <string name="theme_wallpaper_error">Tampilan sudah berubah, tetapi ponsel Anda tidak mengizinkan wallpaper lain</string>
+    <string name="theme_not_applied">Tidak ada yang berubah. Ruang penyimpanan ponsel Anda mungkin penuh.</string>
+    <string name="theme_needs_icon_pack">Tema ini menggunakan paket ikon \u201c%1$s\u201d, yang tidak ada di ponsel Anda. Anda mendapat ikon biasa sebagai gantinya.</string>
+    <string name="theme_shuffle">Acak</string>
+    <string name="setup_label">Di sekitar Dock</string>
+    <string name="setup_glass_pieces">Kaca melayang</string>
+    <string name="setup_plain_pieces">Kartu polos</string>
+    <string name="setup_outlines">Garis halus</string>
+    <string name="setup_bare">Hanya ikon</string>
+    <string name="setup_panel">Dock kaca</string>
+    <string name="setup_tray">Baki</string>
+    <string name="setup_gradient">Dock berwarna</string>
+    <string name="setup_colorful_pieces">Kartu warna-warni</string>
+    <string name="setup_colorful">Warna di semua tempat</string>
+    <string name="theme_keep">Pertahankan saat mengacak</string>
+    <string name="theme_part_colors">Warna</string>
+    <string name="theme_part_icons">Ikon</string>
+    <string name="theme_part_glass">Dock dan kaca</string>
+    <string name="theme_part_font">Font</string>
+    <string name="theme_aurora">Aurora</string>
+    <string name="theme_dunes">Bukit pasir</string>
+    <string name="theme_midnight">Tengah malam</string>
+    <string name="theme_paper">Kertas</string>
+    <string name="theme_candy">Permen</string>
+    <string name="theme_peaks">Pegunungan</string>
+    <string name="theme_mosaic">Mosaik</string>
+    <string name="theme_orbit">Orbit</string>
+    <string name="theme_ocean">Lautan</string>
+    <string name="theme_koi">Kolam koi</string>
+    <string name="theme_prism">Prisma</string>
+    <string name="theme_rain">Hujan</string>
+    <string name="theme_saturn">Saturnus</string>
+    <string name="theme_neon">Neon</string>
+    <string name="theme_marble">Marmer emas</string>
+    <string name="theme_lotus">Teratai</string>
+    <string name="theme_galaxy">Galaksi</string>
+    <string name="theme_sunset">Matahari terbenam</string>
+    <string name="theme_forest">Hutan berkabut</string>
+    <string name="theme_skyline">Pemandangan kota</string>
+    <string name="theme_silk">Sutra</string>
+    <string name="theme_jungle">Hutan rimba</string>
+    <string name="theme_lake">Danau gunung</string>
+    <string name="theme_balloons">Balon udara</string>
+    <string name="theme_window">Kaca patri</string>
+    <string name="theme_crystal">Kristal</string>
+    <string name="theme_standard">Standar</string>
+    <string name="themes_description">Ubah seluruh tampilan dengan satu ketukan, atau simpan dan bagikan tampilan Anda sendiri</string>
+    <string name="language_label">Bahasa</string>
+    <string name="language_summary">Bahasa launcher, jika Anda ingin yang berbeda dari ponsel</string>
+    <string name="language_phone">Sama seperti ponsel</string>
+    <string name="look_label">Warna dan font</string>
+    <string name="look_description">Terang atau gelap, warna utama, font, dan animasi</string>
+    <string name="icons_description">Paket ikon, bentuk, dan ikon bertema</string>
+    <string name="glass_description">Satu tampilan untuk Dock, folder, widget, dan lainnya</string>
+    <string name="menus_label">Menu pop-up</string>
+    <string name="menus_description">Menu yang terbuka saat Anda menekan lama ikon atau wallpaper</string>
+    <string name="home_screen_summary">Kisi, ukuran ikon, wallpaper, bilah status, dan halaman</string>
+    <string name="widgets_summary">Latar belakang, sudut, dan ukuran widget Anda</string>
+    <string name="dock_summary">Bilah di bagian bawah, dengan ikon dan bilah pencarian</string>
+    <string name="side_dock_summary">Panel berisi aplikasi yang terbuka dari samping</string>
+    <string name="app_drawer_summary">Daftar semua aplikasi Anda</string>
+    <string name="folders_summary">Bentuk, latar belakang, dan ukuran folder</string>
+    <string name="smartspace_summary">Tanggal, cuaca, dan lainnya di bagian atas halaman pertama</string>
+    <string name="gestures_summary">Fungsi ketukan, geseran, dan cubitan</string>
+    <string name="notification_dots_summary">Titik atau angka pada aplikasi yang memiliki hal baru</string>
+    <string name="quickstep_summary">Layar berisi aplikasi yang terakhir Anda gunakan</string>
+    <string name="backup_and_restore_summary">Simpan penyiapan Anda, atau salin dari peluncur lain</string>
+    <string name="about_summary">Versi, yang baru, dan lisensi</string>
+
+    <!-- Settings: groups -->
+    <string name="icons_look">Tampilan ikon</string>
+    <string name="icons_calendar">Kalender</string>
+    <string name="icons_more">Lainnya</string>
+    <string name="home_pages">Halaman</string>
+    <string name="home_movement">Kemiringan</string>
+    <string name="sideways">Mendatar</string>
+    <string name="sideways_description">Layar utama ikut berputar bersama ponsel Anda</string>
+    <string name="names_beside_icons">Nama di samping ikon</string>
+    <string name="names_beside_icons_description">Saat ponsel dipegang mendatar, tidak ada ruang untuk nama di bawah ikon. Tanpa ini, hanya ikon yang ditampilkan.</string>
+    <string name="drawer_columns_sideways">Kolom saat mendatar</string>
+    <string name="drawer_columns_sideways_description">Berapa banyak aplikasi yang muat bersebelahan saat ponsel dipegang mendatar</string>
+    <string name="widgets_background">Latar belakang</string>
+    <string name="widgets_shape">Bentuk dan ukuran</string>
+    <string name="folder_background">Latar belakang</string>
+    <string name="folders_in_folders">Folder di dalam folder</string>
+    <string name="folders_in_folders_allow">Izinkan folder di dalam folder</string>
+    <string name="folders_in_folders_description">Tarik folder ke folder lain dan tahan sebentar, atau tekan lama folder lalu ketuk \u201cPindahkan ke folder\u201d. Jika Anda menonaktifkannya, yang sudah ada tetap di tempatnya.</string>
+    <string name="move_into_folder">Pindahkan ke folder</string>
+    <string name="dock_margins">Jarak di sekitar latar belakang</string>
+    <string name="dock_margins_description">Antara latar belakang dan tepi layar atau ikon</string>
+    <string name="dock_margin_left_description">Ke tepi kiri layar. 0 adalah jarak normal, dan nilai terendah mencapai tepi.</string>
+    <string name="dock_margin_right_description">Ke tepi kanan layar. 0 adalah jarak normal, dan nilai terendah mencapai tepi.</string>
+    <string name="dock_side_space">Jarak di samping ikon</string>
+    <string name="dock_side_space_description">Hanya untuk ikon di Dock. Jarak lebih kecil mendekatkannya ke tepi layar, jarak lebih besar merapatkannya.</string>
+    <string name="dock_margin_top_description">Jarak di atas latar belakang</string>
+    <string name="dock_margin_bottom_description">Ke tepi bawah layar</string>
+    <string name="drawer_apps">Aplikasi</string>
+    <string name="drawer_scrolling">Scroll</string>
+    <string name="gestures_more_fingers">Tiga sampai lima jari</string>
+    <string name="search_how">Cara mencari</string>
+    <string name="menus_arrangement">Susunan</string>
+    <string name="menus_arrangement_description">Tekan lama ikon atau tempat kosong di layar utama untuk melihatnya</string>
+    <string name="menu_of_icons">Menu ikon, folder, dan widget</string>
+    <string name="menu_of_home">Menu layar utama</string>
+    <string name="menu_style_cards">Beberapa kartu</string>
+    <string name="menu_style_one">Satu kartu</string>
+    <string name="menu_style_compact">Daftar ringkas</string>
+    <string name="menu_style_tiles">Petak</string>
+    <string name="menu_color">Warna menu</string>
+    <string name="menu_color_description">Di belakang baris menu</string>
+    <string name="menu_own_transparency">Ubah transparansi</string>
+    <string name="menu_own_transparency_description">Transparansi tersendiri untuk menu pop-up, juga saat \u201cGunakan satu tampilan di semua tempat\u201d aktif</string>
+    <string name="menu_transparency_description">Seberapa jelas layar utama terlihat melalui menu</string>
+    <string name="menus_contents">Isi menu</string>
+    <string name="menu_entries">Aktifkan yang Anda mau, lalu tarik ke tempatnya</string>
+    <string name="menu_of_apps">Menu ikon</string>
+    <string name="menu_of_apps_description">Pilih yang Anda lihat saat menekan lama ikon, dan urutannya</string>
+    <string name="menu_of_apps_footer">Ikon hanya menampilkan yang berlaku untuknya. Misalnya, aplikasi bawaan ponsel tidak dapat diuninstal.</string>
+    <string name="icon_menu_info_description">Membuka halaman aplikasi di setelan ponsel</string>
+    <string name="icon_menu_edit_description">Nama, ikon, kunci, geseran, dan lainnya di satu lembar</string>
+    <string name="icon_menu_widgets_description">Widget aplikasi</string>
+    <string name="icon_menu_group">Folder atau kategori</string>
+    <string name="icon_menu_group_description">Letak aplikasi di laci aplikasi</string>
+    <string name="icon_menu_remove_description">Menghapus ikon dari layar utama. Aplikasinya tetap ada di ponsel Anda.</string>
+    <string name="icon_menu_uninstall_description">Menghapus aplikasi dari ponsel Anda</string>
+    <string name="icon_menu_store_description">Membuka halaman aplikasi di toko asalnya</string>
+    <string name="icon_menu_never_suggest_description">Aplikasi tidak lagi muncul di saran</string>
+    <string name="icon_menu_change_icon">Ubah ikon</string>
+    <string name="icon_menu_change_icon_description">Langsung ke pilihan ikon</string>
+    <string name="icon_menu_hide">Sembunyikan aplikasi</string>
+    <string name="icon_menu_hide_description">Laci aplikasi tidak lagi menampilkan aplikasi ini</string>
+    <string name="icon_menu_hidden">%1$s disembunyikan</string>
+    <string name="icon_menu_locked">%1$s terkunci</string>
+    <string name="icon_menu_unlock">Hapus kunci</string>
+    <string name="icon_menu_panel">Tambahkan ke panel</string>
+    <string name="icon_menu_panel_description">Menaruh aplikasi di panel dinamis, jika panel aktif</string>
+    <string name="icon_menu_in_panel">%1$s sudah ada di panel</string>
+    <string name="icon_menu_share">Bagikan aplikasi</string>
+    <string name="icon_menu_share_description">Mengirim link ke halaman aplikasi di toko</string>
+    <string name="home_menu_carousel_description">Wallpaper terakhir Anda, untuk mengembalikannya dengan satu ketukan</string>
+    <string name="home_menu_lock_description">Tidak ada yang dapat dipindahkan atau dihapus sampai Anda membuka kuncinya</string>
+    <string name="home_menu_arrange_description">Memperkecil dan menampilkan semua halaman untuk disusun</string>
+    <string name="home_menu_wallpaper_description">Membuka wallpaper ponsel Anda</string>
+    <string name="home_menu_themes_description">Mengubah seluruh tampilan dengan satu ketukan</string>
+    <string name="home_menu_widgets_description">Daftar semua widget</string>
+    <string name="home_menu_apps_description">Membuka laci aplikasi</string>
+    <string name="home_menu_settings_description">Setelan peluncur. Entri ini selalu ada di menu.</string>
+    <string name="home_menu_modes_description">Hanya ditampilkan jika Anda memiliki lebih dari satu mode</string>
+    <string name="home_menu_pages_description">Menambahkan, memindahkan, menyembunyikan, dan menghapus halaman</string>
+    <string name="home_menu_phone_settings_description">Setelan ponsel Anda</string>
+    <string name="home_menu_main_page_description">Halaman yang dituju tombol layar utama</string>
+    <string name="app_sheet_name">Nama</string>
+    <string name="app_sheet_folder_description">Folder laci tempat aplikasi berada</string>
+    <string name="app_sheet_category_description">Kategori laci tempat aplikasi berada</string>
+    <string name="app_sheet_opening">Saat aplikasi dibuka</string>
+    <string name="app_sheet_pause">Jeda sebelum dibuka</string>
+    <string name="app_sheet_pause_description">Penantian singkat yang menampilkan berapa lama Anda menggunakannya hari ini</string>
+    <string name="app_sheet_never_suggest">Jangan pernah sarankan</string>
+    <string name="app_sheet_panel">Di panel dinamis</string>
+    <string name="app_sheet_panel_description">Juga terbuka dari sisi layar</string>
+    <string name="folder_cover">Ketukan membuka aplikasi pertama</string>
+    <string name="folder_cover_description">Folder terlihat seperti aplikasi pertamanya. Geser ke atas pada folder untuk membukanya.</string>
+
+    <!-- Settings: what each of them does -->
+    <string name="theme_description">Membuat peluncur terang, gelap, atau sama seperti ponsel Anda</string>
+    <string name="accent_color_description">Mewarnai tombol, menu, dan ikon bertema</string>
+    <string name="font_main_description">Huruf di seluruh peluncur</string>
+    <string name="animation_speed_description">Seberapa cepat aplikasi dan folder terbuka dan tertutup</string>
+    <string name="app_closing_animation_description">Yang Anda lihat saat aplikasi kembali ke layar utama</string>
+    <string name="icon_pack_description">Mengganti ikon aplikasi Anda dengan ikon dari paket</string>
+    <string name="icon_shape_description">Memotong semua ikon ke bentuk yang sama</string>
+    <string name="themed_icon_description">Menggambar ikon dengan warna peluncur</string>
+    <string name="shadow_bg_icons_description">Memberi bayangan lembut di bawah setiap ikon</string>
+    <string name="background_lightness_description">Seberapa terang latar belakang yang didapat ikon ini</string>
+    <string name="reset_custom_icons_description">Mengembalikan ikon semua aplikasi seperti sebelum Anda memilih yang lain</string>
+    <string name="show_notification_count_description">Menampilkan jumlah notifikasi aplikasi, sebagai pengganti titik</string>
+    <string name="notification_dots_color_description">Untuk titik dan angka pada ikon dan folder</string>
+    <string name="notification_dots_text_color_description">Untuk angkanya sendiri</string>
+    <string name="home_screen_grid_description">Berapa banyak ikon yang muat ke samping dan ke bawah</string>
+    <string name="horizontal_padding_description">Jarak di kiri dan kanan ikon</string>
+    <string name="vertical_padding_description">Jarak di atas dan di bawah ikon</string>
+    <string name="auto_add_shortcuts_description">Menaruh ikon di layar utama saat Anda menginstal aplikasi</string>
+    <string name="home_icon_size_description">Untuk ikon dan folder di layar utama dan di Dock</string>
+    <string name="home_labels_description">Menampilkan nama di bawah setiap ikon di layar utama</string>
+    <string name="label_size_description">Seberapa besar nama di bawah ikon</string>
+    <string name="home_screen_text_color_description">Membuat semua teks di layar utama terang atau gelap. \u201cOtomatis\u201d memilih yang mudah dibaca di sebagian besar wallpaper.</string>
+    <string name="video_wallpaper_hint">Video diputar tanpa suara, dan hanya saat Anda melihat layar utama. Video memakai lebih banyak baterai daripada gambar.</string>
+    <string name="categories_hint">Pindahkan aplikasi yang berada di tempat yang salah. Anda juga dapat menekan lama aplikasi di laci.</string>
+    <string name="video_wallpaper_description">Memutar salah satu video Anda sebagai wallpaper</string>
+    <string name="wallpaper_scrolling_description">Menggeser wallpaper sedikit saat Anda membuka halaman lain</string>
+    <string name="show_sys_ui_scrim_description">Menggelapkan bagian atas wallpaper agar bilah status lebih mudah dibaca</string>
+    <string name="dark_status_bar_description">Menampilkan jam dan simbol di bagian atas dalam warna hitam, di mana pun wallpaper cukup terang</string>
+    <string name="page_effect_description">Cara halaman bergerak saat Anda menggeser ke samping, dan cara Discover atau halaman info terbuka</string>
+    <string name="page_indicator_height_description">Ruang untuk titik yang menunjukkan halaman tempat Anda berada</string>
+    <string name="left_page_description">Menampilkan halaman lain saat Anda menggeser ke kanan di halaman pertama</string>
+    <string name="left_page_shows_description">Yang Anda lihat di halaman itu</string>
+    <string name="pan_to_move_sensitivity_description">Seberapa jauh Anda harus memiringkan ponsel</string>
+    <string name="remove_all_views_description">Mengosongkan semua halaman. Aplikasinya tetap ada di ponsel Anda.</string>
+    <string name="force_rounded_widgets_description">Memberi semua widget sudut yang sama. Nonaktifkan untuk mempertahankan bentuk dari aplikasinya.</string>
+    <string name="readable_widget_texts">Teks yang mudah dibaca</string>
+    <string name="readable_widget_texts_description">Mengubah warna teks dan simbol di widget yang hampir tidak terlihat di atas latar belakangnya</string>
+    <string name="widget_corners_description">Dari persegi sampai sangat bulat. Beberapa widget menggambar sudutnya ke dalam gambar, dan sudut itu hanya dapat dibuat lebih bulat.</string>
+    <string name="widget_padding_description">Jarak di sekitar setiap widget</string>
+    <string name="allow_widget_overlap_description">Memungkinkan Anda menaruh widget di atas ikon dan widget lain</string>
+    <string name="show_hotseat_description">Baris ikon yang tetap berada di bagian bawah setiap halaman</string>
+    <string name="hotseat_background_description">Menaruh bilah di belakang ikon di Dock</string>
+    <string name="hotseat_bg_color_description">Warna bilah itu</string>
+    <string name="dock_shadow_description">Membuat bilah sedikit melayang di atas wallpaper</string>
+    <string name="hotseat_bg_corner_radius_description">Seberapa bulat sudut bilah</string>
+    <string name="background_opacity_description">Nilai rendah membuat wallpaper terlihat menembus</string>
+    <string name="dock_search_bar_description">Yang dibukanya dan tampilannya</string>
+    <string name="dock_icons_description">Berapa banyak ikon yang muat bersebelahan di Dock</string>
+    <string name="dock_rows_description">Baris kedua memberi ruang untuk lebih banyak ikon</string>
+    <string name="dock_pages_description">Geser Dock ke samping untuk melihat halamannya yang lain</string>
+    <string name="hotseat_bottom_space_description">Jarak antara Dock dan bagian bawah layar</string>
+    <string name="dock_labels_description">Menampilkan nama di bawah setiap ikon di Dock</string>
+    <string name="drawer_layout_description">Satu daftar semua aplikasi, atau satu petak untuk setiap kategori</string>
+    <string name="app_drawer_folder_description">Menyatukan aplikasi di laci ke dalam folder</string>
+    <string name="categories_description">Pilih aplikasi mana yang masuk ke kategori mana</string>
+    <string name="categories_per_row_description">Berapa banyak petak yang muat bersebelahan</string>
+    <string name="drawer_search_place_description">Letak bilah pencarian di laci aplikasi</string>
+    <string name="auto_show_keyboard_description">Anda dapat langsung mengetik setelah membuka laci</string>
+    <string name="drawer_search_background_description">Menaruh bilah bulat di belakang teks pencarian</string>
+    <string name="drawer_sort_description">Menurut nama, penggunaan, atau waktu penginstalan</string>
+    <string name="hidden_apps_description">Aplikasi yang tidak ada di laci</string>
+    <string name="app_lock_short_description">Aplikasi yang hanya terbuka dengan sidik jari atau PIN Anda</string>
+    <string name="suggestions_description">Menawarkan aplikasi yang mungkin Anda perlukan berikutnya</string>
+    <string name="work_apps">Aplikasi kerja</string>
+    <string name="work_tab">Tab sendiri untuk aplikasi kerja</string>
+    <string name="work_tab_description">Tanpa tab, aplikasi kerja berada di antara aplikasi Anda sendiri, dengan tanda koper kecil</string>
+    <string name="work_apps_none">Ponsel ini tidak memiliki aplikasi kerja</string>
+    <string name="action_work_apps">Jeda atau lanjutkan aplikasi kerja</string>
+    <string name="mode_pauses_work">Jeda aplikasi kerja</string>
+    <string name="mode_pauses_work_description">Aplikasi kerja tidak mengirim notifikasi selama mode ini digunakan, dan kembali saat mode lain dimulai</string>
+    <string name="work_profile_tab_background_description">Untuk tombol pengalih antara aplikasi Anda sendiri dan aplikasi kerja</string>
+    <string name="work_profile_tab_container_description">Menaruh bilah di belakang kedua tab</string>
+    <string name="app_drawer_columns_description">Berapa banyak aplikasi yang muat bersebelahan</string>
+    <string name="row_height_description">Jarak antarbaris aplikasi</string>
+    <string name="app_drawer_indent_description">Jarak di kiri dan kanan aplikasi</string>
+    <string name="top_padding_description">Jarak di atas baris pertama</string>
+    <string name="drawer_icon_size_description">Untuk ikon di laci aplikasi</string>
+    <string name="drawer_labels_description">Menampilkan nama di bawah setiap aplikasi di laci</string>
+    <string name="twoline_description">Menampilkan nama panjang dalam dua baris agar tidak terpotong</string>
+    <string name="show_scrollbar_description">Menunjukkan posisi Anda di daftar</string>
+    <string name="app_drawer_haptic_feedback_description">Bergetar sedikit di setiap huruf saat Anda scroll</string>
+    <string name="folder_shape_description">Garis luar folder yang tertutup</string>
+    <string name="folder_color_description">Yang ada di belakang ikon kecil</string>
+    <string name="folder_preview_opacity_description">Untuk folder yang tertutup. Nilai rendah membuat wallpaper terlihat menembus.</string>
+    <string name="folder_opacity_description">Untuk folder yang terbuka. Nilai rendah membuat wallpaper terlihat menembus.</string>
+    <string name="max_folder_columns_description">Berapa banyak aplikasi yang muat bersebelahan di folder yang terbuka</string>
+    <string name="max_folder_rows_description">Berapa banyak baris di folder yang terbuka sebelum ada halaman kedua</string>
+    <string name="folder_labels_description">Menampilkan nama di bawah aplikasi di folder yang terbuka</string>
+    <string name="gesture_bottom_edge_swipe_description">Mulai dari bagian paling bawah layar</string>
+    <string name="gesture_swipe_up_description">Mulai dari tempat lain di layar utama</string>
+    <string name="gesture_swipe_down_description">Dengan satu jari, di mana saja di layar utama</string>
+    <string name="gesture_double_tap_description">Di tempat kosong di layar utama</string>
+    <string name="gesture_two_finger_swipe_up_description">Dengan dua jari pada saat yang sama</string>
+    <string name="gesture_two_finger_swipe_down_description">Dengan dua jari pada saat yang sama</string>
+    <string name="gesture_pinch_in_description">Rapatkan dua jari</string>
+    <string name="gesture_pinch_out_description">Renggangkan dua jari</string>
+    <string name="gesture_home_tap_description">Saat Anda sudah berada di layar utama</string>
+    <string name="gesture_back_tap_description">Saat tidak ada yang lain terbuka di layar utama</string>
+    <string name="multi_finger_short_description">Ketukan, geseran, dan cubitan dengan lebih banyak jari</string>
+    <string name="swipe_sensitivity_description">Seberapa jauh jari Anda harus bergerak</string>
+    <string name="sleep_mode_description">Cara peluncur mematikan layar</string>
+    <string name="gesture_vibration_description">Bergetar saat isyarat dikenali</string>
+    <string name="side_dock_edge_description">Dari mana panel muncul</string>
+    <string name="side_dock_height_description">Di ketinggian mana Anda menggeser untuk membukanya</string>
+    <string name="side_dock_handle_length_description">Strip yang lebih panjang lebih mudah dijangkau</string>
+    <string name="side_dock_handle_transparency_description">Nilai tinggi membuat strip hampir tidak terlihat</string>
+    <string name="side_dock_shape_description">Bentuk yang muncul dari tepi berwarna putih dalam mode terang dan hitam dalam mode gelap</string>
+    <string name="side_dock_color_description">Yang ada di belakang ikon</string>
+    <string name="side_dock_icon_size_description">Untuk aplikasi di panel</string>
+    <string name="side_dock_columns_description">Berapa banyak aplikasi yang bersebelahan</string>
+    <string name="side_dock_names_description">Menampilkan nama di bawah setiap aplikasi di panel</string>
+    <string name="what_to_apply_first_description">Mana yang digunakan jika aplikasi memiliki ikon bertema di keduanya</string>
+    <string name="transparent_background_icons_description">Hanya menampilkan simbol, tanpa bentuk berwarna di belakangnya</string>
+    <string name="smartspace_size">Ukuran</string>
+    <string name="smartspace_size_description">Memperbesar atau memperkecil teks dan simbol. Tingginya dapat memenuhi satu baris di layar utama Anda, atau tinggi widget.</string>
+    <string name="position_center">Tengah</string>
+    <string name="smartspace_position_description">Di sisi mana tanggal dan cuaca berada dalam baris</string>
+    <string name="smartspace_mode_description">Aplikasi mana yang mengisi tempat ini</string>
+    <string name="smartspace_date_description">Menampilkan hari dan bulan</string>
+    <string name="smartspace_time_description">Menampilkan waktu di samping tanggal</string>
+    <string name="smartspace_time_format_description">12 atau 24 jam</string>
+    <string name="maximum_number_of_targets_description">Lebih banyak kartu berarti lebih banyak yang dapat digeser</string>
+    <string name="smartspace_weather_description">Suhu di tempat yang Anda pilih</string>
+    <string name="weather_from_google_description">Yang ditampilkan widget milik Google</string>
+    <string name="smartspace_torch_description">Mengingatkan Anda selama lampu senter menyala</string>
+    <string name="smartspace_battery_description">Menampilkan saat ponsel mengisi daya atau baterai lemah</string>
+    <string name="smartspace_onboarding_description">Menampilkan yang dapat dilakukan peluncur ini sampai Anda melihatnya</string>
+    <string name="smartspace_now_playing_description">Lagu yang sedang diputar, dengan tombol untuk menjeda dan melompatinya</string>
+    <string name="speed_bumps_apps_description">Aplikasi yang ingin lebih jarang Anda buka</string>
+    <string name="speed_bumps_pause_description">Berapa lama Anda menunggu sebelum aplikasi terbuka</string>
+    <string name="recents_background_description">Memilih seberapa banyak wallpaper yang terlihat di belakang aplikasi terbaru</string>
+    <string name="override_window_corner_radius_description">Untuk ponsel yang sudut aplikasi terbukanya tidak pas dengan layar</string>
+    <string name="enable_taskbar_description">Menampilkan bilah berisi aplikasi saat aplikasi lain terbuka</string>
+    <string name="recents_screenshot_description">Mengambil gambar aplikasi</string>
+    <string name="recents_share_description">Mengirim gambar aplikasi kepada seseorang</string>
+    <string name="recents_lens_description">Mencari yang ada di layar dengan Google Lens</string>
+    <string name="recents_clear_all_description">Menutup semua aplikasi terbaru</string>
+    <string name="prediction_mode_description">Siapa yang memilih aplikasi yang disarankan</string>
+    <string name="dismissed_prediction_apps_description">Aplikasi yang tidak ingin Anda lihat di sana</string>
+    <string name="folder_animation_speed_description">Seberapa cepat folder terbuka</string>
+    <string name="vibration_feedback_level_description">Seberapa kuat peluncur bergetar saat Anda mengetuk dan menarik</string>
+    <string name="recent_apps_description">Menampilkan aplikasi yang terakhir Anda gunakan saat pencarian terbuka</string>
+    <string name="recent_apps_rows_description">Satu baris berisi aplikasi sebanyak yang muat bersebelahan</string>
+    <string name="search_apps_description">Menemukan aplikasi Anda dan pintasan di dalamnya</string>
+    <string name="search_phone_settings_description">Menemukan setelan ponsel Anda, misalnya Wi-Fi</string>
+    <string name="search_history_description">Menawarkan yang pernah Anda cari</string>
+    <string name="search_calculator_description">Menghitung yang Anda ketik, misalnya 12*7</string>
+    <string name="search_mode_description">Semua yang ada di ponsel Anda, atau hanya aplikasi</string>
+    <string name="hidden_apps_in_search_description">Apakah pencarian menemukan aplikasi yang Anda sembunyikan</string>
+    <string name="search_drawer_description">Letaknya, atau sembunyikan</string>
+    <string name="max_results_description">Jumlah terbanyak yang Anda lihat sebelum scroll lebih jauh</string>
+    <string name="max_web_suggestion_delay_description">Setelah waktu ini, hasil lain muncul tanpa saran</string>
+    <string name="web_engine_description">Asal saran dan tujuan pencarian</string>
+    <string name="search_all_files_description">Menemukan semua yang tersimpan di ponsel Anda</string>
+    <string name="search_photos_description">Menemukan foto dan video menurut namanya</string>
+    <string name="search_music_description">Menemukan lagu dan rekaman menurut namanya</string>
+    <string name="search_in_all_files">Sudah termasuk dalam semua file</string>
+    <string name="search_bar_show_description">Menaruh bilah pencarian di Dock</string>
+    <string name="search_part_opens_description">Yang dimulai dengan ketukan pada bilah pencarian</string>
+    <string name="search_part_left_description">Yang dimulai dengan ketukan pada bagian kiri</string>
+    <string name="search_part_right_description">Yang dimulai dengan ketukan pada bagian kanan</string>
+    <string name="search_part_share_description">Seberapa lebar bagian kiri</string>
+    <string name="search_part_swap_description">Yang kiri pindah ke kanan, dan sebaliknya</string>
+    <string name="dock_search_style_description">Bahan bilah pencarian</string>
+    <string name="search_part_names_description">Menampilkan nama di samping simbol</string>
+    <string name="apply_accent_color_description">Mewarnai simbol seperti bagian lain peluncur</string>
+    <string name="corner_radius_description">Dari persegi sampai bulat penuh</string>
+    <string name="qsb_hotseat_stroke_width_description">Garis tipis di sekitar bilah pencarian</string>
+    <string name="search_outline_color_description">Warna garis itu</string>
+    <string name="max_people_description">Berapa banyak kontak yang ditampilkan pencarian paling banyak</string>
+    <string name="glass_tone_description">Warna apa yang dimiliki kaca</string>
+    <string name="glass_transparency_description">Seberapa jelas wallpaper terlihat melalui kaca</string>
+    <string name="weather_description">Untuk layar utama, widget, dan pencarian</string>
+    <string name="own_shape_same_corners_description">Nonaktifkan untuk memberi setiap sudut ukurannya sendiri</string>
+    <string name="font_italic_description">Huruf yang miring ke kanan</string>
+    <string name="font_thickness_description">Dari tipis sampai tebal</string>
+    <string name="font_width_description">Dari huruf sempit sampai lebar</string>
+    <string name="font_roundness_description">Seberapa bulat ujung huruf</string>
+    <string name="restore_part_home_description">Halaman, ikon, folder, dan widget</string>
+    <string name="edit_menu_items_description">Pilih yang Anda lihat saat menekan lama tempat kosong, dan urutannya</string>
+
+    <!-- At a Glance -->
+    <string name="glance_on_home_description">Di baris pertama. Anda juga dapat menambahkannya di mana saja sebagai widget.</string>
+    <string name="glance_weather_place">Tempat untuk cuaca</string>
+    <string name="glance_weather_place_description">Suhu dan hujan yang ditampilkan adalah untuk tempat ini</string>
+    <string name="glance_widget_description">Tanggal, cuaca, dan yang sedang terjadi sekarang</string>
+    <string name="glance_style">Gaya</string>
+    <string name="glance_style_description">Susunan tanggal, cuaca, dan semua yang lain</string>
+    <string name="glance_style_two_lines">Dua baris</string>
+    <string name="glance_style_one_line">Satu baris</string>
+    <string name="glance_style_clock">Jam besar</string>
+    <string name="glance_style_day">Hari besar</string>
+    <string name="glance_style_weather">Cuaca besar</string>
+    <string name="glance_rain">Hujan dan salju</string>
+    <string name="glance_rain_description">Memberi tahu Anda saat mulai turun dalam beberapa jam ke depan, dan saat berhenti</string>
+    <!-- For example "Rain until 3:00 PM" -->
+    <string name="glance_rain_until">%1$s sampai pukul %2$s</string>
+    <!-- For example "Light rain at 3:00 PM" -->
+    <string name="glance_rain_from">%1$s pukul %2$s</string>
+    <string name="glance_rain_dry">Kering setelah itu</string>
+    <string name="glance_rain_chance">Kemungkinan %1$d%%</string>
+    <string name="glance_events">Acara kalender</string>
+    <string name="glance_events_description">Janji berikutnya, mulai tiga jam sebelum dimulai</string>
+    <string name="glance_event_now">Sekarang</string>
+    <string name="glance_event_untitled">Janji</string>
+    <string name="glance_alarm">Alarm berikutnya</string>
+    <string name="glance_alarm_description">Geser untuk melihatnya jika ada alarm yang berdering dalam 14 jam ke depan</string>
+    <string name="glance_alarm_at">Alarm pukul %1$s</string>
+    <string name="glance_music_previous">Lagu sebelumnya</string>
+    <string name="glance_music_pause">Jeda</string>
+    <string name="glance_music_play">Putar</string>
+    <string name="glance_music_next">Lagu berikutnya</string>
+    <string name="glance_tips">Tips</string>
+    <string name="glance_tip_setup">Sesuatu yang Anda aktifkan memerlukan izin Anda</string>
+    <string name="glance_google_settings">Setelan Google</string>
+    <string name="glance_access_title">Ponsel Anda belum mengizinkan ini</string>
+    <string name="glance_access_calendar">Peluncur perlu membaca kalender Anda. Tidak ada isinya yang keluar dari ponsel Anda.</string>
+    <string name="glance_access_music">Peluncur perlu melihat notifikasi untuk mengetahui yang sedang diputar.</string>
+    <string name="glance_access_google">Widget Google harus diizinkan satu kali. Widget itu tidak ditambahkan ke layar utama Anda.</string>
+
+    <!-- Quick setup: ready-made launchers to start with -->
+    <string name="quick_setup_label">Penyiapan cepat</string>
+    <string name="quick_setup_summary">Kisi, Dock, laci aplikasi, isyarat, dan tampilan sekaligus</string>
+    <string name="preset_classic">Klasik</string>
+    <string name="preset_classic_description">Peluncur Android yang Anda kenal, rapi dan cepat digunakan.</string>
+    <string name="preset_sides">Berdampingan</string>
+    <string name="preset_sides_description">Balik halaman di mana saja, di layar utama dan di laci aplikasi.</string>
+    <string name="preset_liquid">Kaca cair</string>
+    <string name="preset_liquid_description">Kaca bening yang membengkokkan wallpaper, dan aplikasi yang dikelompokkan menurut kegunaannya.</string>
+    <string name="preset_minimal">Minimalis</string>
+    <string name="preset_minimal_description">Hanya jam dan beberapa simbol. Yang lainnya cukup satu geseran.</string>
+    <string name="preset_everything">Semua dalam jangkauan</string>
+    <string name="preset_everything_description">Ikon kecil, lebih banyak tempat untuk aplikasi, dan lebih banyak isyarat, untuk orang yang menggunakan banyak hal sekaligus.</string>
+    <string name="preset_large">Besar dan sederhana</string>
+    <string name="preset_large_description">Mudah dibaca dan mudah diketuk, untuk orang tua, kakek nenek, atau mata yang lelah.</string>
+    <string name="preset_grid">%1$d \u00d7 %2$d ikon, dan %3$d di Dock</string>
+    <string name="preset_drawer_list">Satu daftar panjang aplikasi, dengan huruf di samping</string>
+    <string name="preset_dock_search">Bilah pencarian di Dock</string>
+    <string name="preset_own_icons">Ikon dengan warnanya sendiri, dengan nama</string>
+    <string name="preset_drawer_pages">Laci aplikasi dengan halaman yang dapat dibalik</string>
+    <string name="preset_drawer_pill">Bilah pencarian kecil di bagian bawah laci aplikasi</string>
+    <string name="preset_free_dock">Ikon Dock langsung di atas wallpaper</string>
+    <string name="preset_drawer_categories">Laci aplikasi dengan kelompok, misalnya untuk game dan foto</string>
+    <string name="preset_swipe_search">Geser ke bawah di mana saja untuk mencari</string>
+    <string name="preset_glass_dock">Dock, folder, widget, dan menu dari kaca yang sama</string>
+    <string name="preset_no_names">Simbol tanpa nama atau latar belakang</string>
+    <string name="preset_clock">Waktu di tengah, dengan huruf tipis</string>
+    <string name="preset_double_tap">Ketuk dua kali untuk mematikan layar</string>
+    <string name="preset_two_search">Halaman kedua di Dock, dan dua bilah pencarian bersebelahan</string>
+    <string name="preset_panel">Panel dinamis di sisi layar</string>
+    <string name="preset_multi_finger">Isyarat dengan tiga sampai lima jari</string>
+    <string name="preset_big_icons">Ikon, nama, dan folder besar</string>
+    <string name="preset_big_clock">Waktu dengan angka besar</string>
+    <string name="preset_locked">Layar utama terkunci, sehingga tidak ada yang berpindah tanpa sengaja</string>
+    <string name="preset_use">Gunakan penyiapan ini</string>
+    <string name="preset_done">Semua siap. Lihat layar utama Anda</string>
+    <string name="preset_undo">Kembali ke sebelum penyiapan terakhir</string>
+    <string name="preset_undo_description">Seperti semuanya pada %1$s</string>
+    <string name="preset_undo_question">Layar utama dan semua setelan kembali seperti saat itu. Yang Anda ubah setelahnya akan hilang. Peluncur dimulai ulang.</string>
+    <string name="preset_parts">Yang akan diubah</string>
+    <string name="preset_parts_footer">Dock, bilah pencarian, dan laci aplikasi selalu berubah. Aplikasi, folder, dan widget Anda tetap ada, dan nanti Anda dapat kembali dari layar ini.</string>
+    <string name="preset_part_look">Tampilan</string>
+    <string name="preset_part_look_description">Warna, kaca, bentuk ikon, menu, dan font</string>
+    <string name="preset_part_wallpaper">Wallpaper</string>
+    <string name="preset_part_wallpaper_description">Yang ada di gambar, yang berubah bersama tema gelap</string>
+    <string name="preset_part_grid">Kisi</string>
+    <string name="preset_part_grid_description">Jumlah kolom dan baris. Beberapa ikon dapat pindah ke tempat lain.</string>
+    <string name="preset_part_gestures">Isyarat</string>
+    <string name="preset_part_gestures_description">Geseran, ketukan dua kali, dan cubitan. Nonaktifkan untuk mempertahankan isyarat Anda sendiri.</string>
+    <string name="layout_history_before_preset">Sebelum penyiapan cepat</string>
+
+    <!-- The setup guide for new users -->
+    <string name="welcome_again">Buka panduan penyiapan</string>
+    <string name="welcome_again_description">Langkah pertama dari awal, satu demi satu</string>
+    <string name="welcome_position">Langkah %1$d dari %2$d</string>
+    <string name="welcome_skip">Lewati</string>
+    <string name="welcome_hello">Selamat datang di %1$s</string>
+    <string name="welcome_hello_description">Mari jadikan ponsel ini milik Anda. Hanya beberapa langkah, dan semuanya dapat Anda ubah nanti.</string>
+    <string name="welcome_start">Ayo mulai</string>
+    <string name="welcome_home">Layar utama Anda</string>
+    <string name="welcome_home_description">Bawa ikon, folder, dan widget Anda, atau mulai dengan layar utama yang baru.</string>
+    <string name="welcome_backup">Saya punya cadangan</string>
+    <string name="welcome_backup_description">Dari peluncur ini atau peluncur lain, misalnya Nova Launcher</string>
+    <string name="welcome_fresh">Mulai dari baru</string>
+    <string name="welcome_preset">Pilih penyiapan</string>
+    <string name="welcome_preset_description">Geser untuk melihat semuanya. Ini baru permulaan: setiap bagian memiliki setelannya sendiri.</string>
+    <string name="welcome_keep">Biarkan seperti ini</string>
+    <string name="welcome_access">Yang harus diizinkan Android</string>
+    <string name="welcome_access_description">Semua ini opsional. Anda juga dapat melakukannya nanti di setelan.</string>
+    <string name="welcome_access_footer">Yang dilihat peluncur tetap berada di ponsel Anda.</string>
+    <string name="welcome_default">Aplikasi layar utama default</string>
+    <string name="welcome_default_description">Terbuka saat Anda menekan tombol layar utama atau menggeser ke atas untuk keluar dari aplikasi</string>
+    <string name="welcome_dots_description">Menunjukkan pada ikon aplikasi mana yang memiliki hal baru</string>
+    <string name="welcome_usage_description">Untuk saran aplikasi yang lebih baik, dan untuk menemukan aplikasi yang tidak Anda gunakan</string>
+    <string name="welcome_reports">Versi baru dan laporan error</string>
+    <string name="welcome_reports_description">Notifikasi saat ada versi baru, dan notifikasi berisi laporan yang dapat Anda bagikan jika peluncur error</string>
+    <string name="welcome_allow">Izinkan</string>
+    <string name="welcome_allowed">Diizinkan</string>
+    <string name="welcome_next">Berikutnya</string>
+    <string name="welcome_moves">Anda siap</string>
+    <string name="welcome_moves_description">Hanya gerakan ini yang perlu Anda ketahui.</string>
+    <string name="welcome_moves_footer">Anda dapat memilih tindakan lain untuk setiap geseran di \u201cIsyarat\u201d dalam setelan. Panduan di sana memiliki lebih banyak tips.</string>
+    <string name="welcome_move_up">Geser ke atas di tempat lain</string>
+    <string name="welcome_move_hold">Tekan lama tempat kosong</string>
+    <string name="welcome_move_hold_description">Widget, wallpaper, tema, dan semua setelan</string>
+    <string name="welcome_move_icon">Tekan lama ikon</string>
+    <string name="welcome_move_icon_description">Pintasannya, dan memindahkan, mengganti nama, menyembunyikan, atau mengunci aplikasi</string>
+    <string name="welcome_finish">Buka layar utama</string>
+
+    <!-- Check-up -->
+    <string name="checkup_label">Pemeriksaan</string>
+    <string name="checkup_summary">Tes kecepatan, memori, dan yang paling membebani</string>
+    <string name="figure_unknown">Belum diukur</string>
+    <string name="figure_none">\u2013</string>
+    <string name="figure_seconds">%1$s dtk</string>
+    <string name="figure_start">Waktu mulai</string>
+    <string name="figure_start_description">Sampai layar utama Anda muncul dengan semua ikon, setelah Android menutup peluncur</string>
+    <string name="figure_smoothness">Kelancaran</string>
+    <string name="figure_smoothness_description">Gambar yang muncul tepat waktu dalam tes kecepatan terakhir</string>
+    <string name="figure_memory">Memori</string>
+    <string name="figure_memory_description">Yang digunakan peluncur sekarang, dari %1$s di ponsel ini</string>
+    <string name="figure_work">Kerja</string>
+    <string name="figure_work_description">Berapa banyak waktu peluncur membuat prosesor sibuk. Dimulai %1$s</string>
+    <string name="figure_work_early">Berapa banyak waktu peluncur membuat prosesor sibuk. Ini baru tersedia 10 menit setelah dimulai</string>
+    <string name="speed_test_label">Tes kecepatan</string>
+    <string name="speed_test_start">Mulai tes kecepatan</string>
+    <string name="speed_test_description">Membalik halaman serta membuka laci aplikasi dan folder secara otomatis, selama sekitar 15 detik</string>
+    <string name="speed_test_footer">Jangan sentuh layar saat tes berjalan, atau tes akan berhenti. Coba misalnya dengan dan tanpa kaca cair, untuk melihat mana yang paling cocok untuk ponsel Anda.</string>
+    <string name="speed_test_running">Tes kecepatan\u2026 sentuh layar untuk menghentikannya</string>
+    <string name="speed_tests_label">Tes Anda</string>
+    <string name="speed_tests_footer">%1$d tes terakhir disimpan. Jika ada yang baru, yang paling lama dihapus.</string>
+    <string name="speed_test_time">%1$s (%2$s)</string>
+    <string name="speed_test_with">Dengan: %1$s</string>
+    <string name="speed_test_without">Tidak ada fitur khusus yang aktif</string>
+    <string name="speed_test_delete">Hapus tes: %1$s</string>
+    <string name="speed_tests_delete">Hapus semua tes</string>
+    <string name="speed_tests_delete_question">Angka dari semua tes akan hilang. Setelan Anda tidak berubah.</string>
+    <string name="speed_test_pages">Halaman</string>
+    <string name="speed_test_drawer">Laci aplikasi</string>
+    <string name="speed_test_folders">Folder</string>
+    <string name="costs_label">Yang paling membebani</string>
+    <string name="costs_footer">Semua ini tidak masalah di ponsel yang cepat. Jika ponsel Anda menjadi lambat atau panas, atau baterainya cepat habis, mulailah dari sini.</string>
+    <string name="costs_none">Tidak ada yang khusus</string>
+    <string name="costs_none_description">Tidak ada fitur aktif yang memerlukan banyak energi atau memori</string>
+    <string name="cost_video">Wallpaper video</string>
+    <string name="cost_video_description">Memerlukan energi terus-menerus selama Anda melihat layar utama</string>
+    <string name="cost_live_wallpaper">Wallpaper animasi</string>
+    <string name="cost_live_wallpaper_description">Milik aplikasi lain, dan mungkin memerlukan energi terus-menerus selama Anda melihat layar utama</string>
+    <string name="cost_liquid_glass">Kaca cair</string>
+    <string name="cost_liquid_glass_description">Kerja terberat untuk setiap gambar saat ada yang bergerak. Kaca buram lebih ringan</string>
+    <string name="cost_widgets">Banyak widget</string>
+    <string name="cost_widgets_description">Widget memerlukan memori, dan waktu mulai sedikit lebih lama</string>
+    <string name="cost_panel">Panel dinamis di aplikasi lain</string>
+    <string name="cost_panel_description">Peluncur tetap berada di memori selama Anda menggunakan aplikasi lain</string>
+    <string name="cost_slow_animations">Animasi lambat</string>
+    <string name="cost_slow_animations_description">Anda yang memilihnya, tetapi animasi ini membuat peluncur terasa lebih lambat daripada sebenarnya</string>
+    <string name="code_label">Disiapkan oleh Android</string>
+    <string name="code_title">Kode peluncur</string>
+    <string name="code_ready">Siap. Android telah menerjemahkan bagian yang paling diperlukan, sehingga peluncur dimulai lebih cepat</string>
+    <string name="code_planned">Belum siap. Android melakukannya sendiri saat ponsel mengisi daya dan tidak Anda gunakan, lalu peluncur akan dimulai lebih cepat</string>
+    <string name="code_unknown">Android tidak memberi informasi tentang ini</string>
+    <string name="checkup_share">Bagikan angkanya</string>
+    <string name="checkup_share_description">Sebagai teks singkat berisi angka, versi, dan model ponsel Anda. Tidak ada tentang Anda atau aplikasi Anda</string>
+
+    <!-- Easy to see and use -->
+    <string name="ease_label">Mudah dilihat dan digunakan</string>
+    <string name="ease_summary">Ikon lebih besar, latar belakang polos, lebih sedikit gerakan, dan pembaca layar</string>
+    <string name="ease_see">Melihat</string>
+    <string name="ease_size">Ukuran ikon dan nama</string>
+    <string name="ease_size_description">Di layar utama, di Dock, di folder, dan di laci aplikasi, sejauh ada ruang. Ukuran yang Anda pilih untuk setiap tempat tetap tersimpan</string>
+    <string name="ease_grid_description">Dengan lebih sedikit kolom, ada lebih banyak ruang untuk ikon dan nama besar</string>
+    <string name="ease_size_normal">Normal</string>
+    <string name="ease_size_large">Besar</string>
+    <string name="ease_size_very_large">Sangat besar</string>
+    <string name="ease_bold">Nama tebal</string>
+    <string name="ease_bold_description">Nama aplikasi dan folder yang lebih tebal, dengan font apa pun</string>
+    <string name="ease_solid">Latar belakang polos</string>
+    <string name="ease_solid_description">Satu warna di belakang semuanya sebagai pengganti kaca. Setelan kaca Anda tetap tersimpan, dan kembali saat Anda menonaktifkan ini</string>
+    <string name="ease_solid_is_on">Ini aktif, jadi sekarang Anda tidak melihat kaca atau transparansi</string>
+    <string name="ease_move">Bergerak</string>
+    <string name="ease_motion">Lebih sedikit gerakan</string>
+    <string name="ease_motion_description">Halaman, folder, menu, laci aplikasi, dan aplikasi muncul dan memudar, bukan terbang, melompat, dan membesar. Wallpaper tetap diam</string>
+    <string name="ease_touch">Menyentuh</string>
+    <string name="ease_buttons">Tombol sebagai pengganti geseran</string>
+    <string name="ease_buttons_description">Tombol bulat di samping titik halaman membuka pencarian dan laci aplikasi, serta panel dinamis jika Anda menggunakannya</string>
+    <string name="ease_gestures_description">Ketukan dapat melakukan hal yang sama seperti geseran, misalnya ketukan dua kali di layar utama</string>
+    <string name="ease_reader">Pembaca layar</string>
+    <string name="ease_reader_footer">Tindakannya ada di menu yang disediakan pembaca layar Anda. Di TalkBack, ketuk dengan tiga jari untuk membukanya, lalu pilih \u201cTindakan\u201d.</string>
+    <string name="ease_reader_state">Pembaca layar</string>
+    <string name="ease_reader_on">Ada yang aktif sekarang</string>
+    <string name="ease_reader_off">Tidak ada yang aktif sekarang</string>
+    <string name="ease_reader_home">Di tempat kosong di layar utama</string>
+    <string name="ease_reader_home_description">Tindakan untuk pencarian, laci aplikasi, panel dinamis, widget, wallpaper, dan setelan, sehingga Anda tidak memerlukan geseran apa pun</string>
+    <string name="ease_reader_icons">Pada ikon, folder, dan widget</string>
+    <string name="ease_reader_icons_description">Tindakan untuk memindahkan, membuat folder, mengubah ukuran, menghapus, dan membuka menunya</string>
+    <string name="ease_android">Setelan Android</string>
+    <string name="ease_android_description">Pembaca layar, ukuran teks, kontras, dan pembesaran untuk seluruh ponsel</string>
+
+    <!-- The guide in the settings. Each line of the steps gets a number -->
+    <string name="guide_label">Panduan</string>
+    <string name="guide_summary">Yang dapat dilakukan peluncur, dan caranya</string>
+    <string name="guide_moves">Gerakan terpenting</string>
+    <string name="guide_moves_change">Pilih tindakan lain</string>
+    <string name="guide_open">Buka: %1$s</string>
+    <string name="guide_home_app">Aplikasi layar utama</string>
+    <string name="guide_look">Jadikan milik Anda</string>
+    <string name="guide_themes">Tampilan baru dengan satu ketukan</string>
+    <string name="guide_themes_summary">Tema siap pakai, tema acak, dan tema dari wallpaper Anda sendiri</string>
+    <string name="guide_themes_steps">Ketuk tema untuk melihatnya, lalu ketuk \u201cGunakan tema ini\u201d. Aplikasi dan widget Anda tetap di tempatnya.\n\u201cTema acak\u201d membuat campuran baru setiap kali Anda mengetuk \u201cAcak\u201d.\n\u201cTema dari wallpaper saya\u201d menemukan warna yang cocok dengan gambar Anda sendiri.\nKetuk \u201cKembalikan\u201d jika Anda lebih suka tampilan sebelumnya.</string>
+    <string name="guide_pages">Tambahkan, pindahkan, dan sembunyikan halaman</string>
+    <string name="guide_pages_summary">Pengelola halaman menampilkan semua halaman sekaligus</string>
+    <string name="guide_pages_steps">Tekan lama tempat kosong di layar utama lalu ketuk \u201cPengelola halaman\u201d.\nTekan lama halaman untuk memindahkannya. Di bawahnya Anda dapat menyembunyikan, menghapus, atau menjadikannya halaman yang dibuka tombol layar utama.\nJika Anda memerlukan lebih banyak tempat untuk ikon, pilih lebih banyak kolom dan baris.</string>
+    <string name="guide_folders">Folder dan ikon besar</string>
+    <string name="guide_folders_summary">Aplikasi di folder besar terbuka dengan satu ketukan</string>
+    <string name="guide_folders_steps">Tarik satu aplikasi ke aplikasi lain untuk membuat folder.\nTekan lama folder lalu ketuk \u201cUkuran\u201d untuk membuatnya besar, lebar, atau tinggi. Ini juga berfungsi untuk aplikasi.\n\u201cKustomisasi\u201d di menu yang sama berisi namanya, dan widget untuk ditampilkan bersama folder yang terbuka.</string>
+    <string name="guide_icons">Ubah ikon</string>
+    <string name="guide_icons_summary">Untuk satu aplikasi, atau untuk semuanya</string>
+    <string name="guide_icons_steps">Tekan lama aplikasi lalu ketuk \u201cKustomisasi\u201d, kemudian \u201cUbah ikon\u201d.\nUntuk semua aplikasi sekaligus, pilih paket ikon, bentuk, atau ikon dengan warna tema Anda.</string>
+    <string name="guide_widgets">Widget dan tumpukan</string>
+    <string name="guide_widgets_summary">Beberapa widget dapat berbagi satu tempat</string>
+    <string name="guide_widgets_steps">Tekan lama tempat kosong di layar utama lalu ketuk \u201cWidget\u201d.\nTekan lama widget untuk mengedit, mengubah ukuran, atau menghapusnya.\nKetuk \u201cTumpuk widget\u201d di menu yang sama untuk menaruh lebih banyak widget di tempatnya. Geser ke samping untuk berpindah.</string>
+    <string name="guide_glass">Kaca</string>
+    <string name="guide_glass_summary">Bening, buram, atau cair, untuk Dock, folder, widget, dan menu</string>
+    <string name="guide_glass_steps">Aktifkan \u201cGunakan satu tampilan di semua tempat\u201d untuk memberi semuanya kaca yang sama.\nUntuk mengecualikan satu widget, tekan lama widget itu lalu ketuk \u201cNonaktifkan kaca\u201d.</string>
+    <string name="guide_quick">Lebih cepat setiap hari</string>
+    <string name="guide_search">Temukan apa pun</string>
+    <string name="guide_search_summary">Aplikasi, kontak, file, setelan, hitungan, dan perintah</string>
+    <string name="guide_search_steps">Buka pencarian dan mulailah mengetik. Aplikasi terbaru Anda sudah ada di sana sebelum Anda mengetik.\nTombol enter di keyboard membuka hasil terbaik.\nCoba \u201ctimer 10\u201d, \u201ctelepon ibu\u201d, atau \u201c12*7\u201d.</string>
+    <string name="guide_panel">Panel dinamis</string>
+    <string name="guide_panel_summary">Aplikasi favorit Anda di sisi layar</string>
+    <string name="guide_panel_steps">Aktifkan dan pilih isinya.\nGeser ke dalam dari strip di sisi layar untuk membukanya.\nDengan \u201cJuga di aplikasi lain\u201d, Anda dapat membukanya di mana pun Anda berada.</string>
+    <string name="guide_icon_menu">Lebih banyak dari satu ikon</string>
+    <string name="guide_icon_menu_summary">Geseran, pasangan aplikasi, dan kunci</string>
+    <string name="guide_icon_menu_steps">Tekan lama aplikasi lalu ketuk \u201cKustomisasi\u201d. Di sana Anda dapat memilih fungsi geseran pada ikonnya, mengunci aplikasi, atau menyembunyikannya.\n\u201cPasangan aplikasi\u201d di menu yang sama membuat satu ikon yang membuka dua aplikasi bersebelahan.\nAnda dapat memilih sendiri isi menu ini.</string>
+    <string name="guide_modes">Mode</string>
+    <string name="guide_modes_summary">Layar utama lain untuk kerja, untuk mobil, atau untuk malam hari</string>
+    <string name="guide_modes_steps">Ketuk \u201cTambahkan mode\u201d dan susun layar utamanya sesuka Anda. Layar utama yang lain tidak berubah.\nPilih kapan mode dimulai sendiri: pada waktu tertentu, dengan perangkat Bluetooth, atau di jaringan Wi-Fi.</string>
+    <string name="guide_glance">Tanggal dan cuaca</string>
+    <string name="guide_glance_summary">Di bagian atas halaman pertama</string>
+    <string name="guide_glance_steps">Aktifkan yang ingin Anda lihat, misalnya cuaca, janji, alarm, atau musik.\nKetuk \u201cTempat untuk cuaca\u201d dan pilih kota Anda.\nGaya, ukuran, dan posisi terserah Anda.</string>
+    <string name="guide_safe">Jaga tetap aman</string>
+    <string name="guide_backup">Simpan semuanya</string>
+    <string name="guide_backup_summary">Dalam satu file, secara manual atau otomatis</string>
+    <string name="guide_backup_steps">\u201cBuat cadangan\u201d menyimpan layar utama, setelan, dan wallpaper Anda.\n\u201cCadangkan ke folder\u201d melakukannya sendiri dan menyimpan 5 cadangan terbaru.</string>
+    <string name="guide_new_phone">Pindah ke ponsel baru</string>
+    <string name="guide_new_phone_summary">Layar utama Anda ikut pindah</string>
+    <string name="guide_new_phone_steps">Buat cadangan di ponsel lama dan kirim filenya ke ponsel baru.\nInstal peluncur di sana. Di langkah pertamanya, ketuk \u201cSaya punya cadangan\u201d dan pilih filenya.\nAplikasi yang belum ada mendapat ikon abu-abu. Ketuk ikon itu untuk menginstal aplikasinya.</string>
+    <string name="guide_earlier">Urungkan kesalahan</string>
+    <string name="guide_earlier_summary">20 layar utama terakhir disimpan</string>
+    <string name="guide_earlier_steps">Apakah ada ikon, widget, atau seluruh halaman yang hilang? Pilih layar utama dari sebelum itu terjadi.</string>
+    <string name="guide_help">Jika ada yang tidak berfungsi</string>
+    <string name="guide_restricted">Android memblokir izin</string>
+    <string name="guide_restricted_summary">\u201cSetelan terbatas\u201d, atau tombol akses yang tetap abu-abu</string>
+    <string name="guide_restricted_steps">Coba aktifkan tombol aksesnya satu kali, agar pesannya muncul.\nBuka info aplikasi dengan tombol di bawah. Ketuk tiga titik di bagian atas, lalu \u201cIzinkan setelan terbatas\u201d.\nKembali dan aktifkan tombol aksesnya.</string>
+    <string name="guide_no_glass">Kaca terlihat polos</string>
+    <string name="guide_no_glass_summary">Kaca tidak dapat melihat wallpaper Anda</string>
+    <string name="guide_no_glass_steps">Halaman tentang kaca memberi tahu Anda jika ada izin yang kurang. Ketuk untuk mengizinkannya.\nAndroid tidak pernah menampilkan wallpaper animasi ke aplikasi lain. Gunakan gambar sebagai gantinya.</string>
+    <string name="guide_no_dots">Tidak ada titik pada ikon</string>
+    <string name="guide_no_dots_summary">Titik memerlukan akses ke notifikasi</string>
+    <string name="guide_no_dots_steps">Aktifkan akses ke notifikasi untuk peluncur.\nJika hanya satu aplikasi yang tidak memiliki titik, periksa di info aplikasinya apakah aplikasi itu boleh mengirim notifikasi.</string>
+    <string name="guide_no_feed">Tidak ada berita di halaman kiri</string>
+    <string name="guide_no_feed_summary">Google menentukan siapa yang dapat menampilkannya</string>
+    <string name="guide_no_feed_steps">Google hanya mengizinkan peluncur bawaan ponsel menampilkan Discover tepat di samping layar utama. Karena itulah aplikasi Google yang terbuka.\nAnda juga dapat memilih halaman info atau aplikasi lain untuk halaman ini.</string>
+    <string name="guide_other_home">Layar utama lama kembali</string>
+    <string name="guide_other_home_summary">Peluncur lain menjadi aplikasi layar utama</string>
+    <string name="guide_other_home_steps">Pilih Ultimate Launcher sebagai aplikasi layar utama di setelan ponsel Anda.</string>
+    <string name="guide_slow">Peluncur lambat atau macet</string>
+    <string name="guide_slow_summary">Lihat yang paling membebani</string>
+    <string name="guide_slow_steps">Pemeriksaan mengukur seberapa lancar semuanya, dan memberi tahu yang dapat Anda nonaktifkan.\nSetelah macet, ketuk \u201cBagikan laporan masalah\u201d di sana. Aplikasi, folder, dan pesan Anda tidak ada di dalamnya.</string>
+</resources>

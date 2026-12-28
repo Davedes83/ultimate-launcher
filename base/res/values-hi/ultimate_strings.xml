@@ -1,0 +1,1863 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Texts of Ultimate Launcher's own features -->
+<resources>
+    <!-- Search -->
+    <string name="recent_apps_label">हाल ही के ऐप</string>
+    <string name="recent_apps_usage_access_title">हाल ही के सभी ऐप देखें</string>
+    <string name="recent_apps_usage_access_subtitle">इस्तेमाल से जुड़े डेटा का ऐक्सेस चालू करने के लिए टैप करें</string>
+    <string name="recent_apps_usage_access_description">इस्तेमाल से जुड़े डेटा के ऐक्सेस के बिना, सिर्फ़ लॉन्चर से खोले गए ऐप दिखते हैं</string>
+    <string name="recent_apps_rows">हाल ही के ऐप की लाइनें</string>
+
+    <!-- Gestures -->
+    <string name="gesture_pinch_in">अंदर की ओर पिंच करें</string>
+    <string name="gesture_pinch_out">बाहर की ओर पिंच करें</string>
+    <string name="action_home_menu">होम स्क्रीन का मेन्यू खोलें</string>
+    <string name="action_launcher_settings">लॉन्चर की सेटिंग खोलें</string>
+
+    <!-- Home screen scroll effects -->
+    <string name="page_effect_label">स्क्रोल इफ़ेक्ट</string>
+    <string name="page_effect_slide">स्लाइड</string>
+    <string name="page_effect_cube">क्यूब</string>
+    <string name="page_effect_stack">कार्ड की गड्डी</string>
+    <string name="page_effect_zoom">ज़ूम</string>
+    <string name="page_effect_fade">फ़ेड</string>
+    <string name="page_effect_tilt">टिल्ट</string>
+    <string name="page_effect_flip">फ़्लिप</string>
+    <string name="page_effect_wheel">पहिया</string>
+    <string name="page_effect_accordion">अकॉर्डियन</string>
+
+    <!-- App drawer order -->
+    <string name="drawer_sort_label">ऐप का क्रम</string>
+    <string name="drawer_sort_name">नाम (A से Z)</string>
+    <string name="drawer_sort_name_reversed">नाम (Z से A)</string>
+    <string name="drawer_sort_most_used">सबसे ज़्यादा इस्तेमाल किए गए</string>
+    <string name="drawer_sort_last_installed">सबसे नए पहले</string>
+    <string name="drawer_sort_last_updated">हाल ही में अपडेट किए गए</string>
+    <string name="drawer_sort_usage_access_description">हर ऐप में बिताए गए समय के हिसाब से क्रम लगाने के लिए, इस्तेमाल से जुड़े डेटा का ऐक्सेस चालू करें। तब तक, लॉन्चर से सबसे ज़्यादा खोले गए ऐप पहले दिखते हैं।</string>
+
+    <!-- Animations -->
+    <string name="animations_label">ऐनिमेशन</string>
+    <string name="animation_speed_label">ऐनिमेशन की रफ़्तार</string>
+    <string name="animation_speed_very_fast">बहुत तेज़</string>
+    <string name="animation_speed_fast">तेज़</string>
+    <string name="animation_speed_normal">सामान्य</string>
+    <string name="animation_speed_slow">धीमी</string>
+    <string name="animation_speed_very_slow">बहुत धीमी</string>
+
+    <!-- Settings home -->
+    <string name="usage_access_label">इस्तेमाल से जुड़े डेटा का ऐक्सेस</string>
+    <string name="crash_notifications_tip">सूचनाओं की अनुमति देने के लिए टैप करें। इससे आपको नए वर्शन का पता चलेगा और लॉन्चर क्रैश होने पर रिपोर्ट मिलेगी</string>
+
+    <!-- Usage access steps -->
+    <string name="usage_access_reason">इस्तेमाल से जुड़े डेटा के ऐक्सेस से, सर्च में हाल ही में इस्तेमाल किए गए सभी ऐप दिख सकते हैं और ऐप ड्रॉअर में ऐप को सबसे ज़्यादा इस्तेमाल के हिसाब से लगाया जा सकता है। यह जानकारी आपके फ़ोन पर ही रहती है।</string>
+    <string name="usage_access_on">इस्तेमाल से जुड़े डेटा का ऐक्सेस चालू है। अब आप वापस जा सकते हैं।</string>
+    <string name="usage_access_step_switch">इस्तेमाल से जुड़े डेटा का ऐक्सेस चालू करें</string>
+    <string name="usage_access_step_switch_description">अगली स्क्रीन पर स्विच को टैप करें</string>
+    <string name="usage_access_blocked">अगर Android बताए कि ऐक्सेस नहीं दिया गया</string>
+    <string name="usage_access_step_app_info">1. ऐप की जानकारी खोलें</string>
+    <string name="usage_access_step_app_info_description">ऊपर दाईं ओर तीन बिंदुओं पर टैप करें, फिर \u201cपाबंदी वाली सेटिंग को अनुमति दें\u201d पर टैप करें। तीन बिंदु तभी दिखते हैं, जब आप एक बार स्विच चालू करने की कोशिश कर चुके हों।</string>
+    <string name="usage_access_step_retry">2. स्विच फिर से चालू करके देखें</string>
+    <string name="usage_access_step_retry_description">अब यह काम करेगा। आपको ऐसा सिर्फ़ एक बार करना है</string>
+
+    <!-- Widget popups -->
+    <string name="action_widget">विजेट दिखाएं</string>
+    <string name="action_widget_named">विजेट दिखाएं: %1$s</string>
+    <string name="pick_widget">विजेट चुनें</string>
+    <string name="widget_size_in_cells">%1$d \u00d7 %2$d</string>
+    <string name="show_widget_not_found">यह विजेट अब मौजूद नहीं है</string>
+
+    <!-- Info page -->
+    <string name="action_info_page">जानकारी वाला पेज खोलें</string>
+    <string name="info_page_alarm">अगला अलार्म</string>
+    <string name="info_page_no_alarm">कोई अलार्म सेट नहीं है</string>
+    <string name="info_page_battery">बैटरी %1$d%%</string>
+    <string name="info_page_battery_details">%1$s, %2$d \u00b0C</string>
+    <string name="info_page_charging">चार्ज हो रही है</string>
+    <string name="info_page_charged">पूरी तरह चार्ज है</string>
+    <string name="info_page_not_charging">चार्ज नहीं हो रही है</string>
+    <string name="info_page_storage">स्टोरेज</string>
+    <string name="info_page_memory">मेमोरी</string>
+    <string name="info_page_free">%2$s में से %1$s खाली</string>
+    <string name="info_page_screen_time">आज का स्क्रीन टाइम: %1$s</string>
+    <plurals name="info_page_opens">
+        <item quantity="one">%d ऐप खोला गया</item>
+        <item quantity="other">ऐप %d बार खोले गए</item>
+    </plurals>
+    <string name="info_page_screen_time_off">आज का स्क्रीन टाइम</string>
+    <string name="info_page_screen_time_off_description">इस्तेमाल से जुड़े डेटा का ऐक्सेस देने के लिए टैप करें। यह जानकारी आपके फ़ोन पर ही रहती है।</string>
+    <string name="duration_minutes">%1$d मिनट</string>
+    <string name="duration_hours_minutes">%1$d घं॰ %2$d मि॰</string>
+
+    <!-- Notifications widget -->
+    <string name="notifications_widget_label">सूचनाएं</string>
+    <string name="notifications_widget_description">आपकी सबसे नई सूचनाएं होम स्क्रीन पर। किसी सूचना को खोलने के लिए उस पर टैप करें।</string>
+    <string name="notifications_widget_empty">कोई सूचना नहीं है</string>
+    <string name="notifications_widget_no_access">सूचनाओं का ऐक्सेस देने के लिए टैप करें</string>
+    <string name="notifications_widget_dismiss">हटाएं</string>
+
+    <!-- Widgets in folders -->
+    <string name="folder_widget_label">विजेट</string>
+    <string name="folder_widget_description">खुले फ़ोल्डर के साथ दिखाने के लिए विजेट चुनें</string>
+    <string name="folder_widget_remove">कोई विजेट न दिखाएं</string>
+
+    <!-- The menu of a widget -->
+    <string name="widget_edit">बदलाव करें</string>
+
+    <!-- Widget stacks -->
+    <string name="recent_wallpaper">हाल ही का वॉलपेपर %1$d</string>
+    <string name="wallpaper_error">आपके फ़ोन ने दूसरा वॉलपेपर लगाने की अनुमति नहीं दी</string>
+    <string name="stack_widgets">विजेट स्टैक करें</string>
+    <string name="stack_widgets_settings">स्टैक में जगह बनाने के लिए, यह विजेट अपनी सेटिंग एक बार फिर पूछता है</string>
+    <string name="widget_stack_label">विजेट स्टैक</string>
+    <string name="widget_stack_description">एक ही जगह पर कई विजेट। इन्हें बदलने के लिए दाएं या बाएं स्वाइप करें।</string>
+    <string name="widget_stack_empty">विजेट जोड़ने के लिए टैप करें</string>
+    <string name="widget_stack_widgets">विजेट</string>
+    <string name="widget_stack_add">विजेट जोड़ें</string>
+    <string name="widget_stack_add_description">एक ही जगह पर जितने चाहें उतने विजेट रखें</string>
+    <string name="widget_stack_remove">%1$s को हटाएं</string>
+    <string name="widget_stack_rotation">विजेट अपने-आप बदलें</string>
+    <string name="widget_stack_rotation_description">बिना स्वाइप किए अगला विजेट कब आए</string>
+    <string name="widget_stack_rotation_off">कभी नहीं</string>
+    <string name="widget_stack_rotation_on_return">हर बार होम स्क्रीन पर वापस आने पर</string>
+    <string name="widget_stack_rotation_timer">हर 30 सेकंड में</string>
+    <string name="widget_stack_position">%2$d में से %1$d विजेट</string>
+    <string name="widget_stack_next">अगला विजेट</string>
+    <string name="widget_stack_previous">पिछला विजेट</string>
+    <string name="widget_stack_edit">स्टैक में बदलाव करें</string>
+    <string name="widget_not_available">यह विजेट अब मौजूद नहीं है</string>
+
+    <!-- App drawer tabs, letters and categories -->
+    <string name="drawer_navigation_heading">ऐप ढूंढना</string>
+    <string name="drawer_pages_label">अगल-बगल पेज</string>
+    <string name="drawer_pages_description">ऊपर-नीचे स्क्रोल करने के बजाय, पेज बदलने के लिए दाएं या बाएं स्वाइप करें</string>
+    <string name="drawer_tabs_label">फ़ोल्डर को टैब की तरह दिखाएं</string>
+    <string name="drawer_tabs_description">ऐप ड्रॉअर के फ़ोल्डर या कैटगरी सबसे नीचे टैब बन जाते हैं। टैब बदलने के लिए दाएं या बाएं स्वाइप करें।</string>
+    <string name="drawer_tab_all">सभी</string>
+    <string name="drawer_letters_label">किनारे पर अक्षर</string>
+    <string name="drawer_letters_description">ऐप के बीच तेज़ी से जाने के लिए, अक्षरों पर अंगूठा फिराएं। यह तब काम करता है, जब ऐप नाम के क्रम में हों।</string>
+    <string name="drawer_folders_by_category">ऐप को फ़ोल्डर में लगाएं</string>
+    <string name="drawer_folders_by_category_description">हर कैटगरी के लिए एक फ़ोल्डर बनाता है। आप बाद में फ़ोल्डर बदल सकते हैं।</string>
+    <string name="drawer_folders_by_category_confirmation">जो ऐप अभी किसी फ़ोल्डर में नहीं हैं, उन्हें कैटगरी के हिसाब से लगाया जाता है। यह काम आपके फ़ोन पर ही होता है। आपके बनाए हुए फ़ोल्डर वैसे ही रहते हैं।</string>
+    <plurals name="drawer_folders_by_category_done">
+        <item quantity="one">%d ऐप लगाया गया</item>
+        <item quantity="other">%d ऐप लगाए गए</item>
+    </plurals>
+
+    <!-- The layouts of the app drawer -->
+    <string name="drawer_search_place">जगह</string>
+    <string name="drawer_search_bottom">नीचे छोटा बार</string>
+    <string name="drawer_search_top">सबसे ऊपर</string>
+    <string name="drawer_search_hidden">छिपा हुआ</string>
+    <string name="drawer_search_like_dock">डॉक जैसे ही आइकॉन</string>
+    <string name="drawer_search_like_dock_description">डॉक के सर्च बार का लोगो और बटन दिखाता है</string>
+    <string name="drawer_search_finds">सर्च में क्या मिले</string>
+    <string name="drawer_layout_label">लेआउट</string>
+    <string name="drawer_layout_list">सभी ऐप</string>
+    <string name="drawer_layout_categories">कैटगरी</string>
+    <string name="drawer_folder">फ़ोल्डर</string>
+    <string name="drawer_folder_apps">ऐप चुनें</string>
+    <string name="drawer_folder_choice">इसे ऐप ड्रॉअर के किन फ़ोल्डर में रखना है?</string>
+    <string name="drawer_folder_to_home">होम स्क्रीन पर जोड़ें</string>
+    <string name="drawer_folder_on_home">यह फ़ोल्डर आपकी होम स्क्रीन पर है</string>
+    <string name="category_label">कैटगरी</string>
+    <string name="category_choice">इसे ऐप ड्रॉअर में कहां रखना है?</string>
+    <string name="categories_label">हर कैटगरी के ऐप</string>
+    <string name="categories_reset">मेरे बदलाव हटाएं</string>
+    <string name="category_automatic">नए ऐप अपनी जगह खुद ढूंढ लेते हैं। यह काम आपके फ़ोन पर ही होता है और कहीं कुछ नहीं भेजा जाता।</string>
+    <string name="categories_per_row">एक लाइन में कैटगरी</string>
+    <string name="category_new_label">नए ऐप दिखाएं</string>
+    <string name="category_new_description">पिछले 30 दिनों में इंस्टॉल किए गए ऐप को सबसे ऊपर अपनी अलग टाइल मिलती है।</string>
+    <string name="category_new">नए</string>
+    <string name="category_social">सोशल</string>
+    <string name="category_work">काम और नोट</string>
+    <string name="category_photos">फ़ोटो</string>
+    <string name="category_video">वीडियो</string>
+    <string name="category_music">संगीत और ऑडियो</string>
+    <string name="category_games">गेम</string>
+    <string name="category_money">पैसे</string>
+    <string name="category_shopping">शॉपिंग और खाना</string>
+    <string name="category_travel">यात्रा</string>
+    <string name="category_health">सेहत और खेल</string>
+    <string name="category_reading">खबरें और किताबें</string>
+    <string name="category_learning">पढ़ाई</string>
+    <string name="category_home">घर और परिवार</string>
+    <string name="category_tools">टूल</string>
+    <string name="category_other">अन्य</string>
+    <string name="all_on_home_label">ऐप ड्रॉअर के बिना</string>
+    <string name="all_on_home_description">सभी ऐप होम स्क्रीन पर, हर कैटगरी के एक फ़ोल्डर में रखता है। ऊपर स्वाइप करने पर सर्च खुलता है। इसे बंद करने पर आपकी सामान्य होम स्क्रीन वापस आ जाती है।</string>
+
+    <!-- Nicknames -->
+    <string name="app_nicknames_label">सर्च के लिए छोटे नाम</string>
+    <string name="app_nicknames_example">उदाहरण के लिए: ff, ब्राउज़र</string>
+
+    <!-- Earlier layouts and scheduled backups -->
+    <string name="layout_history_label">पुरानी होम स्क्रीन</string>
+    <string name="layout_history_subtitle">होम स्क्रीन को किसी बदलाव से पहले जैसा करें</string>
+    <string name="layout_history_description">आइकॉन, विजेट या फ़ोल्डर बदलने पर हर बार इस फ़ोन पर एक कॉपी सेव होती है। सबसे नई 20 कॉपी रखी जाती हैं।</string>
+    <string name="layout_history_empty">अभी कुछ सेव नहीं है। कुछ बदलकर होम स्क्रीन से बाहर जाने के कुछ सेकंड बाद एक कॉपी सेव होती है।</string>
+    <string name="layout_history_before_restore">बैकअप रीस्टोर करने से पहले सेव की गई</string>
+    <string name="layout_history_before_delete">पेज मिटाने से पहले सेव की गई</string>
+    <string name="backup_create_description">अपनी होम स्क्रीन, सेटिंग और वॉलपेपर को एक फ़ाइल में सेव करें</string>
+    <string name="backup_restore_description">इस लॉन्चर की फ़ाइल से</string>
+    <string name="backup_unreadable">इस फ़ाइल में ऐसा कोई बैकअप नहीं है जिसे लॉन्चर पढ़ सके</string>
+    <string name="other_launcher_restore">दूसरे लॉन्चर से रीस्टोर करें</string>
+    <string name="other_launcher_restore_description">One UI, Nova Launcher और दूसरे लॉन्चर से अपनी होम स्क्रीन लाएं</string>
+    <string name="other_launcher_from_backup">बैकअप फ़ाइल से</string>
+    <string name="other_launcher_create">अपने दूसरे लॉन्चर में बैकअप बनाएं</string>
+    <string name="other_launcher_create_description">उसकी सेटिंग में \u201cबैकअप\u201d या \u201cएक्सपोर्ट\u201d ढूंढें और फ़ाइल को इस फ़ोन पर सेव करें।</string>
+    <string name="other_launcher_choose">बैकअप चुनें</string>
+    <string name="other_launcher_choose_description">कुछ भी बदलने से पहले आप देख सकते हैं कि इसमें क्या है।</string>
+    <string name="other_launcher_what">आपके पेज, फ़ोल्डर, विजेट और डॉक लाता है। यहां की आपकी सेटिंग वैसी ही रहती हैं।</string>
+    <string name="other_launcher_works_with">इनके साथ काम करता है</string>
+    <string name="other_launcher_nova">अगर आइकॉन पैक इस फ़ोन पर है, तो उसे भी ले आता है</string>
+    <string name="other_launcher_others">Android के अपने लॉन्चर से बने लॉन्चर</string>
+    <string name="other_launcher_others_description">कई लॉन्चर होम स्क्रीन को एक ही तरीके से सेव करते हैं। अपनी फ़ाइल आज़माकर देखें। अगर उसे पढ़ा नहीं जा सका, तो कुछ नहीं बदलेगा।</string>
+
+    <!-- Copying the home screen of another launcher from the screen. For example: Copy from One UI Home -->
+    <string name="copy_screen_title">%1$s से कॉपी करें</string>
+    <string name="copy_screen_from">इस फ़ोन के किसी लॉन्चर से</string>
+    <string name="copy_screen_from_description">उसकी होम स्क्रीन को वैसे ही कॉपी करता है जैसी वह अभी है। आपको बैकअप की ज़रूरत नहीं है।</string>
+    <!-- The name in the accessibility settings of the phone -->
+    <string name="copy_screen_label">होम स्क्रीन कॉपी करें</string>
+    <string name="copy_screen_service_description">दूसरे लॉन्चर की होम स्क्रीन को एक बार पढ़ता है, ताकि Ultimate Launcher उसे कॉपी कर सके। यह खुद ही पेज पलटता है और फ़ोल्डर खोलता है।\n\nयह तभी काम करता है, जब आप Ultimate Launcher में \u201cदूसरे लॉन्चर से रीस्टोर करें\u201d में जाकर कोई लॉन्चर चुनते हैं। काम पूरा होते ही यह अपने-आप बंद हो जाता है। यह जो पढ़ता है, वह आपके फ़ोन पर ही रहता है।</string>
+    <string name="copy_screen_steps">यह कैसे काम करता है</string>
+    <string name="copy_screen_step_access">1. ऐक्सेस चालू करें</string>
+    <!-- %1$s is the name in the accessibility settings -->
+    <string name="copy_screen_step_access_description">Android अपनी सुलभता सेटिंग खोलता है। वहां \u201c%1$s\u201d चुनें और उसे चालू करें। Samsung फ़ोन पर यह \u201cइंस्टॉल किए गए ऐप\u201d में मिलेगा।</string>
+    <string name="copy_screen_step_wait">2. थोड़ा इंतज़ार करें</string>
+    <string name="copy_screen_step_wait_description">%1$s खुलता है। इसके पेज खुद पलटते हैं और फ़ोल्डर खुद खुलते हैं। काम पूरा होने तक स्क्रीन को न छुएं।</string>
+    <string name="copy_screen_step_check">3. देखें कि क्या मिला</string>
+    <string name="copy_screen_step_check_description">जब तक आप \u201cरीस्टोर करें\u201d पर टैप नहीं करते, तब तक कुछ नहीं बदलता। ऐक्सेस अपने-आप बंद हो जाता है।</string>
+    <string name="copy_screen_private">ऐप, फ़ोल्डर, विजेट और डॉक कॉपी होते हैं। किसी संपर्क या वेबसाइट के शॉर्टकट कॉपी नहीं होते। सब कुछ इसी फ़ोन पर रहता है।</string>
+    <string name="copy_screen_start">सुलभता सेटिंग खोलें</string>
+    <string name="copy_screen_running">%1$s को कॉपी किया जा रहा है</string>
+    <string name="copy_screen_wait">कृपया स्क्रीन को न छुएं</string>
+    <string name="copy_screen_stop">रोकें</string>
+    <string name="copy_screen_stopped">आपने इसे रोक दिया, इसलिए %1$s से कुछ कॉपी नहीं हुआ।</string>
+    <string name="copy_screen_nothing">%1$s से कुछ भी पढ़ा नहीं जा सका। फिर से कोशिश करें और इस दौरान स्क्रीन को न छुएं।</string>
+    <string name="copy_screen_missing">अगर कुछ छूट गया हो</string>
+    <string name="copy_screen_report">रिपोर्ट शेयर करें</string>
+    <string name="copy_screen_report_description">उस होम स्क्रीन पर मौजूद चीज़ों के नाम और जगह वाला टेक्स्ट। आपके विजेट जो दिखाते हैं, वह इसमें नहीं होता।</string>
+    <string name="backup_part_home">होम स्क्रीन और सेटिंग</string>
+    <string name="backup_part_home_description">साथ में आपके मोड, थीम, फ़ोल्डर, अपने आइकॉन और फ़ॉन्ट भी</string>
+    <string name="backup_live_wallpaper">दूसरे ऐप का लाइव वॉलपेपर सेव नहीं किया जा सकता</string>
+    <string name="backup_wallpaper_access">लॉन्चर अभी आपका वॉलपेपर नहीं देख सकता</string>
+    <string name="backup_wallpaper_access_description">इसलिए वह इसे सेव नहीं कर सकता। Android वॉलपेपर सिर्फ़ उन ऐप को दिखाता है जिनके पास सभी फ़ाइलों का ऐक्सेस है।</string>
+    <string name="backup_private">बैकअप से पता चलता है कि आप कौन से ऐप इस्तेमाल करते हैं, इसलिए इसे सिर्फ़ उन लोगों के साथ शेयर करें जिन पर आपको भरोसा है।</string>
+    <string name="backup_save">फ़ाइल में सेव करें</string>
+    <string name="backup_share">शेयर करें</string>
+    <string name="backup_unknown_time">बैकअप</string>
+    <!-- For example: Home screen of Nova Launcher -->
+    <string name="backup_from">%1$s की होम स्क्रीन</string>
+    <string name="backup_from_other">दूसरे लॉन्चर की होम स्क्रीन</string>
+    <!-- For example: Pixel 9, version 0.16.0 -->
+    <string name="backup_origin">%1$s, वर्शन %2$s</string>
+    <string name="backup_part_other">होम स्क्रीन</string>
+    <string name="backup_part_other_description">पेज, फ़ोल्डर, विजेट और डॉक। आपकी सेटिंग वैसी ही रहती हैं।</string>
+    <string name="backup_without_wallpaper">इस बैकअप में वॉलपेपर नहीं है</string>
+    <string name="backup_restore_undo">लॉन्चर फिर से शुरू होता है। आपकी अभी की होम स्क्रीन पहले \u201cपुरानी होम स्क्रीन\u201d में सेव हो जाती है।</string>
+    <string name="backup_restoring">रीस्टोर हो रहा है\u2026</string>
+    <string name="backup_too_new">यह बैकअप लॉन्चर के ज़्यादा नए वर्शन का है। पहले लॉन्चर को अपडेट करें।</string>
+    <string name="backup_missing_apps_description">इनकी जगह एक ग्रे आइकॉन छोड़ें। ऐप इंस्टॉल करने के लिए उस पर टैप करें।</string>
+    <plurals name="backup_missing_apps">
+        <item quantity="one">%d ऐप इस फ़ोन पर नहीं है</item>
+        <item quantity="other">%d ऐप इस फ़ोन पर नहीं हैं</item>
+    </plurals>
+    <plurals name="backup_pages">
+        <item quantity="one">%d पेज</item>
+        <item quantity="other">%d पेज</item>
+    </plurals>
+    <plurals name="backup_apps">
+        <item quantity="one">%d ऐप</item>
+        <item quantity="other">%d ऐप</item>
+    </plurals>
+    <plurals name="backup_folders">
+        <item quantity="one">%d फ़ोल्डर</item>
+        <item quantity="other">%d फ़ोल्डर</item>
+    </plurals>
+    <plurals name="backup_widgets">
+        <item quantity="one">%d विजेट</item>
+        <item quantity="other">%d विजेट</item>
+    </plurals>
+    <plurals name="widget_stack_missing">
+        <item quantity="one">आपके बैकअप का %d विजेट मौजूद नहीं है</item>
+        <item quantity="other">आपके बैकअप के %d विजेट मौजूद नहीं हैं</item>
+    </plurals>
+    <string name="widget_stack_missing_description">लॉन्चर इन्हें जोड़े, इससे पहले Android आपसे पूछता है।</string>
+    <string name="widget_stack_missing_add">जोड़ें</string>
+    <string name="scheduled_backup_heading">अपने-आप बैकअप</string>
+    <string name="scheduled_backup_label">फ़ोल्डर में बैकअप लें</string>
+    <string name="scheduled_backup_description">सब कुछ अपने-आप सेव करता है, ताकि आपके पास हमेशा ताज़ा बैकअप रहे</string>
+    <string name="scheduled_backup_off">बंद</string>
+    <string name="scheduled_backup_daily">हर दिन</string>
+    <string name="scheduled_backup_weekly">हर हफ़्ते</string>
+    <string name="scheduled_backup_folder">फ़ोल्डर</string>
+    <string name="scheduled_backup_no_folder">बैकअप कहां सेव हों, यह चुनने के लिए टैप करें</string>
+    <string name="scheduled_backup_folder_lost">लॉन्चर अब इस फ़ोल्डर का इस्तेमाल नहीं कर सकता। इसे फिर से चुनने के लिए टैप करें।</string>
+    <string name="scheduled_backup_now">अभी बैकअप लें</string>
+    <string name="scheduled_backup_running">बैकअप लिया जा रहा है\u2026</string>
+    <string name="scheduled_backup_last">पिछला बैकअप: %1$s। सबसे नए 5 बैकअप रखे जाते हैं।</string>
+    <string name="scheduled_backup_never">अभी कोई बैकअप नहीं है। सबसे नए 5 बैकअप रखे जाते हैं।</string>
+    <string name="scheduled_backup_failed">बैकअप सेव नहीं हो सका</string>
+
+    <!-- Modes -->
+    <string name="modes_label">मोड</string>
+    <string name="modes_summary">ऑफ़िस, घर, कार वगैरह के लिए अलग-अलग होम स्क्रीन</string>
+    <string name="modes_description">हर मोड के अपने आइकॉन, विजेट, फ़ोल्डर और डॉक होते हैं। अगर एक साथ कई मोड सही बैठें, तो सूची का पहला मोड इस्तेमाल होता है। क्रम बदलने के लिए खींचें।</string>
+    <string name="modes_edit">मोड सेट अप करें</string>
+    <string name="mode_first_name">सामान्य</string>
+    <string name="mode_add">मोड जोड़ें</string>
+    <string name="mode_add_copy">इस होम स्क्रीन को कॉपी करें</string>
+    <string name="mode_add_empty">सिर्फ़ डॉक</string>
+    <string name="mode_name">नाम</string>
+    <string name="mode_in_use">अभी इस्तेमाल में है</string>
+    <string name="mode_by_hand">आप इसे खुद चालू करते हैं</string>
+    <string name="mode_use_now">अभी यह मोड इस्तेमाल करें</string>
+    <string name="mode_wallpaper">वॉलपेपर</string>
+    <string name="mode_wallpaper_description">आपका सामान्य वॉलपेपर। इस मोड के लिए तस्वीर चुनने के लिए टैप करें।</string>
+    <string name="mode_wallpaper_description_needed">दूसरे मोड की अपनी तस्वीर है। यहां भी एक तस्वीर चुनें, वरना इस मोड में आने पर भी वही तस्वीर रहेगी।</string>
+    <string name="mode_wallpaper_set">इस मोड की अपनी तस्वीर है। इसे बदलने के लिए टैप करें।</string>
+    <string name="mode_wallpaper_set_needs_others">इस मोड की अपनी तस्वीर है। अपने दूसरे मोड के लिए भी तस्वीर चुनें, वरना इस मोड से निकलने पर भी यही तस्वीर रहेगी।</string>
+    <string name="mode_wallpaper_failed">इस तस्वीर का इस्तेमाल नहीं हो सका</string>
+    <string name="mode_automatic">अपने-आप बदलें</string>
+    <string name="mode_automatic_description">इनमें से एक भी काफ़ी है। जब आप होम स्क्रीन देखते हैं, तब लॉन्चर जांच करता है। जब कोई भी सही नहीं बैठता, तो वह पिछले मोड पर लौट जाता है।</string>
+    <string name="mode_time">तय समय पर</string>
+    <string name="mode_time_description">जैसे, काम के दिनों में 9 से 5 बजे तक</string>
+    <string name="mode_time_start">इस समय से</string>
+    <string name="mode_time_end">इस समय तक</string>
+    <string name="mode_bluetooth">ब्लूटूथ डिवाइस के साथ</string>
+    <string name="mode_bluetooth_description">जैसे, आपकी कार या हेडफ़ोन। पहले उसे कनेक्ट करें, फिर यहां टैप करें।</string>
+    <string name="mode_bluetooth_none">अभी कोई कार, हेडफ़ोन या स्पीकर कनेक्ट नहीं है। उसे कनेक्ट करें, फिर वापस आएं।</string>
+    <string name="mode_wifi">वाई-फ़ाई नेटवर्क पर</string>
+    <string name="mode_wifi_description">अभी के नेटवर्क को चुनने के लिए टैप करें। Android आपकी जगह की जानकारी मांगता है, क्योंकि तभी वह नेटवर्क का नाम बताता है।</string>
+    <string name="mode_wifi_unknown">नेटवर्क का नाम नहीं मिला। देख लें कि वाई-फ़ाई कनेक्ट है और जगह की जानकारी चालू है।</string>
+    <string name="mode_wifi_no_permission">इसके लिए आपकी सटीक जगह की जानकारी का ऐक्सेस चाहिए। लॉन्चर इसका इस्तेमाल सिर्फ़ वाई-फ़ाई नेटवर्क का नाम पढ़ने के लिए करता है।</string>
+    <string name="mode_trigger_remove">हटाएं</string>
+    <string name="mode_delete">यह मोड मिटाएं</string>
+    <string name="mode_delete_confirmation">\u201c%1$s\u201d की होम स्क्रीन हमेशा के लिए हट जाएगी।</string>
+    <string name="action_switch_mode">मोड बदलें</string>
+
+    <!-- Reach mode -->
+    <string name="action_reach_mode">होम स्क्रीन नीचे करें (एक हाथ वाला मोड)</string>
+
+    <!-- Commands in the search -->
+    <string name="commands_label">कमांड और यूनिट बदलना</string>
+    <string name="commands_description">\u201cटाइमर 10\u201d, \u201cअलार्म 7:30\u201d, \u201cमम्मी को कॉल करें\u201d, \u201cमैसेज मम्मी नमस्ते\u201d, \u201cएयरपोर्ट का रास्ता\u201d, किसी ऐप के नाम के साथ \u201cअनइंस्टॉल\u201d या \u201cऐप की जानकारी\u201d, कोई मोड या \u201c10 km in mi\u201d टाइप करें</string>
+    <string name="command_timer">टाइमर शुरू करें: %1$s</string>
+    <string name="command_timers">टाइमर दिखाएं</string>
+    <string name="command_timers_hint">या कितनी देर चाहिए, वह टाइप करें, जैसे \u201cटाइमर 10\u201d</string>
+    <string name="command_alarm">अलार्म सेट करें: %1$s</string>
+    <string name="command_alarms">अलार्म दिखाएं</string>
+    <string name="command_alarms_hint">या समय टाइप करें, जैसे \u201cअलार्म 7:30\u201d</string>
+    <string name="command_call">%1$s को कॉल करें</string>
+    <string name="command_text">%1$s को मैसेज भेजें</string>
+    <string name="command_contacts_permission">संपर्कों का ऐक्सेस दें</string>
+    <string name="command_contacts_permission_hint">यहां नाम इस्तेमाल करने के लिए, सर्च की सेटिंग में \u201cलोग\u201d चालू करें</string>
+    <string name="command_navigate">%1$s का रास्ता दिखाएं</string>
+    <string name="command_app_info">ऐप की जानकारी: %1$s</string>
+    <string name="command_uninstall">%1$s को अनइंस्टॉल करें</string>
+    <string name="command_mode">\u201c%1$s\u201d पर जाएं</string>
+
+    <!-- App care -->
+    <string name="app_care_label">ऐप केयर</string>
+    <string name="app_care_summary">कुछ ऐप से पहले थोड़ा रुकना, इस्तेमाल न होने वाले ऐप</string>
+    <string name="speed_bumps_label">स्पीड ब्रेकर</string>
+    <string name="speed_bumps_description">ये ऐप थोड़ा रुककर खुलते हैं और इस दौरान दिखता है कि आज आपने इन्हें कितना इस्तेमाल किया। इसके बाद 5 मिनट तक ये तुरंत खुलते हैं। सूचना से खोले गए ऐप नहीं रुकते।</string>
+    <string name="speed_bumps_apps">रुककर खुलने वाले ऐप</string>
+    <string name="speed_bumps_none">ऐप चुनने के लिए टैप करें</string>
+    <plurals name="speed_bumps_count">
+        <item quantity="one">%1$d ऐप</item>
+        <item quantity="other">%1$d ऐप</item>
+    </plurals>
+    <string name="speed_bumps_pause">कितनी देर रुकना है</string>
+    <plurals name="speed_bumps_seconds">
+        <item quantity="one">%1$d सेकंड</item>
+        <item quantity="other">%1$d सेकंड</item>
+    </plurals>
+    <string name="speed_bump_title">%1$s खोलें?</string>
+    <string name="speed_bump_text">पहले एक गहरी सांस लें।</string>
+    <string name="speed_bump_not_used">आज आपने इसे नहीं खोला है।</string>
+    <plurals name="speed_bump_usage">
+        <item quantity="one">आज आपने इसे %1$d बार खोला, %2$s के लिए।</item>
+        <item quantity="other">आज आपने इसे %1$d बार खोला, कुल %2$s के लिए।</item>
+    </plurals>
+    <string name="speed_bump_less_than_minute">एक मिनट से कम</string>
+    <string name="speed_bump_minutes">%1$d मिनट</string>
+    <string name="speed_bump_hours">%1$d घं॰ %2$d मि॰</string>
+    <string name="speed_bump_open">खोलें</string>
+    <string name="speed_bump_open_in">%1$d सेकंड में खोलें</string>
+    <string name="speed_bump_cancel">अभी नहीं</string>
+    <string name="app_janitor_label">ऐप की सफ़ाई</string>
+    <string name="app_janitor_open">हटाने लायक ऐप ढूंढें</string>
+    <string name="app_janitor_summary">जो ऐप आपने लंबे समय से इस्तेमाल नहीं किए और सबसे बड़े ऐप</string>
+    <string name="app_janitor_access">इस्तेमाल से जुड़े डेटा का ऐक्सेस दें</string>
+    <string name="app_janitor_access_description">तभी Android बताता है कि आपने किसी ऐप को आखिरी बार कब इस्तेमाल किया और वह कितना बड़ा है। कुछ भी आपके फ़ोन से बाहर नहीं जाता।</string>
+    <string name="app_janitor_none">ऐसा कोई ऐप नहीं है जिसे आप अनइंस्टॉल कर सकें।</string>
+    <string name="app_janitor_all_used">आपने पिछले %1$d दिनों में इन सभी ऐप को इस्तेमाल या इंस्टॉल किया है।</string>
+    <plurals name="app_janitor_unused">
+        <item quantity="one">%1$d ऐप %2$d दिनों से इस्तेमाल नहीं हुआ। यह %3$s जगह लेता है।</item>
+        <item quantity="other">%1$d ऐप %2$d दिनों से इस्तेमाल नहीं हुए। ये कुल %3$s जगह लेते हैं।</item>
+    </plurals>
+    <string name="app_janitor_by_use">सबसे लंबे समय से इस्तेमाल न हुए</string>
+    <string name="app_janitor_by_size">सबसे बड़े</string>
+    <string name="app_janitor_last_used">आखिरी बार इस्तेमाल: %1$s</string>
+    <string name="app_janitor_never_used">Android के रिकॉर्ड के हिसाब से कभी इस्तेमाल नहीं हुआ</string>
+
+    <!-- Add-ons -->
+    <!-- Internet -->
+    <string name="online_label">इंटरनेट</string>
+    <string name="online_summary">मौसम, करेंसी के रेट, वेब सुझाव और नए वर्शन</string>
+    <string name="online_switch">इंटरनेट इस्तेमाल करें</string>
+    <string name="online_description">लॉन्चर सिर्फ़ उन चीज़ों के लिए ऑनलाइन जाता है जो आपको यहां दिखती हैं। इसे बंद करने पर वह कभी ऑनलाइन नहीं जाता।</string>
+    <string name="online_needed">लॉन्चर की सेटिंग में इंटरनेट का ऐक्सेस बंद है</string>
+    <string name="online_exchange_rates">करेंसी के रेट</string>
+    <string name="online_exchange_rates_description">सर्च में \u201c45 usd\u201d या \u201c45 usd in eur\u201d टाइप करें। यूरोपियन सेंट्रल बैंक के रेट, frankfurter.dev से।</string>
+    <string name="online_suggestions_description">आप सर्च में जो टाइप करते हैं, वह सर्च इंजन को मिलता है</string>
+    <string name="online_search_engine">सर्च इंजन</string>
+    <string name="online_loading">लोड हो रहा है\u2026</string>
+    <string name="online_no_connection">कोई कनेक्शन नहीं है</string>
+    <string name="updates_label">नए वर्शन</string>
+    <string name="updates_description">दिन में एक बार GitHub से पूछता है और नया वर्शन आने पर सूचना दिखाता है</string>
+    <!-- %1$s is a version like 1.0.2 -->
+    <string name="updates_ready">Ultimate Launcher %1$s आ गया है</string>
+    <string name="updates_ready_description">क्या नया है, यह देखने और इसे डाउनलोड करने के लिए टैप करें</string>
+    <string name="updates_check">नया वर्शन देखें</string>
+    <string name="updates_checking">देखा जा रहा है\u2026</string>
+    <string name="updates_none">आपके पास सबसे नया वर्शन है</string>
+    <string name="online_try_again">फिर से कोशिश करने के लिए टैप करें</string>
+    <string name="online_old_add_on">अब Ultimate Online की ज़रूरत नहीं है</string>
+    <string name="online_old_add_on_description">लॉन्चर अब यह काम खुद करता है। ऐप को अनइंस्टॉल करने के लिए टैप करें।</string>
+    <string name="add_ons_label">ऐड-ऑन</string>
+    <string name="add_ons_description">जो ऐड-ऑन चालू है, उसे वह सब मिलता है जो आप सर्च में टाइप करते हैं। सिर्फ़ वे ऐप चालू करें जिन पर आपको भरोसा है।</string>
+
+    <!-- Weather -->
+    <string name="weather_label">मौसम</string>
+    <string name="weather_choose_place">मौसम के लिए जगह चुनें</string>
+    <string name="weather_choose_place_description">इसके बाद मौसम होम स्क्रीन पर भी दिखेगा</string>
+    <string name="weather_now">%1$s, %2$s</string>
+    <string name="weather_in_place">%1$s: %2$s</string>
+    <string name="weather_high_low">सबसे ज़्यादा %1$s, सबसे कम %2$s</string>
+    <string name="weather_feels_like">महसूस होता है %1$s</string>
+    <string name="weather_wind_humidity">हवा %1$s, नमी %2$d%%</string>
+    <string name="weather_sun">सूर्योदय %1$s, सूर्यास्त %2$s</string>
+    <string name="weather_updated">अपडेट का समय: %1$s</string>
+    <string name="weather_kmh">%1$d किमी/घं॰</string>
+    <string name="weather_mph">%1$d मील/घं॰</string>
+    <string name="weather_percent">%1$d%%</string>
+    <string name="weather_today">आज</string>
+    <string name="weather_next_hours">अगले कुछ घंटे</string>
+    <string name="weather_next_days">अगले कुछ दिन</string>
+    <string name="weather_place">जगह</string>
+    <string name="weather_use_location">मेरी जगह की जानकारी इस्तेमाल करें</string>
+    <string name="weather_use_location_description">मौसम आपके साथ-साथ बदलता है। सिर्फ़ आपकी अनुमानित जगह इस्तेमाल होती है।</string>
+    <string name="weather_my_location">मेरी जगह</string>
+    <string name="weather_location_failed">आपकी जगह नहीं मिली। देख लें कि जगह की जानकारी चालू है या नीचे अपने शहर का नाम टाइप करें।</string>
+    <string name="weather_location_denied">जगह की जानकारी का ऐक्सेस दिए बिना, नीचे अपने शहर का नाम टाइप करें</string>
+    <string name="weather_town">कस्बा या शहर</string>
+    <string name="weather_search">सर्च करें</string>
+    <string name="weather_no_places">इस नाम की कोई जगह नहीं मिली</string>
+    <string name="weather_show_at_home">होम स्क्रीन पर दिखाएं</string>
+    <string name="weather_show_at_home_description">\u201cएक नज़र में\u201d में तारीख के नीचे</string>
+    <string name="weather_remove_place">%1$s को हटाएं</string>
+    <string name="weather_use_place">मौसम के लिए %1$s चुनें</string>
+    <string name="weather_use_place_description">आपकी पहले चुनी हुई जगह की जगह लेता है</string>
+    <string name="weather_source">मौसम की जानकारी %1$s से। इसे उस जगह के निर्देशांक मिलते हैं, जो करीब एक किलोमीटर तक राउंड किए जाते हैं।</string>
+    <string name="weather_service">मौसम की सेवा</string>
+    <string name="weather_service_label">मौसम की जानकारी यहां से लें</string>
+    <!-- For example: Open-Meteo (free, no key) -->
+    <string name="weather_service_free">%1$s (मुफ़्त, बिना key के)</string>
+    <string name="weather_key">आपकी API key</string>
+    <string name="weather_key_of">%1$s के लिए आपकी key</string>
+    <string name="weather_key_missing">इसे जोड़ने के लिए टैप करें। तब तक मौसम की जानकारी Open-Meteo से आती है।</string>
+    <string name="weather_key_hint">अपने खाते से API key कॉपी करके यहां पेस्ट करें। नई key के काम करने में कुछ घंटे लग सकते हैं।</string>
+    <string name="weather_get_key">key पाएं</string>
+    <string name="weather_get_key_description">%1$s की वेबसाइट खोलता है</string>
+    <string name="weather_key_private">आपकी key इसी फ़ोन पर रहती है और सिर्फ़ %1$s को भेजी जाती है। यह आपके बैकअप में शामिल नहीं होती।</string>
+    <string name="weather_wrong_key">%1$s आपकी key स्वीकार नहीं कर रहा या आपके प्लान में यह शामिल नहीं है। नई key के काम करने में कुछ घंटे लग सकते हैं।</string>
+    <string name="weather_limit">%1$s के आपके प्लान की अभी की लिमिट खत्म हो गई है</string>
+    <string name="weather_unknown_answer">%1$s के पास अभी इस जगह के मौसम की जानकारी नहीं है</string>
+    <string name="weather_clear">साफ़ आसमान</string>
+    <string name="weather_partly_cloudy">कहीं-कहीं बादल</string>
+    <string name="weather_cloudy">बादल छाए हैं</string>
+    <string name="weather_fog">कोहरा</string>
+    <string name="weather_haze">धुंध</string>
+    <string name="weather_drizzle">बूंदाबांदी</string>
+    <string name="weather_rain">बारिश</string>
+    <string name="weather_snow">बर्फ़बारी</string>
+    <string name="weather_thunder">आंधी-तूफ़ान</string>
+
+    <!-- Crash reports -->
+    <string name="crash_channel">क्रैश</string>
+    <string name="crash_title">लॉन्चर बंद हो गया</string>
+    <string name="crash_text">रिपोर्ट शेयर करने के लिए टैप करें। आपके बिना कुछ नहीं भेजा जाता।</string>
+    <string name="crash_heading">पिछला क्रैश</string>
+    <string name="crash_description">रिपोर्ट में वर्शन, आपके फ़ोन का मॉडल और कोड में वह जगह होती है जहां गड़बड़ी हुई। जब तक आप इसे शेयर नहीं करते, यह आपके फ़ोन पर ही रहती है।</string>
+    <string name="crash_report_share">क्रैश रिपोर्ट शेयर करें</string>
+    <string name="crash_report_delete">क्रैश रिपोर्ट मिटाएं</string>
+    <string name="trouble_title">लॉन्चर ने जवाब नहीं दिया</string>
+    <string name="trouble_heading">अगर कुछ गड़बड़ हो</string>
+    <string name="trouble_share">समस्या की रिपोर्ट शेयर करें</string>
+    <string name="trouble_share_description">हैंग होने के बाद या जब होम स्क्रीन वापस न आए</string>
+    <string name="trouble_footer">इसमें लिखा होता है कि लॉन्चर कब और कहां अटका या बंद हुआ। साथ में उसका वर्शन, आपके फ़ोन का मॉडल और आपका चुना हुआ लुक भी होता है। आपके ऐप, फ़ोल्डर और मैसेज इसमें नहीं होते और आपके बिना कुछ नहीं भेजा जाता।</string>
+    <string name="currency_from">%1$s (%2$s का रेट)</string>
+
+    <!-- First use -->
+    <string name="ultimate_onboarding_welcome">Ultimate Launcher में आपका स्वागत है</string>
+    <string name="ultimate_onboarding_swipe_up">सर्च के लिए नीचे के किनारे से ऊपर स्वाइप करें या सभी ऐप देखने के लिए कहीं और से ऊपर स्वाइप करें</string>
+    <string name="ultimate_onboarding_settings">Ultimate Launcher सेट अप करें</string>
+    <string name="ultimate_default_launcher_tip">Ultimate Launcher को अपना होम ऐप बनाने के लिए टैप करें</string>
+
+    <!-- Big icons and folders -->
+    <string name="item_size">साइज़</string>
+    <string name="item_size_normal">सामान्य</string>
+    <string name="item_size_wide">चौड़ा</string>
+    <string name="item_size_tall">लंबा</string>
+    <string name="item_size_large">बड़ा</string>
+    <string name="item_size_no_room">यहां इस साइज़ के लिए जगह नहीं है। पहले इस पेज पर थोड़ी जगह बनाएं।</string>
+    <string name="item_size_shortcuts">शॉर्टकट दिखाएं</string>
+    <string name="item_size_shortcuts_description">ऐप के वे काम जिन पर आप आइकॉन पर ही टैप कर सकते हैं</string>
+
+    <string name="item_size_menu_description">आइकॉन को बड़ा करता है</string>
+    <string name="item_size_sheet_description">होम स्क्रीन पर यह कितनी जगह लेता है</string>
+
+    <!-- App pairs -->
+    <string name="app_pair_create">ऐप पेयर</string>
+    <string name="app_pair_menu_description">दो ऐप को एक आइकॉन में रखता है, जो उन्हें स्प्लिट स्क्रीन में खोलता है</string>
+    <string name="app_pair_pick">दूसरा ऐप चुनें</string>
+    <string name="app_pair_same_app">अपनी निजी प्रोफ़ाइल से कोई और ऐप चुनें</string>
+    <string name="app_pair_no_split">आपके फ़ोन ने इन ऐप को स्प्लिट स्क्रीन में नहीं खोला</string>
+
+    <!-- Folder styles -->
+    <string name="folder_style">आइकॉन का स्टाइल</string>
+    <string name="folder_style_grid">4 का ग्रिड</string>
+    <string name="folder_style_grid_nine">9 का ग्रिड</string>
+    <string name="folder_style_hero">एक बड़ा ऐप</string>
+    <string name="folder_style_honeycomb">मधुमक्खी का छत्ता</string>
+    <string name="folder_style_diamond">डायमंड</string>
+    <string name="folder_style_stack">स्टैक</string>
+    <string name="folder_style_fan">पंखा</string>
+
+    <string name="open_folder_style">फ़ोल्डर इस तरह खोलें</string>
+    <string name="open_folder_grid">ग्रिड</string>
+    <string name="open_folder_circle">गोला</string>
+    <string name="open_folder_arc">अंगूठे के लिए आर्क</string>
+    <string name="open_folder_edit">फ़ोल्डर में बदलाव करें</string>
+
+    <!-- Video wallpaper -->
+    <string name="dim_wallpaper">डार्क मोड में वॉलपेपर ज़्यादा गहरा</string>
+    <string name="dim_wallpaper_description">अगर आपका फ़ोन पहले से ऐसा करता है, तो दोनों में से एक को बंद करें</string>
+    <string name="soft_wallpaper">धुंधला वॉलपेपर</string>
+    <string name="soft_wallpaper_description">होम स्क्रीन के वॉलपेपर को हल्का धुंधला करता है, ताकि आइकॉन और टेक्स्ट उभरकर दिखें</string>
+    <string name="soft_wallpaper_strength">धुंधलापन</string>
+    <string name="soft_wallpaper_strength_description">वॉलपेपर कितना धुंधला हो</string>
+    <string name="soft_wallpaper_access">लॉन्चर अभी आपका वॉलपेपर नहीं देख सकता</string>
+    <string name="soft_wallpaper_access_description">इसलिए वह इसे धुंधला नहीं कर सकता। Android वॉलपेपर सिर्फ़ उन ऐप को दिखाता है जिनके पास सभी फ़ाइलों का ऐक्सेस है।</string>
+    <string name="soft_wallpaper_live">Android लाइव वॉलपेपर दूसरे ऐप को नहीं दिखाता, इसलिए आपका वॉलपेपर धुंधला नहीं किया जा सकता। तस्वीर के साथ यह काम करता है।</string>
+    <string name="video_wallpaper_label">वीडियो वॉलपेपर</string>
+    <string name="video_wallpaper_modes">जिस मोड की अपनी तस्वीर है, वह वीडियो की जगह दिखती है। मोड खत्म होने पर आपको वीडियो की पहली तस्वीर दिखती है। इसे फिर से चलाने के लिए \u201cवॉलपेपर बनाएं\u201d पर टैप करें।</string>
+    <string name="video_wallpaper_choose">वीडियो चुनें</string>
+    <string name="video_wallpaper_choose_other">दूसरा वीडियो चुनें</string>
+    <string name="video_wallpaper_copying">वीडियो कॉपी हो रहा है\u2026</string>
+    <string name="video_wallpaper_set">वॉलपेपर बनाएं</string>
+    <string name="video_wallpaper_in_use">इस्तेमाल में है। इसे बंद करने के लिए दूसरा वॉलपेपर चुनें।</string>
+    <string name="video_wallpaper_play">चलाएं</string>
+    <string name="video_wallpaper_loop">बार-बार</string>
+    <string name="video_wallpaper_once">हर बार होम स्क्रीन दिखने पर एक बार</string>
+    <string name="video_wallpaper_save_power">बैटरी सेवर में रोकें</string>
+    <string name="video_wallpaper_save_power_description">बैटरी सेवर चालू होने पर एक स्थिर तस्वीर दिखाता है</string>
+    <string name="video_wallpaper_not_playable">यह वीडियो नहीं चलाया जा सकता</string>
+    <string name="video_wallpaper_no_space">इस वीडियो के लिए काफ़ी खाली जगह नहीं है</string>
+    <string name="video_wallpaper_not_supported">आपके फ़ोन पर लाइव वॉलपेपर काम नहीं करते</string>
+
+    <!-- Glass -->
+    <string name="glass_label">ग्लास</string>
+    <string name="glass_none">ग्लास नहीं</string>
+    <string name="glass_clear">साफ़ ग्लास</string>
+    <string name="glass_frosted">फ़्रॉस्टेड ग्लास</string>
+    <string name="glass_liquid">लिक्विड ग्लास</string>
+    <string name="glass_tone">लाइट या डार्क</string>
+    <string name="glass_tone_auto">थीम जैसा</string>
+    <string name="glass_tone_light">लाइट</string>
+    <string name="glass_tone_dark">डार्क</string>
+    <string name="glass_transparency">ट्रांसपेरेंसी</string>
+    <string name="glass_replaces_background">विजेट का अपना बैकग्राउंड हटाएं</string>
+    <string name="glass_replaces_background_description">वरना ग्लास उसके पीछे रहता है</string>
+    <string name="glass_access">ग्लास अभी आपका वॉलपेपर नहीं देख सकता</string>
+    <string name="glass_access_description">इसलिए वह इसे धुंधला या मोड़ नहीं सकता। Android वॉलपेपर सिर्फ़ उन ऐप को दिखाता है जिनके पास सभी फ़ाइलों का ऐक्सेस है।</string>
+    <string name="glass_access_allow">अनुमति दें</string>
+    <string name="glass_access_question">क्या ग्लास को आपका वॉलपेपर देखने दें?</string>
+    <string name="glass_access_steps">Android वॉलपेपर सिर्फ़ उन ऐप को दिखाता है जिनके पास सभी फ़ाइलों का ऐक्सेस है। इसके बिना यह ग्लास आपके वॉलपेपर को धुंधला या मोड़ नहीं सकता।\n\nअगली स्क्रीन पर %1$s का स्विच चालू करें, फिर वापस आएं।</string>
+    <string name="glass_live_wallpaper">Android लाइव वॉलपेपर दूसरे ऐप को नहीं दिखाता, इसलिए ग्लास आपके वॉलपेपर को धुंधला या मोड़ नहीं सकता। तस्वीर के साथ यह काम करता है।</string>
+    <string name="glass_color">रंग</string>
+    <string name="glass_color_description">यहां की हर चीज़ को मिलने वाला रंग</string>
+    <string name="glass_more">और जगहें</string>
+    <string name="glass_dock_description">सबसे नीचे के आइकॉन के पीछे</string>
+    <string name="glass_search_description">डॉक में</string>
+    <string name="glass_drawer_description">सभी ऐप की सूची के पीछे</string>
+    <string name="glass_menus_description">जब आप किसी आइकॉन या वॉलपेपर को दबाकर रखते हैं</string>
+    <string name="glass_side_dock_description">\u201cफ़्लोटिंग\u201d आकार के साथ</string>
+    <string name="same_look_title">हर जगह एक जैसा लुक</string>
+    <string name="same_look">हर जगह एक ही लुक रखें</string>
+    <string name="same_look_description">विजेट, फ़ोल्डर, डॉक, ऐप ड्रॉअर और मेन्यू, सबके लिए एक साथ</string>
+    <string name="same_look_footer">इसे बंद करने पर सब कुछ पहले जैसा दिखता है।</string>
+    <string name="same_look_is_on">आपने हर चीज़ के लिए एक ही लुक चुना है। इसे बदलने के लिए टैप करें।</string>
+    <string name="same_look_short">हर जगह एक जैसा</string>
+    <string name="everywhere_color">हर चीज़ का रंग</string>
+    <string name="widget_color">विजेट का रंग</string>
+    <string name="app_drawer_color_description">सभी ऐप की सूची के पीछे</string>
+    <string name="glass_widgets">ग्लास वाले विजेट</string>
+    <string name="glass_widgets_description">आप होम स्क्रीन पर किसी विजेट को दबाकर रख सकते हैं और \u201cग्लास बंद करें\u201d पर टैप कर सकते हैं। कुछ विजेट एक ही तस्वीर के रूप में बनते हैं, इसलिए उनका बैकग्राउंड नहीं हटाया जा सकता। वे ग्लास के बिना बेहतर दिखते हैं।</string>
+    <string name="glass_widget_turn_on">ग्लास चालू करें</string>
+    <string name="glass_widget_turn_off">ग्लास बंद करें</string>
+
+    <string name="search_bar_like_dock">डॉक जैसा</string>
+    <string name="search_bar_glass">सर्च बार पर ग्लास</string>
+
+    <!-- Dock styles -->
+    <string name="dock_style">लुक</string>
+    <string name="dock_style_color">एक रंग</string>
+    <string name="dock_style_glass">ग्लास</string>
+    <string name="dock_style_mint">मिंट</string>
+    <string name="dock_style_blush">गुलाबी</string>
+    <string name="dock_style_sunset">सनसेट</string>
+    <string name="dock_style_night">रात</string>
+    <string name="dock_style_metal">मेटल</string>
+    <string name="dock_style_theme">थीम के रंग</string>
+    <string name="dock_style_shelf">शेल्फ़</string>
+    <string name="dock_style_picture">अपनी तस्वीर</string>
+    <string name="dock_shadow">शैडो</string>
+    <string name="side_dock_label">डाइनैमिक पैनल</string>
+    <string name="side_dock_switch">डाइनैमिक पैनल इस्तेमाल करें</string>
+    <string name="side_dock_description">अपने चुने हुए ऐप वाला पैनल खोलने के लिए, स्क्रीन के किनारे से अंदर की ओर स्वाइप करें</string>
+    <string name="side_dock_on">चालू</string>
+    <string name="side_dock_off">बंद</string>
+    <string name="side_dock_open">डाइनैमिक पैनल खोलें</string>
+    <string name="side_dock_edit">चुनें कि डाइनैमिक पैनल में क्या हो</string>
+    <string name="side_dock_removed">%1$s अब डाइनैमिक पैनल में नहीं है</string>
+    <string name="side_dock_contents">पैनल में</string>
+    <string name="side_dock_contents_description">खुले पैनल में, किसी आइकॉन की जगह बदलने के लिए उसे दबाकर रखें या उसे हटाने के लिए बाहर खींचें।</string>
+    <string name="side_dock_choose_apps">ऐप चुनें</string>
+    <string name="side_dock_add_action">कुछ और जोड़ें</string>
+    <string name="side_dock_add_action_description">जैसे, कोई वेबसाइट, किसी ऐप में नई चैट, विजेट या फ़्लैशलाइट</string>
+    <string name="side_dock_place">जगह</string>
+    <string name="side_dock_edge">स्क्रीन की साइड</string>
+    <string name="side_dock_left">बाईं</string>
+    <string name="side_dock_right">दाईं</string>
+    <string name="side_dock_height">ऊपर से दूरी</string>
+    <string name="side_dock_handle">किनारे पर पट्टी दिखाएं</string>
+    <string name="side_dock_handle_description">पट्टी की जगह बदलने के लिए उसे दबाकर रखें। इसके बिना भी आप उसी जगह से अंदर की ओर स्वाइप कर सकते हैं।</string>
+    <string name="side_dock_handle_length">पट्टी की लंबाई</string>
+    <string name="side_dock_handle_transparency">पट्टी की ट्रांसपेरेंसी</string>
+    <string name="side_dock_shape">आकार</string>
+    <string name="side_dock_shape_edge">किनारे से निकलता हुआ</string>
+    <string name="side_dock_shape_floating">फ़्लोटिंग</string>
+    <string name="side_dock_everywhere">दूसरे ऐप में भी</string>
+    <string name="side_dock_everywhere_description">सिर्फ़ होम स्क्रीन से नहीं, किसी भी ऐप से पैनल खोलता है</string>
+    <string name="side_dock_everywhere_purpose">दूसरे ऐप से पैनल खोलने</string>
+    <string name="side_dock_color">डाइनैमिक पैनल का रंग</string>
+    <string name="side_dock_icon_size">आइकॉन का साइज़</string>
+    <string name="side_dock_columns">कॉलम</string>
+    <string name="action_side_dock">डाइनैमिक पैनल खोलें</string>
+    <string name="calendar_day">कैलेंडर पर आज की तारीख</string>
+    <string name="calendar_day_description">उन कैलेंडर के लिए भी जिनका आइकॉन हमेशा एक ही दिन दिखाता है</string>
+    <string name="dock_suggestions">डॉक में सुझाए गए ऐप</string>
+    <string name="suggestions_places">ये कहां दिखें</string>
+    <string name="suggestions_in_drawer">बाकी सभी ऐप के ऊपर एक लाइन</string>
+    <string name="suggestions_in_search">हाल ही के ऐप के नीचे एक लाइन</string>
+    <string name="suggestions_clues">ये किस आधार पर चुने जाते हैं</string>
+    <string name="suggestions_private">जो भी सीखा जाता है, वह आपके फ़ोन पर ही रहता है। यह बैकअप में भी नहीं होता।</string>
+    <string name="suggest_by_time">समय और दिन</string>
+    <string name="suggest_by_time_description">दिन के इस समय, हफ़्ते के इस दिन या वीकेंड पर आप जो खोलते हैं</string>
+    <string name="suggest_by_sound">हेडफ़ोन और स्पीकर</string>
+    <string name="suggest_by_sound_description">इनके कनेक्ट रहने पर आप जो खोलते हैं</string>
+    <string name="suggest_by_power">चार्जिंग</string>
+    <string name="suggest_by_power_description">फ़ोन चार्ज होते समय आप जो खोलते हैं</string>
+    <string name="suggest_by_order">पिछला ऐप</string>
+    <string name="suggest_by_order_description">पिछले ऐप के ठीक बाद आप आम तौर पर जो खोलते हैं</string>
+    <string name="suggestions_usage_description">इसमें वे ऐप भी गिने जाते हैं जिन्हें आप सूचनाओं, हाल ही के ऐप या दूसरे ऐप से खोलते हैं</string>
+    <string name="suggestions_forget">नए सिरे से शुरू करें</string>
+    <string name="suggestions_forget_description">यह जानकारी मिटा देता है कि आपने अपने ऐप कब और कितनी बार खोले</string>
+    <string name="suggestions_forget_question">सुझावों को फिर से सही होने में कुछ दिन लगेंगे।</string>
+    <string name="suggestions_now">अभी के सुझाव</string>
+    <string name="suggestions_never">%1$s का सुझाव कभी न दें</string>
+    <string name="suggestion_source_own">Ultimate Launcher</string>
+    <string name="suggestion_often">आप इसे अक्सर खोलते हैं</string>
+    <string name="suggestion_time">अक्सर इस समय</string>
+    <!-- The day is a weekday, like Monday -->
+    <string name="suggestion_day">अक्सर %1$s को</string>
+    <string name="suggestion_weekend">अक्सर वीकेंड पर</string>
+    <string name="suggestion_power">अक्सर चार्जिंग के समय</string>
+    <string name="suggestion_after">अक्सर %1$s के बाद</string>
+    <string name="suggestion_new">आपके फ़ोन पर नया</string>
+    <string name="suggestion_headphones">हेडफ़ोन के साथ</string>
+    <!-- The name of headphones or speakers -->
+    <string name="suggestion_sound">%1$s के साथ</string>
+    <string name="suggested_apps_widget">सुझाए गए ऐप</string>
+    <string name="suggested_apps_widget_description">वे ऐप जिनकी आपको आगे ज़रूरत पड़ सकती है, एक या ज़्यादा लाइन में</string>
+    <string name="suggested_apps_off">सुझाव बंद हैं। इन्हें चालू करने के लिए टैप करें।</string>
+    <string name="dock_suggestions_description">खाली जगहों को उन ऐप से भरता है जिन्हें आप अक्सर इस्तेमाल करते हैं</string>
+    <string name="dock_folders">ऐप एक-दूसरे पर छोड़कर फ़ोल्डर बनाएं</string>
+    <string name="dock_folders_description">यह बंद होने पर, डॉक के बाकी ऐप हमेशा जगह बनाते हैं</string>
+    <string name="dock_choose_picture">तस्वीर चुनें</string>
+    <string name="dock_picture_failed">यह तस्वीर पढ़ी नहीं जा सकती</string>
+
+    <!-- Locked apps -->
+    <string name="app_lock_label">लॉक किए गए ऐप</string>
+    <string name="app_lock_description">लॉन्चर से खोलने पर ये ऐप आपका फ़िंगरप्रिंट, चेहरा या पिन मांगते हैं। सूचनाओं और हाल ही के ऐप की स्क्रीन से ये अब भी सीधे खुलते हैं।</string>
+    <string name="app_lock_app">ऐप लॉक करें</string>
+    <string name="app_lock_app_description">इसे खोलने से पहले फ़िंगरप्रिंट, चेहरा या पिन मांगें</string>
+    <string name="app_lock_hidden">छिपाए गए ऐप भी लॉक करें</string>
+    <string name="app_lock_hidden_description">छिपाए गए ऐप की सूची दिखाने से पहले भी पूछता है</string>
+    <string name="app_lock_every_time">हर बार पूछें</string>
+    <string name="app_lock_every_time_description">वरना अनलॉक किया गया ऐप स्क्रीन बंद होने तक आपके लिए खुला रहता है</string>
+    <string name="app_lock_open">%1$s खोलें</string>
+    <string name="app_lock_settings">लॉक किए गए और छिपाए गए ऐप</string>
+    <string name="app_lock_unlock">अनलॉक करें</string>
+    <string name="app_lock_no_screen_lock">आपके फ़ोन पर स्क्रीन लॉक नहीं है</string>
+    <string name="app_lock_no_screen_lock_description">पहले पिन, पैटर्न या पासवर्ड सेट करें। इसके बिना लॉक किए गए ऐप बाकी ऐप की तरह ही खुलते हैं।</string>
+
+    <!-- Gestures with three to five fingers -->
+    <string name="multi_finger_label">3 से 5 उंगलियों वाले जेस्चर</string>
+    <string name="multi_finger_switch">3 से 5 उंगलियां इस्तेमाल करें</string>
+    <string name="multi_finger_description">ये जेस्चर होम स्क्रीन पर हर जगह काम करते हैं, आइकॉन और विजेट के ऊपर भी।</string>
+    <string name="multi_finger_off">बंद</string>
+    <string name="multi_finger_on">चालू</string>
+    <string name="multi_finger_3">तीन उंगलियां</string>
+    <string name="multi_finger_4">चार उंगलियां</string>
+    <string name="multi_finger_5">पांच उंगलियां</string>
+    <string name="gesture_bottom_edge_swipe">नीचे के किनारे से ऊपर स्वाइप करें</string>
+    <string name="multi_finger_swipe_up">ऊपर स्वाइप करें</string>
+    <string name="multi_finger_swipe_down">नीचे स्वाइप करें</string>
+    <string name="multi_finger_swipe_left">बाईं ओर स्वाइप करें</string>
+    <string name="multi_finger_swipe_right">दाईं ओर स्वाइप करें</string>
+    <string name="multi_finger_tap">टैप करें</string>
+    <string name="multi_finger_double_tap">दो बार टैप करें</string>
+    <string name="multi_finger_touch">टच</string>
+    <string name="gesture_sensitivity">सेंसिटिविटी</string>
+    <string name="gesture_sensitivity_low">कम, लंबी हरकत</string>
+    <string name="gesture_sensitivity_normal">सामान्य</string>
+    <string name="gesture_sensitivity_high">ज़्यादा, छोटी हरकत</string>
+    <string name="gesture_vibration">वाइब्रेट करें</string>
+
+    <!-- Actions for gestures -->
+    <string name="action_group_apps">ऐप</string>
+    <string name="action_group_phone">फ़ोन</string>
+    <string name="action_group_sound">आवाज़ और संगीत</string>
+    <string name="action_shortcut">किसी ऐप में कुछ खोलें</string>
+    <string name="action_shortcut_description">जैसे, नई चैट या नया नोट</string>
+    <string name="action_shortcut_named">%1$s: %2$s</string>
+    <string name="action_website">वेबसाइट खोलें</string>
+    <string name="action_left_page">बाईं ओर का पेज खोलें</string>
+    <string name="action_wallpaper">सिर्फ़ वॉलपेपर दिखाएं</string>
+    <string name="action_previous_app">पिछला ऐप खोलें</string>
+    <string name="action_previous_app_none">अभी कोई पिछला ऐप नहीं है</string>
+    <string name="action_internet">वाई-फ़ाई और मोबाइल डेटा दिखाएं</string>
+    <string name="action_vibrate">रिंग और वाइब्रेट के बीच बदलें</string>
+    <string name="action_vibrate_on">फ़ोन अब वाइब्रेट करेगा</string>
+    <string name="action_vibrate_off">फ़ोन अब रिंग करेगा</string>
+    <string name="action_vibrate_blocked">\u201cपरेशान न करें\u201d चालू होने पर ऐसा नहीं किया जा सकता</string>
+    <string name="action_previous_track">पिछला गाना</string>
+    <string name="gestures_one_finger">एक उंगली</string>
+    <string name="gestures_two_fingers">दो उंगलियां</string>
+    <string name="gestures_buttons">बटन</string>
+    <string name="gestures_touch">टच</string>
+    <string name="swipe_sensitivity">स्वाइप सेंसिटिविटी</string>
+    <string name="icon_swipes">इस आइकॉन पर स्वाइप</string>
+    <string name="folder_swipe_opens">फ़ोल्डर खोलें</string>
+    <string name="action_screenshot">स्क्रीनशॉट लें</string>
+    <string name="action_screenshot_hint">स्क्रीनशॉट लेने</string>
+    <string name="action_volume">वॉल्यूम स्लाइडर दिखाएं</string>
+    <string name="action_brightness">स्क्रीन की चमक</string>
+    <string name="action_brightness_automatic">चमक अपने-आप बदले</string>
+    <string name="action_brightness_permission">स्क्रीन की चमक बदलने के लिए, Ultimate Launcher को सिस्टम सेटिंग बदलने दें। \u201cसेटिंग खोलें\u201d पर टैप करें और स्विच चालू करें।</string>
+    <string name="action_flashlight">फ़्लैशलाइट चालू या बंद करें</string>
+    <string name="action_flashlight_busy">कैमरा इस्तेमाल में है, इसलिए फ़्लैशलाइट चालू नहीं की जा सकती</string>
+    <string name="action_play_pause">संगीत चलाएं या रोकें</string>
+    <string name="action_next_track">अगला गाना</string>
+    <string name="action_power_menu">पावर मेन्यू खोलें</string>
+    <string name="action_power_menu_hint">पावर मेन्यू खोलने</string>
+    <string name="action_not_supported">यह फ़ोन इस ऐक्शन के साथ काम नहीं करता</string>
+
+    <!-- Page manager -->
+    <string name="pages_label">पेज</string>
+    <string name="pages_open">पेज मैनेजर</string>
+    <string name="page_strip_tip">पेज खोलने के लिए उस पर टैप करें या उसे दबाकर रखें और दूसरी जगह खींचें। घर का निशान आपका मुख्य पेज दिखाता है।</string>
+    <string name="pages_hint">पेज की जगह बदलने के लिए उसे दबाकर रखें</string>
+    <string name="pages_done">हो गया</string>
+    <string name="pages_add">पेज जोड़ें</string>
+    <string name="pages_number">पेज %1$d</string>
+    <string name="pages_number_home">पेज %1$d, मुख्य पेज</string>
+    <string name="pages_is_home">मुख्य पेज</string>
+    <string name="pages_make_home">इसे मुख्य पेज बनाएं</string>
+    <string name="pages_hide">पेज छिपाएं</string>
+    <string name="pages_show">पेज फिर से दिखाएं</string>
+    <string name="pages_delete">पेज मिटाएं</string>
+    <string name="pages_deleted">पेज मिटाया गया</string>
+    <string name="pages_move_back">आगे ले जाएं</string>
+    <string name="pages_move_forward">पीछे ले जाएं</string>
+    <string name="pages_hidden">छिपाए गए पेज</string>
+    <string name="pages_hidden_description">किसी पेज को फिर से दिखाने के लिए उस पर टैप करें। उसके आइकॉन और विजेट बने रहते हैं।</string>
+    <string name="pages_at_a_glance">\u201cएक नज़र में\u201d इस पेज पर है। पेज छिपाने या मिटाने के लिए पहले इसे बंद करें।</string>
+    <string name="pages_last">होम स्क्रीन पर कम से कम एक पेज होना ज़रूरी है</string>
+
+    <!-- About -->
+    <string name="whats_new_label">इस वर्शन में नया</string>
+    <string name="whats_new_earlier">पुराने बदलाव दिखाएं</string>
+    <!-- The first line is the title. -->
+    <string-array name="whats_new">
+        <item>लॉन्चर अब चौदह और भाषाओं में\nजर्मन, इटैलियन, फ़्रेंच, पुर्तगाली, डच, स्पैनिश, रूसी, नॉर्वेजियन, चीनी, जापानी, कोरियन, इंडोनेशियाई, हिन्दी और बांग्ला। लॉन्चर आपके फ़ोन की भाषा इस्तेमाल करता है। Android 13 से, सेटिंग में \u201cभाषा\u201d पर जाकर सिर्फ़ उसके लिए दूसरी भाषा चुनी जा सकती है। अगर कोई टेक्स्ट अटपटा लगे, तो कृपया GitHub पर बताएं।</item>
+        <item>अपनी भाषा में कमांड टाइप करें\nसर्च \u201cटाइमर 10\u201d, \u201cअलार्म 7:30\u201d या \u201cमम्मी को कॉल करें\u201d समझता है, और \u201cरात 9 बजे\u201d जैसा समय भी। \u201cmummy ko call karo\u201d भी काम करता है। अंग्रेज़ी के कमांड पहले की तरह काम करते हैं।</item>
+        <item>फ़ोल्डर के अंदर फ़ोल्डर\nएक फ़ोल्डर को दूसरे में रखें: उसे खींचकर वहां ले जाएं और थोड़ी देर रुकें या उसे दबाकर रखें और \u201cफ़ोल्डर में डालें\u201d पर टैप करें। यह उसी जगह खुलता है और वापस जाने पर आप बाहर वाले फ़ोल्डर में पहुंचते हैं। इसे \u201cफ़ोल्डर\u201d में जाकर चालू करें।</item>
+        <item>डार्क आइकॉन\nआपके आइकॉन का बैकग्राउंड काला हो सकता है और वे फिर भी पहले जैसे दिखते हैं: निशानों के रंग वही रहते हैं और सफ़ेद निशानों को वह रंग मिलता है जो उनके पीछे था। ये डार्क मोड के साथ बदलते हैं या हमेशा डार्क रहते हैं। यह आपको \u201cआइकॉन\u201d में मिलेगा।</item>
+        <item>नेविगेशन बार छिपाएं\nसबसे नीचे की लाइन या बटन अब होम स्क्रीन से हट सकते हैं और डॉक उस जगह का इस्तेमाल करता है। नीचे के किनारे से ऊपर स्वाइप करने पर ये थोड़ी देर के लिए वापस आ जाते हैं। यह आपको \u201cहोम स्क्रीन\u201d में मिलेगा।</item>
+        <item>आपके डॉक के लिए ज़्यादा जगह\nइसका बैकग्राउंड अब स्क्रीन के किनारों तक जा सकता है और इसके आइकॉन के बगल में अपनी अलग जगह है। होम स्क्रीन के दाएं-बाएं की जगह से अब ऐप ड्रॉअर नहीं बदलता, उसकी अपनी अलग जगह है।</item>
+        <item>डॉक का बैकग्राउंड ढूंढना आसान\nइसका स्विच अब हमेशा \u201cडॉक\u201d पेज पर रहता है, तब भी जब हर चीज़ का लुक एक जैसा हो। इसे वहां से बंद भी किया जा सकता है।</item>
+        <item>छोटे निशान वाले आइकॉन पैक\nMonocons जैसे कुछ आइकॉन पैक अपने निशानों के चारों ओर बहुत जगह छोड़ते हैं, इसलिए वे आपके बाकी आइकॉन से छोटे दिखते थे। लॉन्चर अब इसे पहचानकर उन्हें बड़ा करता है। आइकॉन पैक के नीचे एक नया स्लाइडर साइज़ को और बदलता है।</item>
+        <item>Smartspacer हर ग्रिड में फ़िट\nज़्यादा लाइन वाली होम स्क्रीन पर इसका टेक्स्ट शुरुआत में कट जाता था।</item>
+        <item>आपको नए वर्शन का पता चलता है\nदिन में एक बार लॉन्चर GitHub से पूछता है कि क्या कोई नया वर्शन है और एक सूचना दिखाता है जिससे डाउनलोड खुलता है। आप \u201cऐप के बारे में\u201d में खुद भी देख सकते हैं या इसे \u201cइंटरनेट\u201d में बंद कर सकते हैं।</item>
+        <item>Discover आपके स्क्रोल इफ़ेक्ट के साथ खुलता है\nजब आप Google Discover पर स्वाइप करते हैं, तो होम स्क्रीन अब किसी भी दूसरे पेज की तरह आपकी उंगली के साथ हटती है। इसमें वही स्क्रोल इफ़ेक्ट होता है जो आपने \u201cहोम स्क्रीन\u201d में चुना है और अगला पेज भी उसी तरह आता है। फिर उस पर Google खुलता है। जानकारी वाला पेज भी ऐसा ही करता है, वापस आते समय भी।</item>
+        <item>वर्शन 1.0\nपहला पूरा वर्शन। यहां तक के सफ़र में लॉन्चर को आज़माने वाले हर व्यक्ति का धन्यवाद!</item>
+        <item>सेटिंग में एक गाइड\nलॉन्चर क्या-क्या कर सकता है, इसके छोटे-छोटे कदम: पहले स्वाइप से लेकर नए फ़ोन पर जाने तक और यह भी कि Android कोई अनुमति रोके तो क्या करें। हर एक में सही सेटिंग पर जाने का बटन है और ये सेटिंग के सर्च में भी मिलते हैं।</item>
+        <item>बैकअप में आपका मुख्य पेज दिखता है\nबैकअप और पुरानी होम स्क्रीन की तस्वीर में अब वह पेज दिखता है जिसे होम बटन खोलता है, पेज का क्रम बदलने के बाद भी।</item>
+        <item>बड़े फ़ोल्डर के नाम वापस आ गए\nवर्शन 0.25.0 के बाद से चौड़े, लंबे या बड़े फ़ोल्डर का नाम नहीं दिखता था और सामान्य साइज़ पर भी वापस नहीं आता था। फ़ोन को आड़ा करने के बाद ऐप पेयर के नाम भी गायब हो जाते थे।</item>
+        <item>जो ऐप नहीं हैं, वे आसानी से दिखते हैं\nबैकअप रीस्टोर करने के बाद, जो ऐप आपके फ़ोन पर नहीं है उसकी जगह लगभग दिखती नहीं थी और उसका नाम भी नहीं होता था। अब वहां नाम और डाउनलोड के छोटे निशान के साथ एक ग्रे आइकॉन होता है, थीम वाले आइकॉन में भी। ऐप पाने या आइकॉन हटाने के लिए उस पर टैप करें। शुरू करने से पहले रीस्टोर वाला पेज आपको इन ऐप के नाम बताता है।</item>
+        <item>\u201cपहले जैसा करें\u201d अब सुरक्षित है\nकाम चलते समय इस पर दोबारा टैप करने से लॉन्चर बंद हो सकता था और लॉक स्क्रीन का वॉलपेपर खो सकता था। अब दिखता है कि काम चल रहा है और थीम एक-दूसरे का इंतज़ार करती हैं। अगर आपने पहले बिना वॉलपेपर वाली थीम आज़माई हो, तो भी लॉक स्क्रीन वापस आ जाती है।</item>
+        <item>एक के बाद एक कई थीम\nहर नई थीम पुरानी होम स्क्रीन को मेमोरी में छोड़ देती थी, इसलिए लॉन्चर को ज़्यादा से ज़्यादा मेमोरी चाहिए होती थी और वह हैंग हो सकता था। अब पुरानी होम स्क्रीन तुरंत हट जाती हैं। साथ ही, Android के वॉलपेपर बदलने का इंतज़ार अब आधे मिनट तक नहीं, बस कुछ सेकंड का होता है और होम स्क्रीन पांच बार तक नहीं, एक ही बार फिर से शुरू होती है। अगर यह फिर कभी हैंग हो, तो चेक-अप में \u201cसमस्या की रिपोर्ट शेयर करें\u201d बताता है कि कहां।</item>
+        <item>आड़े फ़ोन पर भी बढ़िया\nफ़ोन को आड़ा पकड़ने पर आपके ऐप, फ़ोल्डर और ऐप पेयर के नाम अब गायब होने के बजाय आइकॉन के बगल में दिखते हैं। ऐप ड्रॉअर पूरी चौड़ाई में हर लाइन में ज़्यादा ऐप दिखाता है और पेज में बदलाव पूरी स्क्रीन पर होता है। इसे होम स्क्रीन की सेटिंग में \u201cआड़ी स्क्रीन\u201d में जाकर चालू करें।</item>
+        <item>दो हिस्सों वाली सेटिंग\nटैबलेट, खुले हुए फ़ोल्डेबल फ़ोन या आड़े पकड़े फ़ोन पर, सभी सेक्शन बाईं ओर रहते हैं और खुला हुआ पेज दाईं ओर।</item>
+        <item>वर्क ऐप आपके हिसाब से\nइन्हें अलग टैब में रखें या अपने बाकी ऐप के बीच। कोई जेस्चर, डाइनैमिक पैनल या मोड इन्हें रोक सकता है और वापस ला सकता है। सेटिंग की हर सूची में इन पर ब्रीफ़केस का छोटा निशान होता है।</item>
+        <item>रोके गए वर्क ऐप का ज़्यादा साफ़ पेज\nइसका लुक अब आपके ऐप ड्रॉअर जैसा है और इसका बटन अब सर्च बार के पीछे नहीं छिपता।</item>
+        <item>देखने और इस्तेमाल में आसान\nउन सबके लिए सेटिंग में एक नया पेज जिन्हें सब कुछ आसान चाहिए: एक ही बार में हर जगह बड़े आइकॉन और नाम, मोटे अक्षरों में नाम, ग्लास के बजाय एक रंग के बैकग्राउंड और पेज के बिंदुओं के बगल में सर्च और ऐप ड्रॉअर के बटन।</item>
+        <item>कम हलचल\nपेज, फ़ोल्डर, मेन्यू, ऐप ड्रॉअर और ऐप उड़ने, उछलने और ज़ूम होने के बजाय धीरे से दिखते और ओझल होते हैं। इसे \u201cदेखने और इस्तेमाल में आसान\u201d में जाकर चालू करें।</item>
+        <item>हर चीज़ के लिए थीम के रंग\nविजेट, फ़ोल्डर, मेन्यू, ऐप ड्रॉअर, डाइनैमिक पैनल और सर्च बार अब आपकी थीम के रंग ले सकते हैं, जैसा डॉक पहले से कर सकता था। रैंडम थीम और आपके वॉलपेपर से बनी थीम भी इनका इस्तेमाल करती हैं और साथ में दो नई होम स्क्रीन हैं: \u201cरंगीन कार्ड\u201d और \u201cहर जगह रंग\u201d।</item>
+        <item>आपके स्पीड टेस्ट\nचेक-अप में पिछले 10 टेस्ट दिखते हैं और यह भी कि हर टेस्ट के समय क्या चालू था। आप इन्हें एक-एक करके या सभी को एक साथ मिटा सकते हैं।</item>
+        <item>स्क्रीन रीडर और बड़े टेक्स्ट के साथ बेहतर\nसर्च, ऐप ड्रॉअर और डाइनैमिक पैनल बिना स्वाइप किए खुलते हैं। झलक में अब वे आइकॉन पढ़कर नहीं सुनाए जाते जिन पर आप टैप नहीं कर सकते। मेन्यू और सेटिंग में बहुत बड़े टेक्स्ट के लिए भी जगह बनती है।</item>
+        <item>चेक-अप: आपका लॉन्चर कितना तेज़ है?\nसेटिंग में सबसे नीचे का नया पेज दिखाता है कि लॉन्चर को शुरू होने में कितना समय लगता है, वह कितनी मेमोरी लेता है और कितना काम करता है। स्पीड टेस्ट पेज, ऐप ड्रॉअर और एक फ़ोल्डर को खुद चलाता है और बताता है कि सब कितना स्मूद रहा, ताकि आप दूसरी सेटिंग से तुलना कर सकें। उसके नीचे दिखता है कि आपकी चालू की हुई चीज़ों में से कौन सी सबसे भारी हैं।</item>
+        <item>ज़्यादा तेज़ शुरुआत\nAndroid अब लॉन्चर के ज़रूरी हिस्से इंस्टॉल करते समय ही तैयार कर लेता है और जो काम बाद में हो सकते हैं, आपके आइकॉन उनसे पहले आ जाते हैं।</item>
+        <item>बहुत कम अनुमतियां\nसूची से वे 30 अनुमतियां हटा दी गई हैं जो Android किसी सामान्य ऐप को कभी नहीं देता। आप जो इस्तेमाल करते हैं, उसे इनकी ज़रूरत नहीं थी।</item>
+        <item>शुरुआत के लिए छह तैयार सेटअप\nसेटिंग में सबसे ऊपर \u201cक्विक सेटअप\u201d एक ही बार में ग्रिड, डॉक, ऐप ड्रॉअर, जेस्चर और लुक बदल देता है: क्लासिक, अगल-बगल, लिक्विड ग्लास, मिनिमल, सब कुछ पास में या बड़ा और आसान। आप चुनते हैं कि इनमें से क्या बदल सकता है। आपके ऐप, फ़ोल्डर और विजेट बने रहते हैं और एक टैप से पहले वाली होम स्क्रीन वापस आ जाती है।</item>
+        <item>नए लोगों के लिए सेटअप गाइड\nलॉन्चर इंस्टॉल करने वालों को अब शुरुआती कदमों में मदद मिलती है: इस लॉन्चर या किसी दूसरे लॉन्चर का बैकअप लाना, सेटअप चुनना, ज़रूरी अनुमतियां देना और सबसे ज़रूरी तरीके सीखना। आप इसे \u201cक्विक सेटअप\u201d में जाकर फिर से खोल सकते हैं।</item>
+        <item>नए ग्रिड में सब कुछ अपनी जगह पर\nजब आप लाइन और कॉलम की संख्या बदलते हैं, तो जो चीज़ें फ़िट होती हैं वे अपनी जगह रहती हैं। जगह होने पर विजेट का साइज़ भी वही रहता है। जो ऐप और विजेट छोटे डॉक में फ़िट नहीं होते, वे गायब होने के बजाय होम स्क्रीन पर चले जाते हैं। ज़्यादा कॉलम होने पर भी आइकॉन अब एक-दूसरे को नहीं छूते।</item>
+        <item>आइकॉन के लिए आपका अपना मेन्यू\nचुनें कि आइकॉन को दबाकर रखने पर क्या दिखे और किस क्रम में। इसमें नए विकल्प भी हैं: आइकॉन बदलना, ऐप छिपाना, लॉक करना, डाइनैमिक पैनल में जोड़ना और शेयर करना। यह आपको सेटिंग में \u201cपॉप-अप मेन्यू\u201d में मिलेगा।</item>
+        <item>ऐप से जुड़ा सब कुछ एक ही शीट पर\nकिसी आइकॉन को दबाकर रखें और \u201cकस्टमाइज़ करें\u201d पर टैप करें: नाम, आइकॉन, लॉक, स्वाइप, फ़ोल्डर, सुझाव और खुलने से पहले रुकना, सब एक जगह है। फ़ोल्डर की अपनी शीट है जिसमें उसका लुक है और बदलाव तुरंत दिखते हैं।</item>
+        <item>होम स्क्रीन के मेन्यू में थीम\nपूरा लुक बदलने के लिए, खाली जगह को दबाकर रखें और \u201cथीम\u201d पर टैप करें। सेटिंग में अब दिखता है कि इस मेन्यू का हर विकल्प क्या करता है और आप विकल्पों को खींचकर सही जगह रख सकते हैं।</item>
+        <item>ऐप छिपाने के बाद वापस लाएं\nजब आप किसी ऐप को उसके मेन्यू से छिपाते हैं, तो एक टैप से उसे तुरंत वापस ला सकते हैं।</item>
+        <item>छोटी तस्वीरों से पेज की जगह बदलें\nहोम स्क्रीन के मेन्यू की सेटिंग में \u201cहोम स्क्रीन में बदलाव करें\u201d चालू करें। इसे इस्तेमाल करने पर पेज के नीचे आपके पेज की छोटी तस्वीरें दिखती हैं। पेज खोलने के लिए किसी तस्वीर पर टैप करें या उसे दबाकर रखें और दूसरी जगह खींचें। घर का निशान आपका मुख्य पेज दिखाता है।</item>
+        <item>आपकी थीम के रंगों में सलाह\nहोम स्क्रीन पर आने वाली छोटी सलाह, जैसे विजेट का साइज़ बदलने वाली, अब आपकी थीम से मेल खाती है और लाइट व डार्क दोनों में पढ़ी जा सकती है।</item>
+        <item>सुझाव जो जानते हैं कि आपको ऐप कब चाहिए\nसुझाए गए ऐप अब समय और दिन, आपके हेडफ़ोन, फ़ोन के चार्ज होने और पहले खुले ऐप के आधार पर चुने जाते हैं। \u201cसुझाव\u201d की सेटिंग में दिखता है कि इस समय के लिए सबसे अच्छे ऐप कौन से हैं और क्यों। हर आधार को बंद किया जा सकता है। सब कुछ आपके फ़ोन पर ही रहता है।</item>
+        <item>नया विजेट: सुझाए गए ऐप\nजिन ऐप की आपको आगे ज़रूरत पड़ सकती है, उन्हें होम स्क्रीन पर एक लाइन में या जितनी चाहें उतनी लाइनों में रखें। ये आपके बाकी आइकॉन जैसे दिखते हैं और जो ऐप उस पेज पर या डॉक में पहले से हैं, वे इसमें नहीं आते।</item>
+        <item>सर्च में सुझाव\nहाल ही के ऐप के नीचे, सर्च में अब इस समय के लिए सही ऐप की एक लाइन है। हेडफ़ोन कनेक्ट करने पर इसमें वे ऐप दिखते हैं जिन्हें आप उनके साथ खोलते हैं।</item>
+        <item>धुंधला वॉलपेपर\nआइकॉन के पीछे अपने वॉलपेपर को थोड़ा या ज़्यादा धुंधला करें। यह अब तेज़ है और पेज पलटने पर वॉलपेपर के साथ चलता है। यह आपको सेटिंग में \u201cहोम स्क्रीन\u201d में मिलेगा।</item>
+        <item>पांच स्टाइल में एक नज़र में\nदो लाइन, एक लाइन, बड़ी घड़ी, बड़ा दिन या बड़े अक्षरों में मौसम। सेटिंग में \u201cएक नज़र में\u201d में जाकर एक चुनें। रैंडम थीम भी इनमें से एक चुनती हैं और कुछ तैयार थीम का अपना स्टाइल है।</item>
+        <item>एक नज़र में और भी बहुत कुछ\nबारिश और बर्फ़बारी शुरू होने से पहले की जानकारी, आपका अगला अलार्म और \u201cकैलेंडर इवेंट\u201d चालू करने पर आपका अगला अपॉइंटमेंट। चल रहे गाने के साथ अब उसे रोकने और आगे बढ़ाने के बटन हैं। जो एक घंटे के अंदर होना है वह पहले दिखता है और स्वाइप करने पर बाकी दिखता है।</item>
+        <item>एक नज़र में अब पेज पलटने से नहीं रोकता\nजब इसमें देखने के लिए और कुछ नहीं होता, तो इस पर स्वाइप करने से होम स्क्रीन का पेज बाकी जगहों की तरह ही पलटता है। इसकी सेटिंग में एक बार जाने के बाद \u201cसेट अप करने के लिए टैप करें\u201d नहीं दिखता।</item>
+        <item>स्टैक किए गए विजेट से बैटरी की कम खपत\nअगर आपने विजेट के कोने खुद चुने थे, तो स्टैक किए गए विजेट बार-बार फिर से बनते रहते थे। अब ऐसा सिर्फ़ तब होता है, जब कुछ बदलता है।</item>
+        <item>मेरे वॉलपेपर से थीम\nलॉन्चर आपके वॉलपेपर के रंग और उसमें कितनी चीज़ें हैं, यह देखता है और उससे मेल खाती थीम दिखाता है। दूसरी थीम के लिए \u201cऔर आइडिया\u201d पर टैप करें या अपनी पसंद की कोई तस्वीर चुनें और देखें कि उसके साथ आपका फ़ोन कैसा दिखेगा। यह आपको सेटिंग में \u201cथीम\u201d में मिलेगा।</item>
+        <item>गोल फ़ोल्डर में जितने चाहें उतने ऐप\nगोला और आर्क अब काम करते हैं, चाहे फ़ोल्डर में कितने भी ऐप हों। ज़्यादा ऐप होने पर आइकॉन थोड़े छोटे हो जाते हैं या दूसरा घेरा बन जाता है। बहुत भरे हुए फ़ोल्डर में ज़्यादा पेज होते हैं: अगले पेज पर जाने के लिए स्वाइप करें। ऐप पेयर भी गोल फ़ोल्डर में रखे जा सकते हैं।</item>
+        <item>नोटिफ़िकेशन डॉट थीम के हिसाब से\nडॉट और नंबर अब आपकी थीम के मुख्य रंग में होते हैं और थीम आज़माने से नंबर बंद नहीं होते।</item>
+        <item>नए आइडिया वाली रैंडम थीम\nअब इनमें से करीब आधी में ही डॉक होता है। बाकी में तैरता हुआ ग्लास, सादे कार्ड, पतली लाइनें या सिर्फ़ आइकॉन होते हैं। स्क्रोल इफ़ेक्ट, आइकॉन का साइज़, फ़ोल्डर, मेन्यू और एक नज़र में की जगह भी बदलती है और सब कुछ वॉलपेपर से मेल खाता है। तस्वीर के नीचे दिखता है कि थीम में क्या-क्या है।</item>
+        <item>थीम के रंगों वाला डॉक\nडॉक का एक नया लुक जो लाइट और डार्क, दोनों में हमेशा आपके रंगों से मेल खाता है। यह आपको डॉक की सेटिंग में मिलेगा।</item>
+        <item>प्रिज़्म के नए रंग\nतांबे की एक झलक के साथ नीला, फ़िरोज़ी और बैंगनी और तराशे हुए कांच जैसी पतली लाइनें, जो दिखाती हैं कि लिक्विड ग्लास उन्हें कैसे मोड़ता है।</item>
+        <item>डार्क थीम में स्टेटस बार\nसबसे ऊपर की घड़ी और निशान अब वॉलपेपर के ठीक पीछे वाले हिस्से के हिसाब से बदलते हैं। इसलिए किसी भी थीम में वे गहरे रंग के ऊपर कभी काले नहीं होते।</item>
+        <item>लिक्विड ग्लास के लिए तीन थीम\nकोई मछली का तालाब, प्रिज़्म और बारिश के वॉलपेपर लाइनों और किनारों से भरे हैं। इससे आप देख सकते हैं कि डॉक, फ़ोल्डर और विजेट उन्हें कैसे मोड़ते हैं। रैंडम थीम में भी ये वॉलपेपर आ सकते हैं।</item>
+        <item>लॉक स्क्रीन के लिए थीम\nथीम खोलते समय \u201cलॉक स्क्रीन पर भी\u201d चालू करें और उसका वॉलपेपर दोनों जगह लग जाएगा। यह रैंडम थीम और हर दिन नई थीम के साथ भी काम करता है।</item>
+        <item>14 नई थीम\nशनि, नियॉन, सुनहरा मार्बल, कमल, रात का शहर और बहुत कुछ। सभी के लाइट और डार्क वर्शन हैं और वॉलपेपर लॉन्चर खुद बनाता है।</item>
+        <item>रैंडम थीम में और सरप्राइज़\nइनमें 17 नई तरह के वॉलपेपर हैं और जब तक बाकी सभी की बारी न आ जाए, कोई भी दोबारा नहीं आता।</item>
+        <item>हर दिन नई थीम\nइसे \u201cथीम\u201d में जाकर चालू करें और आपका फ़ोन हर सुबह अलग दिखेगा। आप चुनते हैं कि क्या वैसा ही रहे, जैसे आपके आइकॉन।</item>
+        <item>हर जगह टेक्स्ट का एक ही रंग\nसभी आइकॉन के नीचे के नाम, एक नज़र में, स्टेटस बार और ग्लास पर लिखे टेक्स्ट का रंग अब एक जैसा है: हल्के वॉलपेपर पर गहरा और गहरे वॉलपेपर पर हल्का। जहां पढ़ना मुश्किल हो, वहां टेक्स्ट के चारों ओर हल्की चमक या शैडो होती है।</item>
+        <item>पॉप-अप मेन्यू की ट्रांसपेरेंसी\nआइकॉन या वॉलपेपर को दबाकर रखने पर खुलने वाले मेन्यू को ज़्यादा या कम ट्रांसपेरेंट करें। यह आपको सेटिंग में \u201cपॉप-अप मेन्यू\u201d में मिलेगा।</item>
+        <item>थीम डार्क मोड के साथ बदलती हैं\nहर तैयार और रैंडम थीम का अब लाइट और डार्क वर्शन है, जिनके अपने वॉलपेपर हैं। थीम आपके फ़ोन के साथ बदलती है। अगर आपको इनमें से एक ज़्यादा पसंद है, तो उसे बनाए रखने के लिए उस पर टैप करें।</item>
+        <item>सभी आइकॉन थीम के रंगों में\nथीम वाले आइकॉन वाली थीम अब सभी आइकॉन बदलती है। इसमें वे ऐप भी हैं जिनके पास थीम वाला आइकॉन नहीं है और वे आइकॉन भी जो आपने खुद चुने हैं।</item>
+        <item>एक नज़र में का साइज़ और जगह\nपहले पेज पर सबसे ऊपर की तारीख और मौसम को बड़ा या छोटा करें और उन्हें बाईं ओर, बीच में या दाईं ओर रखें। यह आपको सेटिंग में \u201cएक नज़र में\u201d में मिलेगा।</item>
+        <item>सुधार\nअगर वापस स्वाइप करते समय कोई स्क्रीन बंद हो जाए, तो लॉन्चर अब क्रैश नहीं होता। जब बाकी सब लाइट हो, तब एक रंग वाला डॉक अब काला नहीं रहता। लाइट मोड में डाइनैमिक पैनल सफ़ेद होता है। एक नज़र में चालू करने पर पहली लाइन के आइकॉन खाली जगह पर चले जाते हैं, अब वे हटते नहीं।</item>
+        <item>सेटिंग का नया मेन्यू\nसब कुछ इस हिसाब से लगाया गया है कि वह लॉन्चर के किस हिस्से को बदलता है। वहां जाने के लिए ऊपर बने छोटे फ़ोन के किसी हिस्से पर टैप करें या सर्च करें। हर सेटिंग अब बताती है कि वह क्या करती है।</item>
+        <item>थीम\nएक टैप से पूरा लुक बदलें: दस तैयार थीम या एक रैंडम थीम। अपना लुक सेव करें, उसे फ़ाइल के रूप में शेयर करें और दूसरों की थीम खोलें। \u201cपहले जैसा करें\u201d से पहले वाला लुक वापस आ जाता है।</item>
+        <item>हर जगह एक लुक\nएक ही स्विच से विजेट, फ़ोल्डर, डॉक, उसके सर्च बार, ऐप ड्रॉअर और मेन्यू को एक जैसा ग्लास या रंग मिलता है। यह आपको सेटिंग में \u201cग्लास\u201d में मिलेगा।</item>
+        <item>ऐप ड्रॉअर और मेन्यू के लिए ग्लास\nऐप ड्रॉअर और आइकॉन, विजेट व होम स्क्रीन के मेन्यू भी ग्लास के हो सकते हैं या उनका अपना रंग हो सकता है।</item>
+        <item>मेन्यू के चार स्टाइल\nआइकॉन या वॉलपेपर को दबाकर रखने पर खुलने वाले मेन्यू कई कार्ड, एक कार्ड, छोटी सूची या टाइल के रूप में हो सकते हैं। ये आपको सेटिंग में \u201cपॉप-अप मेन्यू\u201d में मिलेंगे।</item>
+        <item>विजेट स्टैक करें\nएक ही जगह पर ज़्यादा विजेट रखने के लिए, किसी विजेट को दबाकर रखें और \u201cविजेट स्टैक करें\u201d पर टैप करें। फिर उन्हें बदलने के लिए दाएं या बाएं स्वाइप करें।</item>
+        <item>विजेट के कोने\n\u201cगोल कोने\u201d स्विच अब वही करता है जो उसका नाम कहता है और आप चुन सकते हैं कि कोने कितने गोल हों। दोनों आपको सेटिंग में \u201cविजेट\u201d में मिलेंगे।</item>
+        <item>किसी भी लॉन्चर से अपनी होम स्क्रीन कॉपी करें\nइस फ़ोन के One UI Home या किसी दूसरे लॉन्चर से आ रहे हैं? Ultimate Launcher अब स्क्रीन से उसके पेज, फ़ोल्डर, विजेट और डॉक पढ़कर उन्हें यहां लगा सकता है। आपको बैकअप की ज़रूरत नहीं है। यह आपको सेटिंग में \u201cबैकअप और रीस्टोर\u201d के \u201cदूसरे लॉन्चर से रीस्टोर करें\u201d में मिलेगा।</item>
+        <item>डाइनैमिक पैनल फिर से दूसरे ऐप में खुलता है\nयह छिपे हुए डॉक का नया नाम है। फ़ोन एक बार लॉक होने के बाद यह सिर्फ़ होम स्क्रीन पर खुलता था। अब यह बाकी सभी ऐप में भी बना रहता है।</item>
+        <item>देखें कि कोई अक्षर कहां शुरू होता है\nऐप ड्रॉअर के किनारे पर किसी अक्षर पर रुकें और उस अक्षर का पहला ऐप उछलेगा।</item>
+        <item>पेज वाला ऐप ड्रॉअर\nअपने ऐप को ऊपर-नीचे के बजाय दाएं-बाएं स्वाइप करके देखें। सेटिंग में \u201cऐप ड्रॉअर\u201d में जाकर \u201cअगल-बगल पेज\u201d चालू करें।</item>
+        <item>नॉच जैसा डाइनैमिक पैनल\nडाइनैमिक पैनल अब गहरे काले रंग में स्क्रीन के किनारे से निकलता है। इसकी पट्टी को किसी भी ऊंचाई पर ले जाएं और उसकी लंबाई और ट्रांसपेरेंसी चुनें। अगर आपको ग्लास वाला लुक ज़्यादा पसंद है, तो \u201cफ़्लोटिंग\u201d आकार चुनें।</item>
+        <item>खुले फ़ोल्डर पढ़ने में आसान\nग्लास वाले खुले फ़ोल्डर में आइकॉन और नाम अब हल्के रंग के हो जाते हैं जब उनके पीछे का वॉलपेपर गहरा हो, लाइट मोड में भी। डॉक के सर्च बार में Google का लोगो भी ऐसा ही करता है।</item>
+        <item>स्टेटस बार वापस आ गया\nसमय और बैटरी वाला बार होम स्क्रीन पर फिर से दिखता है और ऐप ड्रॉअर खोलने के बाद भी बना रहता है। इसे छिपाने के लिए, सेटिंग में \u201cहोम स्क्रीन\u201d में जाकर \u201cस्टेटस बार दिखाएं\u201d बंद करें।</item>
+        <item>लाइट और डार्क अलग-अलग दिखते हैं\nथीम वाले आइकॉन और ग्लास अब थीम के हिसाब से चलते हैं: लाइट मोड में चमकदार निशान और दूधिया ग्लास, डार्क मोड में गहरे रंग और धुएं जैसा ग्लास। डार्क मोड में वॉलपेपर भी थोड़ा गहरा हो जाता है। आप इसे सेटिंग में \u201cहोम स्क्रीन\u201d में जाकर बंद कर सकते हैं।</item>
+        <item>डाइनैमिक पैनल\nअपने चुने हुए ऐप, शॉर्टकट और ऐक्शन वाला पैनल खोलने के लिए स्क्रीन के किनारे से अंदर की ओर स्वाइप करें, कोई दूसरा ऐप इस्तेमाल करते समय भी। इसे सेटिंग में \u201cडॉक\u201d के \u201cडाइनैमिक पैनल\u201d में जाकर चालू करें।</item>
+        <item>विजेट अपनी जगह पर रहते हैं\nकुछ सेटिंग बदलने के बाद विजेट अब थोड़ी देर के लिए गायब नहीं होते।</item>
+        <item>बेहतर बैकअप\nबैकअप में अब आपके अपने आइकॉन, फ़ॉन्ट और तस्वीरें और वीडियो वॉलपेपर भी होता है। रीस्टोर करने से पहले आप देख सकते हैं कि इसमें क्या है। विजेट की सेटिंग बनी रहती हैं और जो ऐप फ़ोन पर नहीं हैं, उनकी जगह एक आइकॉन रहता है जिससे वे इंस्टॉल होते हैं। आप बैकअप शेयर भी कर सकते हैं।</item>
+        <item>किसी दूसरे लॉन्चर से आ रहे हैं?\nNova Launcher या किसी दूसरे लॉन्चर के बैकअप से अपनी होम स्क्रीन साथ लाएं। यह आपको सेटिंग में \u201cबैकअप और रीस्टोर\u201d में मिलेगा।</item>
+        <item>अपनी मौसम सेवा इस्तेमाल करें\nक्या आप AccuWeather, OpenWeather या किसी दूसरी सेवा के लिए पैसे देते हैं? सेटिंग में \u201cइंटरनेट\u201d के \u201cमौसम\u201d में जाकर अपनी key जोड़ें।</item>
+        <item>फ़ोल्डर पर नंबर\nसूचनाओं का काउंटर चालू होने पर, फ़ोल्डर अब सिर्फ़ डॉट नहीं, नंबर भी दिखाते हैं। डॉट और नंबर सिस्टम या आपके वॉलपेपर से मेल खा सकते हैं: दोनों रंग आपको सेटिंग में \u201cसामान्य\u201d के \u201cनोटिफ़िकेशन डॉट\u201d में मिलेंगे।</item>
+        <item>बिना बैकग्राउंड वाले थीम वाले आइकॉन अब साफ़ दिखते हैं\nलॉन्चर की थीम कोई भी हो, ये अब गहरे वॉलपेपर, डॉक, फ़ोल्डर या ऐप ड्रॉअर पर हल्के और चमकदार पर गहरे होते हैं।</item>
+        <item>ग्लास पर पढ़ना आसान\nसर्च बार और विजेट जैसे ग्लास पर टेक्स्ट और आइकॉन हल्के या गहरे हो जाते हैं, ताकि आप उन्हें किसी भी वॉलपेपर पर पढ़ सकें।</item>
+        <item>ठीक की गई सेटिंग\n\u201cऐडवांस आइकॉन सेटिंग\u201d फिर से खुलती है और बंद फ़ोल्डर की ओपैसिटी फिर से काम करती है।</item>
+        <item>फ़ोल्डर का सामान्य साइज़ वापस\nजिस लंबे फ़ोल्डर को आप सामान्य साइज़ पर वापस लाते थे, वह आधा कट जाता था। अब वह फिर से सही दिखता है।</item>
+        <item>विजेट का मेन्यू\nकिसी विजेट में बदलाव करने, उसका साइज़ बदलने या उसे हटाने या उसका ग्लास चालू या बंद करने के लिए उसे दबाकर रखें। अब आपको उसे ऊपर नहीं खींचना पड़ता। उसे कहीं और रखने के लिए दबाकर रखें और खिसकाएं।</item>
+        <item>सर्च बार डॉक से मेल खाता है\nजब आप डॉक का ग्लास बदलते हैं, तो उसका सर्च बार भी बदल जाता है। सर्च बार को बिना ग्लास के रखने के लिए, सेटिंग में \u201cडॉक\u201d में जाकर \u201cसर्च बार पर ग्लास\u201d बंद करें।</item>
+        <item>डॉक में ऐप की जगह बदलना आसान\nजैसे ही आप किसी ऐप को बाकी ऐप के ऊपर खींचते हैं, वे जगह बना देते हैं। उस तरीके से फिर फ़ोल्डर बनाने के लिए, सेटिंग में \u201cडॉक\u201d में जाकर \u201cऐप एक-दूसरे पर छोड़कर फ़ोल्डर बनाएं\u201d चालू करें।</item>
+        <item>डॉक में सिर्फ़ आपके अपने ऐप\nसुझाए गए ऐप अब खाली जगहें नहीं भरते। आप उन्हें सेटिंग में \u201cडॉक\u201d में जाकर फिर से चालू कर सकते हैं।</item>
+        <item>कैलेंडर आज की तारीख दिखाता है\nयह अब Samsung जैसे कैलेंडर के लिए भी काम करता है।</item>
+        <item>सर्च तुरंत खुलता है\nसर्च बार पर टैप करने से अब पहले ऐप ड्रॉअर नहीं दिखता। Google ब्राउज़र या अपना होम पेज नहीं, बल्कि कीबोर्ड के साथ अपना सर्च बॉक्स खोलता है।</item>
+        <item>जेस्चर के लिए ज़्यादा ऐक्शन\nपिछले ऐप पर वापस जाएं, किसी ऐप के अंदर कुछ शुरू करें, जैसे नई चैट, कोई वेबसाइट खोलें, रिंग और वाइब्रेट के बीच बदलें, वाई-फ़ाई और मोबाइल डेटा दिखाएं या सिर्फ़ वॉलपेपर देखें।</item>
+        <item>फ़ोल्डर पर स्वाइप\nफ़ोल्डर पर ऊपर, नीचे, बाएं या दाएं स्वाइप करने से क्या हो, यह चुनने के लिए उसे दबाकर रखें और \u201cकस्टमाइज़ करें\u201d पर टैप करें। ऐप के आइकॉन पहले से ऐसा कर सकते थे और अब धीमे स्वाइप भी काम करते हैं।</item>
+        <item>ऐक्शन के लिए आइकॉन\nकिसी भी ऐक्शन को आइकॉन के रूप में होम स्क्रीन पर रखें: विजेट खोलें, \u201cUltimate Launcher\u201d पर टैप करें और \u201cऐक्शन\u201d जोड़ें।</item>
+        <item>आप चुनते हैं कि कितना स्वाइप करना है\n\u201cस्वाइप सेंसिटिविटी\u201d आपको \u201cजेस्चर\u201d पेज के आखिर में मिलेगी।</item>
+    </string-array>
+    <string name="open_source_licenses">लाइसेंस</string>
+    <string name="license_libraries">लाइब्रेरी</string>
+    <string name="license_own">हमारा अपना कोड</string>
+    <string name="license_base">Android और दूसरे प्रोजेक्ट</string>
+    <string name="license_base_notice">Apache License 2.0</string>
+
+    <!-- Settings -->
+    <string name="weather_from_google">Google से मौसम की जानकारी</string>
+    <string name="settings_back">वापस जाएं</string>
+    <string name="settings_more">ज़्यादा</string>
+    <string name="settings_search">सभी सेटिंग में सर्च करें</string>
+    <string name="settings_search_clear">मिटाएं</string>
+    <string name="settings_search_nothing">कोई सेटिंग नहीं मिली</string>
+    <string name="search_settings_label">सर्च</string>
+    <string name="search_settings_summary">हाल ही के ऐप, सर्च में क्या मिले, सर्च बार</string>
+    <string name="search_bars">सर्च बार</string>
+    <string name="search_drawer_label">ऐप ड्रॉअर का सर्च बार</string>
+    <string name="search_dock_label">डॉक का सर्च बार</string>
+    <string name="search_bar_show">सर्च बार दिखाएं</string>
+    <string name="search_two_parts">दो हिस्से</string>
+    <string name="search_two_parts_description">दो सर्च, ऐप या विजेट एक-दूसरे के बगल में</string>
+    <string name="search_part_opens">क्या खुले</string>
+    <string name="search_part_left">बायां हिस्सा</string>
+    <string name="search_part_right">दायां हिस्सा</string>
+    <string name="search_part_share">बाएं हिस्से की चौड़ाई</string>
+    <string name="search_part_swap">बाएं और दाएं को आपस में बदलें</string>
+    <string name="search_part_names">नाम दिखाएं</string>
+    <string name="search_part_searches">सर्च करें</string>
+    <string name="search_part_apps">ऐप</string>
+    <string name="search_part_websites">वेबसाइट</string>
+    <string name="search_part_website_description">आपके ब्राउज़र में खुलती है</string>
+    <string name="search_part_other_app">दूसरा ऐप चुनें</string>
+    <string name="search_part_widget">विजेट चुनें</string>
+    <string name="search_part_widget_description">ऐप का विजेट दिखाता है, उसके अपने बटन के साथ</string>
+    <!-- The name of a widget -->
+    <string name="search_part_widget_name">विजेट: %1$s</string>
+    <string name="search_part_open_app">ऐप खोलें</string>
+    <string name="google_search_allow_widget">इसकी अनुमति दें, ताकि Google अपना सर्च बॉक्स खोल सके</string>
+    <string name="search_target_launcher_description">लॉन्चर के अपने सर्च में ऐप, लोग, फ़ाइलें और वेब के नतीजे ढूंढता है</string>
+    <string name="settings_search_apps">ऐप सर्च करें</string>
+    <string name="move_up">ऊपर ले जाएं</string>
+    <string name="move_down">नीचे ले जाएं</string>
+    <string name="drag_to_move">जगह बदलने के लिए खींचें</string>
+    <string name="choose_all">सभी चुनें</string>
+    <string name="choose_none">कोई न चुनें</string>
+    <string name="choose_others">चुने हुए को उलटें</string>
+    <string name="folder_rename">फ़ोल्डर का नाम बदलें</string>
+    <string name="folder_delete">फ़ोल्डर मिटाएं</string>
+    <string name="folder_delete_question">\u201c%1$s\u201d के ऐप आपके फ़ोन पर ही रहते हैं।</string>
+    <string name="folder_in_it">इस फ़ोल्डर में</string>
+    <string name="folder_show_used">दूसरे फ़ोल्डर के ऐप दिखाएं</string>
+    <string name="folder_hide_used">दूसरे फ़ोल्डर के ऐप छिपाएं</string>
+    <string name="dark_icons">डार्क आइकॉन</string>
+    <string name="dark_icons_description">वही निशान और रंग, काले बैकग्राउंड पर। यह थीम वाले आइकॉन और आपके खुद चुने हुए आइकॉन पर लागू नहीं होता।</string>
+    <string name="dark_icons_off">बंद</string>
+    <string name="dark_icons_in_dark_mode">डार्क मोड में</string>
+    <string name="dark_icons_always">हमेशा</string>
+    <string name="themed_icons_group">कौन से आइकॉन</string>
+    <string name="show_component_names">ऐप के तकनीकी नाम दिखाएं</string>
+    <string name="show_component_names_description">जब आप किसी ऐप का नाम या आइकॉन बदलते हैं</string>
+
+
+    <!-- Page left of the home screen -->
+    <string name="left_page">बाईं ओर का पेज</string>
+    <string name="left_page_swipe">पहले पेज पर दाईं ओर स्वाइप करें</string>
+    <string name="left_page_shows">क्या दिखाएं</string>
+    <string name="left_page_google">Google (Discover)</string>
+    <string name="left_page_google_opens">आपकी Discover फ़ीड के साथ Google ऐप खोलता है। Google इसे होम स्क्रीन के ठीक बगल में दिखाने की अनुमति सिर्फ़ उन लॉन्चर को देता है जो फ़ोन के साथ आते हैं</string>
+    <string name="left_page_info">जानकारी वाला पेज</string>
+    <string name="left_page_info_description">लॉन्चर का एक पेज खोलता है जिसमें समय, बैटरी और स्टोरेज होता है</string>
+    <string name="left_page_missing">यह ऐप इंस्टॉल नहीं है या बंद है। नीचे से कुछ और चुनें</string>
+
+    <!-- What the search finds -->
+    <string name="search_mode">सर्च में मिले</string>
+    <string name="search_mode_everything">ऊपर चुनी हुई हर चीज़</string>
+    <string name="search_mode_apps">सिर्फ़ ऐप</string>
+    <string name="search_typos">टाइपिंग की गलतियां चलने दें</string>
+    <string name="search_typos_description">\u201cकैलंडेर\u201d टाइप करने पर भी \u201cकैलेंडर\u201d मिल जाता है</string>
+    <string name="search_settings_found">फ़ोन और लॉन्चर की सेटिंग</string>
+    <string name="recent_searches">हाल ही के सर्च</string>
+    <string name="recent_searches_remove">हाल ही के सर्च से हटाएं</string>
+    <string name="search_start_title">सर्च करना शुरू करें</string>
+    <string name="search_start_text">ऐप, संपर्क, सेटिंग वगैरह ढूंढें</string>
+    <string name="search_nothing_found">\u201c%1$s\u201d के लिए कुछ नहीं मिला</string>
+    <string name="search_show_all">सभी दिखाएं (%1$d और)</string>
+    <string name="search_action">लॉन्चर के ऐक्शन</string>
+    <string name="search_chat">%1$s के साथ चैट</string>
+    <string name="search_fill">सर्च बॉक्स में \u201c%1$s\u201d डालें</string>
+    <string name="search_open_website">%1$s खोलें</string>
+    <string name="search_settings_title">सेटिंग</string>
+    <string name="search_phone_setting">फ़ोन की सेटिंग</string>
+    <string name="search_launcher_setting">लॉन्चर की सेटिंग \u203a %1$s</string>
+
+    <!-- Settings of the phone, and other words for them -->
+    <string name="phone_setting_wifi">वाई-फ़ाई</string>
+    <string name="phone_setting_wifi_words">इंटरनेट, वायरलेस, wifi, wi-fi, wlan, नेटवर्क</string>
+    <string name="phone_setting_bluetooth">ब्लूटूथ</string>
+    <string name="phone_setting_bluetooth_words">bluetooth, हेडफ़ोन, पेयर करना, कनेक्ट किए गए डिवाइस</string>
+    <string name="phone_setting_mobile_network">मोबाइल नेटवर्क</string>
+    <string name="phone_setting_mobile_network_words">सिम, sim, रोमिंग, मोबाइल डेटा, 4g, 5g</string>
+    <string name="phone_setting_data_usage">डेटा खर्च</string>
+    <string name="phone_setting_data_usage_words">मोबाइल डेटा, डेटा लिमिट, डेटा सेवर</string>
+    <string name="phone_setting_hotspot">हॉटस्पॉट और टेदरिंग</string>
+    <string name="phone_setting_hotspot_words">इंटरनेट शेयर करना, वाई-फ़ाई हॉटस्पॉट, hotspot</string>
+    <string name="phone_setting_airplane_mode">फ़्लाइट मोड</string>
+    <string name="phone_setting_airplane_mode_words">हवाई जहाज़ मोड, एयरप्लेन मोड, airplane mode, ऑफ़लाइन</string>
+    <string name="phone_setting_nfc">एनएफ़सी</string>
+    <string name="phone_setting_nfc_words">nfc, कॉन्टैक्टलेस, टैप करके पेमेंट</string>
+    <string name="phone_setting_vpn">वीपीएन</string>
+    <string name="phone_setting_vpn_words">vpn, वर्चुअल प्राइवेट नेटवर्क</string>
+    <string name="phone_setting_cast">कास्ट करना</string>
+    <string name="phone_setting_cast_words">स्क्रीन मिररिंग, स्क्रीन शेयर, cast, smart view, टीवी</string>
+    <string name="phone_setting_display">डिसप्ले</string>
+    <string name="phone_setting_display_words">स्क्रीन, चमक, ब्राइटनेस, रिज़ॉल्यूशन, रिफ़्रेश रेट, स्क्रीन टाइमआउट, फ़ॉन्ट साइज़</string>
+    <string name="phone_setting_dark_theme">गहरे रंग वाली थीम</string>
+    <string name="phone_setting_dark_theme_words">डार्क मोड, डार्क थीम, नाइट मोड, काला</string>
+    <string name="phone_setting_night_light">नाइट लाइट</string>
+    <string name="phone_setting_night_light_words">नीली रोशनी, ब्लू लाइट, आंखों की सुरक्षा</string>
+    <string name="phone_setting_sound">आवाज़</string>
+    <string name="phone_setting_sound_words">वॉल्यूम, रिंगटोन, वाइब्रेशन, साइलेंट, साउंड</string>
+    <string name="phone_setting_do_not_disturb">परेशान न करें</string>
+    <string name="phone_setting_do_not_disturb_words">साइलेंट, dnd, म्यूट</string>
+    <string name="phone_setting_notifications">सूचनाएं</string>
+    <string name="phone_setting_notifications_words">नोटिफ़िकेशन, बैज, सूचना की आवाज़</string>
+    <string name="phone_setting_battery">बैटरी</string>
+    <string name="phone_setting_battery_words">पावर, चार्जिंग, बैटरी की खपत</string>
+    <string name="phone_setting_battery_saver">बैटरी सेवर</string>
+    <string name="phone_setting_battery_saver_words">पावर सेविंग, बैटरी बचाना, लो पावर</string>
+    <string name="phone_setting_storage">स्टोरेज</string>
+    <string name="phone_setting_storage_words">जगह, मेमोरी, जगह खाली करना</string>
+    <string name="phone_setting_apps">ऐप मैनेज करें</string>
+    <string name="phone_setting_apps_words">ऐप्लिकेशन, ऐप की अनुमतियां, ऐप अनइंस्टॉल करना, कैश मिटाना</string>
+    <string name="phone_setting_default_apps">डिफ़ॉल्ट ऐप</string>
+    <string name="phone_setting_default_apps_words">ब्राउज़र ऐप, फ़ोन ऐप, लिंक खोलना</string>
+    <string name="phone_setting_home_app">डिफ़ॉल्ट होम ऐप</string>
+    <string name="phone_setting_home_app_words">लॉन्चर, launcher, होम स्क्रीन ऐप</string>
+    <string name="phone_setting_location">जगह की जानकारी</string>
+    <string name="phone_setting_location_words">gps, जीपीएस, लोकेशन</string>
+    <string name="phone_setting_security">सुरक्षा</string>
+    <string name="phone_setting_security_words">फ़िंगरप्रिंट, फ़ेस अनलॉक, पिन, पासवर्ड, स्क्रीन लॉक</string>
+    <string name="phone_setting_privacy">निजता</string>
+    <string name="phone_setting_privacy_words">प्राइवेसी, अनुमतियां, कैमरे का ऐक्सेस, माइक्रोफ़ोन का ऐक्सेस</string>
+    <string name="phone_setting_accounts">खाते</string>
+    <string name="phone_setting_accounts_words">google खाता, samsung खाता, अकाउंट, सिंक</string>
+    <string name="phone_setting_accessibility">सुलभता</string>
+    <string name="phone_setting_accessibility_words">talkback, टॉकबैक, ज़ूम करना, सुनना, देखना, accessibility</string>
+    <string name="phone_setting_language">भाषा</string>
+    <string name="phone_setting_language_words">इलाका, अनुवाद, हिन्दी</string>
+    <string name="phone_setting_keyboard">कीबोर्ड</string>
+    <string name="phone_setting_keyboard_words">इनपुट का तरीका, टाइपिंग, ऑटोकरेक्ट</string>
+    <string name="phone_setting_date">तारीख और समय</string>
+    <string name="phone_setting_date_words">घड़ी, टाइम ज़ोन, 24 घंटे का फ़ॉर्मैट</string>
+    <string name="phone_setting_print">प्रिंटिंग</string>
+    <string name="phone_setting_print_words">प्रिंटर, प्रिंट करना</string>
+    <string name="phone_setting_update">सॉफ़्टवेयर अपडेट</string>
+    <string name="phone_setting_update_words">सिस्टम अपडेट, android अपडेट, सुरक्षा अपडेट</string>
+    <string name="phone_setting_about">फ़ोन के बारे में</string>
+    <string name="phone_setting_about_words">फ़ोन का मॉडल, android वर्शन, सीरियल नंबर, imei, बिल्ड नंबर</string>
+    <string name="phone_setting_developer">डेवलपर के लिए सेटिंग और टूल</string>
+    <string name="phone_setting_developer_words">यूएसबी डीबगिंग, usb debugging, ऐनिमेशन स्केल, डेवलपर विकल्प</string>
+
+    <!-- Donations -->
+    <string name="support_label">Ko-fi पर मेरा साथ दें</string>
+    <string name="support_paypal">PayPal से मेरा साथ दें</string>
+    <string name="support_description">अगर Ultimate Launcher से आपका फ़ोन बेहतर हुआ है, तो Ko-fi या PayPal पर एक छोटा सा दान मुझे इसे बनाते रहने में मदद करता है। अगर आप दान नहीं दे सकते, तो इसे किसी दोस्त के साथ शेयर करना भी मेरे लिए उतना ही मायने रखता है। आपके साथ के लिए धन्यवाद!</string>
+
+    <!-- Icons -->
+    <string name="icon_pack_frame_label">सभी आइकॉन के लिए एक स्टाइल</string>
+    <string name="icon_pack_symbol_size">निशानों का साइज़</string>
+    <string name="icon_pack_symbol_size_description">सिर्फ़ पैक के उन आइकॉन के लिए जिनमें बैकग्राउंड पर कोई निशान है। 100% पर ये दूसरे ऐप के निशानों जितने बड़े होते हैं।</string>
+    <string name="icon_pack_frame_description">जो ऐप आइकॉन पैक में नहीं हैं, उन्हें इसका बैकग्राउंड मिलता है</string>
+    <string name="suggested_icons">सुझाव</string>
+    <string name="own_icon">मेरी अपनी तस्वीर</string>
+    <string name="own_icon_description">अपने फ़ोन से तस्वीर चुनें</string>
+    <string name="own_icon_error">यह तस्वीर नहीं खुल सकी</string>
+    <string name="icons_of_other_apps">दूसरे ऐप के आइकॉन</string>
+    <string name="icon_search">आइकॉन सर्च करें</string>
+    <string name="icon_search_nothing">कोई आइकॉन नहीं मिला</string>
+    <string name="use_icon_pack">यह आइकॉन पैक इस्तेमाल करें?</string>
+    <string name="own_shape">अपना आकार</string>
+    <string name="own_shape_create">अपना आकार बनाएं</string>
+    <string name="own_shape_edit">अपना आकार बदलें</string>
+    <string name="own_shape_same_corners">हर तरफ़ एक जैसे कोने</string>
+    <string name="own_shape_corner_size">साइज़</string>
+    <string name="own_shape_copy">आकार कॉपी करें</string>
+    <string name="own_shape_paste">आकार पेस्ट करें</string>
+    <string name="own_shape_paste_error">पेस्ट करने के लिए कोई आकार नहीं है</string>
+
+    <!-- Status bar -->
+    <string name="navigation_bar">नेविगेशन बार</string>
+    <string name="show_navigation_bar">नेविगेशन बार दिखाएं</string>
+    <string name="show_navigation_bar_description">होम स्क्रीन पर सबसे नीचे की लाइन या बटन। इसके बिना डॉक उस जगह का इस्तेमाल करता है और नीचे के किनारे से ऊपर स्वाइप करने पर यह थोड़ी देर के लिए वापस आता है।</string>
+    <string name="show_status_bar_description">होम स्क्रीन पर सबसे ऊपर समय, सूचनाएं और बैटरी</string>
+
+    <!-- Colors -->
+    <string name="automatic">अपने-आप</string>
+    <string name="pure_black_label">गहरा काला</string>
+    <string name="pure_black_description">गहरे रंग वाली थीम में गहरे ग्रे के बजाय काला बैकग्राउंड। ज़्यादातर फ़ोन पर इससे बैटरी बचती है।</string>
+    <string name="colors_following">रंग कहां से लें</string>
+    <string name="color_of_phone">सिस्टम</string>
+    <string name="colors_following_description">\u201cसिस्टम\u201d आपके फ़ोन के Material You रंग इस्तेमाल करता है। \u201cवॉलपेपर\u201d तस्वीर से रंग चुनता है। दोनों आपके वॉलपेपर के साथ बदलते हैं।</string>
+    <string name="color_of_wallpaper">वॉलपेपर %1$d</string>
+    <string name="colors_ready_made">तैयार रंग</string>
+    <string name="colors_own">अपना रंग</string>
+    <string name="color_code">रंग का कोड</string>
+    <string name="color_style_balanced">संतुलित</string>
+    <string name="color_style_calm">हल्का</string>
+    <string name="color_style_true_to_color">असली रंग जैसा</string>
+    <string name="color_style_black_and_white">ब्लैक ऐंड व्हाइट</string>
+
+    <!-- Fonts -->
+    <string name="fonts_label">फ़ॉन्ट</string>
+    <string name="font_main">फ़ॉन्ट</string>
+    <string name="fonts_several_label">अलग-अलग फ़ॉन्ट इस्तेमाल करें</string>
+    <string name="fonts_several_description">हर तरह के टेक्स्ट के लिए एक फ़ॉन्ट चुनें</string>
+    <string name="font_for_names">ऐप के नाम</string>
+    <string name="font_for_headings">शीर्षक</string>
+    <string name="font_for_buttons">बटन और टैब</string>
+    <string name="font_for_text">टेक्स्ट</string>
+    <string name="font_for_important_text">ज़रूरी टेक्स्ट</string>
+    <string name="font_search">फ़ॉन्ट सर्च करें</string>
+    <string name="font_thickness">मोटाई</string>
+    <string name="font_width">चौड़ाई</string>
+    <string name="font_roundness">गोलाई</string>
+    <string name="fonts_own">आपके फ़ॉन्ट</string>
+    <string name="font_files">TTF और OTF फ़ाइलें</string>
+    <string name="font_invalid">यह फ़ाइल फ़ॉन्ट नहीं है</string>
+    <string name="fonts_phone">आपके फ़ोन पर</string>
+    <string name="font_of_phone">फ़ोन का फ़ॉन्ट</string>
+    <string name="font_condensed">संकरा</string>
+    <string name="font_serif">सेरिफ़</string>
+    <string name="font_monospace">मोनोस्पेस</string>
+    <string name="font_casual">कैज़ुअल</string>
+    <string name="font_cursive">हाथ की लिखावट</string>
+    <string name="fonts_popular">लोकप्रिय Google फ़ॉन्ट</string>
+    <string name="fonts_google">सभी Google फ़ॉन्ट</string>
+    <string name="font_preview_text">सुप्रभात! आज धूप है और तापमान 24 डिग्री है।</string>
+    <string name="font_preview_camera">कैमरा</string>
+    <string name="font_preview_music">संगीत</string>
+    <string name="font_preview_photos">फ़ोटो</string>
+    <string name="font_preview_mail">मेल</string>
+
+    <!-- Settings: areas -->
+    <string name="settings_map">स्क्रीन का कोई हिस्सा बदलने के लिए उस पर टैप करें</string>
+    <string name="settings_step_less">कम करें</string>
+    <string name="settings_step_more">ज़्यादा करें</string>
+    <string name="settings_reset_one">डिफ़ॉल्ट पर वापस जाएं: %1$s</string>
+    <string name="sections_look">लुक और अंदाज़</string>
+    <string name="sections_places">स्क्रीन पर क्या है</string>
+    <string name="sections_use">आप इसे कैसे इस्तेमाल करते हैं</string>
+    <string name="sections_launcher">लॉन्चर खुद</string>
+    <string name="support_title">प्रोजेक्ट का साथ दें</string>
+    <string name="themes_label">थीम</string>
+    <string name="themes_now">आपका अभी का लुक</string>
+    <string name="themes_now_description">आइकॉन, रंग, फ़ॉन्ट, ग्लास और वॉलपेपर। आप यहां कुछ भी चुनें, आपके ऐप और विजेट अपनी जगह रहते हैं।</string>
+    <string name="themes_wallpaper">मेरे वॉलपेपर से थीम</string>
+    <string name="themes_wallpaper_description">आपकी अभी की तस्वीर या आपकी पसंद की किसी तस्वीर से मेल खाते रंग, आइकॉन और ग्लास ढूंढता है</string>
+    <string name="themes_wallpaper_in_current">आपका वॉलपेपर</string>
+    <string name="themes_wallpaper_in_picture">आपकी तस्वीर</string>
+    <string name="themes_wallpaper_more">और आइडिया</string>
+    <string name="themes_wallpaper_pick">दूसरी तस्वीर चुनें</string>
+    <string name="themes_wallpaper_current">मेरे वॉलपेपर पर वापस जाएं</string>
+    <string name="themes_wallpaper_error">लॉन्चर इस तस्वीर को पढ़ नहीं सका</string>
+    <string name="themes_wallpaper_hidden">लॉन्चर आपका वॉलपेपर नहीं देख सकता</string>
+    <string name="themes_wallpaper_hidden_description">उसे सिर्फ़ मुख्य रंग पता हैं। अगर वह तस्वीर भी देख सके, तो आइडिया ज़्यादा सही बैठते हैं और झलक ज़्यादा असली लगती है। Android तस्वीर सिर्फ़ उन ऐप को दिखाता है जिनके पास सभी फ़ाइलों का ऐक्सेस है।</string>
+    <string name="themes_wallpaper_live">आपका वॉलपेपर लाइव है, इसलिए लॉन्चर को सिर्फ़ उसके मुख्य रंग पता हैं।</string>
+    <string name="wallpaper_gray">ब्लैक ऐंड व्हाइट</string>
+    <string name="wallpaper_detail_little">शांत, जिसमें काफ़ी खाली जगह है</string>
+    <string name="wallpaper_detail_some">थोड़ी बारीकियां</string>
+    <string name="wallpaper_detail_much">बारीकियों से भरा</string>
+    <string name="themes_ready">तैयार थीम</string>
+    <string name="themes_ready_description">एक-दूसरे से मेल खाते पूरे लुक, वॉलपेपर के साथ</string>
+    <string name="themes_random">रैंडम थीम</string>
+    <string name="themes_random_description">रंग, आइकॉन, ग्लास और फ़ॉन्ट का एक सरप्राइज़ मेल</string>
+    <string name="daily_theme">हर दिन नई थीम</string>
+    <string name="daily_theme_description">सुबह-सुबह बदलती है, जब स्क्रीन बंद होती है</string>
+    <string name="daily_theme_source">थीम कहां से लें</string>
+    <string name="daily_theme_source_description">जब तक बाकी सभी थीम और वॉलपेपर की बारी न आ जाए, कोई भी दोबारा नहीं आता</string>
+    <string name="daily_theme_random">रैंडम</string>
+    <string name="daily_theme_keep">ये वैसे ही रहें</string>
+    <string name="daily_theme_no_own">आपने अभी कोई थीम सेव नहीं की है।</string>
+    <string name="daily_theme_now">अभी बदलें</string>
+    <string name="daily_theme_now_description">कल तक इंतज़ार किए बिना अगली थीम दिखाता है</string>
+    <string name="daily_theme_before">मेरा लुक, %1$s</string>
+    <string name="daily_theme_look_saved">आपका अभी का लुक \u201cमेरी थीम\u201d में सेव हो गया</string>
+    <string name="themes_own">मेरी थीम</string>
+    <string name="themes_own_description">वे लुक जो आपने सेव किए या किसी से पाए</string>
+    <string name="themes_own_empty">ऊपर अपना लुक सेव करें और वह यहां दिखेगा।</string>
+    <string name="themes_colors">क्विक रंग</string>
+    <string name="themes_colors_footer">आइकॉन, डॉट, फ़ोल्डर और बाकी सब कुछ इस रंग के हिसाब से चलता है। यह उन रंगों की जगह लेता है जो आपने अलग-अलग चीज़ों के लिए चुने थे।</string>
+    <string name="themes_colors_from">रंग कहां से लें</string>
+    <string name="themes_colors_own_description">लॉन्चर के रंग जहां भी इस्तेमाल होते हैं, वहां एक जैसा</string>
+    <string name="theme_save">सेव करें</string>
+    <string name="theme_share">शेयर करें</string>
+    <string name="theme_undo">पहले जैसा करें</string>
+    <string name="theme_undone">आपका पहले वाला लुक वापस आ गया</string>
+    <string name="theme_apply">यह थीम इस्तेमाल करें</string>
+    <string name="theme_applied">हो गया। अपना पहले वाला लुक वापस पाने के लिए \u201cपहले जैसा करें\u201d पर टैप करें।</string>
+    <string name="theme_name">थीम का नाम</string>
+    <string name="theme_default_name">मेरी थीम %1$d</string>
+    <string name="theme_saved">\u201cमेरी थीम\u201d में सेव हो गई</string>
+    <string name="theme_save_file">फ़ाइल सेव करें</string>
+    <string name="theme_saved_to_file">थीम सेव हो गई</string>
+    <string name="theme_file_error">थीम सेव नहीं हो सकी</string>
+    <string name="theme_rename">नाम बदलें</string>
+    <string name="theme_delete_question">\u201c%1$s\u201d को मिटाएं?</string>
+    <string name="theme_delete_description">आपकी होम स्क्रीन का लुक वैसा ही रहता है।</string>
+    <string name="theme_open">थीम की फ़ाइल खोलें</string>
+    <string name="theme_open_description">किसी दोस्त या दूसरे फ़ोन से। फ़ाइल का नाम \u201claunchertheme\u201d पर खत्म होता है।</string>
+    <string name="theme_open_error">यह थीम नहीं है या फ़ाइल खराब है</string>
+    <string name="theme_follows_phone">फ़ोन के साथ बदलें</string>
+    <string name="theme_follows_phone_description">फ़ोन लाइट होने पर लाइट, डार्क होने पर डार्क</string>
+    <string name="theme_with_wallpaper">इसका वॉलपेपर भी इस्तेमाल करें</string>
+    <string name="theme_with_wallpaper_description">वरना आपका वॉलपेपर बना रहता है</string>
+    <string name="theme_lock_screen">लॉक स्क्रीन पर भी</string>
+    <string name="theme_lock_screen_description">वरना लॉक स्क्रीन का अपना वॉलपेपर बना रहता है</string>
+    <string name="daily_theme_lock_screen_description">हर नई थीम आपकी लॉक स्क्रीन का वॉलपेपर भी बदलती है</string>
+    <string name="theme_lock_screen_lost">क्या आपको अपनी लॉक स्क्रीन का वॉलपेपर अब भी चाहिए?</string>
+    <string name="theme_wallpaper_lost">क्या आपको अपना वॉलपेपर अब भी चाहिए?</string>
+    <string name="theme_wallpaper_blocked">लॉन्चर इसे देख नहीं सकता, इसलिए \u201cपहले जैसा करें\u201d इसे वापस नहीं ला सकता। Android वॉलपेपर सिर्फ़ उन ऐप को दिखाता है जिनके पास सभी फ़ाइलों का ऐक्सेस है।</string>
+    <string name="theme_wallpaper_live">आपका वॉलपेपर लाइव है या वीडियो है। \u201cपहले जैसा करें\u201d इसे वापस नहीं ला सकता, इसलिए आपको इसे फिर से चुनना होगा।</string>
+    <string name="theme_wallpaper_error">लुक बदल गया, लेकिन आपके फ़ोन ने दूसरा वॉलपेपर लगाने की अनुमति नहीं दी</string>
+    <string name="theme_not_applied">कुछ नहीं बदला। हो सकता है कि आपके फ़ोन में जगह न बची हो।</string>
+    <string name="theme_needs_icon_pack">यह थीम \u201c%1$s\u201d आइकॉन पैक इस्तेमाल करती है, जो आपके फ़ोन पर नहीं है। इसकी जगह आपको सामान्य आइकॉन मिलेंगे।</string>
+    <string name="theme_shuffle">शफ़ल करें</string>
+    <string name="setup_label">डॉक के आस-पास</string>
+    <string name="setup_glass_pieces">तैरता हुआ ग्लास</string>
+    <string name="setup_plain_pieces">सादे कार्ड</string>
+    <string name="setup_outlines">पतली लाइनें</string>
+    <string name="setup_bare">सिर्फ़ आइकॉन</string>
+    <string name="setup_panel">ग्लास वाला डॉक</string>
+    <string name="setup_tray">ट्रे</string>
+    <string name="setup_gradient">रंगीन डॉक</string>
+    <string name="setup_colorful_pieces">रंगीन कार्ड</string>
+    <string name="setup_colorful">हर जगह रंग</string>
+    <string name="theme_keep">शफ़ल करते समय इन्हें रखें</string>
+    <string name="theme_part_colors">रंग</string>
+    <string name="theme_part_icons">आइकॉन</string>
+    <string name="theme_part_glass">डॉक और ग्लास</string>
+    <string name="theme_part_font">फ़ॉन्ट</string>
+    <string name="theme_aurora">ऑरोरा</string>
+    <string name="theme_dunes">रेत के टीले</string>
+    <string name="theme_midnight">आधी रात</string>
+    <string name="theme_paper">कागज़</string>
+    <string name="theme_candy">कैंडी</string>
+    <string name="theme_peaks">पहाड़</string>
+    <string name="theme_mosaic">मोज़ेक</string>
+    <string name="theme_orbit">ऑर्बिट</string>
+    <string name="theme_ocean">समुद्र</string>
+    <string name="theme_koi">कोई मछली का तालाब</string>
+    <string name="theme_prism">प्रिज़्म</string>
+    <string name="theme_rain">बारिश</string>
+    <string name="theme_saturn">शनि</string>
+    <string name="theme_neon">नियॉन</string>
+    <string name="theme_marble">सुनहरा मार्बल</string>
+    <string name="theme_lotus">कमल</string>
+    <string name="theme_galaxy">गैलेक्सी</string>
+    <string name="theme_sunset">सनसेट</string>
+    <string name="theme_forest">धुंध भरा जंगल</string>
+    <string name="theme_skyline">शहर का नज़ारा</string>
+    <string name="theme_silk">रेशम</string>
+    <string name="theme_jungle">जंगल</string>
+    <string name="theme_lake">पहाड़ी झील</string>
+    <string name="theme_balloons">गुब्बारे</string>
+    <string name="theme_window">रंगीन कांच</string>
+    <string name="theme_crystal">क्रिस्टल</string>
+    <string name="theme_standard">स्टैंडर्ड</string>
+    <string name="themes_description">एक टैप से पूरा लुक बदलें या अपना लुक सेव और शेयर करें</string>
+    <string name="language_label">भाषा</string>
+    <string name="language_summary">लॉन्चर की भाषा, अगर आपको फ़ोन से अलग भाषा चाहिए</string>
+    <string name="language_phone">फ़ोन जैसी</string>
+    <string name="look_label">रंग और फ़ॉन्ट</string>
+    <string name="look_description">लाइट या डार्क, मुख्य रंग, फ़ॉन्ट और ऐनिमेशन</string>
+    <string name="icons_description">आइकॉन पैक, आकार और थीम वाले आइकॉन</string>
+    <string name="glass_description">डॉक, फ़ोल्डर, विजेट वगैरह के लिए एक ही लुक</string>
+    <string name="menus_label">पॉप-अप मेन्यू</string>
+    <string name="menus_description">किसी आइकॉन या वॉलपेपर को दबाकर रखने पर खुलने वाले मेन्यू</string>
+    <string name="home_screen_summary">ग्रिड, आइकॉन का साइज़, वॉलपेपर, स्टेटस बार और पेज</string>
+    <string name="widgets_summary">आपके विजेट का बैकग्राउंड, कोने और साइज़</string>
+    <string name="dock_summary">सबसे नीचे का बार, जिसमें आइकॉन और सर्च बार होते हैं</string>
+    <string name="side_dock_summary">साइड से खुलने वाला ऐप का पैनल</string>
+    <string name="app_drawer_summary">आपके सभी ऐप की सूची</string>
+    <string name="folders_summary">फ़ोल्डर का आकार, बैकग्राउंड और साइज़</string>
+    <string name="smartspace_summary">पहले पेज पर सबसे ऊपर तारीख, मौसम वगैरह</string>
+    <string name="gestures_summary">टैप, स्वाइप और पिंच से क्या होता है</string>
+    <string name="notification_dots_summary">जिन ऐप में कुछ नया है, उन पर डॉट या नंबर</string>
+    <string name="quickstep_summary">आपके आखिरी बार इस्तेमाल किए गए ऐप की स्क्रीन</string>
+    <string name="backup_and_restore_summary">अपना सेटअप सेव करें या दूसरे लॉन्चर से कॉपी करें</string>
+    <string name="about_summary">वर्शन, नया क्या है और लाइसेंस</string>
+
+    <!-- Settings: groups -->
+    <string name="icons_look">आइकॉन का लुक</string>
+    <string name="icons_calendar">कैलेंडर</string>
+    <string name="icons_more">ज़्यादा</string>
+    <string name="home_pages">पेज</string>
+    <string name="home_movement">झुकाना</string>
+    <string name="sideways">आड़ी स्क्रीन</string>
+    <string name="sideways_description">होम स्क्रीन आपके फ़ोन के साथ घूमती है</string>
+    <string name="names_beside_icons">नाम आइकॉन के बगल में</string>
+    <string name="names_beside_icons_description">फ़ोन को आड़ा पकड़ने पर आइकॉन के नीचे नाम के लिए जगह नहीं होती। इसके बिना सिर्फ़ आइकॉन दिखते हैं।</string>
+    <string name="drawer_columns_sideways">आड़ी स्क्रीन पर कॉलम</string>
+    <string name="drawer_columns_sideways_description">फ़ोन को आड़ा पकड़ने पर एक लाइन में कितने ऐप फ़िट होते हैं</string>
+    <string name="widgets_background">बैकग्राउंड</string>
+    <string name="widgets_shape">आकार और साइज़</string>
+    <string name="folder_background">बैकग्राउंड</string>
+    <string name="folders_in_folders">फ़ोल्डर के अंदर फ़ोल्डर</string>
+    <string name="folders_in_folders_allow">फ़ोल्डर के अंदर फ़ोल्डर रखने दें</string>
+    <string name="folders_in_folders_description">एक फ़ोल्डर को दूसरे पर खींचकर थोड़ी देर रुकें या फ़ोल्डर को दबाकर रखें और \u201cफ़ोल्डर में डालें\u201d पर टैप करें। इसे बंद करने पर भी पहले से मौजूद ऐसे फ़ोल्डर बने रहते हैं।</string>
+    <string name="move_into_folder">फ़ोल्डर में डालें</string>
+    <string name="dock_margins">बैकग्राउंड के चारों ओर की जगह</string>
+    <string name="dock_margins_description">बैकग्राउंड और स्क्रीन के किनारों या आइकॉन के बीच</string>
+    <string name="dock_margin_left_description">स्क्रीन के बाएं किनारे तक। 0 सामान्य जगह है और सबसे कम मान किनारे तक जाता है।</string>
+    <string name="dock_margin_right_description">स्क्रीन के दाएं किनारे तक। 0 सामान्य जगह है और सबसे कम मान किनारे तक जाता है।</string>
+    <string name="dock_side_space">आइकॉन के बगल की जगह</string>
+    <string name="dock_side_space_description">सिर्फ़ डॉक के आइकॉन के लिए। कम जगह उन्हें स्क्रीन के किनारों की ओर ले जाती है, ज़्यादा जगह उन्हें पास लाती है।</string>
+    <string name="dock_margin_top_description">बैकग्राउंड के ऊपर की जगह</string>
+    <string name="dock_margin_bottom_description">स्क्रीन के निचले किनारे तक की दूरी</string>
+    <string name="drawer_apps">ऐप</string>
+    <string name="drawer_scrolling">स्क्रोल करना</string>
+    <string name="gestures_more_fingers">तीन से पांच उंगलियां</string>
+    <string name="search_how">यह कैसे सर्च करता है</string>
+    <string name="menus_arrangement">क्रम और जगह</string>
+    <string name="menus_arrangement_description">इन्हें देखने के लिए, होम स्क्रीन पर किसी आइकॉन या खाली जगह को दबाकर रखें</string>
+    <string name="menu_of_icons">आइकॉन, फ़ोल्डर और विजेट के मेन्यू</string>
+    <string name="menu_of_home">होम स्क्रीन का मेन्यू</string>
+    <string name="menu_style_cards">कई कार्ड</string>
+    <string name="menu_style_one">एक कार्ड</string>
+    <string name="menu_style_compact">छोटी सूची</string>
+    <string name="menu_style_tiles">टाइल</string>
+    <string name="menu_color">मेन्यू का रंग</string>
+    <string name="menu_color_description">मेन्यू की लाइनों के पीछे</string>
+    <string name="menu_own_transparency">ट्रांसपेरेंसी बदलें</string>
+    <string name="menu_own_transparency_description">पॉप-अप मेन्यू के लिए अलग ट्रांसपेरेंसी, \u201cहर जगह एक ही लुक रखें\u201d चालू होने पर भी</string>
+    <string name="menu_transparency_description">मेन्यू के आर-पार होम स्क्रीन कितनी दिखे</string>
+    <string name="menus_contents">मेन्यू में क्या हो</string>
+    <string name="menu_entries">जो चाहिए उसे चालू करें और खींचकर सही जगह रखें</string>
+    <string name="menu_of_apps">आइकॉन का मेन्यू</string>
+    <string name="menu_of_apps_description">चुनें कि आइकॉन को दबाकर रखने पर क्या दिखे और किस क्रम में</string>
+    <string name="menu_of_apps_footer">आइकॉन सिर्फ़ वही दिखाता है जो उस पर लागू होता है। जैसे, फ़ोन के साथ आया ऐप अनइंस्टॉल नहीं किया जा सकता।</string>
+    <string name="icon_menu_info_description">फ़ोन की सेटिंग में ऐप का पेज खोलता है</string>
+    <string name="icon_menu_edit_description">नाम, आइकॉन, लॉक, स्वाइप वगैरह एक ही शीट पर</string>
+    <string name="icon_menu_widgets_description">ऐप के विजेट</string>
+    <string name="icon_menu_group">फ़ोल्डर या कैटगरी</string>
+    <string name="icon_menu_group_description">ऐप ड्रॉअर में ऐप कहां है</string>
+    <string name="icon_menu_remove_description">आइकॉन को होम स्क्रीन से हटाता है। ऐप आपके फ़ोन पर रहता है।</string>
+    <string name="icon_menu_uninstall_description">ऐप को आपके फ़ोन से मिटाता है</string>
+    <string name="icon_menu_store_description">जिस स्टोर से ऐप आया है, उसमें ऐप का पेज खोलता है</string>
+    <string name="icon_menu_never_suggest_description">ऐप अब सुझावों में नहीं दिखता</string>
+    <string name="icon_menu_change_icon">आइकॉन बदलें</string>
+    <string name="icon_menu_change_icon_description">सीधे आइकॉन चुनने पर जाता है</string>
+    <string name="icon_menu_hide">ऐप छिपाएं</string>
+    <string name="icon_menu_hide_description">ऐप ड्रॉअर में अब यह ऐप नहीं दिखता</string>
+    <string name="icon_menu_hidden">%1$s को छिपाया गया</string>
+    <string name="icon_menu_locked">%1$s को लॉक किया गया</string>
+    <string name="icon_menu_unlock">लॉक हटाएं</string>
+    <string name="icon_menu_panel">पैनल में जोड़ें</string>
+    <string name="icon_menu_panel_description">अगर डाइनैमिक पैनल चालू है, तो ऐप को उसमें रखता है</string>
+    <string name="icon_menu_in_panel">%1$s पहले से पैनल में है</string>
+    <string name="icon_menu_share">ऐप शेयर करें</string>
+    <string name="icon_menu_share_description">स्टोर में ऐप के पेज का लिंक भेजता है</string>
+    <string name="home_menu_carousel_description">आपके पिछले वॉलपेपर, जिन्हें एक टैप से वापस लाया जा सकता है</string>
+    <string name="home_menu_lock_description">अनलॉक करने तक कुछ भी खिसकाया या हटाया नहीं जा सकता</string>
+    <string name="home_menu_arrange_description">ज़ूम आउट करके सभी पेज दिखाता है, ताकि आप उन्हें लगा सकें</string>
+    <string name="home_menu_wallpaper_description">आपके फ़ोन के वॉलपेपर खोलता है</string>
+    <string name="home_menu_themes_description">एक टैप से पूरा लुक बदलता है</string>
+    <string name="home_menu_widgets_description">सभी विजेट की सूची</string>
+    <string name="home_menu_apps_description">ऐप ड्रॉअर खोलता है</string>
+    <string name="home_menu_settings_description">लॉन्चर की सेटिंग। यह विकल्प मेन्यू में हमेशा रहता है।</string>
+    <string name="home_menu_modes_description">सिर्फ़ तब दिखता है, जब आपके पास एक से ज़्यादा मोड हों</string>
+    <string name="home_menu_pages_description">पेज जोड़ें, खिसकाएं, छिपाएं और मिटाएं</string>
+    <string name="home_menu_phone_settings_description">आपके फ़ोन की सेटिंग</string>
+    <string name="home_menu_main_page_description">वह पेज जिस पर होम बटन आपको ले जाता है</string>
+    <string name="app_sheet_name">नाम</string>
+    <string name="app_sheet_folder_description">ऐप ड्रॉअर का वह फ़ोल्डर जिसमें यह है</string>
+    <string name="app_sheet_category_description">ऐप ड्रॉअर की वह कैटगरी जिसमें यह है</string>
+    <string name="app_sheet_opening">ऐप खोलते समय</string>
+    <string name="app_sheet_pause">खुलने से पहले रुकें</string>
+    <string name="app_sheet_pause_description">थोड़ा सा इंतज़ार, जिसमें दिखता है कि आज आपने इसे कितना इस्तेमाल किया</string>
+    <string name="app_sheet_never_suggest">कभी सुझाव न दें</string>
+    <string name="app_sheet_panel">डाइनैमिक पैनल में</string>
+    <string name="app_sheet_panel_description">स्क्रीन के किनारे से भी खुलता है</string>
+    <string name="folder_cover">टैप करने पर पहला ऐप खुले</string>
+    <string name="folder_cover_description">फ़ोल्डर अपने पहले ऐप जैसा दिखता है। फ़ोल्डर खोलने के लिए उस पर ऊपर स्वाइप करें।</string>
+
+    <!-- Settings: what each of them does -->
+    <string name="theme_description">लॉन्चर को लाइट, डार्क या आपके फ़ोन जैसा बनाता है</string>
+    <string name="accent_color_description">बटन, मेन्यू और थीम वाले आइकॉन को रंग देता है</string>
+    <string name="font_main_description">पूरे लॉन्चर के अक्षर</string>
+    <string name="animation_speed_description">ऐप और फ़ोल्डर कितनी तेज़ी से खुलते और बंद होते हैं</string>
+    <string name="app_closing_animation_description">ऐप के होम स्क्रीन पर वापस जाते समय आपको क्या दिखता है</string>
+    <string name="icon_pack_description">आपके ऐप के आइकॉन की जगह किसी पैक के आइकॉन लगाता है</string>
+    <string name="icon_shape_description">सभी आइकॉन को एक ही आकार में काटता है</string>
+    <string name="themed_icon_description">आइकॉन को लॉन्चर के रंगों में बनाता है</string>
+    <string name="shadow_bg_icons_description">हर आइकॉन के नीचे हल्की शैडो लगाता है</string>
+    <string name="background_lightness_description">इन आइकॉन को मिलने वाला बैकग्राउंड कितना हल्का हो</string>
+    <string name="reset_custom_icons_description">सभी ऐप को वह आइकॉन वापस देता है जो आपके दूसरा चुनने से पहले था</string>
+    <string name="show_notification_count_description">डॉट की जगह दिखाता है कि ऐप की कितनी सूचनाएं हैं</string>
+    <string name="notification_dots_color_description">आइकॉन और फ़ोल्डर के डॉट और नंबर के लिए</string>
+    <string name="notification_dots_text_color_description">खुद नंबर के लिए</string>
+    <string name="home_screen_grid_description">दाएं-बाएं और ऊपर-नीचे कितने आइकॉन फ़िट होते हैं</string>
+    <string name="horizontal_padding_description">आइकॉन के बाईं और दाईं ओर की जगह</string>
+    <string name="vertical_padding_description">आइकॉन के ऊपर और नीचे की जगह</string>
+    <string name="auto_add_shortcuts_description">ऐप इंस्टॉल करने पर होम स्क्रीन पर उसका आइकॉन रखता है</string>
+    <string name="home_icon_size_description">होम स्क्रीन और डॉक के आइकॉन और फ़ोल्डर के लिए</string>
+    <string name="home_labels_description">होम स्क्रीन पर हर आइकॉन के नीचे नाम दिखाता है</string>
+    <string name="label_size_description">आइकॉन के नीचे के नाम कितने बड़े हों</string>
+    <string name="home_screen_text_color_description">होम स्क्रीन के सभी टेक्स्ट को हल्का या गहरा करता है। \u201cअपने-आप\u201d वह रंग चुनता है जो वॉलपेपर के ज़्यादातर हिस्से पर आसानी से पढ़ा जा सके।</string>
+    <string name="video_wallpaper_hint">वीडियो बिना आवाज़ के चलता है और सिर्फ़ तब, जब होम स्क्रीन दिख रही हो। इसमें तस्वीर से ज़्यादा बैटरी लगती है।</string>
+    <string name="categories_hint">जो ऐप गलत जगह पर हैं, उन्हें सही जगह रखें। आप ऐप ड्रॉअर में भी किसी ऐप को दबाकर रख सकते हैं।</string>
+    <string name="video_wallpaper_description">आपके किसी वीडियो को वॉलपेपर के रूप में चलाता है</string>
+    <string name="wallpaper_scrolling_description">दूसरे पेज पर जाने पर वॉलपेपर को थोड़ा खिसकाता है</string>
+    <string name="show_sys_ui_scrim_description">वॉलपेपर के ऊपरी हिस्से को गहरा करता है, ताकि स्टेटस बार आसानी से पढ़ा जा सके</string>
+    <string name="dark_status_bar_description">जहां वॉलपेपर काफ़ी हल्का हो, वहां ऊपर की घड़ी और निशान काले रंग में दिखाता है</string>
+    <string name="page_effect_description">दाएं-बाएं स्वाइप करने पर पेज कैसे चलते हैं और Discover या जानकारी वाला पेज कैसे खुलता है</string>
+    <string name="page_indicator_height_description">उन बिंदुओं के लिए जगह जो दिखाते हैं कि आप किस पेज पर हैं</string>
+    <string name="left_page_description">पहले पेज पर दाईं ओर स्वाइप करने पर एक और पेज दिखाता है</string>
+    <string name="left_page_shows_description">उस पेज पर आपको क्या दिखता है</string>
+    <string name="pan_to_move_sensitivity_description">आपको फ़ोन कितना झुकाना है</string>
+    <string name="remove_all_views_description">सभी पेज खाली करता है। ऐप आपके फ़ोन पर रहते हैं।</string>
+    <string name="force_rounded_widgets_description">सभी विजेट को एक जैसे कोने देता है। विजेट का वही आकार रखने के लिए इसे बंद करें जो उनके ऐप ने दिया है।</string>
+    <string name="readable_widget_texts">आसानी से पढ़ा जाने वाला टेक्स्ट</string>
+    <string name="readable_widget_texts_description">विजेट के उन टेक्स्ट और निशानों का रंग बदलता है जो अपने बैकग्राउंड पर मुश्किल से दिखते</string>
+    <string name="widget_corners_description">चौकोर से लेकर बहुत गोल तक। कुछ विजेट अपने कोने तस्वीर में ही बनाते हैं और इन्हें सिर्फ़ और गोल किया जा सकता है।</string>
+    <string name="widget_padding_description">हर विजेट के चारों ओर की जगह</string>
+    <string name="allow_widget_overlap_description">विजेट को आइकॉन और दूसरे विजेट के ऊपर रखने देता है</string>
+    <string name="show_hotseat_description">आइकॉन की वह लाइन जो हर पेज पर सबसे नीचे रहती है</string>
+    <string name="hotseat_background_description">डॉक में आइकॉन के पीछे एक बार लगाता है</string>
+    <string name="hotseat_bg_color_description">उस बार का रंग</string>
+    <string name="dock_shadow_description">बार को वॉलपेपर से थोड़ा ऊपर तैरता हुआ दिखाता है</string>
+    <string name="hotseat_bg_corner_radius_description">बार के कोने कितने गोल हों</string>
+    <string name="background_opacity_description">कम मान रखने पर वॉलपेपर आर-पार दिखता है</string>
+    <string name="dock_search_bar_description">यह क्या खोलता है और कैसा दिखता है</string>
+    <string name="dock_icons_description">डॉक में एक लाइन में कितने आइकॉन फ़िट होते हैं</string>
+    <string name="dock_rows_description">दूसरी लाइन से ज़्यादा आइकॉन के लिए जगह मिलती है</string>
+    <string name="dock_pages_description">डॉक के दूसरे पेज देखने के लिए उसे दाएं-बाएं स्वाइप करें</string>
+    <string name="hotseat_bottom_space_description">डॉक और स्क्रीन के निचले हिस्से के बीच की जगह</string>
+    <string name="dock_labels_description">डॉक में हर आइकॉन के नीचे नाम दिखाता है</string>
+    <string name="drawer_layout_description">सभी ऐप की एक सूची या हर कैटगरी के लिए एक टाइल</string>
+    <string name="app_drawer_folder_description">ऐप ड्रॉअर के ऐप को फ़ोल्डर में एक साथ रखें</string>
+    <string name="categories_description">चुनें कि कौन से ऐप किस कैटगरी में हों</string>
+    <string name="categories_per_row_description">एक लाइन में कितनी टाइल फ़िट होती हैं</string>
+    <string name="drawer_search_place_description">ऐप ड्रॉअर में सर्च बार कहां हो</string>
+    <string name="auto_show_keyboard_description">ऐप ड्रॉअर खोलते ही आपको टाइप करने देता है</string>
+    <string name="drawer_search_background_description">सर्च के टेक्स्ट के पीछे एक गोल बार लगाता है</string>
+    <string name="drawer_sort_description">नाम, इस्तेमाल या इंस्टॉल करने के समय के हिसाब से</string>
+    <string name="hidden_apps_description">वे ऐप जो ऐप ड्रॉअर में नहीं हैं</string>
+    <string name="app_lock_short_description">वे ऐप जो सिर्फ़ आपके फ़िंगरप्रिंट या पिन से खुलते हैं</string>
+    <string name="suggestions_description">वे ऐप दिखाता है जिनकी आपको आगे ज़रूरत पड़ सकती है</string>
+    <string name="work_apps">वर्क ऐप</string>
+    <string name="work_tab">वर्क ऐप के लिए अलग टैब</string>
+    <string name="work_tab_description">इसके बिना ये आपके अपने ऐप के बीच रहते हैं और इन पर ब्रीफ़केस का छोटा निशान होता है</string>
+    <string name="work_apps_none">इस फ़ोन पर कोई वर्क ऐप नहीं है</string>
+    <string name="action_work_apps">वर्क ऐप रोकें या फिर से चालू करें</string>
+    <string name="mode_pauses_work">वर्क ऐप रोकें</string>
+    <string name="mode_pauses_work_description">इस मोड के चलते समय ये कोई सूचना नहीं भेजते और दूसरा मोड शुरू होने पर वापस आ जाते हैं</string>
+    <string name="work_profile_tab_background_description">आपके अपने ऐप और वर्क ऐप के बीच बदलने वाले स्विच के लिए</string>
+    <string name="work_profile_tab_container_description">दोनों टैब के पीछे एक बार लगाता है</string>
+    <string name="app_drawer_columns_description">एक लाइन में कितने ऐप फ़िट होते हैं</string>
+    <string name="row_height_description">ऐप की लाइनों के बीच की जगह</string>
+    <string name="app_drawer_indent_description">ऐप के बाईं और दाईं ओर की जगह</string>
+    <string name="top_padding_description">पहली लाइन के ऊपर की जगह</string>
+    <string name="drawer_icon_size_description">ऐप ड्रॉअर के आइकॉन के लिए</string>
+    <string name="drawer_labels_description">ऐप ड्रॉअर में हर ऐप के नीचे नाम दिखाता है</string>
+    <string name="twoline_description">लंबे नाम दो लाइन में दिखाता है, ताकि वे कटें नहीं</string>
+    <string name="show_scrollbar_description">दिखाता है कि आप सूची में कहां हैं</string>
+    <string name="app_drawer_haptic_feedback_description">स्क्रोल करते समय हर अक्षर पर थोड़ा वाइब्रेट करता है</string>
+    <string name="folder_shape_description">बंद फ़ोल्डर की बाहरी बनावट</string>
+    <string name="folder_color_description">छोटे आइकॉन के पीछे क्या हो</string>
+    <string name="folder_preview_opacity_description">बंद फ़ोल्डर के लिए। कम मान रखने पर वॉलपेपर आर-पार दिखता है।</string>
+    <string name="folder_opacity_description">खुले फ़ोल्डर के लिए। कम मान रखने पर वॉलपेपर आर-पार दिखता है।</string>
+    <string name="max_folder_columns_description">खुले फ़ोल्डर में एक लाइन में कितने ऐप फ़िट होते हैं</string>
+    <string name="max_folder_rows_description">दूसरा पेज बनने से पहले खुले फ़ोल्डर में कितनी लाइनें हों</string>
+    <string name="folder_labels_description">खुले फ़ोल्डर में ऐप के नीचे नाम दिखाता है</string>
+    <string name="gesture_bottom_edge_swipe_description">स्क्रीन के सबसे निचले हिस्से से शुरू करें</string>
+    <string name="gesture_swipe_up_description">होम स्क्रीन पर कहीं और से शुरू करें</string>
+    <string name="gesture_swipe_down_description">एक उंगली से, होम स्क्रीन पर कहीं भी</string>
+    <string name="gesture_double_tap_description">होम स्क्रीन की खाली जगह पर</string>
+    <string name="gesture_two_finger_swipe_up_description">दोनों उंगलियों से एक साथ</string>
+    <string name="gesture_two_finger_swipe_down_description">दोनों उंगलियों से एक साथ</string>
+    <string name="gesture_pinch_in_description">दो उंगलियों को पास लाएं</string>
+    <string name="gesture_pinch_out_description">दो उंगलियों को दूर ले जाएं</string>
+    <string name="gesture_home_tap_description">जब आप पहले से होम स्क्रीन पर हों</string>
+    <string name="gesture_back_tap_description">जब होम स्क्रीन पर और कुछ न खुला हो</string>
+    <string name="multi_finger_short_description">ज़्यादा उंगलियों से टैप, स्वाइप और पिंच</string>
+    <string name="swipe_sensitivity_description">आपकी उंगलियों को कितनी दूर चलना होगा</string>
+    <string name="sleep_mode_description">लॉन्चर स्क्रीन को कैसे बंद करता है</string>
+    <string name="gesture_vibration_description">जेस्चर पहचाने जाने पर वाइब्रेट करता है</string>
+    <string name="side_dock_edge_description">पैनल कहां से आता है</string>
+    <string name="side_dock_height_description">इसे खोलने के लिए इस साइड पर किस ऊंचाई पर स्वाइप करना है</string>
+    <string name="side_dock_handle_length_description">लंबी पट्टी को छूना आसान होता है</string>
+    <string name="side_dock_handle_transparency_description">ज़्यादा मान रखने पर पट्टी लगभग दिखती नहीं है</string>
+    <string name="side_dock_shape_description">किनारे से निकलने वाला आकार लाइट मोड में सफ़ेद और डार्क मोड में काला होता है</string>
+    <string name="side_dock_color_description">आइकॉन के पीछे क्या हो</string>
+    <string name="side_dock_icon_size_description">पैनल के ऐप के लिए</string>
+    <string name="side_dock_columns_description">एक लाइन में कितने ऐप हों</string>
+    <string name="side_dock_names_description">पैनल में हर ऐप के नीचे नाम दिखाता है</string>
+    <string name="what_to_apply_first_description">अगर दोनों में ऐप का थीम वाला आइकॉन हो, तो कौन सा इस्तेमाल हो</string>
+    <string name="transparent_background_icons_description">सिर्फ़ निशान दिखाता है, उसके पीछे कोई रंगीन आकार नहीं</string>
+    <string name="smartspace_size">साइज़</string>
+    <string name="smartspace_size_description">टेक्स्ट और निशानों को बड़ा या छोटा करता है। यह होम स्क्रीन की एक लाइन या विजेट की पूरी ऊंचाई तक हो सकता है।</string>
+    <string name="position_center">बीच में</string>
+    <string name="smartspace_position_description">तारीख और मौसम लाइन की किस ओर हों</string>
+    <string name="smartspace_mode_description">इस जगह पर कौन सा ऐप दिखे</string>
+    <string name="smartspace_date_description">दिन और महीना दिखाता है</string>
+    <string name="smartspace_time_description">तारीख के बगल में समय दिखाता है</string>
+    <string name="smartspace_time_format_description">12 या 24 घंटे</string>
+    <string name="maximum_number_of_targets_description">ज़्यादा कार्ड यानी स्वाइप करके देखने के लिए ज़्यादा चीज़ें</string>
+    <string name="smartspace_weather_description">आपकी चुनी हुई जगह का तापमान</string>
+    <string name="weather_from_google_description">Google का अपना विजेट जो दिखाता है</string>
+    <string name="smartspace_torch_description">फ़्लैशलाइट चालू रहने पर आपको याद दिलाता है</string>
+    <string name="smartspace_battery_description">दिखाता है कि फ़ोन कब चार्ज हो रहा है या बैटरी कम है</string>
+    <string name="smartspace_onboarding_description">यह लॉन्चर क्या-क्या कर सकता है, यह तब तक दिखाता है जब तक आप इसे देख न लें</string>
+    <string name="smartspace_now_playing_description">अभी चल रहा गाना, उसे रोकने और आगे बढ़ाने के बटन के साथ</string>
+    <string name="speed_bumps_apps_description">वे ऐप जिन्हें आप कम खोलना चाहते हैं</string>
+    <string name="speed_bumps_pause_description">ऐप खुलने से पहले आप कितनी देर इंतज़ार करते हैं</string>
+    <string name="recents_background_description">चुनें कि हाल ही के ऐप के पीछे वॉलपेपर कितना दिखे</string>
+    <string name="override_window_corner_radius_description">उन फ़ोन के लिए जिनमें खुले ऐप के कोने स्क्रीन से मेल नहीं खाते</string>
+    <string name="enable_taskbar_description">कोई दूसरा ऐप खुला होने पर ऐप का एक बार दिखाता है</string>
+    <string name="recents_screenshot_description">ऐप की तस्वीर लेता है</string>
+    <string name="recents_share_description">ऐप की तस्वीर किसी को भेजता है</string>
+    <string name="recents_lens_description">स्क्रीन पर जो है, उसे Google Lens से सर्च करता है</string>
+    <string name="recents_clear_all_description">हाल ही के सभी ऐप बंद करता है</string>
+    <string name="prediction_mode_description">सुझाए गए ऐप कौन चुनता है</string>
+    <string name="dismissed_prediction_apps_description">वे ऐप जिन्हें आप वहां नहीं देखना चाहते</string>
+    <string name="folder_animation_speed_description">फ़ोल्डर कितनी तेज़ी से खुलते हैं</string>
+    <string name="vibration_feedback_level_description">टैप करने और खींचने पर लॉन्चर कितनी ज़ोर से वाइब्रेट करे</string>
+    <string name="recent_apps_description">सर्च खुलने पर आपके आखिरी बार इस्तेमाल किए गए ऐप दिखाता है</string>
+    <string name="recent_apps_rows_description">एक लाइन में उतने ही ऐप होते हैं जितने उसमें फ़िट हो सकें</string>
+    <string name="search_apps_description">आपके ऐप और उनके शॉर्टकट ढूंढता है</string>
+    <string name="search_phone_settings_description">आपके फ़ोन की सेटिंग ढूंढता है, जैसे वाई-फ़ाई</string>
+    <string name="search_history_description">आपने पहले जो सर्च किया था, वह दिखाता है</string>
+    <string name="search_calculator_description">आप जो टाइप करते हैं उसका हिसाब लगाता है, जैसे 12*7</string>
+    <string name="search_mode_description">आपके फ़ोन की हर चीज़ या सिर्फ़ ऐप</string>
+    <string name="hidden_apps_in_search_description">सर्च में आपके छिपाए हुए ऐप मिलें या नहीं</string>
+    <string name="search_drawer_description">इसकी जगह चुनें या इसे छिपाएं</string>
+    <string name="max_results_description">आगे स्क्रोल करने से पहले ज़्यादा से ज़्यादा कितने दिखें</string>
+    <string name="max_web_suggestion_delay_description">इतने समय के बाद बाकी नतीजे इनके बिना आ जाते हैं</string>
+    <string name="web_engine_description">सुझाव कहां से आते हैं और सर्च कहां होता है</string>
+    <string name="search_all_files_description">आपके फ़ोन पर सेव हर चीज़ ढूंढता है</string>
+    <string name="search_photos_description">फ़ोटो और वीडियो को उनके नाम से ढूंढता है</string>
+    <string name="search_music_description">गाने और रिकॉर्डिंग को उनके नाम से ढूंढता है</string>
+    <string name="search_in_all_files">यह पहले से सभी फ़ाइलों में शामिल है</string>
+    <string name="search_bar_show_description">डॉक में एक सर्च बार लगाता है</string>
+    <string name="search_part_opens_description">सर्च बार पर टैप करने से क्या शुरू हो</string>
+    <string name="search_part_left_description">बाएं हिस्से पर टैप करने से क्या शुरू हो</string>
+    <string name="search_part_right_description">दाएं हिस्से पर टैप करने से क्या शुरू हो</string>
+    <string name="search_part_share_description">बाएं हिस्से को कितनी चौड़ाई मिले</string>
+    <string name="search_part_swap_description">बायां हिस्सा दाईं ओर और दायां हिस्सा बाईं ओर चला जाता है</string>
+    <string name="dock_search_style_description">सर्च बार किस चीज़ का बना हो</string>
+    <string name="search_part_names_description">निशान के बगल में नाम दिखाता है</string>
+    <string name="apply_accent_color_description">निशानों को लॉन्चर के बाकी हिस्सों जैसा रंग देता है</string>
+    <string name="corner_radius_description">चौकोर से लेकर पूरी तरह गोल तक</string>
+    <string name="qsb_hotseat_stroke_width_description">सर्च बार के चारों ओर एक पतली लाइन</string>
+    <string name="search_outline_color_description">उस लाइन का रंग</string>
+    <string name="max_people_description">सर्च में ज़्यादा से ज़्यादा कितने संपर्क दिखें</string>
+    <string name="glass_tone_description">ग्लास का रंग कौन सा हो</string>
+    <string name="glass_transparency_description">इसके आर-पार वॉलपेपर कितना दिखे</string>
+    <string name="weather_description">होम स्क्रीन, विजेट और सर्च के लिए</string>
+    <string name="own_shape_same_corners_description">हर कोने को अलग साइज़ देने के लिए इसे बंद करें</string>
+    <string name="font_italic_description">दाईं ओर झुके हुए अक्षर</string>
+    <string name="font_thickness_description">पतले से लेकर मोटे तक</string>
+    <string name="font_width_description">संकरे से लेकर चौड़े अक्षर तक</string>
+    <string name="font_roundness_description">अक्षरों के सिरे कितने गोल हों</string>
+    <string name="restore_part_home_description">पेज, आइकॉन, फ़ोल्डर और विजेट</string>
+    <string name="edit_menu_items_description">चुनें कि खाली जगह को दबाकर रखने पर क्या दिखे और किस क्रम में</string>
+
+    <!-- At a Glance -->
+    <string name="glance_on_home_description">पहली लाइन में। आप इसे विजेट के रूप में कहीं भी जोड़ सकते हैं।</string>
+    <string name="glance_weather_place">मौसम की जगह</string>
+    <string name="glance_weather_place_description">तापमान और बारिश इसी जगह के हैं</string>
+    <string name="glance_widget_description">तारीख, मौसम और अभी क्या चल रहा है</string>
+    <string name="glance_style">स्टाइल</string>
+    <string name="glance_style_description">तारीख, मौसम और बाकी सब कैसे लगे हों</string>
+    <string name="glance_style_two_lines">दो लाइन</string>
+    <string name="glance_style_one_line">एक लाइन</string>
+    <string name="glance_style_clock">बड़ी घड़ी</string>
+    <string name="glance_style_day">बड़ा दिन</string>
+    <string name="glance_style_weather">बड़ा मौसम</string>
+    <string name="glance_rain">बारिश और बर्फ़बारी</string>
+    <string name="glance_rain_description">बताता है कि अगले कुछ घंटों में यह कब शुरू होगी और कब रुकेगी</string>
+    <!-- For example "Rain until 3:00 PM" -->
+    <string name="glance_rain_until">%2$s तक %1$s</string>
+    <!-- For example "Light rain at 3:00 PM" -->
+    <string name="glance_rain_from">%2$s से %1$s</string>
+    <string name="glance_rain_dry">उसके बाद सूखा</string>
+    <string name="glance_rain_chance">%1$d%% संभावना</string>
+    <string name="glance_events">कैलेंडर इवेंट</string>
+    <string name="glance_events_description">अगला अपॉइंटमेंट, शुरू होने से तीन घंटे पहले से</string>
+    <string name="glance_event_now">अभी</string>
+    <string name="glance_event_untitled">अपॉइंटमेंट</string>
+    <string name="glance_alarm">अगला अलार्म</string>
+    <string name="glance_alarm_description">अगर अगले 14 घंटों में कोई अलार्म बजने वाला है, तो उसे देखने के लिए स्वाइप करें</string>
+    <string name="glance_alarm_at">%1$s का अलार्म</string>
+    <string name="glance_music_previous">पिछला गाना</string>
+    <string name="glance_music_pause">रोकें</string>
+    <string name="glance_music_play">चलाएं</string>
+    <string name="glance_music_next">अगला गाना</string>
+    <string name="glance_tips">सलाह</string>
+    <string name="glance_tip_setup">आपकी चालू की हुई किसी चीज़ को आपकी अनुमति चाहिए</string>
+    <string name="glance_google_settings">Google की सेटिंग</string>
+    <string name="glance_access_title">आपका फ़ोन अभी इसकी अनुमति नहीं देता</string>
+    <string name="glance_access_calendar">लॉन्चर को आपका कैलेंडर पढ़ना होगा। इसमें से कुछ भी आपके फ़ोन से बाहर नहीं जाता।</string>
+    <string name="glance_access_music">क्या चल रहा है, यह जानने के लिए लॉन्चर को सूचनाएं देखनी होंगी।</string>
+    <string name="glance_access_google">Google के विजेट को एक बार अनुमति देनी होगी। यह आपकी होम स्क्रीन पर नहीं जोड़ा जाता।</string>
+
+    <!-- Quick setup: ready-made launchers to start with -->
+    <string name="quick_setup_label">क्विक सेटअप</string>
+    <string name="quick_setup_summary">ग्रिड, डॉक, ऐप ड्रॉअर, जेस्चर और लुक, सब एक ही बार में</string>
+    <string name="preset_classic">क्लासिक</string>
+    <string name="preset_classic_description">Android का वह लॉन्चर जिसे आप जानते हैं, साफ़-सुथरा और इस्तेमाल में तेज़।</string>
+    <string name="preset_sides">अगल-बगल</string>
+    <string name="preset_sides_description">हर जगह पेज पलटें, होम स्क्रीन पर भी और ऐप ड्रॉअर में भी।</string>
+    <string name="preset_liquid">लिक्विड ग्लास</string>
+    <string name="preset_liquid_description">वॉलपेपर को मोड़ने वाला साफ़ ग्लास और काम के हिसाब से लगे ऐप।</string>
+    <string name="preset_minimal">मिनिमल</string>
+    <string name="preset_minimal_description">सिर्फ़ एक घड़ी और कुछ निशान। बाकी सब बस एक स्वाइप दूर है।</string>
+    <string name="preset_everything">सब कुछ पास में</string>
+    <string name="preset_everything_description">छोटे आइकॉन, ऐप के लिए ज़्यादा जगहें और ज़्यादा जेस्चर, उन लोगों के लिए जो एक साथ बहुत कुछ इस्तेमाल करते हैं।</string>
+    <string name="preset_large">बड़ा और आसान</string>
+    <string name="preset_large_description">पढ़ने में आसान और टैप करने में आसान, माता-पिता, दादा-दादी या थकी आंखों के लिए।</string>
+    <string name="preset_grid">%1$d \u00d7 %2$d आइकॉन और डॉक में %3$d</string>
+    <string name="preset_drawer_list">ऐप की एक लंबी सूची, जिसके किनारे पर अक्षर हैं</string>
+    <string name="preset_dock_search">डॉक में सर्च बार</string>
+    <string name="preset_own_icons">नाम के साथ, अपने असली रंगों में आइकॉन</string>
+    <string name="preset_drawer_pages">पेज पलटने वाला ऐप ड्रॉअर</string>
+    <string name="preset_drawer_pill">ऐप ड्रॉअर में सबसे नीचे छोटा सर्च बार</string>
+    <string name="preset_free_dock">डॉक के आइकॉन सीधे वॉलपेपर पर</string>
+    <string name="preset_drawer_categories">ग्रुप वाला ऐप ड्रॉअर, जैसे गेम और फ़ोटो के लिए</string>
+    <string name="preset_swipe_search">सर्च करने के लिए कहीं भी नीचे स्वाइप करें</string>
+    <string name="preset_glass_dock">एक ही ग्लास से बने डॉक, फ़ोल्डर, विजेट और मेन्यू</string>
+    <string name="preset_no_names">बिना नाम और बैकग्राउंड के निशान</string>
+    <string name="preset_clock">बीच में पतले अक्षरों में समय</string>
+    <string name="preset_double_tap">स्क्रीन बंद करने के लिए दो बार टैप करें</string>
+    <string name="preset_two_search">डॉक में दूसरा पेज और एक-दूसरे के बगल में दो सर्च बार</string>
+    <string name="preset_panel">स्क्रीन के किनारे पर डाइनैमिक पैनल</string>
+    <string name="preset_multi_finger">तीन से पांच उंगलियों वाले जेस्चर</string>
+    <string name="preset_big_icons">बड़े आइकॉन, नाम और फ़ोल्डर</string>
+    <string name="preset_big_clock">बड़े अंकों में समय</string>
+    <string name="preset_locked">लॉक की हुई होम स्क्रीन, ताकि गलती से कुछ न खिसके</string>
+    <string name="preset_use">यह सेटअप इस्तेमाल करें</string>
+    <string name="preset_done">सब तैयार है। अपनी होम स्क्रीन देखें</string>
+    <string name="preset_undo">पिछले सेटअप से पहले पर वापस जाएं</string>
+    <string name="preset_undo_description">%1$s को सब कुछ जैसा था</string>
+    <string name="preset_undo_question">होम स्क्रीन और सभी सेटिंग वैसी ही हो जाएंगी जैसी तब थीं। उसके बाद किए गए आपके बदलाव हट जाएंगे। लॉन्चर फिर से शुरू होगा।</string>
+    <string name="preset_parts">क्या बदलना है</string>
+    <string name="preset_parts_footer">डॉक, सर्च बार और ऐप ड्रॉअर हमेशा बदलते हैं। आपके ऐप, फ़ोल्डर और विजेट बने रहते हैं और आप बाद में इसी स्क्रीन से वापस जा सकते हैं।</string>
+    <string name="preset_part_look">लुक</string>
+    <string name="preset_part_look_description">रंग, ग्लास, आइकॉन का आकार, मेन्यू और फ़ॉन्ट</string>
+    <string name="preset_part_wallpaper">वॉलपेपर</string>
+    <string name="preset_part_wallpaper_description">तस्वीर वाला वॉलपेपर, जो गहरे रंग वाली थीम के साथ बदलता है</string>
+    <string name="preset_part_grid">ग्रिड</string>
+    <string name="preset_part_grid_description">कॉलम और लाइनों की संख्या। कुछ आइकॉन दूसरी जगह जा सकते हैं।</string>
+    <string name="preset_part_gestures">जेस्चर</string>
+    <string name="preset_part_gestures_description">स्वाइप, दो बार टैप और पिंच। अपने जेस्चर बनाए रखने के लिए इसे बंद करें।</string>
+    <string name="layout_history_before_preset">क्विक सेटअप से पहले</string>
+
+    <!-- The setup guide for new users -->
+    <string name="welcome_again">सेटअप गाइड खोलें</string>
+    <string name="welcome_again_description">शुरुआत से पहले कदम, एक के बाद एक</string>
+    <string name="welcome_position">%2$d में से %1$d कदम</string>
+    <string name="welcome_skip">छोड़ें</string>
+    <string name="welcome_hello">%1$s में आपका स्वागत है</string>
+    <string name="welcome_hello_description">आइए, इस फ़ोन को आपका अपना बनाएं। बस कुछ कदम हैं और आप बाद में सब कुछ बदल सकते हैं।</string>
+    <string name="welcome_start">चलिए शुरू करें</string>
+    <string name="welcome_home">आपकी होम स्क्रीन</string>
+    <string name="welcome_home_description">अपने आइकॉन, फ़ोल्डर और विजेट साथ लाएं या नई होम स्क्रीन से शुरू करें।</string>
+    <string name="welcome_backup">मेरे पास बैकअप है</string>
+    <string name="welcome_backup_description">इस लॉन्चर का या किसी दूसरे का, जैसे Nova Launcher</string>
+    <string name="welcome_fresh">नए सिरे से शुरू करें</string>
+    <string name="welcome_preset">सेटअप चुनें</string>
+    <string name="welcome_preset_description">सभी देखने के लिए स्वाइप करें। यह सिर्फ़ शुरुआत है: हर हिस्से की अपनी सेटिंग है।</string>
+    <string name="welcome_keep">जैसा है वैसा रहने दें</string>
+    <string name="welcome_access">Android से जो अनुमतियां चाहिए</string>
+    <string name="welcome_access_description">यह सब ज़रूरी नहीं है। आप इसे बाद में सेटिंग में भी कर सकते हैं।</string>
+    <string name="welcome_access_footer">लॉन्चर जो देखता है, वह आपके फ़ोन पर ही रहता है।</string>
+    <string name="welcome_default">डिफ़ॉल्ट होम ऐप</string>
+    <string name="welcome_default_description">होम दबाने पर या ऐप से बाहर ऊपर स्वाइप करने पर खुलता है</string>
+    <string name="welcome_dots_description">आइकॉन पर दिखाता है कि किन ऐप में कुछ नया है</string>
+    <string name="welcome_usage_description">ऐप के बेहतर सुझावों के लिए और वे ऐप ढूंढने के लिए जिन्हें आप इस्तेमाल नहीं करते</string>
+    <string name="welcome_reports">नए वर्शन और क्रैश रिपोर्ट</string>
+    <string name="welcome_reports_description">नया वर्शन आने पर एक सूचना और लॉन्चर कभी क्रैश हो जाए तो एक रिपोर्ट वाली सूचना, जिसे आप शेयर कर सकते हैं</string>
+    <string name="welcome_allow">अनुमति दें</string>
+    <string name="welcome_allowed">अनुमति दी गई</string>
+    <string name="welcome_next">आगे</string>
+    <string name="welcome_moves">आप तैयार हैं</string>
+    <string name="welcome_moves_description">आपको बस ये तरीके जानने की ज़रूरत है।</string>
+    <string name="welcome_moves_footer">आप सेटिंग में \u201cजेस्चर\u201d में जाकर हर स्वाइप के लिए अलग ऐक्शन चुन सकते हैं। वहां की गाइड में और सलाह है।</string>
+    <string name="welcome_move_up">कहीं और से ऊपर स्वाइप करें</string>
+    <string name="welcome_move_hold">खाली जगह को दबाकर रखें</string>
+    <string name="welcome_move_hold_description">विजेट, वॉलपेपर, थीम और सभी सेटिंग</string>
+    <string name="welcome_move_icon">आइकॉन को दबाकर रखें</string>
+    <string name="welcome_move_icon_description">उसके शॉर्टकट और ऐप को खिसकाना, नाम बदलना, छिपाना या लॉक करना</string>
+    <string name="welcome_finish">होम स्क्रीन पर जाएं</string>
+
+    <!-- Check-up -->
+    <string name="checkup_label">चेक-अप</string>
+    <string name="checkup_summary">स्पीड टेस्ट, मेमोरी और सबसे भारी चीज़ें</string>
+    <string name="figure_unknown">अभी नहीं मापा गया</string>
+    <string name="figure_none">\u2013</string>
+    <string name="figure_seconds">%1$s से॰</string>
+    <string name="figure_start">शुरुआत</string>
+    <string name="figure_start_description">Android के लॉन्चर को बंद करने के बाद, सभी आइकॉन के साथ आपकी होम स्क्रीन आने तक का समय</string>
+    <string name="figure_smoothness">स्मूदनेस</string>
+    <string name="figure_smoothness_description">पिछले स्पीड टेस्ट में समय पर आई तस्वीरें</string>
+    <string name="figure_memory">मेमोरी</string>
+    <string name="figure_memory_description">इस फ़ोन की %1$s में से लॉन्चर अभी कितनी इस्तेमाल करता है</string>
+    <string name="figure_work">काम</string>
+    <string name="figure_work_description">कितने समय तक इसने प्रोसेसर को व्यस्त रखा। यह %1$s शुरू हुआ</string>
+    <string name="figure_work_early">कितने समय तक इसने प्रोसेसर को व्यस्त रखा। यह शुरू होने के 10 मिनट बाद दिखता है</string>
+    <string name="speed_test_label">स्पीड टेस्ट</string>
+    <string name="speed_test_start">स्पीड टेस्ट शुरू करें</string>
+    <string name="speed_test_description">करीब 15 सेकंड तक खुद ही पेज पलटता है और ऐप ड्रॉअर और एक फ़ोल्डर खोलता है</string>
+    <string name="speed_test_footer">टेस्ट चलते समय स्क्रीन को न छुएं, वरना वह रुक जाएगा। जैसे, इसे लिक्विड ग्लास के साथ और उसके बिना चलाकर देखें कि आपके फ़ोन पर क्या सबसे अच्छा चलता है।</string>
+    <string name="speed_test_running">स्पीड टेस्ट\u2026 इसे रोकने के लिए स्क्रीन को छुएं</string>
+    <string name="speed_tests_label">आपके टेस्ट</string>
+    <string name="speed_tests_footer">पिछले %1$d टेस्ट रखे जाते हैं। नया टेस्ट होने पर सबसे पुराना हट जाता है।</string>
+    <string name="speed_test_time">%1$s (%2$s)</string>
+    <string name="speed_test_with">इनके साथ: %1$s</string>
+    <string name="speed_test_without">कुछ खास चालू नहीं था</string>
+    <string name="speed_test_delete">टेस्ट मिटाएं: %1$s</string>
+    <string name="speed_tests_delete">सभी टेस्ट मिटाएं</string>
+    <string name="speed_tests_delete_question">सभी टेस्ट के आंकड़े मिट जाएंगे। आपकी सेटिंग वैसी ही रहेंगी।</string>
+    <string name="speed_test_pages">पेज</string>
+    <string name="speed_test_drawer">ऐप ड्रॉअर</string>
+    <string name="speed_test_folders">फ़ोल्डर</string>
+    <string name="costs_label">सबसे भारी चीज़ें</string>
+    <string name="costs_footer">तेज़ फ़ोन पर इन सबसे कोई दिक्कत नहीं है। अगर आपका फ़ोन धीमा या गर्म हो जाता है या बैटरी जल्दी खत्म होती है, तो यहां से शुरू करें।</string>
+    <string name="costs_none">कुछ खास नहीं</string>
+    <string name="costs_none_description">ऐसा कुछ चालू नहीं है जिसे ज़्यादा बैटरी या मेमोरी चाहिए</string>
+    <string name="cost_video">वीडियो वॉलपेपर</string>
+    <string name="cost_video_description">होम स्क्रीन दिखने तक लगातार बैटरी लेता है</string>
+    <string name="cost_live_wallpaper">लाइव वॉलपेपर</string>
+    <string name="cost_live_wallpaper_description">यह किसी दूसरे ऐप का है और होम स्क्रीन दिखने तक लगातार बैटरी ले सकता है</string>
+    <string name="cost_liquid_glass">लिक्विड ग्लास</string>
+    <string name="cost_liquid_glass_description">जब कुछ हिलता है, तो हर तस्वीर के लिए सबसे ज़्यादा काम। फ़्रॉस्टेड ग्लास को कम चाहिए</string>
+    <string name="cost_widgets">बहुत सारे विजेट</string>
+    <string name="cost_widgets_description">इन्हें मेमोरी चाहिए और शुरू होने में थोड़ा ज़्यादा समय लगता है</string>
+    <string name="cost_panel">दूसरे ऐप में डाइनैमिक पैनल</string>
+    <string name="cost_panel_description">जब आप दूसरे ऐप इस्तेमाल करते हैं, तब भी लॉन्चर मेमोरी में रहता है</string>
+    <string name="cost_slow_animations">धीमे ऐनिमेशन</string>
+    <string name="cost_slow_animations_description">इन्हें आपने चुना है, लेकिन इनसे लॉन्चर असल से धीमा लगता है</string>
+    <string name="code_label">Android की तैयारी</string>
+    <string name="code_title">लॉन्चर का कोड</string>
+    <string name="code_ready">तैयार है। Android ने सबसे ज़रूरी हिस्से बदल दिए हैं, इसलिए लॉन्चर ज़्यादा तेज़ी से शुरू होता है</string>
+    <string name="code_planned">अभी तैयार नहीं है। जब फ़ोन चार्ज हो रहा हो और आप उसे इस्तेमाल न कर रहे हों, तब Android यह खुद करता है। उसके बाद लॉन्चर ज़्यादा तेज़ी से शुरू होता है</string>
+    <string name="code_unknown">Android इसके बारे में कुछ नहीं बताता</string>
+    <string name="checkup_share">आंकड़े शेयर करें</string>
+    <string name="checkup_share_description">एक छोटे टेक्स्ट के रूप में, जिसमें आंकड़े, वर्शन और आपके फ़ोन का मॉडल होता है। आपके या आपके ऐप के बारे में कुछ नहीं</string>
+
+    <!-- Easy to see and use -->
+    <string name="ease_label">देखने और इस्तेमाल में आसान</string>
+    <string name="ease_summary">बड़े आइकॉन, एक रंग के बैकग्राउंड, कम हलचल और स्क्रीन रीडर</string>
+    <string name="ease_see">देखना</string>
+    <string name="ease_size">आइकॉन और नाम का साइज़</string>
+    <string name="ease_size_description">होम स्क्रीन, डॉक, फ़ोल्डर और ऐप ड्रॉअर में, जहां तक जगह हो। हर जगह के लिए आपके चुने हुए साइज़ बने रहते हैं</string>
+    <string name="ease_grid_description">कम कॉलम होने पर बड़े आइकॉन और नाम के लिए ज़्यादा जगह होती है</string>
+    <string name="ease_size_normal">सामान्य</string>
+    <string name="ease_size_large">बड़ा</string>
+    <string name="ease_size_very_large">बहुत बड़ा</string>
+    <string name="ease_bold">मोटे अक्षरों में नाम</string>
+    <string name="ease_bold_description">ऐप और फ़ोल्डर के नाम मोटे अक्षरों में, हर फ़ॉन्ट के साथ</string>
+    <string name="ease_solid">एक रंग के बैकग्राउंड</string>
+    <string name="ease_solid_description">ग्लास के बजाय हर चीज़ के पीछे एक रंग। आपकी ग्लास की सेटिंग बनी रहती हैं और इसे बंद करने पर वापस आ जाती हैं</string>
+    <string name="ease_solid_is_on">यह चालू है, इसलिए अभी आपको ग्लास या ट्रांसपेरेंसी नहीं दिखती</string>
+    <string name="ease_move">हलचल</string>
+    <string name="ease_motion">कम हलचल</string>
+    <string name="ease_motion_description">पेज, फ़ोल्डर, मेन्यू, ऐप ड्रॉअर और ऐप उड़ने, उछलने और ज़ूम होने के बजाय धीरे से दिखते और ओझल होते हैं। वॉलपेपर स्थिर रहता है</string>
+    <string name="ease_touch">छूना</string>
+    <string name="ease_buttons">स्वाइप के बजाय बटन</string>
+    <string name="ease_buttons_description">पेज के बिंदुओं के बगल में गोल बटन सर्च और ऐप ड्रॉअर खोलते हैं और अगर आप डाइनैमिक पैनल इस्तेमाल करते हैं तो उसे भी</string>
+    <string name="ease_gestures_description">टैप से भी वही हो सकता है जो स्वाइप से होता है, जैसे होम स्क्रीन पर दो बार टैप करना</string>
+    <string name="ease_reader">स्क्रीन रीडर</string>
+    <string name="ease_reader_footer">ये काम उस मेन्यू में हैं जो आपके स्क्रीन रीडर में इनके लिए होता है। TalkBack में इसे खोलने के लिए तीन उंगलियों से टैप करें और \u201cकार्रवाइयां\u201d चुनें।</string>
+    <string name="ease_reader_state">स्क्रीन रीडर</string>
+    <string name="ease_reader_on">अभी एक चालू है</string>
+    <string name="ease_reader_off">अभी कोई चालू नहीं है</string>
+    <string name="ease_reader_home">होम स्क्रीन की खाली जगह पर</string>
+    <string name="ease_reader_home_description">सर्च, ऐप ड्रॉअर, डाइनैमिक पैनल, विजेट, वॉलपेपर और सेटिंग के लिए ऐक्शन, ताकि आपको स्वाइप की ज़रूरत ही न पड़े</string>
+    <string name="ease_reader_icons">आइकॉन, फ़ोल्डर और विजेट पर</string>
+    <string name="ease_reader_icons_description">उन्हें खिसकाने, फ़ोल्डर बनाने, साइज़ बदलने, हटाने और उनका मेन्यू खोलने के लिए ऐक्शन</string>
+    <string name="ease_android">Android की सेटिंग</string>
+    <string name="ease_android_description">पूरे फ़ोन के लिए स्क्रीन रीडर, टेक्स्ट का साइज़, कंट्रास्ट और ज़ूम करने की सुविधा</string>
+
+    <!-- The guide in the settings. Each line of the steps gets a number -->
+    <string name="guide_label">गाइड</string>
+    <string name="guide_summary">लॉन्चर क्या-क्या कर सकता है और कैसे</string>
+    <string name="guide_moves">सबसे ज़रूरी तरीके</string>
+    <string name="guide_moves_change">दूसरे ऐक्शन चुनें</string>
+    <string name="guide_open">खोलें: %1$s</string>
+    <string name="guide_home_app">होम ऐप</string>
+    <string name="guide_look">इसे अपना बनाएं</string>
+    <string name="guide_themes">एक टैप से नया लुक</string>
+    <string name="guide_themes_summary">तैयार थीम, रैंडम थीम और आपके अपने वॉलपेपर से बनी थीम</string>
+    <string name="guide_themes_steps">किसी थीम को देखने के लिए उस पर टैप करें, फिर \u201cयह थीम इस्तेमाल करें\u201d पर टैप करें। आपके ऐप और विजेट अपनी जगह रहते हैं।\n\u201cरैंडम थीम\u201d हर बार \u201cशफ़ल करें\u201d पर टैप करने पर एक नई थीम बनाती है।\n\u201cमेरे वॉलपेपर से थीम\u201d आपकी अपनी तस्वीर से मेल खाते रंग ढूंढती है।\nअगर आपको अपना पहले वाला लुक ज़्यादा पसंद था, तो \u201cपहले जैसा करें\u201d पर टैप करें।</string>
+    <string name="guide_pages">पेज जोड़ें, खिसकाएं और छिपाएं</string>
+    <string name="guide_pages_summary">पेज मैनेजर सभी पेज एक साथ दिखाता है</string>
+    <string name="guide_pages_steps">होम स्क्रीन पर खाली जगह को दबाकर रखें और \u201cपेज मैनेजर\u201d पर टैप करें।\nकिसी पेज की जगह बदलने के लिए उसे दबाकर रखें। उसके नीचे आप उसे छिपा सकते हैं, मिटा सकते हैं या वह पेज बना सकते हैं जिसे होम बटन खोलता है।\nअगर आपको आइकॉन के लिए ज़्यादा जगहें चाहिए, तो ज़्यादा कॉलम और लाइनें चुनें।</string>
+    <string name="guide_folders">फ़ोल्डर और बड़े आइकॉन</string>
+    <string name="guide_folders_summary">बड़े फ़ोल्डर के ऐप एक टैप से खुलते हैं</string>
+    <string name="guide_folders_steps">फ़ोल्डर बनाने के लिए एक ऐप को दूसरे पर खींचें।\nफ़ोल्डर को दबाकर रखें और उसे बड़ा, चौड़ा या लंबा करने के लिए \u201cसाइज़\u201d पर टैप करें। यह ऐप के लिए भी काम करता है।\nउसी मेन्यू के \u201cकस्टमाइज़ करें\u201d में उसका नाम और खुले फ़ोल्डर के साथ दिखाने के लिए विजेट है।</string>
+    <string name="guide_icons">आइकॉन बदलें</string>
+    <string name="guide_icons_summary">एक ऐप के लिए या सभी के लिए</string>
+    <string name="guide_icons_steps">किसी ऐप को दबाकर रखें और \u201cकस्टमाइज़ करें\u201d, फिर \u201cआइकॉन बदलें\u201d पर टैप करें।\nसभी ऐप के लिए एक साथ, कोई आइकॉन पैक, आकार या अपनी थीम के रंगों वाले आइकॉन चुनें।</string>
+    <string name="guide_widgets">विजेट और स्टैक</string>
+    <string name="guide_widgets_summary">कई विजेट एक ही जगह पर रह सकते हैं</string>
+    <string name="guide_widgets_steps">होम स्क्रीन पर खाली जगह को दबाकर रखें और \u201cविजेट\u201d पर टैप करें।\nकिसी विजेट में बदलाव करने, उसका साइज़ बदलने या उसे हटाने के लिए उसे दबाकर रखें।\nउसकी जगह पर और विजेट रखने के लिए उसी मेन्यू में \u201cविजेट स्टैक करें\u201d पर टैप करें। उन्हें बदलने के लिए दाएं या बाएं स्वाइप करें।</string>
+    <string name="guide_glass">ग्लास</string>
+    <string name="guide_glass_summary">साफ़, फ़्रॉस्टेड या लिक्विड, डॉक, फ़ोल्डर, विजेट और मेन्यू के लिए</string>
+    <string name="guide_glass_steps">हर चीज़ को एक जैसा ग्लास देने के लिए \u201cहर जगह एक ही लुक रखें\u201d चालू करें।\nकिसी एक विजेट को छोड़ने के लिए, उसे दबाकर रखें और \u201cग्लास बंद करें\u201d पर टैप करें।</string>
+    <string name="guide_quick">हर दिन ज़्यादा तेज़</string>
+    <string name="guide_search">कुछ भी ढूंढें</string>
+    <string name="guide_search_summary">ऐप, संपर्क, फ़ाइलें, सेटिंग, हिसाब और कमांड</string>
+    <string name="guide_search_steps">सर्च खोलें और टाइप करना शुरू करें। टाइप करने से पहले ही वहां आपके हाल ही के ऐप होते हैं।\nकीबोर्ड का एंटर बटन सबसे सही नतीजा खोलता है।\n\u201cटाइमर 10\u201d, \u201cमम्मी को कॉल करें\u201d या \u201c12*7\u201d आज़माएं।</string>
+    <string name="guide_panel">डाइनैमिक पैनल</string>
+    <string name="guide_panel_summary">स्क्रीन के किनारे पर आपके पसंदीदा ऐप</string>
+    <string name="guide_panel_steps">इसे चालू करें और चुनें कि इसमें क्या हो।\nइसे खोलने के लिए स्क्रीन के किनारे की पट्टी से अंदर की ओर स्वाइप करें।\n\u201cदूसरे ऐप में भी\u201d से आप इसे कहीं से भी खोल सकते हैं।</string>
+    <string name="guide_icon_menu">एक आइकॉन से और भी बहुत कुछ</string>
+    <string name="guide_icon_menu_summary">स्वाइप, ऐप पेयर और लॉक</string>
+    <string name="guide_icon_menu_steps">किसी ऐप को दबाकर रखें और \u201cकस्टमाइज़ करें\u201d पर टैप करें। वहां आप चुन सकते हैं कि उसके आइकॉन पर स्वाइप करने से क्या हो, ऐप को लॉक कर सकते हैं या छिपा सकते हैं।\nउसी मेन्यू का \u201cऐप पेयर\u201d एक ऐसा आइकॉन बनाता है जो दो ऐप को एक-दूसरे के बगल में खोलता है।\nइस मेन्यू में क्या हो, यह आप खुद चुन सकते हैं।</string>
+    <string name="guide_modes">मोड</string>
+    <string name="guide_modes_summary">ऑफ़िस, कार या शाम के लिए एक और होम स्क्रीन</string>
+    <string name="guide_modes_steps">\u201cमोड जोड़ें\u201d पर टैप करें और उसकी होम स्क्रीन को अपनी पसंद से लगाएं। आपकी दूसरी होम स्क्रीन वैसी ही रहती है।\nचुनें कि यह अपने-आप कब शुरू हो: तय समय पर, ब्लूटूथ डिवाइस के साथ या वाई-फ़ाई नेटवर्क पर।</string>
+    <string name="guide_glance">तारीख और मौसम</string>
+    <string name="guide_glance_summary">पहले पेज पर सबसे ऊपर</string>
+    <string name="guide_glance_steps">जो देखना चाहते हैं उसे चालू करें, जैसे मौसम, अपॉइंटमेंट, अलार्म या संगीत।\n\u201cमौसम की जगह\u201d पर टैप करें और अपना शहर चुनें।\nस्टाइल, साइज़ और जगह आपकी मर्ज़ी की है।</string>
+    <string name="guide_safe">इसे सुरक्षित रखें</string>
+    <string name="guide_backup">सब कुछ सेव करें</string>
+    <string name="guide_backup_summary">एक फ़ाइल में, खुद या अपने-आप</string>
+    <string name="guide_backup_steps">\u201cबैकअप बनाएं\u201d आपकी होम स्क्रीन, सेटिंग और वॉलपेपर सेव करता है।\n\u201cफ़ोल्डर में बैकअप लें\u201d यह काम खुद करता है और सबसे नए 5 बैकअप रखता है।</string>
+    <string name="guide_new_phone">नए फ़ोन पर जाएं</string>
+    <string name="guide_new_phone_summary">आपकी होम स्क्रीन साथ आती है</string>
+    <string name="guide_new_phone_steps">पुराने फ़ोन पर बैकअप बनाएं और फ़ाइल को नए फ़ोन पर भेजें।\nवहां लॉन्चर इंस्टॉल करें। शुरुआती कदमों में \u201cमेरे पास बैकअप है\u201d पर टैप करें और फ़ाइल चुनें।\nजो ऐप अभी नहीं हैं, उन्हें ग्रे आइकॉन मिलता है। ऐप इंस्टॉल करने के लिए उस पर टैप करें।</string>
+    <string name="guide_earlier">गलती को ठीक करें</string>
+    <string name="guide_earlier_summary">पिछली 20 होम स्क्रीन रखी जाती हैं</string>
+    <string name="guide_earlier_steps">क्या कोई आइकॉन, विजेट या पूरा पेज गायब हो गया? उससे पहले की होम स्क्रीन चुनें।</string>
+    <string name="guide_help">अगर कुछ काम न करे</string>
+    <string name="guide_restricted">Android कोई अनुमति रोक रहा है</string>
+    <string name="guide_restricted_summary">\u201cइस सेटिंग पर पाबंदी लगाई गई है\u201d या ऐसा स्विच जो ग्रे ही रहता है</string>
+    <string name="guide_restricted_steps">एक बार स्विच चालू करने की कोशिश करें, ताकि मैसेज दिखे।\nनीचे दिए बटन से ऐप की जानकारी खोलें। ऊपर तीन बिंदुओं पर टैप करें, फिर \u201cपाबंदी वाली सेटिंग को अनुमति दें\u201d पर टैप करें।\nवापस जाएं और स्विच चालू करें।</string>
+    <string name="guide_no_glass">ग्लास सादा दिखता है</string>
+    <string name="guide_no_glass_summary">यह आपका वॉलपेपर नहीं देख सकता</string>
+    <string name="guide_no_glass_steps">ग्लास वाला पेज बताता है कि कोई अनुमति बाकी तो नहीं है। अनुमति देने के लिए उस पर टैप करें।\nAndroid कभी भी लाइव वॉलपेपर दूसरे ऐप को नहीं दिखाता। इसकी जगह कोई तस्वीर इस्तेमाल करें।</string>
+    <string name="guide_no_dots">आइकॉन पर डॉट नहीं दिखते</string>
+    <string name="guide_no_dots_summary">इन्हें सूचनाओं का ऐक्सेस चाहिए</string>
+    <string name="guide_no_dots_steps">लॉन्चर के लिए सूचनाओं का ऐक्सेस चालू करें।\nअगर सिर्फ़ एक ऐप पर डॉट नहीं दिखते, तो उस ऐप की जानकारी में देखें कि उसे सूचनाएं भेजने की अनुमति है या नहीं।</string>
+    <string name="guide_no_feed">बाईं ओर के पेज पर खबरें नहीं हैं</string>
+    <string name="guide_no_feed_summary">Google तय करता है कि इन्हें कौन दिखा सकता है</string>
+    <string name="guide_no_feed_steps">Google सिर्फ़ फ़ोन के साथ आए लॉन्चर को Discover को होम स्क्रीन के ठीक बगल में दिखाने देता है। इसलिए उसकी जगह Google ऐप खुलता है।\nआप इस पेज के लिए जानकारी वाला पेज या कोई दूसरा ऐप भी चुन सकते हैं।</string>
+    <string name="guide_other_home">पुरानी होम स्क्रीन वापस आ गई</string>
+    <string name="guide_other_home_summary">कोई दूसरा लॉन्चर होम ऐप है</string>
+    <string name="guide_other_home_steps">अपने फ़ोन की सेटिंग में Ultimate Launcher को होम ऐप के रूप में चुनें।</string>
+    <string name="guide_slow">लॉन्चर धीमा है या अटक गया</string>
+    <string name="guide_slow_summary">देखें कि सबसे भारी क्या है</string>
+    <string name="guide_slow_steps">चेक-अप मापता है कि सब कुछ कितना स्मूद चल रहा है और बताता है कि आप क्या बंद कर सकते हैं।\nहैंग होने के बाद, वहां \u201cसमस्या की रिपोर्ट शेयर करें\u201d पर टैप करें। आपके ऐप, फ़ोल्डर और मैसेज इसमें नहीं होते।</string>
+</resources>

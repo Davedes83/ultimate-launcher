@@ -14,6 +14,7 @@ import app.ultimatelauncher.settings.UltimateSettings
 import app.ultimatelauncher.settings.ui.Page
 import app.ultimatelauncher.settings.ui.PageView
 import app.ultimatelauncher.settings.ui.text
+import app.ultimatelauncher.util.AppLanguage
 
 val LocalPages = staticCompositionLocalOf<Pages> { error("Only the settings have pages") }
 
@@ -49,6 +50,7 @@ class Pages(context: Context) {
         put(Route.Backup, backupPage(settings))
         put(Route.Ease, easePage(settings))
         put(Route.Checkup, checkupPage(settings))
+        if (AppLanguage.canChange) put(Route.Language, languagePage(app))
         put(Route.Experiments, experimentsPage(settings))
         put(Route.Guide, guidePage())
     }

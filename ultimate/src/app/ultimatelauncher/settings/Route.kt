@@ -209,6 +209,10 @@ sealed interface Route {
     @Serializable
     data object Checkup : Route
 
+    /** The language of the launcher. */
+    @Serializable
+    data object Language : Route
+
     @Serializable
     data object Experiments : Route
 
@@ -297,6 +301,7 @@ sealed interface Route {
             "other-launcher" to OtherLauncher,
             "easy-to-use" to Ease,
             "check-up" to Checkup,
+            "language" to Language,
             "experiments" to Experiments,
             "about" to About,
             "licenses" to Licenses,

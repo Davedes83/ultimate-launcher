@@ -805,6 +805,8 @@
     <string name="whats_new_earlier">Show earlier changes</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>The launcher speaks fourteen more languages\nGerman, Italian, French, Portuguese, Dutch, Spanish, Russian, Norwegian, Chinese, Japanese, Korean, Indonesian, Hindi and Bengali. It uses the language of your phone. From Android 13, you can choose another one for the launcher alone in the settings, under \u201cLanguage\u201d. If a text sounds odd, please report it on GitHub.</item>
+        <item>Type commands in your language\nThe search understands \u201ctimer 10\u201d, \u201calarm 7:30\u201d or \u201ccall mum\u201d in all of these languages, together with times such as \u201c7h30\u201d or \u201c8 in the evening\u201d. The commands in English still work everywhere.</item>
         <item>Folders inside folders\nPut a folder into another one: drag it there and hold it for a moment, or hold it and tap \u201cMove into a folder\u201d. It opens in the same place, and back brings you to the folder around it. You turn it on under \u201cFolders\u201d.</item>
         <item>Dark icons\nYour icons can get a black background and still look the same: symbols keep their colors, white ones get the color that was behind them. They change together with dark mode, or stay dark all the time. You find it under \u201cIcons\u201d.</item>
         <item>Hide the navigation bar\nThe line or the buttons at the bottom can now disappear from the home screen, and the dock uses the space. A swipe up from the bottom edge brings them back for a moment. You find it under \u201cHome screen\u201d.</item>
@@ -1276,6 +1278,9 @@
     <string name="theme_crystal">Crystal</string>
     <string name="theme_standard">Standard</string>
     <string name="themes_description">Change the whole look with one tap, or save and share your own</string>
+    <string name="language_label">Language</string>
+    <string name="language_summary">The language of the launcher, if you want another one than on your phone</string>
+    <string name="language_phone">Same as the phone</string>
     <string name="look_label">Colors and fonts</string>
     <string name="look_description">Light or dark, the main color, fonts and animations</string>
     <string name="icons_description">Icon packs, shapes and themed icons</string>

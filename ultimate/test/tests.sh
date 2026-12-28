@@ -22,6 +22,8 @@ $A install -r -t "$(ls -t build/outputs/apk/androidTest/baseWithQuickstepUltimat
 home=$($A shell cmd package resolve-activity --brief -c android.intent.category.HOME -a android.intent.action.MAIN < /dev/null | tail -1 | tr -d '\r')
 $A shell cmd package set-home-activity com.google.android.apps.nexuslauncher/.NexusLauncherActivity > /dev/null < /dev/null
 $A shell am force-stop "$P" < /dev/null
+# Names of apps are compared in the language of the emulator
+$A shell "cmd locale set-app-locales $P --user 0 --locales ''" > /dev/null 2>&1 < /dev/null
 # The tests start with a new app. Its old data waits in another folder, where the data of the tests goes afterwards
 data=/data/data/$P keep=/data/local/tmp/ultimate-tests/$(date +%m%d-%H%M%S) folders="files databases shared_prefs"
 as "mkdir -p $keep/old $keep/tests && cd $data && mv $folders $keep/old/" || { echo "FAILED: can't keep the data of the app"; exit 1; }

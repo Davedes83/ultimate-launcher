@@ -290,6 +290,7 @@ private fun NavGraphBuilder.launcherScreens() {
     screen<Route.CopyScreen> { CopyScreenPage(it) }
     page<Route.Ease>()
     page<Route.Checkup>()
+    page<Route.Language>()
     page<Route.Experiments>()
     screen<Route.About> { AboutPage() }
     screen<Route.Licenses> { LicensesPage() }

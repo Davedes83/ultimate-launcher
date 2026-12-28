@@ -38,14 +38,19 @@ import java.util.Calendar
 import java.util.Locale
 import kotlinx.coroutines.launch
 
-/** Turns commands such as "timer 10" or "call mum" into rows at the top of the search. */
+/** Turns commands such as "timer 10" or "call mum" into rows at the top of the search, in every language of [CommandWords]. */
 class CommandSource : SearchSource {
 
     override fun isOn(settings: UltimateSettings) = settings.searchResultCommands.value
 
     override suspend fun find(request: SearchRequest): List<Section> {
         val now = LocalTime.now()
-        val commands = CommandParser.parse(request.query, DateFormat.is24HourFormat(request.launcher), now.hour * 60 + now.minute)
+        val commands = CommandParser.parse(
+            query = request.query,
+            is24Hour = DateFormat.is24HourFormat(request.launcher),
+            nowMinutes = now.hour * 60 + now.minute,
+            words = CommandWords.get(request.launcher),
+        )
         return listOf(Section(Place.COMMANDS, commands.flatMap { createResults(request, it) }), findModes(request), findNumber(request))
     }
 

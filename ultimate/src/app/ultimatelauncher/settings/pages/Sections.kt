@@ -23,6 +23,7 @@ import androidx.compose.material.icons.rounded.Swipe
 import androidx.compose.material.icons.rounded.Timer
 import androidx.compose.material.icons.rounded.Toc
 import androidx.compose.material.icons.rounded.Today
+import androidx.compose.material.icons.rounded.Translate
 import androidx.compose.material.icons.rounded.ViewCarousel
 import androidx.compose.material.icons.rounded.ViewSidebar
 import androidx.compose.material.icons.rounded.Widgets
@@ -35,6 +36,7 @@ import app.ultimatelauncher.settings.asState
 import app.ultimatelauncher.settings.ui.Condition
 import app.ultimatelauncher.settings.ui.Symbol
 import app.ultimatelauncher.settings.ultimateSettings
+import app.ultimatelauncher.util.AppLanguage
 import com.android.launcher3.BuildConfig
 import com.android.launcher3.R
 
@@ -95,6 +97,7 @@ internal object Sections {
     val launcher = SectionGroup(
         R.string.sections_launcher,
         listOf(
+            Section(Route.Language, Symbol(Icons.Rounded.Translate, 45f), R.string.language_label, R.string.language_summary) { AppLanguage.canChange },
             Section(Route.Online, Symbol(Icons.Rounded.Language, 215f), R.string.online_label, R.string.online_summary),
             Section(Route.Backup, Symbol(Icons.Rounded.SettingsBackupRestore, 135f), R.string.backup_and_restore_label, R.string.backup_and_restore_summary),
             Section(Route.Ease, Symbol(Icons.Rounded.Accessibility, 330f), R.string.ease_label, R.string.ease_summary),

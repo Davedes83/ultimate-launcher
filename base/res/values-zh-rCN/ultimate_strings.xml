@@ -1,0 +1,1851 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Texts of Ultimate Launcher's own features -->
+<resources>
+    <!-- Search -->
+    <string name="recent_apps_label">最近用过的应用</string>
+    <string name="recent_apps_usage_access_title">查看所有最近用过的应用</string>
+    <string name="recent_apps_usage_access_subtitle">点按即可开启使用情况访问权限</string>
+    <string name="recent_apps_usage_access_description">没有使用情况访问权限时，只显示从启动器打开的应用</string>
+    <string name="recent_apps_rows">最近用过的应用的行数</string>
+
+    <!-- Gestures -->
+    <string name="gesture_pinch_in">双指捏合</string>
+    <string name="gesture_pinch_out">双指张开</string>
+    <string name="action_home_menu">打开主屏幕菜单</string>
+    <string name="action_launcher_settings">打开启动器设置</string>
+
+    <!-- Home screen scroll effects -->
+    <string name="page_effect_label">滚动效果</string>
+    <string name="page_effect_slide">滑动</string>
+    <string name="page_effect_cube">立方体</string>
+    <string name="page_effect_stack">卡片堆叠</string>
+    <string name="page_effect_zoom">缩放</string>
+    <string name="page_effect_fade">淡入淡出</string>
+    <string name="page_effect_tilt">倾斜</string>
+    <string name="page_effect_flip">翻转</string>
+    <string name="page_effect_wheel">转轮</string>
+    <string name="page_effect_accordion">手风琴</string>
+
+    <!-- App drawer order -->
+    <string name="drawer_sort_label">应用排序方式</string>
+    <string name="drawer_sort_name">名称（A 到 Z）</string>
+    <string name="drawer_sort_name_reversed">名称（Z 到 A）</string>
+    <string name="drawer_sort_most_used">最常使用</string>
+    <string name="drawer_sort_last_installed">最新安装优先</string>
+    <string name="drawer_sort_last_updated">最近更新</string>
+    <string name="drawer_sort_usage_access_description">开启使用情况访问权限，即可按每个应用的使用时长排序。在此之前，您最常从启动器打开的应用排在最前面。</string>
+
+    <!-- Animations -->
+    <string name="animations_label">动画</string>
+    <string name="animation_speed_label">动画速度</string>
+    <string name="animation_speed_very_fast">非常快</string>
+    <string name="animation_speed_fast">快</string>
+    <string name="animation_speed_normal">正常</string>
+    <string name="animation_speed_slow">慢</string>
+    <string name="animation_speed_very_slow">非常慢</string>
+
+    <!-- Settings home -->
+    <string name="usage_access_label">使用情况访问权限</string>
+    <string name="crash_notifications_tip">点按即可允许通知，以便了解新版本，并在启动器崩溃时收到报告</string>
+
+    <!-- Usage access steps -->
+    <string name="usage_access_reason">有了使用情况访问权限，搜索可以显示您最近用过的所有应用，应用抽屉也可以按最常使用排序。这些信息只保留在您的手机上。</string>
+    <string name="usage_access_on">使用情况访问权限已开启。您现在可以返回了。</string>
+    <string name="usage_access_step_switch">开启使用情况访问权限</string>
+    <string name="usage_access_step_switch_description">在下一个屏幕上点按开关</string>
+    <string name="usage_access_blocked">如果 Android 提示访问被拒绝</string>
+    <string name="usage_access_step_app_info">1. 打开应用信息</string>
+    <string name="usage_access_step_app_info_description">点按右上角的三个点，然后点按\u201c允许受限制的设置\u201d。您试过一次开关后，三个点才会出现。</string>
+    <string name="usage_access_step_retry">2. 再试一次开关</string>
+    <string name="usage_access_step_retry_description">现在可以使用了，而且您只需操作这一次</string>
+
+    <!-- Widget popups -->
+    <string name="action_widget">显示微件</string>
+    <string name="action_widget_named">显示微件：%1$s</string>
+    <string name="pick_widget">选择微件</string>
+    <string name="widget_size_in_cells">%1$d \u00d7 %2$d</string>
+    <string name="show_widget_not_found">此微件已不可用</string>
+
+    <!-- Info page -->
+    <string name="action_info_page">打开信息页</string>
+    <string name="info_page_alarm">下一个闹钟</string>
+    <string name="info_page_no_alarm">未设置闹钟</string>
+    <string name="info_page_battery">电池电量 %1$d%%</string>
+    <string name="info_page_battery_details">%1$s，%2$d \u00b0C</string>
+    <string name="info_page_charging">正在充电</string>
+    <string name="info_page_charged">已充满电</string>
+    <string name="info_page_not_charging">未充电</string>
+    <string name="info_page_storage">存储空间</string>
+    <string name="info_page_memory">内存</string>
+    <string name="info_page_free">可用 %1$s，共 %2$s</string>
+    <string name="info_page_screen_time">今天的屏幕使用时间：%1$s</string>
+    <plurals name="info_page_opens">
+        <item quantity="other">打开应用 %d 次</item>
+    </plurals>
+    <string name="info_page_screen_time_off">今天的屏幕使用时间</string>
+    <string name="info_page_screen_time_off_description">点按即可授予使用情况访问权限。这些信息只保留在您的手机上。</string>
+    <string name="duration_minutes">%1$d 分钟</string>
+    <string name="duration_hours_minutes">%1$d 小时 %2$d 分钟</string>
+
+    <!-- Notifications widget -->
+    <string name="notifications_widget_label">通知</string>
+    <string name="notifications_widget_description">在主屏幕上显示您的最新通知。点按某条通知即可打开。</string>
+    <string name="notifications_widget_empty">没有通知</string>
+    <string name="notifications_widget_no_access">点按即可允许访问通知</string>
+    <string name="notifications_widget_dismiss">关闭</string>
+
+    <!-- Widgets in folders -->
+    <string name="folder_widget_label">微件</string>
+    <string name="folder_widget_description">选择与打开的文件夹一起显示的微件</string>
+    <string name="folder_widget_remove">不显示微件</string>
+
+    <!-- The menu of a widget -->
+    <string name="widget_edit">编辑</string>
+
+    <!-- Widget stacks -->
+    <string name="recent_wallpaper">最近的壁纸 %1$d</string>
+    <string name="wallpaper_error">您的手机不允许使用其他壁纸</string>
+    <string name="stack_widgets">堆叠微件</string>
+    <string name="stack_widgets_settings">此微件会再次询问设置，以便放入堆叠</string>
+    <string name="widget_stack_label">微件堆叠</string>
+    <string name="widget_stack_description">在同一位置放置多个微件。左右滑动即可切换。</string>
+    <string name="widget_stack_empty">点按即可添加微件</string>
+    <string name="widget_stack_widgets">微件</string>
+    <string name="widget_stack_add">添加微件</string>
+    <string name="widget_stack_add_description">同一位置可以放置任意数量的微件</string>
+    <string name="widget_stack_remove">移除\u201c%1$s\u201d</string>
+    <string name="widget_stack_rotation">自动切换微件</string>
+    <string name="widget_stack_rotation_description">不滑动时，何时显示下一个微件</string>
+    <string name="widget_stack_rotation_off">从不</string>
+    <string name="widget_stack_rotation_on_return">每次返回主屏幕时</string>
+    <string name="widget_stack_rotation_timer">每 30 秒</string>
+    <string name="widget_stack_position">第 %1$d 个微件，共 %2$d 个</string>
+    <string name="widget_stack_next">下一个微件</string>
+    <string name="widget_stack_previous">上一个微件</string>
+    <string name="widget_stack_edit">编辑堆叠</string>
+    <string name="widget_not_available">此微件已不可用</string>
+
+    <!-- App drawer tabs, letters and categories -->
+    <string name="drawer_navigation_heading">查找应用</string>
+    <string name="drawer_pages_label">左右翻页</string>
+    <string name="drawer_pages_description">左右滑动逐页浏览，而不是上下滚动</string>
+    <string name="drawer_tabs_label">以标签页显示文件夹</string>
+    <string name="drawer_tabs_description">应用抽屉的文件夹或类别会变成底部的标签页。左右滑动即可切换标签页。</string>
+    <string name="drawer_tab_all">全部</string>
+    <string name="drawer_letters_label">边缘字母</string>
+    <string name="drawer_letters_description">用拇指滑过字母，即可在应用之间快速跳转。应用按名称排序时可用。</string>
+    <string name="drawer_folders_by_category">将应用整理到文件夹</string>
+    <string name="drawer_folders_by_category_description">为每个类别创建一个文件夹。之后您可以更改这些文件夹。</string>
+    <string name="drawer_folders_by_category_confirmation">尚未放入文件夹的应用会按类别整理。整个过程在您的手机上完成。您自己的文件夹保持不变。</string>
+    <plurals name="drawer_folders_by_category_done">
+        <item quantity="other">已整理 %d 个应用</item>
+    </plurals>
+
+    <!-- The layouts of the app drawer -->
+    <string name="drawer_search_place">位置</string>
+    <string name="drawer_search_bottom">底部小搜索栏</string>
+    <string name="drawer_search_top">顶部</string>
+    <string name="drawer_search_hidden">隐藏</string>
+    <string name="drawer_search_like_dock">与 Dock 栏相同的图标</string>
+    <string name="drawer_search_like_dock_description">显示 Dock 栏搜索栏的徽标和按钮</string>
+    <string name="drawer_search_finds">搜索范围</string>
+    <string name="drawer_layout_label">布局</string>
+    <string name="drawer_layout_list">所有应用</string>
+    <string name="drawer_layout_categories">类别</string>
+    <string name="drawer_folder">文件夹</string>
+    <string name="drawer_folder_apps">选择应用</string>
+    <string name="drawer_folder_choice">要放入应用抽屉的哪些文件夹？</string>
+    <string name="drawer_folder_to_home">添加到主屏幕</string>
+    <string name="drawer_folder_on_home">该文件夹已在主屏幕上</string>
+    <string name="category_label">类别</string>
+    <string name="category_choice">要放在应用抽屉的什么位置？</string>
+    <string name="categories_label">各类别中的应用</string>
+    <string name="categories_reset">撤消我的更改</string>
+    <string name="category_automatic">新应用会自动归类。整个过程在您的手机上完成，不会向任何地方发送内容。</string>
+    <string name="categories_per_row">每行类别数</string>
+    <string name="category_new_label">显示新应用</string>
+    <string name="category_new_description">您在过去 30 天内安装的应用会在顶部显示为单独的磁贴。</string>
+    <string name="category_new">新应用</string>
+    <string name="category_social">社交</string>
+    <string name="category_work">工作和笔记</string>
+    <string name="category_photos">照片</string>
+    <string name="category_video">视频</string>
+    <string name="category_music">音乐和音频</string>
+    <string name="category_games">游戏</string>
+    <string name="category_money">金融</string>
+    <string name="category_shopping">购物和美食</string>
+    <string name="category_travel">出行</string>
+    <string name="category_health">健康和运动</string>
+    <string name="category_reading">新闻和图书</string>
+    <string name="category_learning">学习</string>
+    <string name="category_home">居家和家庭</string>
+    <string name="category_tools">工具</string>
+    <string name="category_other">其他</string>
+    <string name="all_on_home_label">不使用应用抽屉</string>
+    <string name="all_on_home_description">将所有应用放到主屏幕上，每个类别一个文件夹。向上滑动会打开搜索。关闭此选项后，您平常的主屏幕就会恢复。</string>
+
+    <!-- Nicknames -->
+    <string name="app_nicknames_label">搜索昵称</string>
+    <string name="app_nicknames_example">例如：ff, 浏览器</string>
+
+    <!-- Earlier layouts and scheduled backups -->
+    <string name="layout_history_label">以前的主屏幕</string>
+    <string name="layout_history_subtitle">将主屏幕恢复到更改之前的样子</string>
+    <string name="layout_history_description">每次更改图标、微件或文件夹时，都会在这部手机上保存一份副本。系统会保留最新的 20 份。</string>
+    <string name="layout_history_empty">尚未保存任何内容。您做出更改并离开主屏幕几秒后，就会保存一份副本。</string>
+    <string name="layout_history_before_restore">在恢复备份前保存</string>
+    <string name="layout_history_before_delete">在删除页面前保存</string>
+    <string name="backup_create_description">将主屏幕、设置和壁纸保存到一个文件中</string>
+    <string name="backup_restore_description">从此启动器的文件恢复</string>
+    <string name="backup_unreadable">此文件中没有启动器可以读取的备份</string>
+    <string name="other_launcher_restore">从其他启动器恢复</string>
+    <string name="other_launcher_restore_description">从 One UI、Nova Launcher 等启动器导入您的主屏幕</string>
+    <string name="other_launcher_from_backup">从备份文件导入</string>
+    <string name="other_launcher_create">在您的其他启动器中创建备份</string>
+    <string name="other_launcher_create_description">在其设置中查找\u201c备份\u201d或\u201c导出\u201d，然后将文件保存到这部手机上。</string>
+    <string name="other_launcher_choose">选择备份</string>
+    <string name="other_launcher_choose_description">您可以先查看其中的内容，再做任何更改。</string>
+    <string name="other_launcher_what">导入您的页面、文件夹、微件和 Dock 栏。您在这里的设置保持不变。</string>
+    <string name="other_launcher_works_with">支持的启动器</string>
+    <string name="other_launcher_nova">如果图标包在这部手机上，也会一并沿用</string>
+    <string name="other_launcher_others">基于 Android 原生启动器的启动器</string>
+    <string name="other_launcher_others_description">许多启动器以相同方式保存主屏幕。您可以直接试试自己的文件。如果无法读取，不会有任何更改。</string>
+
+    <!-- Copying the home screen of another launcher from the screen. For example: Copy from One UI Home -->
+    <string name="copy_screen_title">从 %1$s 复制</string>
+    <string name="copy_screen_from">从这部手机上的启动器复制</string>
+    <string name="copy_screen_from_description">按现在的样子复制它的主屏幕。您不需要备份。</string>
+    <!-- The name in the accessibility settings of the phone -->
+    <string name="copy_screen_label">复制主屏幕</string>
+    <string name="copy_screen_service_description">读取一次其他启动器的主屏幕，以便 Ultimate Launcher 进行复制。它会自动翻页并打开文件夹。\n\n只有在您于 Ultimate Launcher 的\u201c从其他启动器恢复\u201d中选择启动器后，它才会运行。完成后会立即自行关闭。它读取的内容只保留在您的手机上。</string>
+    <string name="copy_screen_steps">工作方式</string>
+    <string name="copy_screen_step_access">1. 开启访问权限</string>
+    <!-- %1$s is the name in the accessibility settings -->
+    <string name="copy_screen_step_access_description">Android 会打开无障碍设置。请在其中选择\u201c%1$s\u201d并将其开启。在三星手机上，它位于\u201c已安装的应用\u201d下。</string>
+    <string name="copy_screen_step_wait">2. 稍等片刻</string>
+    <string name="copy_screen_step_wait_description">%1$s 会打开，并自动翻页和打开文件夹。完成之前请勿触摸屏幕。</string>
+    <string name="copy_screen_step_check">3. 查看找到的内容</string>
+    <string name="copy_screen_step_check_description">在您点按\u201c恢复\u201d之前，不会有任何更改。访问权限会自行关闭。</string>
+    <string name="copy_screen_private">系统会复制应用、文件夹、微件和 Dock 栏，但不会复制联系人或网站的快捷方式。所有内容都保留在这部手机上。</string>
+    <string name="copy_screen_start">打开无障碍设置</string>
+    <string name="copy_screen_running">正在复制 %1$s</string>
+    <string name="copy_screen_wait">请勿触摸屏幕</string>
+    <string name="copy_screen_stop">停止</string>
+    <string name="copy_screen_stopped">您已停止操作，因此没有从 %1$s 复制任何内容。</string>
+    <string name="copy_screen_nothing">无法从 %1$s 读取任何内容。请重试，并在此期间不要触摸屏幕。</string>
+    <string name="copy_screen_missing">如果缺少内容</string>
+    <string name="copy_screen_report">分享报告</string>
+    <string name="copy_screen_report_description">一段文字，包含该主屏幕上各项内容的名称和位置。其中不含微件显示的任何内容。</string>
+    <string name="backup_part_home">主屏幕和设置</string>
+    <string name="backup_part_home_description">还包括您的模式、主题、文件夹、自选图标和字体</string>
+    <string name="backup_live_wallpaper">无法保存其他应用的动态壁纸</string>
+    <string name="backup_wallpaper_access">启动器还无法查看您的壁纸</string>
+    <string name="backup_wallpaper_access_description">因此无法保存壁纸。Android 只向拥有所有文件访问权限的应用显示壁纸。</string>
+    <string name="backup_private">备份会显示您使用哪些应用，因此请只分享给您信任的人。</string>
+    <string name="backup_save">保存到文件</string>
+    <string name="backup_share">分享</string>
+    <string name="backup_unknown_time">备份</string>
+    <!-- For example: Home screen of Nova Launcher -->
+    <string name="backup_from">%1$s 的主屏幕</string>
+    <string name="backup_from_other">其他启动器的主屏幕</string>
+    <!-- For example: Pixel 9, version 0.16.0 -->
+    <string name="backup_origin">%1$s，版本 %2$s</string>
+    <string name="backup_part_other">主屏幕</string>
+    <string name="backup_part_other_description">页面、文件夹、微件和 Dock 栏。您的设置保持不变。</string>
+    <string name="backup_without_wallpaper">此备份不含壁纸</string>
+    <string name="backup_restore_undo">启动器会重新启动。您当前的主屏幕会先保存到\u201c以前的主屏幕\u201d下。</string>
+    <string name="backup_restoring">正在恢复\u2026</string>
+    <string name="backup_too_new">此备份来自更新版本的启动器。请先更新启动器。</string>
+    <string name="backup_missing_apps_description">会在原位置留下灰色图标。点按图标即可安装应用。</string>
+    <plurals name="backup_missing_apps">
+        <item quantity="other">有 %d 个应用不在这部手机上</item>
+    </plurals>
+    <plurals name="backup_pages">
+        <item quantity="other">%d 个页面</item>
+    </plurals>
+    <plurals name="backup_apps">
+        <item quantity="other">%d 个应用</item>
+    </plurals>
+    <plurals name="backup_folders">
+        <item quantity="other">%d 个文件夹</item>
+    </plurals>
+    <plurals name="backup_widgets">
+        <item quantity="other">%d 个微件</item>
+    </plurals>
+    <plurals name="widget_stack_missing">
+        <item quantity="other">备份中有 %d 个微件缺失</item>
+    </plurals>
+    <string name="widget_stack_missing_description">启动器需要您在 Android 询问时同意，才能添加这些微件。</string>
+    <string name="widget_stack_missing_add">添加</string>
+    <string name="scheduled_backup_heading">自动备份</string>
+    <string name="scheduled_backup_label">备份到文件夹</string>
+    <string name="scheduled_backup_description">自动保存所有内容，让您始终拥有最新的备份</string>
+    <string name="scheduled_backup_off">关闭</string>
+    <string name="scheduled_backup_daily">每天</string>
+    <string name="scheduled_backup_weekly">每周</string>
+    <string name="scheduled_backup_folder">文件夹</string>
+    <string name="scheduled_backup_no_folder">点按即可选择备份的保存位置</string>
+    <string name="scheduled_backup_folder_lost">启动器无法再使用此文件夹。点按即可重新选择。</string>
+    <string name="scheduled_backup_now">立即备份</string>
+    <string name="scheduled_backup_running">正在备份\u2026</string>
+    <string name="scheduled_backup_last">上次备份：%1$s。系统会保留最新的 5 份。</string>
+    <string name="scheduled_backup_never">尚无备份。系统会保留最新的 5 份。</string>
+    <string name="scheduled_backup_failed">无法保存备份</string>
+
+    <!-- Modes -->
+    <string name="modes_label">模式</string>
+    <string name="modes_summary">为工作、居家、驾车等场景设置不同的主屏幕</string>
+    <string name="modes_description">每个模式都有自己的图标、微件、文件夹和 Dock 栏。如果同时符合多个模式，则使用列表中的第一个。拖动即可更改顺序。</string>
+    <string name="modes_edit">设置模式</string>
+    <string name="mode_first_name">正常</string>
+    <string name="mode_add">添加模式</string>
+    <string name="mode_add_copy">复制此主屏幕</string>
+    <string name="mode_add_empty">仅 Dock 栏</string>
+    <string name="mode_name">名称</string>
+    <string name="mode_in_use">正在使用</string>
+    <string name="mode_by_hand">由您手动切换</string>
+    <string name="mode_use_now">立即使用此模式</string>
+    <string name="mode_wallpaper">壁纸</string>
+    <string name="mode_wallpaper_description">您平常的壁纸。点按即可为此模式选择图片。</string>
+    <string name="mode_wallpaper_description_needed">另一个模式有自己的图片。请在这里也选择一张，否则切换到此模式时，那张图片会保留。</string>
+    <string name="mode_wallpaper_set">此模式有自己的图片。点按即可更改。</string>
+    <string name="mode_wallpaper_set_needs_others">此模式有自己的图片。请也为其他模式选择图片，否则退出此模式时，这张图片会保留。</string>
+    <string name="mode_wallpaper_failed">无法使用此图片</string>
+    <string name="mode_automatic">自动切换</string>
+    <string name="mode_automatic_description">满足其中一项即可。您查看主屏幕时，启动器会进行检查；如果都不再符合，就会返回之前的模式。</string>
+    <string name="mode_time">在设定的时间</string>
+    <string name="mode_time_description">例如工作日 9 点到 17 点</string>
+    <string name="mode_time_start">开始时间</string>
+    <string name="mode_time_end">结束时间</string>
+    <string name="mode_bluetooth">连接蓝牙设备时</string>
+    <string name="mode_bluetooth_description">例如您的汽车或耳机。请先连接设备，然后点按此处。</string>
+    <string name="mode_bluetooth_none">目前没有连接汽车、耳机或音箱。请连接设备，然后返回。</string>
+    <string name="mode_wifi">连接 WLAN 网络时</string>
+    <string name="mode_wifi_description">点按即可使用您当前连接的网络。Android 会请求位置信息权限，因为只有这样才能提供网络名称。</string>
+    <string name="mode_wifi_unknown">找不到网络名称。请检查 WLAN 是否已连接以及位置信息是否已开启。</string>
+    <string name="mode_wifi_no_permission">这需要访问您的确切位置。启动器只用它来读取 WLAN 网络的名称。</string>
+    <string name="mode_trigger_remove">移除</string>
+    <string name="mode_delete">删除此模式</string>
+    <string name="mode_delete_confirmation">\u201c%1$s\u201d的主屏幕将会丢失。</string>
+    <string name="action_switch_mode">切换模式</string>
+
+    <!-- Reach mode -->
+    <string name="action_reach_mode">下移主屏幕（单手模式）</string>
+
+    <!-- Commands in the search -->
+    <string name="commands_label">命令和单位换算</string>
+    <string name="commands_description">输入\u201c倒计时 10\u201d、\u201c闹钟 7:30\u201d、\u201c打电话给妈妈\u201d、\u201c发短信给妈妈 你好\u201d、\u201c导航到机场\u201d、\u201c卸载\u201d或\u201c应用信息\u201d加应用名称、模式名称，或\u201c10 km in mi\u201d</string>
+    <string name="command_timer">启动计时器：%1$s</string>
+    <string name="command_timers">显示计时器</string>
+    <string name="command_timers_hint">或者输入时长，例如\u201c倒计时 10\u201d</string>
+    <string name="command_alarm">设置闹钟：%1$s</string>
+    <string name="command_alarms">显示闹钟</string>
+    <string name="command_alarms_hint">或者输入时间，例如\u201c闹钟 7:30\u201d</string>
+    <string name="command_call">致电 %1$s</string>
+    <string name="command_text">发短信给 %1$s</string>
+    <string name="command_contacts_permission">允许访问联系人</string>
+    <string name="command_contacts_permission_hint">在搜索设置中开启\u201c联系人\u201d，即可在这里使用姓名</string>
+    <string name="command_navigate">导航到 %1$s</string>
+    <string name="command_app_info">应用信息：%1$s</string>
+    <string name="command_uninstall">卸载 %1$s</string>
+    <string name="command_mode">切换到\u201c%1$s\u201d</string>
+
+    <!-- App care -->
+    <string name="app_care_label">应用关怀</string>
+    <string name="app_care_summary">打开某些应用前先停顿，找出您不用的应用</string>
+    <string name="speed_bumps_label">减速带</string>
+    <string name="speed_bumps_description">这些应用会在短暂停顿后打开，停顿时会显示您今天使用了多久。之后 5 分钟内，它们会立即打开。从通知打开的应用没有停顿。</string>
+    <string name="speed_bumps_apps">需要停顿的应用</string>
+    <string name="speed_bumps_none">点按即可选择应用</string>
+    <plurals name="speed_bumps_count">
+        <item quantity="other">%1$d 个应用</item>
+    </plurals>
+    <string name="speed_bumps_pause">停顿时长</string>
+    <plurals name="speed_bumps_seconds">
+        <item quantity="other">%1$d 秒</item>
+    </plurals>
+    <string name="speed_bump_title">要打开 %1$s 吗？</string>
+    <string name="speed_bump_text">先深呼吸一下。</string>
+    <string name="speed_bump_not_used">您今天还没有打开过它。</string>
+    <plurals name="speed_bump_usage">
+        <item quantity="other">您今天打开了 %1$d 次，共 %2$s。</item>
+    </plurals>
+    <string name="speed_bump_less_than_minute">不到一分钟</string>
+    <string name="speed_bump_minutes">%1$d 分钟</string>
+    <string name="speed_bump_hours">%1$d 小时 %2$d 分钟</string>
+    <string name="speed_bump_open">打开</string>
+    <string name="speed_bump_open_in">%1$d 秒后可打开</string>
+    <string name="speed_bump_cancel">以后再说</string>
+    <string name="app_janitor_label">应用清理</string>
+    <string name="app_janitor_open">查找可移除的应用</string>
+    <string name="app_janitor_summary">您很久没有使用的应用，以及占用空间最大的应用</string>
+    <string name="app_janitor_access">授予使用情况访问权限</string>
+    <string name="app_janitor_access_description">只有这样，Android 才会告知您上次使用应用的时间及其大小。任何信息都不会离开您的手机。</string>
+    <string name="app_janitor_none">没有您可以卸载的应用。</string>
+    <string name="app_janitor_all_used">这些应用都是您在过去 %1$d 天内使用或安装过的。</string>
+    <plurals name="app_janitor_unused">
+        <item quantity="other">%1$d 个应用已有 %2$d 天未使用，共占用 %3$s。</item>
+    </plurals>
+    <string name="app_janitor_by_use">最久未使用</string>
+    <string name="app_janitor_by_size">占用空间最大</string>
+    <string name="app_janitor_last_used">上次使用：%1$s</string>
+    <string name="app_janitor_never_used">据 Android 的记录，从未使用过</string>
+
+    <!-- Add-ons -->
+    <!-- Internet -->
+    <string name="online_label">互联网</string>
+    <string name="online_summary">天气、汇率、网络建议和新版本</string>
+    <string name="online_switch">使用互联网</string>
+    <string name="online_description">启动器只会为您在这里看到的功能联网。关闭此选项后，它绝不会联网。</string>
+    <string name="online_needed">互联网访问已在启动器设置中关闭</string>
+    <string name="online_exchange_rates">汇率</string>
+    <string name="online_exchange_rates_description">在搜索中输入\u201c45 usd\u201d或\u201c45 usd in eur\u201d。欧洲中央银行汇率由 frankfurter.dev 提供。</string>
+    <string name="online_suggestions_description">搜索引擎会收到您在搜索中输入的内容</string>
+    <string name="online_search_engine">搜索引擎</string>
+    <string name="online_loading">正在加载\u2026</string>
+    <string name="online_no_connection">没有连接</string>
+    <string name="updates_label">新版本</string>
+    <string name="updates_description">每天向 GitHub 查询一次，有新版本时显示通知</string>
+    <!-- %1$s is a version like 1.0.2 -->
+    <string name="updates_ready">Ultimate Launcher %1$s 已推出</string>
+    <string name="updates_ready_description">点按即可查看新功能并下载</string>
+    <string name="updates_check">检查新版本</string>
+    <string name="updates_checking">正在检查\u2026</string>
+    <string name="updates_none">您使用的是最新版本</string>
+    <string name="online_try_again">点按即可重试</string>
+    <string name="online_old_add_on">不再需要 Ultimate Online</string>
+    <string name="online_old_add_on_description">启动器现在可以自行完成这些工作。点按即可卸载该应用。</string>
+    <string name="add_ons_label">插件</string>
+    <string name="add_ons_description">已开启的插件会收到您在搜索中输入的所有内容。请只开启您信任的应用。</string>
+
+    <!-- Weather -->
+    <string name="weather_label">天气</string>
+    <string name="weather_choose_place">选择天气地点</string>
+    <string name="weather_choose_place_description">这样天气也会显示在主屏幕上</string>
+    <string name="weather_now">%1$s，%2$s</string>
+    <string name="weather_in_place">%1$s：%2$s</string>
+    <string name="weather_high_low">最高 %1$s，最低 %2$s</string>
+    <string name="weather_feels_like">体感温度 %1$s</string>
+    <string name="weather_wind_humidity">风速 %1$s，湿度 %2$d%%</string>
+    <string name="weather_sun">日出 %1$s，日落 %2$s</string>
+    <string name="weather_updated">更新时间：%1$s</string>
+    <string name="weather_kmh">%1$d 公里/小时</string>
+    <string name="weather_mph">%1$d 英里/小时</string>
+    <string name="weather_percent">%1$d%%</string>
+    <string name="weather_today">今天</string>
+    <string name="weather_next_hours">未来几小时</string>
+    <string name="weather_next_days">未来几天</string>
+    <string name="weather_place">地点</string>
+    <string name="weather_use_location">使用我的位置</string>
+    <string name="weather_use_location_description">天气会随您的位置更新。只使用大致位置。</string>
+    <string name="weather_my_location">我的位置</string>
+    <string name="weather_location_failed">找不到您的位置。请检查位置信息是否已开启，或在下方输入您所在的城镇。</string>
+    <string name="weather_location_denied">如果不授予位置信息权限，请在下方输入您所在的城镇</string>
+    <string name="weather_town">城镇或城市</string>
+    <string name="weather_search">搜索</string>
+    <string name="weather_no_places">找不到使用此名称的地点</string>
+    <string name="weather_show_at_home">在主屏幕上显示</string>
+    <string name="weather_show_at_home_description">显示在\u201c资讯一览\u201d的日期下方</string>
+    <string name="weather_remove_place">移除\u201c%1$s\u201d</string>
+    <string name="weather_use_place">将 %1$s 用作天气地点</string>
+    <string name="weather_use_place_description">替换您之前选择的地点</string>
+    <string name="weather_source">天气由 %1$s 提供。该服务会收到地点的坐标，精度约为一公里。</string>
+    <string name="weather_service">天气服务</string>
+    <string name="weather_service_label">天气来源</string>
+    <!-- For example: Open-Meteo (free, no key) -->
+    <string name="weather_service_free">%1$s（免费，无需密钥）</string>
+    <string name="weather_key">您的 API 密钥</string>
+    <string name="weather_key_of">您的 %1$s 密钥</string>
+    <string name="weather_key_missing">点按即可添加。在此之前，天气由 Open-Meteo 提供。</string>
+    <string name="weather_key_hint">从您的账号中复制 API 密钥并粘贴到这里。新密钥可能需要几个小时才能生效。</string>
+    <string name="weather_get_key">获取密钥</string>
+    <string name="weather_get_key_description">打开 %1$s 的网站</string>
+    <string name="weather_key_private">您的密钥保留在这部手机上，只会发送给 %1$s，不会包含在备份中。</string>
+    <string name="weather_wrong_key">%1$s 不接受您的密钥，或者您的套餐不包含此功能。新密钥可能需要几个小时才能生效。</string>
+    <string name="weather_limit">您在 %1$s 的套餐额度目前已用完</string>
+    <string name="weather_unknown_answer">%1$s 目前没有此地点的天气</string>
+    <string name="weather_clear">晴</string>
+    <string name="weather_partly_cloudy">局部多云</string>
+    <string name="weather_cloudy">多云</string>
+    <string name="weather_fog">雾</string>
+    <string name="weather_haze">霾</string>
+    <string name="weather_drizzle">毛毛雨</string>
+    <string name="weather_rain">雨</string>
+    <string name="weather_snow">雪</string>
+    <string name="weather_thunder">雷暴</string>
+
+    <!-- Crash reports -->
+    <string name="crash_channel">崩溃</string>
+    <string name="crash_title">启动器已停止运行</string>
+    <string name="crash_text">点按即可分享报告。未经您操作，不会发送任何内容。</string>
+    <string name="crash_heading">上次崩溃</string>
+    <string name="crash_description">报告包含版本、您的手机型号以及代码中的位置。在您分享之前，它只保留在您的手机上。</string>
+    <string name="crash_report_share">分享崩溃报告</string>
+    <string name="crash_report_delete">删除崩溃报告</string>
+    <string name="trouble_title">启动器没有响应</string>
+    <string name="trouble_heading">如果出现问题</string>
+    <string name="trouble_share">分享问题报告</string>
+    <string name="trouble_share_description">适用于启动器卡住后，或主屏幕没有恢复时</string>
+    <string name="trouble_footer">报告说明启动器何时、在何处卡住或停止运行，并包含其版本、您的手机型号和您选择的外观。其中不含您的应用、文件夹和消息，未经您操作不会发送任何内容。</string>
+    <string name="currency_from">%1$s（%2$s 的汇率）</string>
+
+    <!-- First use -->
+    <string name="ultimate_onboarding_welcome">欢迎使用 Ultimate Launcher</string>
+    <string name="ultimate_onboarding_swipe_up">从底部边缘向上滑动可进行搜索，从其他任何位置向上滑动可查看所有应用</string>
+    <string name="ultimate_onboarding_settings">设置 Ultimate Launcher</string>
+    <string name="ultimate_default_launcher_tip">点按即可将 Ultimate Launcher 设为主屏幕应用</string>
+
+    <!-- Big icons and folders -->
+    <string name="item_size">大小</string>
+    <string name="item_size_normal">正常</string>
+    <string name="item_size_wide">宽</string>
+    <string name="item_size_tall">高</string>
+    <string name="item_size_large">大</string>
+    <string name="item_size_no_room">这里没有足够的空间放置此大小。请先在此页面上腾出一些空间。</string>
+    <string name="item_size_shortcuts">显示快捷方式</string>
+    <string name="item_size_shortcuts_description">可在图标上直接点按的应用操作</string>
+
+    <string name="item_size_menu_description">放大图标</string>
+    <string name="item_size_sheet_description">它在主屏幕上占用的空间</string>
+
+    <!-- App pairs -->
+    <string name="app_pair_create">应用对</string>
+    <string name="app_pair_menu_description">将两个应用放入一个图标，以分屏模式打开</string>
+    <string name="app_pair_pick">选择第二个应用</string>
+    <string name="app_pair_same_app">请从您的个人资料中选择其他应用</string>
+    <string name="app_pair_no_split">您的手机未能以分屏模式打开这些应用</string>
+
+    <!-- Folder styles -->
+    <string name="folder_style">图标样式</string>
+    <string name="folder_style_grid">4 格网格</string>
+    <string name="folder_style_grid_nine">9 格网格</string>
+    <string name="folder_style_hero">一个大应用</string>
+    <string name="folder_style_honeycomb">蜂窝</string>
+    <string name="folder_style_diamond">菱形</string>
+    <string name="folder_style_stack">堆叠</string>
+    <string name="folder_style_fan">扇形</string>
+
+    <string name="open_folder_style">文件夹打开方式</string>
+    <string name="open_folder_grid">网格</string>
+    <string name="open_folder_circle">圆形</string>
+    <string name="open_folder_arc">拇指弧形</string>
+    <string name="open_folder_edit">编辑文件夹</string>
+
+    <!-- Video wallpaper -->
+    <string name="dim_wallpaper">深色模式下调暗壁纸</string>
+    <string name="dim_wallpaper_description">如果您的手机已有此功能，请关闭其中一项</string>
+    <string name="soft_wallpaper">模糊壁纸</string>
+    <string name="soft_wallpaper_description">柔化主屏幕壁纸，让图标和文字更醒目</string>
+    <string name="soft_wallpaper_strength">模糊程度</string>
+    <string name="soft_wallpaper_strength_description">壁纸的柔化程度</string>
+    <string name="soft_wallpaper_access">启动器还无法查看您的壁纸</string>
+    <string name="soft_wallpaper_access_description">因此无法将其模糊。Android 只向拥有所有文件访问权限的应用显示壁纸。</string>
+    <string name="soft_wallpaper_live">Android 不会向其他应用显示动态壁纸，因此无法模糊您的壁纸。使用图片则可以。</string>
+    <string name="video_wallpaper_label">视频壁纸</string>
+    <string name="video_wallpaper_modes">有自己图片的模式会取代视频。该模式结束后，您会看到视频的第一帧。点按\u201c设为壁纸\u201d即可重新播放。</string>
+    <string name="video_wallpaper_choose">选择视频</string>
+    <string name="video_wallpaper_choose_other">选择其他视频</string>
+    <string name="video_wallpaper_copying">正在复制视频\u2026</string>
+    <string name="video_wallpaper_set">设为壁纸</string>
+    <string name="video_wallpaper_in_use">正在使用。选择其他壁纸即可将其关闭。</string>
+    <string name="video_wallpaper_play">播放</string>
+    <string name="video_wallpaper_loop">循环播放</string>
+    <string name="video_wallpaper_once">每次显示主屏幕时播放一次</string>
+    <string name="video_wallpaper_save_power">在省电模式下停止</string>
+    <string name="video_wallpaper_save_power_description">省电模式开启时显示静态图片</string>
+    <string name="video_wallpaper_not_playable">无法播放此视频</string>
+    <string name="video_wallpaper_no_space">可用空间不足，无法使用此视频</string>
+    <string name="video_wallpaper_not_supported">您的手机不支持动态壁纸</string>
+
+    <!-- Glass -->
+    <string name="glass_label">玻璃</string>
+    <string name="glass_none">无玻璃</string>
+    <string name="glass_clear">透明</string>
+    <string name="glass_frosted">磨砂玻璃</string>
+    <string name="glass_liquid">液态玻璃</string>
+    <string name="glass_tone">浅色或深色</string>
+    <string name="glass_tone_auto">跟随主题</string>
+    <string name="glass_tone_light">浅色</string>
+    <string name="glass_tone_dark">深色</string>
+    <string name="glass_transparency">透明度</string>
+    <string name="glass_replaces_background">移除微件自带的背景</string>
+    <string name="glass_replaces_background_description">否则玻璃会位于其背后</string>
+    <string name="glass_access">玻璃还无法查看您的壁纸</string>
+    <string name="glass_access_description">因此无法将其模糊或弯曲。Android 只向拥有所有文件访问权限的应用显示壁纸。</string>
+    <string name="glass_access_allow">允许</string>
+    <string name="glass_access_question">要让玻璃查看您的壁纸吗？</string>
+    <string name="glass_access_steps">Android 只向拥有所有文件访问权限的应用显示壁纸。没有此权限，这种玻璃就无法模糊或弯曲您的壁纸。\n\n请在下一个屏幕上开启 %1$s 的开关，然后返回。</string>
+    <string name="glass_live_wallpaper">Android 不会向其他应用显示动态壁纸，因此玻璃无法模糊或弯曲您的壁纸。使用图片则可以。</string>
+    <string name="glass_color">颜色</string>
+    <string name="glass_color_description">此处所有内容使用的颜色</string>
+    <string name="glass_more">更多位置</string>
+    <string name="glass_dock_description">底部图标的背后</string>
+    <string name="glass_search_description">在 Dock 栏中</string>
+    <string name="glass_drawer_description">所有应用列表的背后</string>
+    <string name="glass_menus_description">按住图标或壁纸时</string>
+    <string name="glass_side_dock_description">使用\u201c悬浮\u201d形状时</string>
+    <string name="same_look_title">统一外观</string>
+    <string name="same_look">使用统一外观</string>
+    <string name="same_look_description">同时应用于微件、文件夹、Dock 栏、应用抽屉和菜单</string>
+    <string name="same_look_footer">关闭后，一切都会恢复原来的样子。</string>
+    <string name="same_look_is_on">您已为所有内容选择统一外观。点按即可更改。</string>
+    <string name="same_look_short">处处统一</string>
+    <string name="everywhere_color">所有内容的颜色</string>
+    <string name="widget_color">微件的颜色</string>
+    <string name="app_drawer_color_description">所有应用列表的背后</string>
+    <string name="glass_widgets">使用玻璃的微件</string>
+    <string name="glass_widgets_description">您也可以在主屏幕上按住微件，然后点按\u201c关闭玻璃\u201d。有些微件是作为一整张图片绘制的，因此无法移除其背景。这类微件不使用玻璃更好看。</string>
+    <string name="glass_widget_turn_on">开启玻璃</string>
+    <string name="glass_widget_turn_off">关闭玻璃</string>
+
+    <string name="search_bar_like_dock">与 Dock 栏相同</string>
+    <string name="search_bar_glass">搜索栏使用玻璃</string>
+
+    <!-- Dock styles -->
+    <string name="dock_style">外观</string>
+    <string name="dock_style_color">单色</string>
+    <string name="dock_style_glass">玻璃</string>
+    <string name="dock_style_mint">薄荷</string>
+    <string name="dock_style_blush">腮红</string>
+    <string name="dock_style_sunset">日落</string>
+    <string name="dock_style_night">夜晚</string>
+    <string name="dock_style_metal">金属</string>
+    <string name="dock_style_theme">主题颜色</string>
+    <string name="dock_style_shelf">搁板</string>
+    <string name="dock_style_picture">自选图片</string>
+    <string name="dock_shadow">阴影</string>
+    <string name="side_dock_label">动态面板</string>
+    <string name="side_dock_switch">使用动态面板</string>
+    <string name="side_dock_description">从屏幕侧边向内滑动，即可打开包含您自选应用的面板</string>
+    <string name="side_dock_on">已开启</string>
+    <string name="side_dock_off">已关闭</string>
+    <string name="side_dock_open">打开动态面板</string>
+    <string name="side_dock_edit">选择动态面板中的内容</string>
+    <string name="side_dock_removed">%1$s 已不在动态面板中</string>
+    <string name="side_dock_contents">面板内容</string>
+    <string name="side_dock_contents_description">在打开的面板中，按住图标可移动，拖出面板可移除。</string>
+    <string name="side_dock_choose_apps">选择应用</string>
+    <string name="side_dock_add_action">添加其他内容</string>
+    <string name="side_dock_add_action_description">例如网站、应用中的新聊天、微件或手电筒</string>
+    <string name="side_dock_place">位置</string>
+    <string name="side_dock_edge">屏幕侧边</string>
+    <string name="side_dock_left">左侧</string>
+    <string name="side_dock_right">右侧</string>
+    <string name="side_dock_height">与顶部的距离</string>
+    <string name="side_dock_handle">显示边缘滑条</string>
+    <string name="side_dock_handle_description">按住滑条即可移动。即使没有滑条，您仍可从同一位置向内滑动。</string>
+    <string name="side_dock_handle_length">滑条长度</string>
+    <string name="side_dock_handle_transparency">滑条透明度</string>
+    <string name="side_dock_shape">形状</string>
+    <string name="side_dock_shape_edge">从边缘延伸</string>
+    <string name="side_dock_shape_floating">悬浮</string>
+    <string name="side_dock_everywhere">在其他应用中也可使用</string>
+    <string name="side_dock_everywhere_description">可从任何应用打开面板，而不仅限于主屏幕</string>
+    <string name="side_dock_everywhere_purpose">从其他应用打开面板</string>
+    <string name="side_dock_color">动态面板的颜色</string>
+    <string name="side_dock_icon_size">图标大小</string>
+    <string name="side_dock_columns">列数</string>
+    <string name="action_side_dock">打开动态面板</string>
+    <string name="calendar_day">在日历上显示今天的日期</string>
+    <string name="calendar_day_description">也适用于图标始终显示同一天的日历</string>
+    <string name="dock_suggestions">Dock 栏中的建议应用</string>
+    <string name="suggestions_places">显示位置</string>
+    <string name="suggestions_in_drawer">所有其他应用上方的一行</string>
+    <string name="suggestions_in_search">最近用过的应用下方的一行</string>
+    <string name="suggestions_clues">建议依据</string>
+    <string name="suggestions_private">学习到的所有内容都保留在您的手机上，也不会包含在备份中。</string>
+    <string name="suggest_by_time">时间和日期</string>
+    <string name="suggest_by_time_description">您在一天中的这个时间、这个星期几或周末会打开的应用</string>
+    <string name="suggest_by_sound">耳机和音箱</string>
+    <string name="suggest_by_sound_description">您在其连接时会打开的应用</string>
+    <string name="suggest_by_power">充电</string>
+    <string name="suggest_by_power_description">您在手机充电时会打开的应用</string>
+    <string name="suggest_by_order">上一个应用</string>
+    <string name="suggest_by_order_description">您通常在上一个应用之后马上打开的应用</string>
+    <string name="suggestions_usage_description">还会统计您从通知、最近用过的应用或其他应用打开的应用</string>
+    <string name="suggestions_forget">重新开始</string>
+    <string name="suggestions_forget_description">忘记您打开应用的时间和频率</string>
+    <string name="suggestions_forget_question">建议需要几天时间才能重新变得准确。</string>
+    <string name="suggestions_now">当前建议</string>
+    <string name="suggestions_never">不再建议 %1$s</string>
+    <string name="suggestion_source_own">Ultimate Launcher</string>
+    <string name="suggestion_often">您经常打开</string>
+    <string name="suggestion_time">经常在这个时间打开</string>
+    <!-- The day is a weekday, like Monday -->
+    <string name="suggestion_day">经常在%1$s打开</string>
+    <string name="suggestion_weekend">经常在周末打开</string>
+    <string name="suggestion_power">经常在充电时打开</string>
+    <string name="suggestion_after">经常在 %1$s 之后打开</string>
+    <string name="suggestion_new">手机上的新应用</string>
+    <string name="suggestion_headphones">连接耳机时</string>
+    <!-- The name of headphones or speakers -->
+    <string name="suggestion_sound">连接 %1$s 时</string>
+    <string name="suggested_apps_widget">建议的应用</string>
+    <string name="suggested_apps_widget_description">您接下来可能需要的应用，可显示一行或多行</string>
+    <string name="suggested_apps_off">建议已关闭。点按即可开启。</string>
+    <string name="dock_suggestions_description">用您经常使用的应用填补空位</string>
+    <string name="dock_folders">将应用拖到彼此上方来创建文件夹</string>
+    <string name="dock_folders_description">关闭此选项后，Dock 栏中的其他应用始终会让出位置</string>
+    <string name="dock_choose_picture">选择图片</string>
+    <string name="dock_picture_failed">无法读取此图片</string>
+
+    <!-- Locked apps -->
+    <string name="app_lock_label">已锁定的应用</string>
+    <string name="app_lock_description">从启动器打开这些应用时，系统会要求您验证指纹、面孔或 PIN 码。从通知和最近用过的应用概览中仍可直接打开。</string>
+    <string name="app_lock_app">锁定应用</string>
+    <string name="app_lock_app_description">打开前要求验证指纹、面孔或 PIN 码</string>
+    <string name="app_lock_hidden">同时锁定隐藏的应用</string>
+    <string name="app_lock_hidden_description">在显示隐藏的应用列表前也要求验证</string>
+    <string name="app_lock_every_time">每次都询问</string>
+    <string name="app_lock_every_time_description">否则，已解锁的应用在屏幕关闭之前会一直保持解锁</string>
+    <string name="app_lock_open">打开 %1$s</string>
+    <string name="app_lock_settings">锁定和隐藏的应用</string>
+    <string name="app_lock_unlock">解锁</string>
+    <string name="app_lock_no_screen_lock">您的手机未设置屏幕锁定</string>
+    <string name="app_lock_no_screen_lock_description">请先设置 PIN 码、图案或密码。否则，锁定的应用会像其他应用一样直接打开。</string>
+
+    <!-- Gestures with three to five fingers -->
+    <string name="multi_finger_label">三指到五指手势</string>
+    <string name="multi_finger_switch">使用三到五根手指</string>
+    <string name="multi_finger_description">这些手势在主屏幕的任何位置都有效，包括图标和微件上方。</string>
+    <string name="multi_finger_off">已关闭</string>
+    <string name="multi_finger_on">已开启</string>
+    <string name="multi_finger_3">三指</string>
+    <string name="multi_finger_4">四指</string>
+    <string name="multi_finger_5">五指</string>
+    <string name="gesture_bottom_edge_swipe">从底部边缘向上滑动</string>
+    <string name="multi_finger_swipe_up">向上滑动</string>
+    <string name="multi_finger_swipe_down">向下滑动</string>
+    <string name="multi_finger_swipe_left">向左滑动</string>
+    <string name="multi_finger_swipe_right">向右滑动</string>
+    <string name="multi_finger_tap">点按</string>
+    <string name="multi_finger_double_tap">点按两次</string>
+    <string name="multi_finger_touch">触摸</string>
+    <string name="gesture_sensitivity">灵敏度</string>
+    <string name="gesture_sensitivity_low">低，长距离移动</string>
+    <string name="gesture_sensitivity_normal">正常</string>
+    <string name="gesture_sensitivity_high">高，短距离移动</string>
+    <string name="gesture_vibration">振动</string>
+
+    <!-- Actions for gestures -->
+    <string name="action_group_apps">应用</string>
+    <string name="action_group_phone">手机</string>
+    <string name="action_group_sound">声音和音乐</string>
+    <string name="action_shortcut">打开应用中的某项内容</string>
+    <string name="action_shortcut_description">例如新聊天或新笔记</string>
+    <string name="action_shortcut_named">%1$s：%2$s</string>
+    <string name="action_website">打开网站</string>
+    <string name="action_left_page">打开左侧页面</string>
+    <string name="action_wallpaper">只显示壁纸</string>
+    <string name="action_previous_app">打开上一个应用</string>
+    <string name="action_previous_app_none">还没有上一个应用</string>
+    <string name="action_internet">显示 WLAN 和移动数据</string>
+    <string name="action_vibrate">在响铃和振动之间切换</string>
+    <string name="action_vibrate_on">手机现在会振动</string>
+    <string name="action_vibrate_off">手机现在会响铃</string>
+    <string name="action_vibrate_blocked">\u201c勿扰模式\u201d开启时无法执行此操作</string>
+    <string name="action_previous_track">上一首歌曲</string>
+    <string name="gestures_one_finger">单指</string>
+    <string name="gestures_two_fingers">双指</string>
+    <string name="gestures_buttons">按钮</string>
+    <string name="gestures_touch">触摸</string>
+    <string name="swipe_sensitivity">滑动灵敏度</string>
+    <string name="icon_swipes">此图标上的滑动操作</string>
+    <string name="folder_swipe_opens">打开文件夹</string>
+    <string name="action_screenshot">截取屏幕截图</string>
+    <string name="action_screenshot_hint">截取屏幕截图</string>
+    <string name="action_volume">显示音量滑块</string>
+    <string name="action_brightness">亮度</string>
+    <string name="action_brightness_automatic">自动调节亮度</string>
+    <string name="action_brightness_permission">要更改亮度，请允许 Ultimate Launcher 修改系统设置。点按\u201c打开设置\u201d，然后开启开关。</string>
+    <string name="action_flashlight">打开或关闭手电筒</string>
+    <string name="action_flashlight_busy">相机正在使用中，因此无法打开手电筒</string>
+    <string name="action_play_pause">播放或暂停音乐</string>
+    <string name="action_next_track">下一首歌曲</string>
+    <string name="action_power_menu">打开电源菜单</string>
+    <string name="action_power_menu_hint">打开电源菜单</string>
+    <string name="action_not_supported">此手机不支持该操作</string>
+
+    <!-- Page manager -->
+    <string name="pages_label">页面</string>
+    <string name="pages_open">页面管理</string>
+    <string name="page_strip_tip">点按页面即可打开，或者按住并将其拖到其他位置。小房子图标表示您的主页面。</string>
+    <string name="pages_hint">按住页面即可移动</string>
+    <string name="pages_done">完成</string>
+    <string name="pages_add">添加页面</string>
+    <string name="pages_number">第 %1$d 页</string>
+    <string name="pages_number_home">第 %1$d 页，主页面</string>
+    <string name="pages_is_home">主页面</string>
+    <string name="pages_make_home">设为主页面</string>
+    <string name="pages_hide">隐藏页面</string>
+    <string name="pages_show">重新显示页面</string>
+    <string name="pages_delete">删除页面</string>
+    <string name="pages_deleted">页面已删除</string>
+    <string name="pages_move_back">向前移动</string>
+    <string name="pages_move_forward">向后移动</string>
+    <string name="pages_hidden">隐藏的页面</string>
+    <string name="pages_hidden_description">点按页面即可重新显示。其图标和微件会保留。</string>
+    <string name="pages_at_a_glance">\u201c资讯一览\u201d在此页面上。请先将其关闭，再隐藏或删除此页面。</string>
+    <string name="pages_last">主屏幕至少需要一个页面</string>
+
+    <!-- About -->
+    <string name="whats_new_label">此版本的新变化</string>
+    <string name="whats_new_earlier">显示以前的更改</string>
+    <!-- The first line is the title. -->
+    <string-array name="whats_new">
+        <item>启动器新增十四种语言\n德语、意大利语、法语、葡萄牙语、荷兰语、西班牙语、俄语、挪威语、中文、日语、韩语、印度尼西亚语、印地语和孟加拉语。启动器使用您手机的语言。从 Android 13 开始，您可以在设置的\u201c语言\u201d里为它单独选择其他语言。如果某段文字读起来不自然，请在 GitHub 上反馈。</item>
+        <item>用您的语言输入命令\n搜索能看懂\u201c倒计时 10\u201d、\u201c闹钟 7:30\u201d或\u201c打电话给妈妈\u201d，也能看懂\u201c晚上8点半\u201d这样的时间。英文命令仍然可用。</item>
+        <item>文件夹中的文件夹\n将一个文件夹放入另一个文件夹：拖到上面并停留片刻，或者按住它并点按\u201c移到文件夹\u201d。它会在同一位置打开，按返回即可回到外层文件夹。您可以在\u201c文件夹\u201d下开启此功能。</item>
+        <item>深色图标\n您的图标可以换成黑色背景，同时保持原有的样子：符号保留各自的颜色，白色符号会使用原先背后的颜色。它们可以随深色模式变化，也可以始终保持深色。您可以在\u201c图标\u201d下找到此功能。</item>
+        <item>隐藏导航栏\n底部的横条或按钮现在可以从主屏幕上消失，让 Dock 栏使用这部分空间。从底部边缘向上滑动即可让它们暂时恢复。您可以在\u201c主屏幕\u201d下找到此功能。</item>
+        <item>Dock 栏有更多空间\n其背景现在可以一直延伸到屏幕边缘，图标两侧也有了独立的间距。主屏幕两侧的间距不再影响应用抽屉，应用抽屉有自己的间距。</item>
+        <item>Dock 栏背景更容易找到\n其开关现在始终显示在\u201cDock 栏\u201d页面上，即使所有内容使用统一外观时也是如此，而且在那里也可以将其关闭。</item>
+        <item>符号较小的图标包\n有些图标包（例如 Monocons）会在符号周围留出很多空间，因此看起来比您的其他图标小。启动器现在会注意到这一点并将其放大。图标包下方的新滑块可以进一步调整大小。</item>
+        <item>Smartspacer 适合各种网格\n在行数较多的主屏幕上，它的文字开头曾被截断。</item>
+        <item>了解新版本\n启动器每天向 GitHub 查询一次是否有新版本，并显示可打开下载页面的通知。您也可以在\u201c关于\u201d下自行查看，或在\u201c互联网\u201d下将其关闭。</item>
+        <item>Discover 使用您的滚动效果打开\n当您滑动到 Google Discover 时，主屏幕现在会像其他页面一样跟随您的手指移动，使用您在\u201c主屏幕\u201d下选择的滚动效果，下一页也以相同方式出现，然后 Google 会在其上打开。信息页也是如此，返回时同样适用。</item>
+        <item>版本 1.0\n第一个完整版本。感谢一路以来试用此启动器的每一位用户！</item>
+        <item>设置中的使用指南\n用简短的步骤介绍启动器的功能，从第一次滑动到更换新手机，以及 Android 阻止权限时的解决办法。每一项都有按钮可前往相应的设置，设置搜索也能找到它们。</item>
+        <item>备份会显示您的主页面\n备份和以前的主屏幕的图片现在会显示主屏幕按钮打开的页面，即使您更改了页面顺序也是如此。</item>
+        <item>大文件夹的名称回来了\n自版本 0.25.0 起，宽、高或大的文件夹没有名称，恢复正常大小后名称也不会恢复。手机横屏使用后，应用对也会丢失名称。</item>
+        <item>缺失的应用一目了然\n恢复备份后，手机上没有的应用所在的位置几乎看不见，也没有名称。现在那里会显示灰色图标、应用名称和一个小的下载标志，使用主题图标时也是如此。点按它即可获取应用或移除图标。恢复页面会在您开始之前告诉您这些应用的名称。</item>
+        <item>\u201c恢复原样\u201d现在很安全\n以前在恢复过程中再次点按，可能会关闭启动器并丢失锁定屏幕的壁纸。现在它会显示正在处理，各个主题也会依次等待。如果您先试用了没有壁纸的主题，锁定屏幕也会恢复。</item>
+        <item>连续试用多个主题\n以前每个新主题都会把旧的主屏幕留在内存中，因此启动器占用的内存越来越多，还可能卡住。现在旧的主屏幕会立即清除。此外，主题只需等待几秒让 Android 更换壁纸，而不是最长半分钟；主屏幕只重新启动一次，而不是最多五次。如果再次卡住，体检中的\u201c分享问题报告\u201d会说明卡在哪里。</item>
+        <item>横屏使用更方便\n横握手机时，应用、文件夹和应用对的名称现在会显示在图标旁边，不再缺失。应用抽屉会利用整个宽度在每行显示更多应用，编辑页面时也会使用整个屏幕。请在主屏幕设置的\u201c横屏\u201d下开启此功能。</item>
+        <item>左右两栏的设置\n在平板电脑、展开的折叠屏手机或横握的手机上，所有部分都显示在左侧，打开的页面显示在右侧。</item>
+        <item>按您的方式使用工作应用\n将它们放在单独的标签页中，或与您的其他应用放在一起。手势、动态面板或模式可以将其暂停和恢复，它们在设置的每个列表中都带有小公文包标志。</item>
+        <item>已暂停的工作应用页面更清晰\n它现在与您的应用抽屉外观一致，按钮也不再被搜索栏挡住。</item>
+        <item>易看易用\n设置中的新页面，适合希望操作更简单的用户：一次放大所有位置的图标和名称、粗体名称、用纯色背景代替玻璃，以及在页面圆点旁显示搜索和应用抽屉的按钮。</item>
+        <item>减少动态效果\n页面、文件夹、菜单、应用抽屉和应用会淡入淡出，而不是飞入、跳动和缩放。您可以在\u201c易看易用\u201d下开启此功能。</item>
+        <item>所有内容使用主题颜色\n微件、文件夹、菜单、应用抽屉、动态面板和搜索栏现在都可以使用您的主题颜色，就像 Dock 栏以前那样。随机主题和根据壁纸生成的主题也会使用此功能，并新增了两种主屏幕：\u201c彩色卡片\u201d和\u201c处处彩色\u201d。</item>
+        <item>您的速度测试\n体检会显示最近 10 次测试，以及每次测试时开启了哪些功能。您可以删除单次测试或全部测试。</item>
+        <item>更好地支持屏幕阅读器和大号文字\n无需滑动即可打开搜索、应用抽屉和动态面板，预览不再读出您无法点按的图标，菜单和设置也为超大号文字留出了空间。</item>
+        <item>体检：您的启动器有多快？\n设置底部的新页面会显示启动器启动需要多久、占用多少内存以及工作量有多大。速度测试会自动移动页面、应用抽屉和文件夹，并告诉您流畅程度，以便您与其他设置进行比较。下方还会显示在您开启的功能中，哪些消耗最多。</item>
+        <item>启动更快\nAndroid 现在会在安装时准备好启动器的相应部分，您的图标也会先于所有可以稍后加载的内容出现。</item>
+        <item>权限大幅减少\nAndroid 从不授予普通应用的 30 项权限已从列表中移除。您使用的功能都不需要这些权限。</item>
+        <item>六套完整方案，助您起步\n设置顶部的\u201c快速配置\u201d可以一次更改网格、Dock 栏、应用抽屉、手势和外观：经典、左右翻页、液态玻璃、极简、一应俱全或大而简单。您可以选择允许更改哪些内容，您的应用、文件夹和微件会保留，点按一下即可恢复之前的主屏幕。</item>
+        <item>面向新用户的设置向导\n安装启动器的用户现在会获得最初步骤的帮助：导入此启动器或其他启动器的备份、选择方案、授予所需权限，以及学习最重要的操作。您可以在\u201c快速配置\u201d下再次打开它。</item>
+        <item>新网格让一切保持原位\n更改行数和列数时，仍能放下的内容会留在原处，如果空间足够，微件也会保持大小。较小的 Dock 栏放不下的应用和微件会移到主屏幕，而不是消失。列数较多时，图标也不再相互接触。</item>
+        <item>自定义图标菜单\n选择按住图标时看到的内容及其顺序。还新增了一些选项：更改图标、隐藏应用、锁定应用、添加到动态面板和分享应用。您可以在设置的\u201c弹出菜单\u201d下找到此功能。</item>
+        <item>在一个面板中管理应用的一切\n按住图标并点按\u201c自定义\u201d：名称、图标、锁定、滑动操作、文件夹、建议以及打开前的停顿都集中在一处。文件夹有自己的外观面板，更改会立即显示。</item>
+        <item>主屏幕菜单中的主题\n按住空白处并点按\u201c主题\u201d，即可更改整体外观。设置现在会显示此菜单中每个选项的作用，您可以将选项拖到合适的位置。</item>
+        <item>隐藏应用时可以撤消\n从应用菜单中隐藏应用后，您可以点按一下立即将其恢复。</item>
+        <item>借助小图片移动页面\n在主屏幕菜单的设置中开启\u201c修改主屏幕\u201d。使用时，您会在页面下方看到页面的小图片。点按图片即可打开页面，或者按住并将其拖到其他位置。小房子图标表示您的主页面。</item>
+        <item>提示使用主题颜色\n主屏幕上的小提示（例如关于调整微件大小的提示）现在会与您的主题搭配，在浅色和深色下都清晰易读。</item>
+        <item>知道您何时需要应用的建议\n建议的应用现在会参考时间和日期、您的耳机、手机是否正在充电以及您之前打开的应用。\u201c建议\u201d下的设置会显示当前最合适的应用及其原因，每项依据都可以关闭。所有信息都保留在您的手机上。</item>
+        <item>新微件：建议的应用\n将您接下来可能需要的应用放到主屏幕上，可以是一行，也可以是任意多行。它们的外观与您的其他图标一致，已在该页面或 Dock 栏中的应用不会重复显示。</item>
+        <item>搜索中的建议\n在最近用过的应用下方，搜索现在有一行适合当前时刻的应用。连接耳机时，它会显示您使用耳机时常打开的应用。</item>
+        <item>模糊壁纸\n轻度或深度柔化图标背后的壁纸。现在速度更快，并且翻页时会跟随壁纸移动。您可以在设置的\u201c主屏幕\u201d下找到此功能。</item>
+        <item>资讯一览的五种样式\n两行、一行、大时钟、大日期或大号天气。请在设置的\u201c资讯一览\u201d下选择。随机主题也会选择一种样式，部分现成主题有自己的样式。</item>
+        <item>一眼看到更多内容\n雨雪来临前的提醒、您的下一个闹钟，以及开启\u201c日历活动\u201d后显示的下一个日程。正在播放的歌曲现在有暂停和跳过按钮。一小时内发生的事情会优先显示，滑动即可查看其他内容。</item>
+        <item>资讯一览不再妨碍翻页\n当其中没有其他内容可看时，在上面滑动会像在其他位置一样翻动主屏幕页面。您进入过其设置后，\u201c点击以设置\u201d就会消失。</item>
+        <item>堆叠微件更省电\n如果您为微件选择了自定义圆角，堆叠的微件以前会不断重绘。现在只在内容变化时才会重绘。</item>
+        <item>根据我的壁纸生成主题\n启动器会分析壁纸的颜色和内容多少，并显示与之搭配的主题。点按\u201c更多灵感\u201d可查看其他主题，或选择您喜欢的图片，看看手机搭配它会是什么样子。您可以在设置的\u201c主题\u201d下找到此功能。</item>
+        <item>圆形文件夹可容纳任意数量的应用\n无论文件夹中有多少应用，圆形和弧形现在都能正常使用。应用较多时，图标会稍微缩小，或出现第二圈；应用非常多的文件夹会有多个页面：滑动即可翻到下一页。应用对也可以放入圆形文件夹。</item>
+        <item>通知圆点跟随主题\n圆点和数字现在使用您主题的主色，试用主题时也不再关闭数字。</item>
+        <item>随机主题更有创意\n现在只有大约一半的随机主题带有 Dock 栏。其他主题使用悬浮玻璃、简洁卡片、细线条，或只有图标。滚动效果、图标大小、文件夹、菜单和资讯一览的位置也会变化，并且都与壁纸搭配。您可以在图片下方看到主题包含的内容。</item>
+        <item>使用主题颜色的 Dock 栏\nDock 栏的全新外观，在浅色和深色下始终与您的颜色搭配。您可以在 Dock 栏的设置中找到它。</item>
+        <item>棱镜主题的新配色\n蓝色、青绿色和紫罗兰色，点缀一抹铜色，还有如切割玻璃般的细线条，展现液态玻璃如何将其弯曲。</item>
+        <item>深色主题中的状态栏\n顶部的时钟和符号现在会参考其正后方的壁纸部分。因此，无论使用哪个主题，它们都不会在深色背景上显示为黑色。</item>
+        <item>三款液态玻璃主题\n锦鲤池、棱镜和雨的壁纸充满线条和边缘。这样您就能看到 Dock 栏、文件夹和微件如何将其弯曲。随机主题也可以使用这些壁纸。</item>
+        <item>锁定屏幕的主题\n打开主题时开启\u201c同时用于锁定屏幕\u201d，其壁纸就会同时用于两个屏幕。随机主题和每日新主题也支持此功能。</item>
+        <item>14 款新主题\n土星、霓虹、金色大理石、莲花、夜晚的天际线等等。每款主题都有浅色和深色版本，壁纸由启动器自行绘制。</item>
+        <item>随机主题带来更多惊喜\n新增 17 种壁纸，在其他壁纸都出现过之前，不会重复出现。</item>
+        <item>每日新主题\n在\u201c主题\u201d下开启此功能，您的手机每天早上都会焕然一新。您可以选择哪些内容保持不变，例如图标。</item>
+        <item>统一的文字颜色\n所有图标下的名称、资讯一览、状态栏以及玻璃上的文字现在使用相同的颜色：浅色壁纸上为深色，深色壁纸上为浅色。在难以看清的位置，文字周围会有柔和的光晕或阴影。</item>
+        <item>弹出菜单的透明度\n让按住图标或壁纸时打开的菜单更透明或更不透明。您可以在设置的\u201c弹出菜单\u201d下找到此功能。</item>
+        <item>主题跟随深色模式\n每款现成主题和随机主题现在都有浅色和深色版本，各自配有壁纸，并会随您的手机一起变化。如果您更喜欢其中一种，点按即可保留。</item>
+        <item>所有图标使用主题颜色\n带有主题图标的主题现在会更改所有图标，包括没有主题图标的应用，以及您自己选择的图标。</item>
+        <item>资讯一览的大小和位置\n放大或缩小第一页顶部的日期和天气，并将其放在左侧、中间或右侧。您可以在设置的\u201c资讯一览\u201d下找到此功能。</item>
+        <item>问题修复\n在您向后滑动时，如果某个屏幕关闭，启动器不会再崩溃。其他内容都是浅色时，单色 Dock 栏不会再显示为黑色。动态面板在浅色模式下为白色。开启资讯一览时，第一行的图标会移到空位，不会再被移除。</item>
+        <item>全新的设置菜单\n所有设置都按其更改的启动器部分进行分类。点按顶部小手机的某个部分即可前往，也可以使用搜索。每项设置现在都会说明其作用。</item>
+        <item>主题\n点按一下即可更改整体外观：十款现成主题，或一款随机主题。保存您自己的外观，以文件形式分享，也可以打开他人的主题。\u201c恢复原样\u201d会恢复之前的外观。</item>
+        <item>统一外观\n一个开关即可让微件、文件夹、Dock 栏及其搜索栏、应用抽屉和菜单使用相同的玻璃或颜色。您可以在设置的\u201c玻璃\u201d下找到它。</item>
+        <item>应用抽屉和菜单的玻璃效果\n应用抽屉以及图标、微件和主屏幕的菜单也可以使用玻璃，或使用自己的颜色。</item>
+        <item>四种菜单样式\n按住图标或壁纸时打开的菜单可以是多张卡片、一张卡片、紧凑列表或磁贴。您可以在设置的\u201c弹出菜单\u201d下找到它们。</item>
+        <item>堆叠微件\n按住微件并点按\u201c堆叠微件\u201d，即可在同一位置放置更多微件。然后左右滑动即可切换。</item>
+        <item>微件圆角\n\u201c圆角\u201d开关现在名副其实，您还可以选择圆角的程度。您可以在设置的\u201c微件\u201d下找到这两项。</item>
+        <item>从任何启动器复制主屏幕\n要从这部手机上的 One UI 主屏幕或其他启动器迁移过来吗？Ultimate Launcher 现在可以从屏幕上读取其页面、文件夹、微件和 Dock 栏，并在这里进行设置。您不需要备份。您可以在设置的\u201c备份和还原\u201d下的\u201c从其他启动器恢复\u201d中找到此功能。</item>
+        <item>动态面板可以再次在其他应用中打开\n这是隐藏的 Dock 栏的新名称。以前手机锁定过一次后，它只能在主屏幕上打开。现在它在所有其他应用中也始终可用。</item>
+        <item>查看字母从哪里开始\n在应用抽屉边缘的某个字母上停住，以该字母开头的第一个应用就会跳动。</item>
+        <item>分页显示的应用抽屉\n左右滑动浏览应用，而不是上下滚动。请在设置的\u201c应用抽屉\u201d下开启\u201c左右翻页\u201d。</item>
+        <item>如刘海般的动态面板\n动态面板现在以深黑色从屏幕边缘延伸出来。您可以将滑条移到任意高度，并选择其长度和透明度。如果您更喜欢玻璃外观，请选择\u201c悬浮\u201d形状。</item>
+        <item>打开的文件夹清晰易读\n当背后的壁纸较暗时，打开的玻璃文件夹中的图标和名称现在会变为浅色，在浅色模式下也是如此。Dock 栏搜索栏中的 Google 徽标也会这样变化。</item>
+        <item>状态栏回来了\n显示时间和电池电量的状态栏重新出现在主屏幕上，打开应用抽屉后也会保留。如果您想将其隐藏，请在设置的\u201c主屏幕\u201d下关闭\u201c显示状态栏\u201d。</item>
+        <item>浅色与深色各有风格\n主题图标和玻璃现在会跟随主题：浅色模式下是明亮的符号和乳白色玻璃，深色模式下是更深的颜色和烟熏玻璃。在深色模式下，壁纸也会稍微变暗。您可以在设置的\u201c主屏幕\u201d下关闭此功能。</item>
+        <item>动态面板\n从屏幕侧边向内滑动，即可打开包含您自选应用、快捷方式和操作的面板，在使用其他应用时也可以。请在设置的\u201cDock 栏\u201d下的\u201c动态面板\u201d中开启。</item>
+        <item>微件保持原位\n更改某些设置后，微件不会再暂时消失。</item>
+        <item>备份更完善\n备份现在还包含您的自选图标、字体和图片，以及视频壁纸。恢复备份前，您可以查看其中的内容。微件会保留其设置，手机上没有的应用会留下可用于安装的图标。您还可以分享备份。</item>
+        <item>从其他启动器迁移过来？\n使用 Nova Launcher 或其他启动器的备份导入您的主屏幕。您可以在设置的\u201c备份和还原\u201d下找到此功能。</item>
+        <item>使用您自己的天气服务\n您是 AccuWeather、OpenWeather 或其他服务的付费用户吗？请在设置的\u201c互联网\u201d下的\u201c天气\u201d中添加您的密钥。</item>
+        <item>文件夹上的数字\n开启通知计数后，文件夹现在也会显示数字，而不只是圆点。圆点和数字可以与系统或您的壁纸搭配：您可以在设置的\u201c通用\u201d下的\u201c通知圆点\u201d中找到这两种颜色。</item>
+        <item>无背景的主题图标更清晰\n无论启动器使用什么主题，它们现在在深色的壁纸、Dock 栏、文件夹或应用抽屉上显示为浅色，在明亮的背景上显示为深色。</item>
+        <item>玻璃上的内容清晰易读\n搜索栏和微件等玻璃上的文字和图标会变为浅色或深色，让您在任何壁纸上都能看清。</item>
+        <item>已修复的设置\n\u201c高级图标设置\u201d可以再次打开，关闭状态的文件夹的不透明度设置也恢复正常。</item>
+        <item>文件夹恢复正常大小\n将高文件夹改回正常大小时，它曾被截去一半。现在它可以正确显示了。</item>
+        <item>微件有了菜单\n按住微件即可编辑、调整大小或移除，也可以开启或关闭其玻璃。您不再需要将其拖到顶部。按住并移动即可将其放到其他位置。</item>
+        <item>搜索栏与 Dock 栏保持一致\n更改 Dock 栏的玻璃时，其搜索栏也会随之变化。要让搜索栏不使用玻璃，请在设置的\u201cDock 栏\u201d下关闭\u201c搜索栏使用玻璃\u201d。</item>
+        <item>轻松移动 Dock 栏中的应用\n将应用拖到其他应用上方时，它们会立即让出位置。要再次以这种方式创建文件夹，请在设置的\u201cDock 栏\u201d下开启\u201c将应用拖到彼此上方来创建文件夹\u201d。</item>
+        <item>Dock 栏中只有您自己的应用\n建议的应用不再填补空位。您可以在设置的\u201cDock 栏\u201d下重新开启。</item>
+        <item>日历显示今天的日期\n现在也适用于三星日历等日历应用。</item>
+        <item>搜索立即打开\n点按搜索栏时，不会再先显示应用抽屉。Google 会打开其搜索框并显示键盘，而不是打开浏览器或其首页。</item>
+        <item>更多手势操作\n返回上一个应用、在应用中开始某项操作（例如新聊天）、打开网站、在响铃和振动之间切换、显示 WLAN 和移动数据，或只查看壁纸。</item>
+        <item>文件夹上的滑动操作\n按住文件夹并点按\u201c自定义\u201d，即可选择在其上向上、向下、向左或向右滑动时的操作。应用图标早已支持此功能，现在缓慢滑动也有效。</item>
+        <item>操作图标\n将任意操作以图标形式放到主屏幕上：打开微件，点按\u201cUltimate Launcher\u201d，然后添加\u201c操作\u201d。</item>
+        <item>由您决定滑动距离\n\u201c滑动灵敏度\u201d位于\u201c手势\u201d页面的底部。</item>
+    </string-array>
+    <string name="open_source_licenses">许可</string>
+    <string name="license_libraries">库</string>
+    <string name="license_own">我们自己的代码</string>
+    <string name="license_base">Android 和其他项目</string>
+    <string name="license_base_notice">Apache License 2.0</string>
+
+    <!-- Settings -->
+    <string name="weather_from_google">来自 Google 的天气</string>
+    <string name="settings_back">返回</string>
+    <string name="settings_more">更多</string>
+    <string name="settings_search">搜索所有设置</string>
+    <string name="settings_search_clear">清除</string>
+    <string name="settings_search_nothing">找不到设置</string>
+    <string name="search_settings_label">搜索</string>
+    <string name="search_settings_summary">最近用过的应用、搜索范围、搜索栏</string>
+    <string name="search_bars">搜索栏</string>
+    <string name="search_drawer_label">应用抽屉中的搜索栏</string>
+    <string name="search_dock_label">Dock 栏中的搜索栏</string>
+    <string name="search_bar_show">显示搜索栏</string>
+    <string name="search_two_parts">两个部分</string>
+    <string name="search_two_parts_description">并排放置两个搜索、应用或微件</string>
+    <string name="search_part_opens">打开</string>
+    <string name="search_part_left">左侧部分</string>
+    <string name="search_part_right">右侧部分</string>
+    <string name="search_part_share">左侧部分的宽度</string>
+    <string name="search_part_swap">交换左右</string>
+    <string name="search_part_names">显示名称</string>
+    <string name="search_part_searches">搜索</string>
+    <string name="search_part_apps">应用</string>
+    <string name="search_part_websites">网站</string>
+    <string name="search_part_website_description">在您的浏览器中打开</string>
+    <string name="search_part_other_app">选择其他应用</string>
+    <string name="search_part_widget">选择微件</string>
+    <string name="search_part_widget_description">显示应用的微件及其自带按钮</string>
+    <!-- The name of a widget -->
+    <string name="search_part_widget_name">微件：%1$s</string>
+    <string name="search_part_open_app">打开应用</string>
+    <string name="google_search_allow_widget">请允许此操作，以便 Google 打开其搜索框</string>
+    <string name="search_target_launcher_description">在启动器自带的搜索中查找应用、联系人、文件和网页</string>
+    <string name="settings_search_apps">搜索应用</string>
+    <string name="move_up">上移</string>
+    <string name="move_down">下移</string>
+    <string name="drag_to_move">拖动即可移动</string>
+    <string name="choose_all">全选</string>
+    <string name="choose_none">全不选</string>
+    <string name="choose_others">反选</string>
+    <string name="folder_rename">重命名文件夹</string>
+    <string name="folder_delete">删除文件夹</string>
+    <string name="folder_delete_question">\u201c%1$s\u201d中的应用会保留在您的手机上。</string>
+    <string name="folder_in_it">在此文件夹中</string>
+    <string name="folder_show_used">显示其他文件夹中的应用</string>
+    <string name="folder_hide_used">隐藏其他文件夹中的应用</string>
+    <string name="dark_icons">深色图标</string>
+    <string name="dark_icons_description">在黑色背景上显示相同的符号和颜色。不适用于主题图标和您自己选择的图标。</string>
+    <string name="dark_icons_off">关闭</string>
+    <string name="dark_icons_in_dark_mode">在深色模式下</string>
+    <string name="dark_icons_always">始终</string>
+    <string name="themed_icons_group">适用的图标</string>
+    <string name="show_component_names">显示应用的技术名称</string>
+    <string name="show_component_names_description">更改应用的名称或图标时</string>
+
+
+    <!-- Page left of the home screen -->
+    <string name="left_page">左侧页面</string>
+    <string name="left_page_swipe">在第一页上向右滑动</string>
+    <string name="left_page_shows">显示内容</string>
+    <string name="left_page_google">Google (Discover)</string>
+    <string name="left_page_google_opens">打开 Google 应用并显示您的 Discover 内容。Google 只允许手机自带的启动器在主屏幕旁边直接显示这些内容</string>
+    <string name="left_page_info">信息页</string>
+    <string name="left_page_info_description">打开启动器的页面，其中显示时间、电池和存储空间</string>
+    <string name="left_page_missing">此应用未安装或已关闭。请在下方选择其他内容</string>
+
+    <!-- What the search finds -->
+    <string name="search_mode">搜索会查找</string>
+    <string name="search_mode_everything">上方选择的所有内容</string>
+    <string name="search_mode_apps">仅应用</string>
+    <string name="search_typos">容许输入错误</string>
+    <string name="search_typos_description">输入\u201c日里\u201d时也能找到\u201c日历\u201d</string>
+    <string name="search_settings_found">手机和启动器设置</string>
+    <string name="recent_searches">最近的搜索</string>
+    <string name="recent_searches_remove">从最近的搜索中移除</string>
+    <string name="search_start_title">开始搜索</string>
+    <string name="search_start_text">查找应用、联系人、设置等</string>
+    <string name="search_nothing_found">找不到与\u201c%1$s\u201d相关的内容</string>
+    <string name="search_show_all">全部显示（还有 %1$d 项）</string>
+    <string name="search_action">启动器操作</string>
+    <string name="search_chat">与 %1$s 聊天</string>
+    <string name="search_fill">将\u201c%1$s\u201d填入搜索框</string>
+    <string name="search_open_website">打开 %1$s</string>
+    <string name="search_settings_title">设置</string>
+    <string name="search_phone_setting">手机设置</string>
+    <string name="search_launcher_setting">启动器设置 \u203a %1$s</string>
+
+    <!-- Settings of the phone, and other words for them -->
+    <string name="phone_setting_wifi">WLAN</string>
+    <string name="phone_setting_wifi_words">互联网, 无线, 网络, wifi, wi-fi</string>
+    <string name="phone_setting_bluetooth">蓝牙</string>
+    <string name="phone_setting_bluetooth_words">bluetooth, 耳机, 配对, 已连接的设备</string>
+    <string name="phone_setting_mobile_network">移动网络</string>
+    <string name="phone_setting_mobile_network_words">sim 卡, 漫游, 移动数据, 蜂窝网络, 4g, 5g</string>
+    <string name="phone_setting_data_usage">流量使用情况</string>
+    <string name="phone_setting_data_usage_words">移动数据, 流量限额, 流量节省程序</string>
+    <string name="phone_setting_hotspot">热点和网络共享</string>
+    <string name="phone_setting_hotspot_words">共享网络, wifi 热点, wlan 热点</string>
+    <string name="phone_setting_airplane_mode">飞行模式</string>
+    <string name="phone_setting_airplane_mode_words">航班模式, 离线</string>
+    <string name="phone_setting_nfc">NFC</string>
+    <string name="phone_setting_nfc_words">非接触式, 感应付款</string>
+    <string name="phone_setting_vpn">VPN</string>
+    <string name="phone_setting_vpn_words">虚拟专用网络</string>
+    <string name="phone_setting_cast">投屏</string>
+    <string name="phone_setting_cast_words">屏幕镜像, smart view, 电视</string>
+    <string name="phone_setting_display">显示</string>
+    <string name="phone_setting_display_words">屏幕, 亮度, 分辨率, 刷新率, 自动锁屏, 字体大小</string>
+    <string name="phone_setting_dark_theme">深色主题</string>
+    <string name="phone_setting_dark_theme_words">深色模式, 夜间模式, 黑色</string>
+    <string name="phone_setting_night_light">护眼模式</string>
+    <string name="phone_setting_night_light_words">夜间灯光, 蓝光</string>
+    <string name="phone_setting_sound">声音</string>
+    <string name="phone_setting_sound_words">音量, 铃声, 振动, 静音</string>
+    <string name="phone_setting_do_not_disturb">勿扰模式</string>
+    <string name="phone_setting_do_not_disturb_words">静音, 免打扰, dnd</string>
+    <string name="phone_setting_notifications">通知</string>
+    <string name="phone_setting_notifications_words">角标, 通知提示音</string>
+    <string name="phone_setting_battery">电池</string>
+    <string name="phone_setting_battery_words">电量, 充电, 电池用量</string>
+    <string name="phone_setting_battery_saver">省电模式</string>
+    <string name="phone_setting_battery_saver_words">节电, 低电量</string>
+    <string name="phone_setting_storage">存储空间</string>
+    <string name="phone_setting_storage_words">空间, 内存, 释放空间</string>
+    <string name="phone_setting_apps">管理应用</string>
+    <string name="phone_setting_apps_words">应用程序, 应用权限, 卸载应用, 清除缓存</string>
+    <string name="phone_setting_default_apps">默认应用</string>
+    <string name="phone_setting_default_apps_words">浏览器应用, 电话应用, 打开链接</string>
+    <string name="phone_setting_home_app">默认主屏幕应用</string>
+    <string name="phone_setting_home_app_words">启动器, 桌面, launcher</string>
+    <string name="phone_setting_location">位置信息</string>
+    <string name="phone_setting_location_words">gps, 定位</string>
+    <string name="phone_setting_security">安全</string>
+    <string name="phone_setting_security_words">指纹, 面孔解锁, pin 码, 密码, 屏幕锁定</string>
+    <string name="phone_setting_privacy">隐私</string>
+    <string name="phone_setting_privacy_words">权限, 相机使用权, 麦克风使用权</string>
+    <string name="phone_setting_accounts">账号</string>
+    <string name="phone_setting_accounts_words">google 账号, 三星账号, 同步</string>
+    <string name="phone_setting_accessibility">无障碍功能</string>
+    <string name="phone_setting_accessibility_words">talkback, 放大, 听力, 视力</string>
+    <string name="phone_setting_language">语言</string>
+    <string name="phone_setting_language_words">地区, 翻译</string>
+    <string name="phone_setting_keyboard">键盘</string>
+    <string name="phone_setting_keyboard_words">输入法, 打字, 自动更正</string>
+    <string name="phone_setting_date">日期和时间</string>
+    <string name="phone_setting_date_words">时钟, 时区, 24 小时制</string>
+    <string name="phone_setting_print">打印</string>
+    <string name="phone_setting_print_words">打印机</string>
+    <string name="phone_setting_update">软件更新</string>
+    <string name="phone_setting_update_words">系统更新, android 更新, 安全更新</string>
+    <string name="phone_setting_about">关于手机</string>
+    <string name="phone_setting_about_words">手机型号, android 版本, 序列号, imei, build 号</string>
+    <string name="phone_setting_developer">开发者选项</string>
+    <string name="phone_setting_developer_words">usb 调试, 动画缩放</string>
+
+    <!-- Donations -->
+    <string name="support_label">在 Ko-fi 上支持我</string>
+    <string name="support_paypal">通过 PayPal 支持我</string>
+    <string name="support_description">如果 Ultimate Launcher 让您的手机更好用，通过 Ko-fi 或 PayPal 进行小额捐赠可以帮助我继续开发。如果您无法捐赠，将它分享给朋友也同样意义重大。感谢您的支持！</string>
+
+    <!-- Icons -->
+    <string name="icon_pack_frame_label">所有图标使用相同样式</string>
+    <string name="icon_pack_symbol_size">符号大小</string>
+    <string name="icon_pack_symbol_size_description">仅适用于图标包中带背景符号的图标。设为 100% 时，它们与其他应用的图标一样大。</string>
+    <string name="icon_pack_frame_description">图标包中没有的应用会使用图标包的背景</string>
+    <string name="suggested_icons">建议</string>
+    <string name="own_icon">自选图片</string>
+    <string name="own_icon_description">从您的手机中选择图片</string>
+    <string name="own_icon_error">无法打开此图片</string>
+    <string name="icons_of_other_apps">其他应用的图标</string>
+    <string name="icon_search">搜索图标</string>
+    <string name="icon_search_nothing">找不到图标</string>
+    <string name="use_icon_pack">要使用此图标包吗？</string>
+    <string name="own_shape">自定义形状</string>
+    <string name="own_shape_create">创建自定义形状</string>
+    <string name="own_shape_edit">更改自定义形状</string>
+    <string name="own_shape_same_corners">所有圆角相同</string>
+    <string name="own_shape_corner_size">大小</string>
+    <string name="own_shape_copy">复制形状</string>
+    <string name="own_shape_paste">粘贴形状</string>
+    <string name="own_shape_paste_error">没有可粘贴的形状</string>
+
+    <!-- Status bar -->
+    <string name="navigation_bar">导航栏</string>
+    <string name="show_navigation_bar">显示导航栏</string>
+    <string name="show_navigation_bar_description">主屏幕底部的横条或按钮。隐藏后，Dock 栏可以使用这部分空间，从底部边缘向上滑动即可让其暂时恢复。</string>
+    <string name="show_status_bar_description">主屏幕顶部的时间、通知和电池</string>
+
+    <!-- Colors -->
+    <string name="automatic">自动</string>
+    <string name="pure_black_label">纯黑色</string>
+    <string name="pure_black_description">使用深色主题时，背景为黑色而不是深灰色。在大多数手机上，这样更省电。</string>
+    <string name="colors_following">颜色来源</string>
+    <string name="color_of_phone">系统</string>
+    <string name="colors_following_description">\u201c系统\u201d使用您手机的 Material You 颜色。\u201c壁纸\u201d从图片中取色。两者都会随壁纸一起变化。</string>
+    <string name="color_of_wallpaper">壁纸 %1$d</string>
+    <string name="colors_ready_made">现成颜色</string>
+    <string name="colors_own">自选颜色</string>
+    <string name="color_code">颜色代码</string>
+    <string name="color_style_balanced">均衡</string>
+    <string name="color_style_calm">柔和</string>
+    <string name="color_style_true_to_color">忠于原色</string>
+    <string name="color_style_black_and_white">黑白</string>
+
+    <!-- Fonts -->
+    <string name="fonts_label">字体</string>
+    <string name="font_main">字体</string>
+    <string name="fonts_several_label">使用不同字体</string>
+    <string name="fonts_several_description">为每种文字选择字体</string>
+    <string name="font_for_names">应用名称</string>
+    <string name="font_for_headings">标题</string>
+    <string name="font_for_buttons">按钮和标签页</string>
+    <string name="font_for_text">正文</string>
+    <string name="font_for_important_text">重要文字</string>
+    <string name="font_search">搜索字体</string>
+    <string name="font_thickness">粗细</string>
+    <string name="font_width">宽度</string>
+    <string name="font_roundness">圆润度</string>
+    <string name="fonts_own">您的字体</string>
+    <string name="font_files">TTF 和 OTF 文件</string>
+    <string name="font_invalid">此文件不是字体</string>
+    <string name="fonts_phone">在您的手机上</string>
+    <string name="font_of_phone">手机字体</string>
+    <string name="font_condensed">窄体</string>
+    <string name="font_serif">衬线</string>
+    <string name="font_monospace">等宽</string>
+    <string name="font_casual">休闲</string>
+    <string name="font_cursive">手写体</string>
+    <string name="fonts_popular">热门 Google 字体</string>
+    <string name="fonts_google">所有 Google 字体</string>
+    <string name="font_preview_text">早上好！今天天气晴朗，气温 24 度。</string>
+    <string name="font_preview_camera">相机</string>
+    <string name="font_preview_music">音乐</string>
+    <string name="font_preview_photos">照片</string>
+    <string name="font_preview_mail">邮件</string>
+
+    <!-- Settings: areas -->
+    <string name="settings_map">点按屏幕的某个部分即可更改</string>
+    <string name="settings_step_less">减少</string>
+    <string name="settings_step_more">增加</string>
+    <string name="settings_reset_one">恢复默认值：%1$s</string>
+    <string name="sections_look">外观和风格</string>
+    <string name="sections_places">屏幕上的内容</string>
+    <string name="sections_use">使用方式</string>
+    <string name="sections_launcher">启动器本身</string>
+    <string name="support_title">支持此项目</string>
+    <string name="themes_label">主题</string>
+    <string name="themes_now">您当前的外观</string>
+    <string name="themes_now_description">图标、颜色、字体、玻璃和壁纸。无论您在这里选择什么，您的应用和微件都保持不变。</string>
+    <string name="themes_wallpaper">根据我的壁纸生成主题</string>
+    <string name="themes_wallpaper_description">查找与您现有或喜欢的图片搭配的颜色、图标和玻璃</string>
+    <string name="themes_wallpaper_in_current">您的壁纸</string>
+    <string name="themes_wallpaper_in_picture">您的图片</string>
+    <string name="themes_wallpaper_more">更多灵感</string>
+    <string name="themes_wallpaper_pick">选择其他图片</string>
+    <string name="themes_wallpaper_current">返回我的壁纸</string>
+    <string name="themes_wallpaper_error">启动器无法读取此图片</string>
+    <string name="themes_wallpaper_hidden">启动器无法查看您的壁纸</string>
+    <string name="themes_wallpaper_hidden_description">它只知道主要颜色。如果也能查看图片，灵感会更合适，预览也会更真实。Android 只向拥有所有文件访问权限的应用显示图片。</string>
+    <string name="themes_wallpaper_live">您使用的是动态壁纸，因此启动器只知道其主要颜色。</string>
+    <string name="wallpaper_gray">黑白</string>
+    <string name="wallpaper_detail_little">安静，留白较多</string>
+    <string name="wallpaper_detail_some">有一些细节</string>
+    <string name="wallpaper_detail_much">细节丰富</string>
+    <string name="themes_ready">现成主题</string>
+    <string name="themes_ready_description">搭配协调的整体外观，含壁纸</string>
+    <string name="themes_random">随机主题</string>
+    <string name="themes_random_description">随机混搭颜色、图标、玻璃和字体</string>
+    <string name="daily_theme">每日新主题</string>
+    <string name="daily_theme_description">每天清晨屏幕关闭时自动更换</string>
+    <string name="daily_theme_source">主题来源</string>
+    <string name="daily_theme_source_description">在其他主题和壁纸都出现过之前，不会重复出现</string>
+    <string name="daily_theme_random">随机</string>
+    <string name="daily_theme_keep">以下内容保持现状</string>
+    <string name="daily_theme_no_own">您还没有保存任何主题。</string>
+    <string name="daily_theme_now">立即更换</string>
+    <string name="daily_theme_now_description">无需等到明天，立即显示下一个主题</string>
+    <string name="daily_theme_before">我的外观，%1$s</string>
+    <string name="daily_theme_look_saved">您当前的外观已保存到\u201c我的主题\u201d下</string>
+    <string name="themes_own">我的主题</string>
+    <string name="themes_own_description">您保存的或从他人那里获得的外观</string>
+    <string name="themes_own_empty">在上方保存您的外观，它就会显示在这里。</string>
+    <string name="themes_colors">快速配色</string>
+    <string name="themes_colors_footer">图标、圆点、文件夹和其他所有内容都会跟随此颜色。它会替换您为单独项目选择的颜色。</string>
+    <string name="themes_colors_from">颜色来自</string>
+    <string name="themes_colors_own_description">在所有使用启动器颜色的位置都相同</string>
+    <string name="theme_save">保存</string>
+    <string name="theme_share">分享</string>
+    <string name="theme_undo">恢复原样</string>
+    <string name="theme_undone">已恢复您之前的外观</string>
+    <string name="theme_apply">使用此主题</string>
+    <string name="theme_applied">完成。点按\u201c恢复原样\u201d即可恢复您之前的外观。</string>
+    <string name="theme_name">主题名称</string>
+    <string name="theme_default_name">我的主题 %1$d</string>
+    <string name="theme_saved">已保存到\u201c我的主题\u201d下</string>
+    <string name="theme_save_file">保存文件</string>
+    <string name="theme_saved_to_file">主题已保存</string>
+    <string name="theme_file_error">无法保存主题</string>
+    <string name="theme_rename">重命名</string>
+    <string name="theme_delete_question">要删除\u201c%1$s\u201d吗？</string>
+    <string name="theme_delete_description">您主屏幕的外观保持不变。</string>
+    <string name="theme_open">打开主题文件</string>
+    <string name="theme_open_description">来自朋友或其他手机。文件名以\u201claunchertheme\u201d结尾。</string>
+    <string name="theme_open_error">这不是主题，或者文件已损坏</string>
+    <string name="theme_follows_phone">随手机变化</string>
+    <string name="theme_follows_phone_description">手机为浅色时使用浅色，手机为深色时使用深色</string>
+    <string name="theme_with_wallpaper">同时使用其壁纸</string>
+    <string name="theme_with_wallpaper_description">否则保留您的壁纸</string>
+    <string name="theme_lock_screen">同时用于锁定屏幕</string>
+    <string name="theme_lock_screen_description">否则锁定屏幕会保留其壁纸</string>
+    <string name="daily_theme_lock_screen_description">每个新主题也会更改锁定屏幕的壁纸</string>
+    <string name="theme_lock_screen_lost">您还需要锁定屏幕的壁纸吗？</string>
+    <string name="theme_wallpaper_lost">您还需要您的壁纸吗？</string>
+    <string name="theme_wallpaper_blocked">启动器无法查看壁纸，因此\u201c恢复原样\u201d无法将其恢复。Android 只向拥有所有文件访问权限的应用显示壁纸。</string>
+    <string name="theme_wallpaper_live">您使用的是动态壁纸或视频。\u201c恢复原样\u201d无法将其恢复，因此您需要重新选择。</string>
+    <string name="theme_wallpaper_error">外观已更改，但您的手机不允许使用其他壁纸</string>
+    <string name="theme_not_applied">没有任何更改。您手机的存储空间可能不足。</string>
+    <string name="theme_needs_icon_pack">此主题使用图标包\u201c%1$s\u201d，但您的手机上没有该图标包。系统会改用普通图标。</string>
+    <string name="theme_shuffle">随机混搭</string>
+    <string name="setup_label">Dock 栏周围</string>
+    <string name="setup_glass_pieces">悬浮玻璃</string>
+    <string name="setup_plain_pieces">简洁卡片</string>
+    <string name="setup_outlines">细线条</string>
+    <string name="setup_bare">仅图标</string>
+    <string name="setup_panel">玻璃 Dock 栏</string>
+    <string name="setup_tray">托盘</string>
+    <string name="setup_gradient">彩色 Dock 栏</string>
+    <string name="setup_colorful_pieces">彩色卡片</string>
+    <string name="setup_colorful">处处彩色</string>
+    <string name="theme_keep">混搭时保留以下内容</string>
+    <string name="theme_part_colors">颜色</string>
+    <string name="theme_part_icons">图标</string>
+    <string name="theme_part_glass">Dock 栏和玻璃</string>
+    <string name="theme_part_font">字体</string>
+    <string name="theme_aurora">极光</string>
+    <string name="theme_dunes">沙丘</string>
+    <string name="theme_midnight">午夜</string>
+    <string name="theme_paper">纸张</string>
+    <string name="theme_candy">糖果</string>
+    <string name="theme_peaks">山峰</string>
+    <string name="theme_mosaic">马赛克</string>
+    <string name="theme_orbit">轨道</string>
+    <string name="theme_ocean">海洋</string>
+    <string name="theme_koi">锦鲤池</string>
+    <string name="theme_prism">棱镜</string>
+    <string name="theme_rain">雨</string>
+    <string name="theme_saturn">土星</string>
+    <string name="theme_neon">霓虹</string>
+    <string name="theme_marble">金色大理石</string>
+    <string name="theme_lotus">莲花</string>
+    <string name="theme_galaxy">银河</string>
+    <string name="theme_sunset">日落</string>
+    <string name="theme_forest">迷雾森林</string>
+    <string name="theme_skyline">天际线</string>
+    <string name="theme_silk">丝绸</string>
+    <string name="theme_jungle">丛林</string>
+    <string name="theme_lake">高山湖</string>
+    <string name="theme_balloons">气球</string>
+    <string name="theme_window">彩绘玻璃</string>
+    <string name="theme_crystal">水晶</string>
+    <string name="theme_standard">标准</string>
+    <string name="themes_description">点按一下即可更改整体外观，或保存并分享您自己的外观</string>
+    <string name="language_label">语言</string>
+    <string name="language_summary">启动器的语言，可以与手机的语言不同</string>
+    <string name="language_phone">与手机相同</string>
+    <string name="look_label">颜色和字体</string>
+    <string name="look_description">浅色或深色、主色、字体和动画</string>
+    <string name="icons_description">图标包、形状和主题图标</string>
+    <string name="glass_description">Dock 栏、文件夹、微件等的统一外观</string>
+    <string name="menus_label">弹出菜单</string>
+    <string name="menus_description">按住图标或壁纸时打开的菜单</string>
+    <string name="home_screen_summary">网格、图标大小、壁纸、状态栏和页面</string>
+    <string name="widgets_summary">微件的背景、圆角和大小</string>
+    <string name="dock_summary">底部栏，包含图标和搜索栏</string>
+    <string name="side_dock_summary">从侧边打开的应用面板</string>
+    <string name="app_drawer_summary">包含所有应用的列表</string>
+    <string name="folders_summary">文件夹的形状、背景和大小</string>
+    <string name="smartspace_summary">第一页顶部的日期、天气等信息</string>
+    <string name="gestures_summary">点按、滑动和双指捏合的作用</string>
+    <string name="notification_dots_summary">在有新内容的应用上显示圆点或数字</string>
+    <string name="quickstep_summary">显示您最近用过的应用的屏幕</string>
+    <string name="backup_and_restore_summary">保存您的配置，或从其他启动器复制</string>
+    <string name="about_summary">版本、新变化和许可</string>
+
+    <!-- Settings: groups -->
+    <string name="icons_look">图标外观</string>
+    <string name="icons_calendar">日历</string>
+    <string name="icons_more">更多</string>
+    <string name="home_pages">页面</string>
+    <string name="home_movement">倾斜</string>
+    <string name="sideways">横屏</string>
+    <string name="sideways_description">主屏幕随手机一起旋转</string>
+    <string name="names_beside_icons">名称显示在图标旁边</string>
+    <string name="names_beside_icons_description">横握手机时，图标下方没有空间显示名称。关闭此选项后，只显示图标。</string>
+    <string name="drawer_columns_sideways">横屏时的列数</string>
+    <string name="drawer_columns_sideways_description">横握手机时每行并排显示的应用数量</string>
+    <string name="widgets_background">背景</string>
+    <string name="widgets_shape">形状和大小</string>
+    <string name="folder_background">背景</string>
+    <string name="folders_in_folders">文件夹中的文件夹</string>
+    <string name="folders_in_folders_allow">允许文件夹中包含文件夹</string>
+    <string name="folders_in_folders_description">将一个文件夹拖到另一个文件夹上并停留片刻，或者按住文件夹并点按\u201c移到文件夹\u201d。如果关闭此选项，已有的会保留。</string>
+    <string name="move_into_folder">移到文件夹</string>
+    <string name="dock_margins">背景周围的间距</string>
+    <string name="dock_margins_description">背景与屏幕边缘和图标之间的距离</string>
+    <string name="dock_margin_left_description">与屏幕左边缘的间距。0 为常规间距，调到最低时会贴住边缘。</string>
+    <string name="dock_margin_right_description">与屏幕右边缘的间距。0 为常规间距，调到最低时会贴住边缘。</string>
+    <string name="dock_side_space">图标两侧的间距</string>
+    <string name="dock_side_space_description">仅适用于 Dock 栏中的图标。调小会让图标更靠近屏幕边缘，调大会让图标更集中。</string>
+    <string name="dock_margin_top_description">背景上方的间距</string>
+    <string name="dock_margin_bottom_description">与屏幕底部边缘的间距</string>
+    <string name="drawer_apps">应用</string>
+    <string name="drawer_scrolling">滚动</string>
+    <string name="gestures_more_fingers">三到五指</string>
+    <string name="search_how">搜索方式</string>
+    <string name="menus_arrangement">排列方式</string>
+    <string name="menus_arrangement_description">按住主屏幕上的图标或空白处即可查看</string>
+    <string name="menu_of_icons">图标、文件夹和微件的菜单</string>
+    <string name="menu_of_home">主屏幕的菜单</string>
+    <string name="menu_style_cards">多张卡片</string>
+    <string name="menu_style_one">一张卡片</string>
+    <string name="menu_style_compact">紧凑列表</string>
+    <string name="menu_style_tiles">磁贴</string>
+    <string name="menu_color">菜单颜色</string>
+    <string name="menu_color_description">菜单各行的背后</string>
+    <string name="menu_own_transparency">调整透明度</string>
+    <string name="menu_own_transparency_description">为弹出菜单设置单独的透明度，开启\u201c使用统一外观\u201d时也有效</string>
+    <string name="menu_transparency_description">透过菜单能看到多少主屏幕内容</string>
+    <string name="menus_contents">菜单内容</string>
+    <string name="menu_entries">开启您需要的选项，并将其拖到合适的位置</string>
+    <string name="menu_of_apps">图标菜单</string>
+    <string name="menu_of_apps_description">选择按住图标时看到的内容及其顺序</string>
+    <string name="menu_of_apps_footer">图标只会显示适用的选项。例如，手机自带的应用无法卸载。</string>
+    <string name="icon_menu_info_description">打开手机设置中的应用页面</string>
+    <string name="icon_menu_edit_description">在一个面板中管理名称、图标、锁定、滑动操作等</string>
+    <string name="icon_menu_widgets_description">应用的微件</string>
+    <string name="icon_menu_group">文件夹或类别</string>
+    <string name="icon_menu_group_description">应用在应用抽屉中的位置</string>
+    <string name="icon_menu_remove_description">从主屏幕上移除图标。应用会保留在您的手机上。</string>
+    <string name="icon_menu_uninstall_description">从手机中删除应用</string>
+    <string name="icon_menu_store_description">打开应用来源商店中的应用页面</string>
+    <string name="icon_menu_never_suggest_description">该应用不再出现在建议中</string>
+    <string name="icon_menu_change_icon">更改图标</string>
+    <string name="icon_menu_change_icon_description">直接前往图标选择页面</string>
+    <string name="icon_menu_hide">隐藏应用</string>
+    <string name="icon_menu_hide_description">该应用不再显示在应用抽屉中</string>
+    <string name="icon_menu_hidden">%1$s 已隐藏</string>
+    <string name="icon_menu_locked">%1$s 已锁定</string>
+    <string name="icon_menu_unlock">移除锁定</string>
+    <string name="icon_menu_panel">添加到面板</string>
+    <string name="icon_menu_panel_description">将应用放入动态面板（如果已开启）</string>
+    <string name="icon_menu_in_panel">%1$s 已在面板中</string>
+    <string name="icon_menu_share">分享应用</string>
+    <string name="icon_menu_share_description">发送应用在商店中的页面链接</string>
+    <string name="home_menu_carousel_description">您最近的壁纸，点按一下即可恢复</string>
+    <string name="home_menu_lock_description">解锁之前，无法移动或移除任何内容</string>
+    <string name="home_menu_arrange_description">缩小显示所有页面，以便进行排列</string>
+    <string name="home_menu_wallpaper_description">打开手机的壁纸</string>
+    <string name="home_menu_themes_description">点按一下即可更改整体外观</string>
+    <string name="home_menu_widgets_description">所有微件的列表</string>
+    <string name="home_menu_apps_description">打开应用抽屉</string>
+    <string name="home_menu_settings_description">启动器的设置。此选项始终保留在菜单中。</string>
+    <string name="home_menu_modes_description">仅当您有多个模式时显示</string>
+    <string name="home_menu_pages_description">添加、移动、隐藏和删除页面</string>
+    <string name="home_menu_phone_settings_description">手机的设置</string>
+    <string name="home_menu_main_page_description">主屏幕按钮返回的页面</string>
+    <string name="app_sheet_name">名称</string>
+    <string name="app_sheet_folder_description">它在应用抽屉中所属的文件夹</string>
+    <string name="app_sheet_category_description">它在应用抽屉中所属的类别</string>
+    <string name="app_sheet_opening">打开应用</string>
+    <string name="app_sheet_pause">打开前停顿</string>
+    <string name="app_sheet_pause_description">短暂等待，并显示您今天使用了多久</string>
+    <string name="app_sheet_never_suggest">从不建议</string>
+    <string name="app_sheet_panel">在动态面板中</string>
+    <string name="app_sheet_panel_description">也可以从屏幕侧边打开</string>
+    <string name="folder_cover">点按即可打开第一个应用</string>
+    <string name="folder_cover_description">文件夹显示为其第一个应用的样子。在上面向上滑动即可打开文件夹。</string>
+
+    <!-- Settings: what each of them does -->
+    <string name="theme_description">让启动器使用浅色、深色或与手机保持一致</string>
+    <string name="accent_color_description">为按钮、菜单和主题图标着色</string>
+    <string name="font_main_description">整个启动器中的文字</string>
+    <string name="animation_speed_description">应用和文件夹打开与关闭的速度</string>
+    <string name="app_closing_animation_description">应用返回主屏幕时您看到的效果</string>
+    <string name="icon_pack_description">用图标包中的图标替换您的应用图标</string>
+    <string name="icon_shape_description">将所有图标裁剪为相同形状</string>
+    <string name="themed_icon_description">以启动器的颜色绘制图标</string>
+    <string name="shadow_bg_icons_description">在每个图标下方添加柔和的阴影</string>
+    <string name="background_lightness_description">这些图标的背景有多亮</string>
+    <string name="reset_custom_icons_description">将所有应用恢复为您更改之前的图标</string>
+    <string name="show_notification_count_description">显示应用有多少条通知，而不是圆点</string>
+    <string name="notification_dots_color_description">适用于图标和文件夹上的圆点和数字</string>
+    <string name="notification_dots_text_color_description">适用于数字本身</string>
+    <string name="home_screen_grid_description">横向和纵向可以放置多少个图标</string>
+    <string name="horizontal_padding_description">图标左右的间距</string>
+    <string name="vertical_padding_description">图标上下的间距</string>
+    <string name="auto_add_shortcuts_description">安装应用时在主屏幕上添加图标</string>
+    <string name="home_icon_size_description">适用于主屏幕和 Dock 栏中的图标和文件夹</string>
+    <string name="home_labels_description">在主屏幕上的每个图标下方显示名称</string>
+    <string name="label_size_description">图标下方名称的大小</string>
+    <string name="home_screen_text_color_description">将主屏幕上的所有文字设为浅色或深色。\u201c自动\u201d会选择在壁纸大部分区域上都易读的颜色。</string>
+    <string name="video_wallpaper_hint">视频播放时没有声音，并且只在您看到主屏幕时播放。它比图片更耗电。</string>
+    <string name="categories_hint">移动位置不对的应用。您也可以在应用抽屉中按住应用。</string>
+    <string name="video_wallpaper_description">将您的某个视频作为壁纸播放</string>
+    <string name="wallpaper_scrolling_description">翻到其他页面时稍微移动壁纸</string>
+    <string name="show_sys_ui_scrim_description">调暗壁纸顶部，让状态栏更易读</string>
+    <string name="dark_status_bar_description">在壁纸足够亮的位置，以黑色显示顶部的时钟和符号</string>
+    <string name="page_effect_description">左右滑动时页面的移动方式，以及 Discover 或信息页的打开方式</string>
+    <string name="page_indicator_height_description">为显示当前页面的圆点留出的空间</string>
+    <string name="left_page_description">在第一页上向右滑动时显示另一个页面</string>
+    <string name="left_page_shows_description">您在该页面上看到的内容</string>
+    <string name="pan_to_move_sensitivity_description">您需要将手机倾斜多少</string>
+    <string name="remove_all_views_description">清空所有页面。应用会保留在您的手机上。</string>
+    <string name="force_rounded_widgets_description">让所有微件使用相同的圆角。关闭此选项可保留应用为其设定的形状。</string>
+    <string name="readable_widget_texts">易读文字</string>
+    <string name="readable_widget_texts_description">更改微件中与背景难以区分的文字和符号的颜色</string>
+    <string name="widget_corners_description">从直角到非常圆。有些微件将圆角绘制在图片中，这些微件只能变得更圆。</string>
+    <string name="widget_padding_description">每个微件周围的间距</string>
+    <string name="allow_widget_overlap_description">允许您将微件放在图标和其他微件上方</string>
+    <string name="show_hotseat_description">始终位于每个页面底部的一行图标</string>
+    <string name="hotseat_background_description">在 Dock 栏的图标后面显示背景栏</string>
+    <string name="hotseat_bg_color_description">该背景栏的颜色</string>
+    <string name="dock_shadow_description">让背景栏略微悬浮在壁纸上方</string>
+    <string name="hotseat_bg_corner_radius_description">背景栏圆角的程度</string>
+    <string name="background_opacity_description">数值越低，壁纸透出越多</string>
+    <string name="dock_search_bar_description">它打开的内容和外观</string>
+    <string name="dock_icons_description">Dock 栏中并排可以放置多少个图标</string>
+    <string name="dock_rows_description">第二行可容纳更多图标</string>
+    <string name="dock_pages_description">左右滑动 Dock 栏即可查看其他页面</string>
+    <string name="hotseat_bottom_space_description">Dock 栏与屏幕底部之间的间距</string>
+    <string name="dock_labels_description">在 Dock 栏中的每个图标下方显示名称</string>
+    <string name="drawer_layout_description">一个包含所有应用的列表，或每个类别一个磁贴</string>
+    <string name="app_drawer_folder_description">将应用抽屉中的应用放到文件夹中</string>
+    <string name="categories_description">选择哪些应用属于哪个类别</string>
+    <string name="categories_per_row_description">并排可以放置多少个磁贴</string>
+    <string name="drawer_search_place_description">搜索栏在应用抽屉中的位置</string>
+    <string name="auto_show_keyboard_description">打开应用抽屉后可立即输入</string>
+    <string name="drawer_search_background_description">在搜索文字后面显示圆形背景栏</string>
+    <string name="drawer_sort_description">按名称、使用情况或安装时间排序</string>
+    <string name="hidden_apps_description">不显示在应用抽屉中的应用</string>
+    <string name="app_lock_short_description">只能通过您的指纹或 PIN 码打开的应用</string>
+    <string name="suggestions_description">提供您接下来可能需要的应用</string>
+    <string name="work_apps">工作应用</string>
+    <string name="work_tab">工作应用使用单独的标签页</string>
+    <string name="work_tab_description">如果不使用，它们会显示在您自己的应用之间，并带有小公文包标志</string>
+    <string name="work_apps_none">此手机上没有工作应用</string>
+    <string name="action_work_apps">暂停或恢复工作应用</string>
+    <string name="mode_pauses_work">暂停工作应用</string>
+    <string name="mode_pauses_work_description">使用此模式期间，它们不会发送通知；启动其他模式后会恢复</string>
+    <string name="work_profile_tab_background_description">适用于您自己的应用与工作应用之间的切换开关</string>
+    <string name="work_profile_tab_container_description">在两个标签页后面显示背景栏</string>
+    <string name="app_drawer_columns_description">并排可以放置多少个应用</string>
+    <string name="row_height_description">各行应用之间的间距</string>
+    <string name="app_drawer_indent_description">应用左右的间距</string>
+    <string name="top_padding_description">第一行上方的间距</string>
+    <string name="drawer_icon_size_description">适用于应用抽屉中的图标</string>
+    <string name="drawer_labels_description">在应用抽屉中的每个应用下方显示名称</string>
+    <string name="twoline_description">用两行显示较长的名称，避免被截断</string>
+    <string name="show_scrollbar_description">显示您在列表中的位置</string>
+    <string name="app_drawer_haptic_feedback_description">滚动时，每经过一个字母就轻微振动</string>
+    <string name="folder_shape_description">关闭状态的文件夹的轮廓</string>
+    <string name="folder_color_description">小图标背后的内容</string>
+    <string name="folder_preview_opacity_description">适用于关闭状态的文件夹。数值越低，壁纸透出越多。</string>
+    <string name="folder_opacity_description">适用于打开的文件夹。数值越低，壁纸透出越多。</string>
+    <string name="max_folder_columns_description">打开的文件夹中并排可以放置多少个应用</string>
+    <string name="max_folder_rows_description">打开的文件夹超过多少行后会出现第二页</string>
+    <string name="folder_labels_description">在打开的文件夹中的应用下方显示名称</string>
+    <string name="gesture_bottom_edge_swipe_description">从屏幕最底部开始</string>
+    <string name="gesture_swipe_up_description">从主屏幕的其他任何位置开始</string>
+    <string name="gesture_swipe_down_description">用一根手指，在主屏幕的任何位置</string>
+    <string name="gesture_double_tap_description">在主屏幕的空白处</string>
+    <string name="gesture_two_finger_swipe_up_description">两根手指同时滑动</string>
+    <string name="gesture_two_finger_swipe_down_description">两根手指同时滑动</string>
+    <string name="gesture_pinch_in_description">将两根手指向中间并拢</string>
+    <string name="gesture_pinch_out_description">将两根手指向外分开</string>
+    <string name="gesture_home_tap_description">当您已在主屏幕上时</string>
+    <string name="gesture_back_tap_description">当主屏幕上没有打开其他内容时</string>
+    <string name="multi_finger_short_description">使用更多手指点按、滑动和捏合</string>
+    <string name="swipe_sensitivity_description">手指需要移动多远</string>
+    <string name="sleep_mode_description">启动器关闭屏幕的方式</string>
+    <string name="gesture_vibration_description">识别到手势时振动</string>
+    <string name="side_dock_edge_description">面板从哪里出现</string>
+    <string name="side_dock_height_description">在该侧的什么高度滑动即可打开面板</string>
+    <string name="side_dock_handle_length_description">滑条越长，越容易触碰到</string>
+    <string name="side_dock_handle_transparency_description">数值较高时，滑条几乎看不见</string>
+    <string name="side_dock_shape_description">从边缘延伸的形状在浅色模式下为白色，在深色模式下为黑色</string>
+    <string name="side_dock_color_description">图标背后的内容</string>
+    <string name="side_dock_icon_size_description">适用于面板中的应用</string>
+    <string name="side_dock_columns_description">并排显示多少个应用</string>
+    <string name="side_dock_names_description">在面板中的每个应用下方显示名称</string>
+    <string name="what_to_apply_first_description">如果应用在两者中都有主题图标，使用哪一个</string>
+    <string name="transparent_background_icons_description">只显示符号，后面不带彩色形状</string>
+    <string name="smartspace_size">大小</string>
+    <string name="smartspace_size_description">放大或缩小文字和符号。最大可占满主屏幕上一行的高度或微件的高度。</string>
+    <string name="position_center">居中</string>
+    <string name="smartspace_position_description">日期和天气位于该行的哪一侧</string>
+    <string name="smartspace_mode_description">由哪个应用填充此位置</string>
+    <string name="smartspace_date_description">显示日期</string>
+    <string name="smartspace_time_description">在日期旁边显示时间</string>
+    <string name="smartspace_time_format_description">12 小时制或 24 小时制</string>
+    <string name="maximum_number_of_targets_description">卡片越多，可滑动查看的内容就越多</string>
+    <string name="smartspace_weather_description">您所选地点的气温</string>
+    <string name="weather_from_google_description">Google 自带微件显示的内容</string>
+    <string name="smartspace_torch_description">手电筒打开时提醒您</string>
+    <string name="smartspace_battery_description">手机充电或电量不足时显示</string>
+    <string name="smartspace_onboarding_description">在您看过之前，显示此启动器的功能</string>
+    <string name="smartspace_now_playing_description">正在播放的歌曲，带有暂停和跳过按钮</string>
+    <string name="speed_bumps_apps_description">您希望减少打开次数的应用</string>
+    <string name="speed_bumps_pause_description">应用打开前需要等待多久</string>
+    <string name="recents_background_description">选择在最近用过的应用背后能看到多少壁纸</string>
+    <string name="override_window_corner_radius_description">适用于打开的应用圆角与屏幕不匹配的手机</string>
+    <string name="enable_taskbar_description">在其他应用打开时显示包含应用的栏</string>
+    <string name="recents_screenshot_description">截取该应用的图片</string>
+    <string name="recents_share_description">将该应用的图片发送给他人</string>
+    <string name="recents_lens_description">使用 Google 智能镜头搜索屏幕上的内容</string>
+    <string name="recents_clear_all_description">关闭所有最近用过的应用</string>
+    <string name="prediction_mode_description">由谁选择建议的应用</string>
+    <string name="dismissed_prediction_apps_description">您不想在建议中看到的应用</string>
+    <string name="folder_animation_speed_description">文件夹打开的速度</string>
+    <string name="vibration_feedback_level_description">点按和拖动时启动器振动的强度</string>
+    <string name="recent_apps_description">打开搜索时显示您最近用过的应用</string>
+    <string name="recent_apps_rows_description">一行会显示并排放得下的所有应用</string>
+    <string name="search_apps_description">查找您的应用及其中的快捷方式</string>
+    <string name="search_phone_settings_description">查找手机设置，例如 WLAN</string>
+    <string name="search_history_description">提供您以前搜索过的内容</string>
+    <string name="search_calculator_description">计算您输入的内容，例如 12*7</string>
+    <string name="search_mode_description">搜索手机上的所有内容，或仅搜索应用</string>
+    <string name="hidden_apps_in_search_description">搜索是否会找到您隐藏的应用</string>
+    <string name="search_drawer_description">更改其位置或将其隐藏</string>
+    <string name="max_results_description">继续滚动之前最多显示的数量</string>
+    <string name="max_web_suggestion_delay_description">超过此时间后，其他结果会先显示，不再等待建议</string>
+    <string name="web_engine_description">建议的来源，以及执行搜索的位置</string>
+    <string name="search_all_files_description">查找保存在您手机上的所有内容</string>
+    <string name="search_photos_description">按名称查找图片和视频</string>
+    <string name="search_music_description">按名称查找歌曲和录音</string>
+    <string name="search_in_all_files">已包含在所有文件中</string>
+    <string name="search_bar_show_description">在 Dock 栏中显示搜索栏</string>
+    <string name="search_part_opens_description">点按搜索栏时启动的内容</string>
+    <string name="search_part_left_description">点按左侧部分时启动的内容</string>
+    <string name="search_part_right_description">点按右侧部分时启动的内容</string>
+    <string name="search_part_share_description">左侧部分占用的宽度</string>
+    <string name="search_part_swap_description">将左侧换到右侧，右侧换到左侧</string>
+    <string name="dock_search_style_description">搜索栏使用的材质</string>
+    <string name="search_part_names_description">在符号旁边显示名称</string>
+    <string name="apply_accent_color_description">让符号的颜色与启动器的其他部分一致</string>
+    <string name="corner_radius_description">从直角到完全圆形</string>
+    <string name="qsb_hotseat_stroke_width_description">搜索栏周围的细线条</string>
+    <string name="search_outline_color_description">该线条的颜色</string>
+    <string name="max_people_description">一次搜索最多显示多少位联系人</string>
+    <string name="glass_tone_description">玻璃的颜色</string>
+    <string name="glass_transparency_description">透过玻璃能看到多少壁纸</string>
+    <string name="weather_description">适用于主屏幕、微件和搜索</string>
+    <string name="own_shape_same_corners_description">关闭后可单独设置每个圆角的大小</string>
+    <string name="font_italic_description">向右倾斜的文字</string>
+    <string name="font_thickness_description">从细体到粗体</string>
+    <string name="font_width_description">从窄体到宽体</string>
+    <string name="font_roundness_description">笔画末端的圆润程度</string>
+    <string name="restore_part_home_description">页面、图标、文件夹和微件</string>
+    <string name="edit_menu_items_description">选择按住空白处时看到的内容及其顺序</string>
+
+    <!-- At a Glance -->
+    <string name="glance_on_home_description">位于第一行。您也可以将其作为微件添加到任意位置。</string>
+    <string name="glance_weather_place">天气地点</string>
+    <string name="glance_weather_place_description">气温和降雨信息以此地点为准</string>
+    <string name="glance_widget_description">日期、天气和当前动态</string>
+    <string name="glance_style">样式</string>
+    <string name="glance_style_description">日期、天气和其他内容的排列方式</string>
+    <string name="glance_style_two_lines">两行</string>
+    <string name="glance_style_one_line">一行</string>
+    <string name="glance_style_clock">大时钟</string>
+    <string name="glance_style_day">大日期</string>
+    <string name="glance_style_weather">大号天气</string>
+    <string name="glance_rain">雨雪</string>
+    <string name="glance_rain_description">在接下来几小时内开始降雨或降雪时提醒您，停止时也会提醒</string>
+    <!-- For example "Rain until 3:00 PM" -->
+    <string name="glance_rain_until">%1$s，持续到 %2$s</string>
+    <!-- For example "Light rain at 3:00 PM" -->
+    <string name="glance_rain_from">%2$s 有%1$s</string>
+    <string name="glance_rain_dry">之后无降水</string>
+    <string name="glance_rain_chance">降水概率 %1$d%%</string>
+    <string name="glance_events">日历活动</string>
+    <string name="glance_events_description">下一个日程，从开始前三小时起显示</string>
+    <string name="glance_event_now">现在</string>
+    <string name="glance_event_untitled">日程</string>
+    <string name="glance_alarm">下一个闹钟</string>
+    <string name="glance_alarm_description">如果未来 14 小时内有闹钟响铃，滑动即可查看</string>
+    <string name="glance_alarm_at">闹钟：%1$s</string>
+    <string name="glance_music_previous">上一首歌曲</string>
+    <string name="glance_music_pause">暂停</string>
+    <string name="glance_music_play">播放</string>
+    <string name="glance_music_next">下一首歌曲</string>
+    <string name="glance_tips">提示</string>
+    <string name="glance_tip_setup">您开启的某项功能需要您授予权限</string>
+    <string name="glance_google_settings">Google 设置</string>
+    <string name="glance_access_title">您的手机尚未允许此操作</string>
+    <string name="glance_access_calendar">启动器需要读取您的日历。其中的任何信息都不会离开您的手机。</string>
+    <string name="glance_access_music">启动器需要查看通知，才能知道正在播放什么。</string>
+    <string name="glance_access_google">Google 的微件需要获得一次许可。它不会添加到您的主屏幕。</string>
+
+    <!-- Quick setup: ready-made launchers to start with -->
+    <string name="quick_setup_label">快速配置</string>
+    <string name="quick_setup_summary">一次设置网格、Dock 栏、应用抽屉、手势和外观</string>
+    <string name="preset_classic">经典</string>
+    <string name="preset_classic_description">您熟悉的 Android 启动器，整洁且操作快捷。</string>
+    <string name="preset_sides">左右翻页</string>
+    <string name="preset_sides_description">在主屏幕和应用抽屉中都可以翻页。</string>
+    <string name="preset_liquid">液态玻璃</string>
+    <string name="preset_liquid_description">能让壁纸产生弯曲效果的透明玻璃，应用按用途分类。</string>
+    <string name="preset_minimal">极简</string>
+    <string name="preset_minimal_description">只有时钟和几个符号。其他内容滑动一下即可看到。</string>
+    <string name="preset_everything">一应俱全</string>
+    <string name="preset_everything_description">图标更小，可放置应用的位置更多，手势也更多，适合同时使用很多功能的用户。</string>
+    <string name="preset_large">大而简单</string>
+    <string name="preset_large_description">易读且易点按，适合父母、祖父母或眼睛疲劳的用户。</string>
+    <string name="preset_grid">%1$d \u00d7 %2$d 个图标，Dock 栏中 %3$d 个</string>
+    <string name="preset_drawer_list">一个包含所有应用的长列表，侧边带有字母</string>
+    <string name="preset_dock_search">Dock 栏中的搜索栏</string>
+    <string name="preset_own_icons">图标保持原有颜色并显示名称</string>
+    <string name="preset_drawer_pages">可左右翻页的应用抽屉</string>
+    <string name="preset_drawer_pill">应用抽屉底部的小搜索栏</string>
+    <string name="preset_free_dock">Dock 栏图标直接显示在壁纸上</string>
+    <string name="preset_drawer_categories">带有分组的应用抽屉，例如游戏和照片</string>
+    <string name="preset_swipe_search">在任意位置向下滑动即可搜索</string>
+    <string name="preset_glass_dock">使用同一种玻璃的 Dock 栏、文件夹、微件和菜单</string>
+    <string name="preset_no_names">不带名称和背景的符号</string>
+    <string name="preset_clock">时间位于中间，使用细体文字</string>
+    <string name="preset_double_tap">点按两次即可关闭屏幕</string>
+    <string name="preset_two_search">Dock 栏中的第二个页面，以及并排的两个搜索栏</string>
+    <string name="preset_panel">屏幕侧边的动态面板</string>
+    <string name="preset_multi_finger">三指到五指手势</string>
+    <string name="preset_big_icons">大号图标、名称和文件夹</string>
+    <string name="preset_big_clock">用大号数字显示时间</string>
+    <string name="preset_locked">锁定的主屏幕，避免误移动任何内容</string>
+    <string name="preset_use">使用此方案</string>
+    <string name="preset_done">设置完毕。看看您的主屏幕吧</string>
+    <string name="preset_undo">恢复到上次配置之前</string>
+    <string name="preset_undo_description">恢复到 %1$s 时的样子</string>
+    <string name="preset_undo_question">主屏幕和所有设置会恢复到当时的样子。您在那之后所做的更改将会丢失。启动器会重新启动。</string>
+    <string name="preset_parts">要更改的内容</string>
+    <string name="preset_parts_footer">Dock 栏、搜索栏和应用抽屉始终会更改。您的应用、文件夹和微件会保留，之后您可以在此屏幕上恢复。</string>
+    <string name="preset_part_look">外观</string>
+    <string name="preset_part_look_description">颜色、玻璃、图标形状、菜单和字体</string>
+    <string name="preset_part_wallpaper">壁纸</string>
+    <string name="preset_part_wallpaper_description">图片中的壁纸，会随深色主题变化</string>
+    <string name="preset_part_grid">网格</string>
+    <string name="preset_part_grid_description">列数和行数。部分图标可能会移到其他位置。</string>
+    <string name="preset_part_gestures">手势</string>
+    <string name="preset_part_gestures_description">滑动、点按两次和双指捏合。关闭此选项可保留您自己的手势。</string>
+    <string name="layout_history_before_preset">在快速配置前保存</string>
+
+    <!-- The setup guide for new users -->
+    <string name="welcome_again">打开设置向导</string>
+    <string name="welcome_again_description">从头开始，逐步完成最初的设置</string>
+    <string name="welcome_position">第 %1$d 步，共 %2$d 步</string>
+    <string name="welcome_skip">跳过</string>
+    <string name="welcome_hello">欢迎使用 %1$s</string>
+    <string name="welcome_hello_description">让我们把这部手机变成您喜欢的样子。只需几个步骤，之后所有内容都可以更改。</string>
+    <string name="welcome_start">开始</string>
+    <string name="welcome_home">您的主屏幕</string>
+    <string name="welcome_home_description">导入您的图标、文件夹和微件，或从全新的主屏幕开始。</string>
+    <string name="welcome_backup">我有备份</string>
+    <string name="welcome_backup_description">来自此启动器或其他启动器，例如 Nova Launcher</string>
+    <string name="welcome_fresh">全新开始</string>
+    <string name="welcome_preset">选择方案</string>
+    <string name="welcome_preset_description">滑动即可查看所有方案。这只是开始：每个部分都有自己的设置。</string>
+    <string name="welcome_keep">保持现状</string>
+    <string name="welcome_access">需要 Android 授予的权限</string>
+    <string name="welcome_access_description">这些都是可选的。您也可以稍后在设置中操作。</string>
+    <string name="welcome_access_footer">启动器看到的内容会保留在您的手机上。</string>
+    <string name="welcome_default">默认主屏幕应用</string>
+    <string name="welcome_default_description">按主屏幕按钮或从应用中向上滑动时打开</string>
+    <string name="welcome_dots_description">在图标上显示哪些应用有新内容</string>
+    <string name="welcome_usage_description">用于提供更合适的应用建议，并找出您不用的应用</string>
+    <string name="welcome_reports">新版本和崩溃报告</string>
+    <string name="welcome_reports_description">有新版本时显示通知；如果启动器崩溃，会显示附有可分享报告的通知</string>
+    <string name="welcome_allow">允许</string>
+    <string name="welcome_allowed">已允许</string>
+    <string name="welcome_next">下一步</string>
+    <string name="welcome_moves">准备就绪</string>
+    <string name="welcome_moves_description">您只需了解这些操作。</string>
+    <string name="welcome_moves_footer">您可以在设置的\u201c手势\u201d下为每种滑动选择其他操作。那里的使用指南还有更多提示。</string>
+    <string name="welcome_move_up">从其他任何位置向上滑动</string>
+    <string name="welcome_move_hold">按住空白处</string>
+    <string name="welcome_move_hold_description">微件、壁纸、主题和所有设置</string>
+    <string name="welcome_move_icon">按住图标</string>
+    <string name="welcome_move_icon_description">其快捷方式，以及移动、重命名、隐藏或锁定应用</string>
+    <string name="welcome_finish">前往主屏幕</string>
+
+    <!-- Check-up -->
+    <string name="checkup_label">体检</string>
+    <string name="checkup_summary">速度测试、内存和消耗最多的功能</string>
+    <string name="figure_unknown">尚未测量</string>
+    <string name="figure_none">\u2013</string>
+    <string name="figure_seconds">%1$s 秒</string>
+    <string name="figure_start">启动</string>
+    <string name="figure_start_description">Android 关闭启动器后，到主屏幕和所有图标重新出现所需的时间</string>
+    <string name="figure_smoothness">流畅度</string>
+    <string name="figure_smoothness_description">上次速度测试中按时显示的画面</string>
+    <string name="figure_memory">内存</string>
+    <string name="figure_memory_description">启动器目前的用量，此手机共有 %1$s</string>
+    <string name="figure_work">工作量</string>
+    <string name="figure_work_description">它让处理器保持忙碌的时间比例。启动时间：%1$s</string>
+    <string name="figure_work_early">它让处理器保持忙碌的时间比例。启动 10 分钟后才能显示</string>
+    <string name="speed_test_label">速度测试</string>
+    <string name="speed_test_start">开始速度测试</string>
+    <string name="speed_test_description">自动翻页并打开应用抽屉和文件夹，持续约 15 秒</string>
+    <string name="speed_test_footer">测试期间请勿触摸屏幕，否则测试会停止。例如，您可以分别在使用和不使用液态玻璃时进行测试，看看哪种设置最适合您的手机。</string>
+    <string name="speed_test_running">正在进行速度测试\u2026 触摸屏幕即可停止</string>
+    <string name="speed_tests_label">您的测试</string>
+    <string name="speed_tests_footer">系统会保留最近 %1$d 次测试。有新的测试时，最早的一次会被删除。</string>
+    <string name="speed_test_time">%1$s（%2$s）</string>
+    <string name="speed_test_with">已开启：%1$s</string>
+    <string name="speed_test_without">未开启特殊功能</string>
+    <string name="speed_test_delete">删除测试：%1$s</string>
+    <string name="speed_tests_delete">删除所有测试</string>
+    <string name="speed_tests_delete_question">所有测试的数据都将被删除。您的设置保持不变。</string>
+    <string name="speed_test_pages">页面</string>
+    <string name="speed_test_drawer">应用抽屉</string>
+    <string name="speed_test_folders">文件夹</string>
+    <string name="costs_label">消耗最多的功能</string>
+    <string name="costs_footer">在速度快的手机上，这些都没有问题。如果您的手机变慢、发热或耗电很快，请从这里开始。</string>
+    <string name="costs_none">没有特别的功能</string>
+    <string name="costs_none_description">没有开启任何非常耗电或占用大量内存的功能</string>
+    <string name="cost_video">视频壁纸</string>
+    <string name="cost_video_description">在您看到主屏幕期间一直耗电</string>
+    <string name="cost_live_wallpaper">动态壁纸</string>
+    <string name="cost_live_wallpaper_description">它属于其他应用，在您看到主屏幕期间可能一直耗电</string>
+    <string name="cost_liquid_glass">液态玻璃</string>
+    <string name="cost_liquid_glass_description">内容移动时，每个画面的工作量最大。磨砂玻璃的工作量较小</string>
+    <string name="cost_widgets">微件较多</string>
+    <string name="cost_widgets_description">它们会占用内存，启动时间也会稍长</string>
+    <string name="cost_panel">在其他应用中使用动态面板</string>
+    <string name="cost_panel_description">您使用其他应用时，启动器会留在内存中</string>
+    <string name="cost_slow_animations">慢速动画</string>
+    <string name="cost_slow_animations_description">这是您自己选择的，但会让启动器感觉比实际更慢</string>
+    <string name="code_label">由 Android 准备</string>
+    <string name="code_title">启动器的代码</string>
+    <string name="code_ready">已就绪。Android 已转换最常用的部分，因此启动器启动更快</string>
+    <string name="code_planned">尚未就绪。Android 会在手机充电且您不使用手机时自动完成此操作，之后启动器启动会更快</string>
+    <string name="code_unknown">Android 未提供相关信息</string>
+    <string name="checkup_share">分享数据</string>
+    <string name="checkup_share_description">一段简短文字，包含数据、版本和您的手机型号。不含任何关于您或您的应用的信息</string>
+
+    <!-- Easy to see and use -->
+    <string name="ease_label">易看易用</string>
+    <string name="ease_summary">更大的图标、纯色背景、减少动态效果和屏幕阅读器</string>
+    <string name="ease_see">查看</string>
+    <string name="ease_size">图标和名称的大小</string>
+    <string name="ease_size_description">适用于主屏幕、Dock 栏、文件夹和应用抽屉，以空间允许为限。您为各个位置选择的大小会保留</string>
+    <string name="ease_grid_description">列数越少，大号图标和名称的空间就越多</string>
+    <string name="ease_size_normal">正常</string>
+    <string name="ease_size_large">大</string>
+    <string name="ease_size_very_large">非常大</string>
+    <string name="ease_bold">粗体名称</string>
+    <string name="ease_bold_description">让应用和文件夹的名称更粗，适用于任何字体</string>
+    <string name="ease_solid">纯色背景</string>
+    <string name="ease_solid_description">所有内容背后使用一种颜色，而不是玻璃。您的玻璃设置会保留，关闭此选项后即可恢复</string>
+    <string name="ease_solid_is_on">此选项已开启，因此您现在看不到任何玻璃或透明效果</string>
+    <string name="ease_move">动态</string>
+    <string name="ease_motion">减少动态效果</string>
+    <string name="ease_motion_description">页面、文件夹、菜单、应用抽屉和应用会淡入淡出，而不是飞入、跳动和缩放。壁纸会保持静止</string>
+    <string name="ease_touch">触摸</string>
+    <string name="ease_buttons">用按钮代替滑动</string>
+    <string name="ease_buttons_description">页面圆点旁的圆形按钮可打开搜索和应用抽屉；如果您使用动态面板，还可以打开动态面板</string>
+    <string name="ease_gestures_description">点按可以实现与滑动相同的功能，例如在主屏幕上点按两次</string>
+    <string name="ease_reader">屏幕阅读器</string>
+    <string name="ease_reader_footer">这些操作位于屏幕阅读器用于显示操作的菜单中。在 TalkBack 中，用三根手指点按即可打开该菜单，然后选择\u201c操作\u201d。</string>
+    <string name="ease_reader_state">屏幕阅读器</string>
+    <string name="ease_reader_on">目前已开启</string>
+    <string name="ease_reader_off">目前未开启</string>
+    <string name="ease_reader_home">在主屏幕的空白处</string>
+    <string name="ease_reader_home_description">用于搜索、应用抽屉、动态面板、微件、壁纸和设置的操作，因此您无需任何滑动</string>
+    <string name="ease_reader_icons">在图标、文件夹和微件上</string>
+    <string name="ease_reader_icons_description">用于移动、创建文件夹、更改大小、移除以及打开菜单的操作</string>
+    <string name="ease_android">Android 的设置</string>
+    <string name="ease_android_description">适用于整部手机的屏幕阅读器、文字大小、对比度和放大功能</string>
+
+    <!-- The guide in the settings. Each line of the steps gets a number -->
+    <string name="guide_label">使用指南</string>
+    <string name="guide_summary">启动器的功能和使用方法</string>
+    <string name="guide_moves">最重要的操作</string>
+    <string name="guide_moves_change">选择其他操作</string>
+    <string name="guide_open">打开：%1$s</string>
+    <string name="guide_home_app">主屏幕应用</string>
+    <string name="guide_look">打造您的风格</string>
+    <string name="guide_themes">点按一下即可焕然一新</string>
+    <string name="guide_themes_summary">现成主题、随机主题，以及根据您的壁纸生成的主题</string>
+    <string name="guide_themes_steps">点按主题即可查看，然后点按\u201c使用此主题\u201d。您的应用和微件会留在原处。\n每次点按\u201c随机混搭\u201d时，\u201c随机主题\u201d都会生成一款新主题。\n\u201c根据我的壁纸生成主题\u201d会查找与您的图片搭配的颜色。\n如果您更喜欢之前的外观，请点按\u201c恢复原样\u201d。</string>
+    <string name="guide_pages">添加、移动和隐藏页面</string>
+    <string name="guide_pages_summary">页面管理会同时显示所有页面</string>
+    <string name="guide_pages_steps">按住主屏幕的空白处，然后点按\u201c页面管理\u201d。\n按住页面即可移动。在页面下方，您可以将其隐藏、删除，或设为主屏幕按钮打开的页面。\n如果需要更多图标位置，请增加列数和行数。</string>
+    <string name="guide_folders">文件夹和大图标</string>
+    <string name="guide_folders_summary">点按一下即可打开大文件夹中的应用</string>
+    <string name="guide_folders_steps">将一个应用拖到另一个应用上即可创建文件夹。\n按住文件夹并点按\u201c大小\u201d，即可将其变大、变宽或变高。此操作也适用于应用。\n同一菜单中的\u201c自定义\u201d包含文件夹名称，以及可与打开的文件夹一起显示的微件。</string>
+    <string name="guide_icons">更改图标</string>
+    <string name="guide_icons_summary">适用于单个应用或所有应用</string>
+    <string name="guide_icons_steps">按住应用并点按\u201c自定义\u201d，然后点按\u201c更改图标\u201d。\n要一次更改所有应用，请选择图标包、形状或使用主题颜色的图标。</string>
+    <string name="guide_widgets">微件和堆叠</string>
+    <string name="guide_widgets_summary">多个微件可以共用一个位置</string>
+    <string name="guide_widgets_steps">按住主屏幕的空白处，然后点按\u201c微件\u201d。\n按住微件即可编辑、调整大小或移除。\n点按同一菜单中的\u201c堆叠微件\u201d，即可在其位置放置更多微件。左右滑动即可切换。</string>
+    <string name="guide_glass">玻璃</string>
+    <string name="guide_glass_summary">透明、磨砂或液态玻璃，适用于 Dock 栏、文件夹、微件和菜单</string>
+    <string name="guide_glass_steps">开启\u201c使用统一外观\u201d，即可让所有内容使用相同的玻璃。\n要排除某个微件，请按住它，然后点按\u201c关闭玻璃\u201d。</string>
+    <string name="guide_quick">让日常操作更快</string>
+    <string name="guide_search">查找任何内容</string>
+    <string name="guide_search_summary">应用、联系人、文件、设置、计算和命令</string>
+    <string name="guide_search_steps">打开搜索并开始输入。输入之前会显示您最近用过的应用。\n按键盘上的回车键即可打开最佳结果。\n试试\u201c倒计时 10\u201d、\u201c打电话给妈妈\u201d或\u201c12*7\u201d。</string>
+    <string name="guide_panel">动态面板</string>
+    <string name="guide_panel_summary">屏幕侧边的常用应用</string>
+    <string name="guide_panel_steps">将其开启，然后选择其中的内容。\n从屏幕侧边的滑条向内滑动即可打开。\n开启\u201c在其他应用中也可使用\u201d后，您可以在任何位置打开它。</string>
+    <string name="guide_icon_menu">一个图标，更多功能</string>
+    <string name="guide_icon_menu_summary">滑动操作、应用对和锁定</string>
+    <string name="guide_icon_menu_steps">按住应用并点按\u201c自定义\u201d。您可以在那里选择在图标上滑动时的操作、锁定应用或将其隐藏。\n同一菜单中的\u201c应用对\u201d可创建一个图标，用于并排打开两个应用。\n您可以自行选择此菜单中的内容。</string>
+    <string name="guide_modes">模式</string>
+    <string name="guide_modes_summary">为工作、驾车或夜晚设置不同的主屏幕</string>
+    <string name="guide_modes_steps">点按\u201c添加模式\u201d，然后按您的喜好排列其主屏幕。您的另一个主屏幕保持不变。\n选择自动启动的时机：在设定的时间、连接蓝牙设备时或连接 WLAN 网络时。</string>
+    <string name="guide_glance">日期和天气</string>
+    <string name="guide_glance_summary">位于第一页顶部</string>
+    <string name="guide_glance_steps">开启您想看到的内容，例如天气、日程、闹钟或音乐。\n点按\u201c天气地点\u201d，然后选择您所在的城镇。\n样式、大小和位置都由您决定。</string>
+    <string name="guide_safe">保障数据安全</string>
+    <string name="guide_backup">保存所有内容</string>
+    <string name="guide_backup_summary">保存到一个文件中，可手动或自动进行</string>
+    <string name="guide_backup_steps">\u201c创建备份\u201d会保存您的主屏幕、设置和壁纸。\n\u201c备份到文件夹\u201d会自动执行此操作，并保留最新的 5 份。</string>
+    <string name="guide_new_phone">迁移到新手机</string>
+    <string name="guide_new_phone_summary">您的主屏幕也会一起迁移</string>
+    <string name="guide_new_phone_steps">在旧手机上创建备份，然后将文件发送到新手机。\n在新手机上安装启动器。在最初的步骤中点按\u201c我有备份\u201d，然后选择该文件。\n仍然缺失的应用会显示灰色图标。点按图标即可安装应用。</string>
+    <string name="guide_earlier">撤消误操作</string>
+    <string name="guide_earlier_summary">系统会保留最近 20 个主屏幕</string>
+    <string name="guide_earlier_steps">图标、微件或整个页面不见了吗？选择在此之前的主屏幕即可。</string>
+    <string name="guide_help">遇到问题时</string>
+    <string name="guide_restricted">Android 阻止了某项权限</string>
+    <string name="guide_restricted_summary">提示\u201c受限制的设置\u201d，或开关一直显示为灰色</string>
+    <string name="guide_restricted_steps">先尝试开启一次开关，让提示消息出现。\n使用下方的按钮打开应用信息。点按顶部的三个点，然后点按\u201c允许受限制的设置\u201d。\n返回并开启开关。</string>
+    <string name="guide_no_glass">玻璃看起来很普通</string>
+    <string name="guide_no_glass_summary">它无法查看您的壁纸</string>
+    <string name="guide_no_glass_steps">玻璃的设置页面会告诉您是否缺少权限。点按相应提示即可授予。\nAndroid 绝不会向其他应用显示动态壁纸。请改用图片。</string>
+    <string name="guide_no_dots">图标上没有圆点</string>
+    <string name="guide_no_dots_summary">圆点需要访问通知的权限</string>
+    <string name="guide_no_dots_steps">为启动器开启访问通知的权限。\n如果只有一个应用没有圆点，请在其应用信息中检查是否允许发送通知。</string>
+    <string name="guide_no_feed">左侧页面没有新闻</string>
+    <string name="guide_no_feed_summary">由 Google 决定谁可以显示新闻</string>
+    <string name="guide_no_feed_steps">Google 只允许手机自带的启动器在主屏幕旁边直接显示 Discover。因此会改为打开 Google 应用。\n您也可以为此页面选择信息页或其他应用。</string>
+    <string name="guide_other_home">又显示原来的主屏幕了</string>
+    <string name="guide_other_home_summary">主屏幕应用是另一个启动器</string>
+    <string name="guide_other_home_steps">在手机的设置中选择 Ultimate Launcher 作为主屏幕应用。</string>
+    <string name="guide_slow">启动器运行缓慢或卡住了</string>
+    <string name="guide_slow_summary">查看消耗最多的功能</string>
+    <string name="guide_slow_steps">体检会测量一切运行的流畅程度，并告诉您可以关闭哪些功能。\n卡住之后，请点按那里的\u201c分享问题报告\u201d。其中不含您的应用、文件夹和消息。</string>
+</resources>

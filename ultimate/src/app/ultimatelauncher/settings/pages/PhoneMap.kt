@@ -19,6 +19,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -29,10 +30,15 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Constraints
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import app.ultimatelauncher.settings.Route
@@ -99,14 +105,14 @@ internal fun PhoneMap(onOpen: (Route) -> Unit) {
                         .offset(x = if (place.isLeft) phoneLeft - LINE - labelWidth else phoneLeft + phoneWidth + LINE, y = phoneHeight * place.at - LABEL_HEIGHT / 2)
                         .size(labelWidth, LABEL_HEIGHT),
                     contentAlignment = if (place.isLeft) Alignment.CenterEnd else Alignment.CenterStart,
-                ) { Label(place, onOpen) }
+                ) { Label(place, labelWidth, onOpen) }
             }
         }
     }
 }
 
 @Composable
-private fun Label(place: Place, onOpen: (Route) -> Unit) {
+private fun Label(place: Place, width: Dp, onOpen: (Route) -> Unit) {
     val shape = RoundedCornerShape(12.dp)
     val colors = MaterialTheme.colorScheme
     Box(
@@ -115,17 +121,33 @@ private fun Label(place: Place, onOpen: (Route) -> Unit) {
             .background(colors.primary.copy(alpha = 0.12f))
             .clickable(role = Role.Button) { onOpen(place.section.route) }
             .heightIn(min = LABEL_HEIGHT)
-            .padding(horizontal = 8.dp, vertical = 2.dp),
+            .padding(horizontal = LABEL_PADDING, vertical = 2.dp),
         contentAlignment = Alignment.Center,
     ) {
+        val name = text(place.section.title)
         Text(
-            text(place.section.title),
-            style = MaterialTheme.typography.labelMedium,
+            name,
+            style = fittingStyle(name, MaterialTheme.typography.labelMedium, width - LABEL_PADDING * 2),
             color = colors.primary,
             textAlign = TextAlign.Center,
             maxLines = 2,
             overflow = TextOverflow.Ellipsis,
         )
+    }
+}
+
+/** A little smaller if a long word, as in German, would otherwise break in the middle. */
+@Composable
+private fun fittingStyle(name: String, style: TextStyle, width: Dp): TextStyle {
+    val measurer = rememberTextMeasurer()
+    val pixels = with(LocalDensity.current) { width.roundToPx() }.coerceAtLeast(1)
+    return remember(measurer, name, style, pixels) {
+        val sizes = SCALES.map { style.copy(fontSize = style.fontSize * it) }
+        sizes.firstOrNull { size ->
+            val lines = measurer.measure(name, size, maxLines = 2, constraints = Constraints(maxWidth = pixels))
+            val isWhole = (0 until lines.lineCount - 1).all { name[lines.getLineEnd(it) - 1].let { end -> end.isWhitespace() || end == '-' } }
+            isWhole && !lines.hasVisualOverflow
+        } ?: sizes.last()
     }
 }
 
@@ -188,6 +210,8 @@ private fun DrawScope.folder(place: Offset, side: Float, colors: List<Color>) {
 
 private val HEIGHT = 252.dp
 private val PHONE_WIDTH = 122.dp
+private val LABEL_PADDING = 8.dp
+private val SCALES = listOf(1f, 0.95f, 0.9f, 0.85f, 0.8f)
 private val LABEL_HEIGHT = 40.dp
 private val NARROW = 340.dp
 

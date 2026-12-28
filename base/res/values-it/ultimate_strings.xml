@@ -1,0 +1,1875 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Texts of Ultimate Launcher's own features -->
+<resources>
+    <!-- Search -->
+    <string name="recent_apps_label">App recenti</string>
+    <string name="recent_apps_usage_access_title">Vedi tutte le app recenti</string>
+    <string name="recent_apps_usage_access_subtitle">Tocca per attivare l\u2019accesso ai dati di utilizzo</string>
+    <string name="recent_apps_usage_access_description">Senza l\u2019accesso ai dati di utilizzo vengono mostrate solo le app aperte dal launcher</string>
+    <string name="recent_apps_rows">Righe di app recenti</string>
+
+    <!-- Gestures -->
+    <string name="gesture_pinch_in">Avvicina due dita</string>
+    <string name="gesture_pinch_out">Allontana due dita</string>
+    <string name="action_home_menu">Apri il menu della schermata Home</string>
+    <string name="action_launcher_settings">Apri le impostazioni del launcher</string>
+
+    <!-- Home screen scroll effects -->
+    <string name="page_effect_label">Effetto di scorrimento</string>
+    <string name="page_effect_slide">Scivola</string>
+    <string name="page_effect_cube">Cubo</string>
+    <string name="page_effect_stack">Pila di carte</string>
+    <string name="page_effect_zoom">Zoom</string>
+    <string name="page_effect_fade">Dissolvenza</string>
+    <string name="page_effect_tilt">Inclinazione</string>
+    <string name="page_effect_flip">Capovolgi</string>
+    <string name="page_effect_wheel">Ruota</string>
+    <string name="page_effect_accordion">Fisarmonica</string>
+
+    <!-- App drawer order -->
+    <string name="drawer_sort_label">Ordina le app per</string>
+    <string name="drawer_sort_name">Nome (A-Z)</string>
+    <string name="drawer_sort_name_reversed">Nome (Z-A)</string>
+    <string name="drawer_sort_most_used">Più usate</string>
+    <string name="drawer_sort_last_installed">Prima le più nuove</string>
+    <string name="drawer_sort_last_updated">Ultimo aggiornamento</string>
+    <string name="drawer_sort_usage_access_description">Attiva l\u2019accesso ai dati di utilizzo per ordinare in base al tempo trascorso in ogni app. Fino ad allora, le app aperte più spesso dal launcher vengono per prime.</string>
+
+    <!-- Animations -->
+    <string name="animations_label">Animazioni</string>
+    <string name="animation_speed_label">Velocità delle animazioni</string>
+    <string name="animation_speed_very_fast">Molto veloce</string>
+    <string name="animation_speed_fast">Veloce</string>
+    <string name="animation_speed_normal">Normale</string>
+    <string name="animation_speed_slow">Lenta</string>
+    <string name="animation_speed_very_slow">Molto lenta</string>
+
+    <!-- Settings home -->
+    <string name="usage_access_label">Accesso ai dati di utilizzo</string>
+    <string name="crash_notifications_tip">Tocca per consentire le notifiche: saprai quando escono nuove versioni e riceverai un report se il launcher si arresta in modo anomalo</string>
+
+    <!-- Usage access steps -->
+    <string name="usage_access_reason">Con l\u2019accesso ai dati di utilizzo la ricerca può mostrare tutte le app che hai usato di recente e il menu delle app può ordinarle in base all\u2019uso. Queste informazioni restano sul tuo telefono.</string>
+    <string name="usage_access_on">L\u2019accesso ai dati di utilizzo è attivo. Ora puoi tornare indietro.</string>
+    <string name="usage_access_step_switch">Attiva l\u2019accesso ai dati di utilizzo</string>
+    <string name="usage_access_step_switch_description">Tocca l\u2019interruttore nella schermata successiva</string>
+    <string name="usage_access_blocked">Se Android dice che l\u2019accesso è stato negato</string>
+    <string name="usage_access_step_app_info">1. Apri le informazioni sull\u2019app</string>
+    <string name="usage_access_step_app_info_description">Tocca i tre puntini in alto a destra, poi \u201cConsenti impostazioni con limitazioni\u201d. I tre puntini compaiono solo dopo aver provato una volta l\u2019interruttore.</string>
+    <string name="usage_access_step_retry">2. Prova di nuovo l\u2019interruttore</string>
+    <string name="usage_access_step_retry_description">Ora funziona, e devi farlo una volta sola</string>
+
+    <!-- Widget popups -->
+    <string name="action_widget">Mostra un widget</string>
+    <string name="action_widget_named">Mostra il widget: %1$s</string>
+    <string name="pick_widget">Scegli un widget</string>
+    <string name="widget_size_in_cells">%1$d \u00d7 %2$d</string>
+    <string name="show_widget_not_found">Questo widget non è più disponibile</string>
+
+    <!-- Info page -->
+    <string name="action_info_page">Apri la pagina informativa</string>
+    <string name="info_page_alarm">Prossima sveglia</string>
+    <string name="info_page_no_alarm">Nessuna sveglia impostata</string>
+    <string name="info_page_battery">Batteria %1$d%%</string>
+    <string name="info_page_battery_details">%1$s, %2$d \u00b0C</string>
+    <string name="info_page_charging">In carica</string>
+    <string name="info_page_charged">Completamente carica</string>
+    <string name="info_page_not_charging">Non in carica</string>
+    <string name="info_page_storage">Spazio di archiviazione</string>
+    <string name="info_page_memory">Memoria</string>
+    <string name="info_page_free">%1$s liberi su %2$s</string>
+    <string name="info_page_screen_time">Tempo di utilizzo oggi: %1$s</string>
+    <plurals name="info_page_opens">
+        <item quantity="one">%d app aperta</item>
+        <item quantity="many">App aperte %d di volte</item>
+        <item quantity="other">App aperte %d volte</item>
+    </plurals>
+    <string name="info_page_screen_time_off">Tempo di utilizzo oggi</string>
+    <string name="info_page_screen_time_off_description">Tocca per consentire l\u2019accesso ai dati di utilizzo. Queste informazioni restano sul tuo telefono.</string>
+    <string name="duration_minutes">%1$d min</string>
+    <string name="duration_hours_minutes">%1$d h %2$d min</string>
+
+    <!-- Notifications widget -->
+    <string name="notifications_widget_label">Notifiche</string>
+    <string name="notifications_widget_description">Le tue notifiche più recenti nella schermata Home. Toccane una per aprirla.</string>
+    <string name="notifications_widget_empty">Nessuna notifica</string>
+    <string name="notifications_widget_no_access">Tocca per consentire l\u2019accesso alle notifiche</string>
+    <string name="notifications_widget_dismiss">Ignora</string>
+
+    <!-- Widgets in folders -->
+    <string name="folder_widget_label">Widget</string>
+    <string name="folder_widget_description">Scegli un widget da mostrare con la cartella aperta</string>
+    <string name="folder_widget_remove">Non mostrare nessun widget</string>
+
+    <!-- The menu of a widget -->
+    <string name="widget_edit">Modifica</string>
+
+    <!-- Widget stacks -->
+    <string name="recent_wallpaper">Sfondo recente %1$d</string>
+    <string name="wallpaper_error">Il tuo telefono non ha consentito un altro sfondo</string>
+    <string name="stack_widgets">Impila widget</string>
+    <string name="stack_widgets_settings">Questo widget chiede di nuovo le sue impostazioni per il suo posto nella pila</string>
+    <string name="widget_stack_label">Pila di widget</string>
+    <string name="widget_stack_description">Più widget in un unico posto. Scorri di lato per passare dall\u2019uno all\u2019altro.</string>
+    <string name="widget_stack_empty">Tocca per aggiungere widget</string>
+    <string name="widget_stack_widgets">Widget</string>
+    <string name="widget_stack_add">Aggiungi un widget</string>
+    <string name="widget_stack_add_description">Puoi averne quanti ne vuoi nello stesso posto</string>
+    <string name="widget_stack_remove">Rimuovi %1$s</string>
+    <string name="widget_stack_rotation">Cambia i widget automaticamente</string>
+    <string name="widget_stack_rotation_description">Quando arriva il widget successivo senza scorrere</string>
+    <string name="widget_stack_rotation_off">Mai</string>
+    <string name="widget_stack_rotation_on_return">Ogni volta che torni alla schermata Home</string>
+    <string name="widget_stack_rotation_timer">Ogni 30 secondi</string>
+    <string name="widget_stack_position">Widget %1$d di %2$d</string>
+    <string name="widget_stack_next">Widget successivo</string>
+    <string name="widget_stack_previous">Widget precedente</string>
+    <string name="widget_stack_edit">Modifica la pila</string>
+    <string name="widget_not_available">Questo widget non è più disponibile</string>
+
+    <!-- App drawer tabs, letters and categories -->
+    <string name="drawer_navigation_heading">Trovare le app</string>
+    <string name="drawer_pages_label">Pagine affiancate</string>
+    <string name="drawer_pages_description">Scorri a sinistra o a destra di pagina in pagina invece che in alto e in basso</string>
+    <string name="drawer_tabs_label">Mostra le cartelle come schede</string>
+    <string name="drawer_tabs_description">Le cartelle o le categorie del menu diventano schede in basso. Scorri di lato per cambiare scheda.</string>
+    <string name="drawer_tab_all">Tutte</string>
+    <string name="drawer_letters_label">Lettere sul bordo</string>
+    <string name="drawer_letters_description">Fai scivolare il pollice sulle lettere per saltare tra le app. Funziona quando le app sono ordinate per nome.</string>
+    <string name="drawer_folders_by_category">Ordina le app in cartelle</string>
+    <string name="drawer_folders_by_category_description">Crea una cartella per ogni categoria. In seguito puoi modificare le cartelle.</string>
+    <string name="drawer_folders_by_category_confirmation">Le app che non sono ancora in una cartella vengono ordinate per categoria. Tutto avviene sul tuo telefono. Le tue cartelle restano come sono.</string>
+    <plurals name="drawer_folders_by_category_done">
+        <item quantity="one">%d app ordinata</item>
+        <item quantity="many">%d di app ordinate</item>
+        <item quantity="other">%d app ordinate</item>
+    </plurals>
+
+    <!-- The layouts of the app drawer -->
+    <string name="drawer_search_place">Posizione</string>
+    <string name="drawer_search_bottom">Piccola barra in basso</string>
+    <string name="drawer_search_top">In alto</string>
+    <string name="drawer_search_hidden">Nascosta</string>
+    <string name="drawer_search_like_dock">Stesse icone della dock</string>
+    <string name="drawer_search_like_dock_description">Mostra il logo e i pulsanti della barra di ricerca della dock</string>
+    <string name="drawer_search_finds">Cosa trova la ricerca</string>
+    <string name="drawer_layout_label">Layout</string>
+    <string name="drawer_layout_list">Tutte le app</string>
+    <string name="drawer_layout_categories">Categorie</string>
+    <string name="drawer_folder">Cartella</string>
+    <string name="drawer_folder_apps">Scegli le app</string>
+    <string name="drawer_folder_choice">In quali cartelle del menu delle app deve stare?</string>
+    <string name="drawer_folder_to_home">Aggiungi alla schermata Home</string>
+    <string name="drawer_folder_on_home">La cartella è nella schermata Home</string>
+    <string name="category_label">Categoria</string>
+    <string name="category_choice">Dove deve stare nel menu delle app?</string>
+    <string name="categories_label">App in ogni categoria</string>
+    <string name="categories_reset">Annulla le mie modifiche</string>
+    <string name="category_automatic">Le nuove app trovano il loro posto da sole. Tutto avviene sul tuo telefono e non viene inviato nulla.</string>
+    <string name="categories_per_row">Categorie per riga</string>
+    <string name="category_new_label">Mostra le nuove app</string>
+    <string name="category_new_description">Le app installate negli ultimi 30 giorni hanno un riquadro tutto loro in alto.</string>
+    <string name="category_new">Nuove</string>
+    <string name="category_social">Social</string>
+    <string name="category_work">Lavoro e note</string>
+    <string name="category_photos">Foto</string>
+    <string name="category_video">Video</string>
+    <string name="category_music">Musica e audio</string>
+    <string name="category_games">Giochi</string>
+    <string name="category_money">Denaro</string>
+    <string name="category_shopping">Negozi e cibo</string>
+    <string name="category_travel">Viaggi</string>
+    <string name="category_health">Salute e sport</string>
+    <string name="category_reading">Notizie e libri</string>
+    <string name="category_learning">Apprendimento</string>
+    <string name="category_home">Casa e famiglia</string>
+    <string name="category_tools">Strumenti</string>
+    <string name="category_other">Altro</string>
+    <string name="all_on_home_label">Nessun menu delle app</string>
+    <string name="all_on_home_description">Mette tutte le app nella schermata Home, in una cartella per ogni categoria. Scorrendo verso l\u2019alto si apre la ricerca. Quando disattivi questa opzione torna la tua normale schermata Home.</string>
+
+    <!-- Nicknames -->
+    <string name="app_nicknames_label">Soprannomi per la ricerca</string>
+    <string name="app_nicknames_example">Per esempio: ff, browser</string>
+
+    <!-- Earlier layouts and scheduled backups -->
+    <string name="layout_history_label">Schermate Home precedenti</string>
+    <string name="layout_history_subtitle">Torna a com\u2019era la schermata Home prima di una modifica</string>
+    <string name="layout_history_description">Una copia viene salvata su questo telefono ogni volta che modifichi icone, widget o cartelle. Vengono conservate le 20 più recenti.</string>
+    <string name="layout_history_empty">Ancora niente di salvato. Una copia viene salvata pochi secondi dopo che hai modificato qualcosa e lasciato la schermata Home.</string>
+    <string name="layout_history_before_restore">Salvata prima di ripristinare un backup</string>
+    <string name="layout_history_before_delete">Salvata prima di eliminare una pagina</string>
+    <string name="backup_create_description">Salva la schermata Home, le impostazioni e lo sfondo in un unico file</string>
+    <string name="backup_restore_description">Da un file di questo launcher</string>
+    <string name="backup_unreadable">Questo file non contiene un backup che il launcher possa leggere</string>
+    <string name="other_launcher_restore">Ripristina da un altro launcher</string>
+    <string name="other_launcher_restore_description">Porta qui la tua schermata Home da One UI, Nova Launcher e altri</string>
+    <string name="other_launcher_from_backup">Da un file di backup</string>
+    <string name="other_launcher_create">Crea un backup nell\u2019altro launcher</string>
+    <string name="other_launcher_create_description">Cerca \u201cBackup\u201d o \u201cEsporta\u201d nelle sue impostazioni e salva il file su questo telefono.</string>
+    <string name="other_launcher_choose">Scegli il backup</string>
+    <string name="other_launcher_choose_description">Vedi cosa contiene prima che cambi qualcosa.</string>
+    <string name="other_launcher_what">Porta con sé le tue pagine, le cartelle, i widget e la dock. Le tue impostazioni qui restano come sono.</string>
+    <string name="other_launcher_works_with">Funziona con</string>
+    <string name="other_launcher_nova">Riprende anche il pacchetto icone, se è su questo telefono</string>
+    <string name="other_launcher_others">Launcher basati su quello di Android</string>
+    <string name="other_launcher_others_description">Molti salvano la schermata Home allo stesso modo. Prova semplicemente il tuo file. Se non può essere letto, non cambia nulla.</string>
+
+    <!-- Copying the home screen of another launcher from the screen. For example: Copy from One UI Home -->
+    <string name="copy_screen_title">Copia da %1$s</string>
+    <string name="copy_screen_from">Da un launcher su questo telefono</string>
+    <string name="copy_screen_from_description">Copia la sua schermata Home così com\u2019è ora. Non ti serve un backup.</string>
+    <!-- The name in the accessibility settings of the phone -->
+    <string name="copy_screen_label">Copia una schermata Home</string>
+    <string name="copy_screen_service_description">Legge una volta la schermata Home di un altro launcher, così Ultimate Launcher può copiarla. Gira le pagine e apre le cartelle da solo.\n\nFunziona solo dopo aver scelto un launcher in Ultimate Launcher, in \u201cRipristina da un altro launcher\u201d. Si disattiva da solo appena ha finito. Quello che legge resta sul tuo telefono.</string>
+    <string name="copy_screen_steps">Come funziona</string>
+    <string name="copy_screen_step_access">1. Attiva l\u2019accesso</string>
+    <!-- %1$s is the name in the accessibility settings -->
+    <string name="copy_screen_step_access_description">Android apre le sue impostazioni di accessibilità. Scegli \u201c%1$s\u201d e attiva l\u2019accesso. Su un telefono Samsung si trova in \u201cApp installate\u201d.</string>
+    <string name="copy_screen_step_wait">2. Aspetta un momento</string>
+    <string name="copy_screen_step_wait_description">Si apre %1$s. Le pagine girano e le cartelle si aprono da sole. Non toccare lo schermo finché non ha finito.</string>
+    <string name="copy_screen_step_check">3. Guarda cosa è stato trovato</string>
+    <string name="copy_screen_step_check_description">Non cambia nulla prima che tu tocchi \u201cRipristina\u201d. L\u2019accesso si disattiva da solo.</string>
+    <string name="copy_screen_private">Vengono copiati app, cartelle, widget e la dock. Le scorciatoie a un contatto o a un sito web no. Tutto resta su questo telefono.</string>
+    <string name="copy_screen_start">Apri le impostazioni di accessibilità</string>
+    <string name="copy_screen_running">Copia di %1$s in corso</string>
+    <string name="copy_screen_wait">Non toccare lo schermo</string>
+    <string name="copy_screen_stop">Interrompi</string>
+    <string name="copy_screen_stopped">Hai interrotto l\u2019operazione, quindi non è stato copiato nulla da %1$s.</string>
+    <string name="copy_screen_nothing">Non è stato possibile leggere nulla da %1$s. Riprova e nel frattempo non toccare lo schermo.</string>
+    <string name="copy_screen_missing">Se manca qualcosa</string>
+    <string name="copy_screen_report">Condividi un report</string>
+    <string name="copy_screen_report_description">Un testo con i nomi e le posizioni di ciò che si trova in quella schermata Home. Non contiene nulla di quello che mostrano i tuoi widget.</string>
+    <string name="backup_part_home">Schermata Home e impostazioni</string>
+    <string name="backup_part_home_description">Anche le tue modalità, i temi, le cartelle, le tue icone e i caratteri</string>
+    <string name="backup_live_wallpaper">Lo sfondo animato di un\u2019altra app non può essere salvato</string>
+    <string name="backup_wallpaper_access">Il launcher non può ancora vedere il tuo sfondo</string>
+    <string name="backup_wallpaper_access_description">Quindi non può salvarlo. Android mostra lo sfondo solo alle app con accesso a tutti i file.</string>
+    <string name="backup_private">Un backup mostra quali app usi, quindi condividilo solo con persone di cui ti fidi.</string>
+    <string name="backup_save">Salva in un file</string>
+    <string name="backup_share">Condividi</string>
+    <string name="backup_unknown_time">Backup</string>
+    <!-- For example: Home screen of Nova Launcher -->
+    <string name="backup_from">Schermata Home di %1$s</string>
+    <string name="backup_from_other">Schermata Home di un altro launcher</string>
+    <!-- For example: Pixel 9, version 0.16.0 -->
+    <string name="backup_origin">%1$s, versione %2$s</string>
+    <string name="backup_part_other">Schermata Home</string>
+    <string name="backup_part_other_description">Pagine, cartelle, widget e dock. Le tue impostazioni restano come sono.</string>
+    <string name="backup_without_wallpaper">Questo backup non ha uno sfondo</string>
+    <string name="backup_restore_undo">Il launcher si riavvia. Prima viene salvata la tua schermata Home attuale, in \u201cSchermate Home precedenti\u201d.</string>
+    <string name="backup_restoring">Ripristino in corso\u2026</string>
+    <string name="backup_too_new">Questo backup proviene da una versione più recente del launcher. Aggiorna prima il launcher.</string>
+    <string name="backup_missing_apps_description">Al loro posto resta un\u2019icona grigia. Toccala per installare l\u2019app.</string>
+    <plurals name="backup_missing_apps">
+        <item quantity="one">%d app non è su questo telefono</item>
+        <item quantity="many">%d di app non sono su questo telefono</item>
+        <item quantity="other">%d app non sono su questo telefono</item>
+    </plurals>
+    <plurals name="backup_pages">
+        <item quantity="one">%d pagina</item>
+        <item quantity="many">%d di pagine</item>
+        <item quantity="other">%d pagine</item>
+    </plurals>
+    <plurals name="backup_apps">
+        <item quantity="one">%d app</item>
+        <item quantity="many">%d di app</item>
+        <item quantity="other">%d app</item>
+    </plurals>
+    <plurals name="backup_folders">
+        <item quantity="one">%d cartella</item>
+        <item quantity="many">%d di cartelle</item>
+        <item quantity="other">%d cartelle</item>
+    </plurals>
+    <plurals name="backup_widgets">
+        <item quantity="one">%d widget</item>
+        <item quantity="many">%d di widget</item>
+        <item quantity="other">%d widget</item>
+    </plurals>
+    <plurals name="widget_stack_missing">
+        <item quantity="one">Manca %d widget del tuo backup</item>
+        <item quantity="many">Mancano %d di widget del tuo backup</item>
+        <item quantity="other">Mancano %d widget del tuo backup</item>
+    </plurals>
+    <string name="widget_stack_missing_description">Android ti chiede conferma prima che il launcher possa aggiungerli.</string>
+    <string name="widget_stack_missing_add">Aggiungi</string>
+    <string name="scheduled_backup_heading">Backup automatici</string>
+    <string name="scheduled_backup_label">Esegui il backup in una cartella</string>
+    <string name="scheduled_backup_description">Salva tutto da solo, così hai sempre un backup recente</string>
+    <string name="scheduled_backup_off">Off</string>
+    <string name="scheduled_backup_daily">Ogni giorno</string>
+    <string name="scheduled_backup_weekly">Ogni settimana</string>
+    <string name="scheduled_backup_folder">Cartella</string>
+    <string name="scheduled_backup_no_folder">Tocca per scegliere dove salvare i backup</string>
+    <string name="scheduled_backup_folder_lost">Il launcher non può più usare questa cartella. Tocca per sceglierla di nuovo.</string>
+    <string name="scheduled_backup_now">Esegui il backup ora</string>
+    <string name="scheduled_backup_running">Backup in corso\u2026</string>
+    <string name="scheduled_backup_last">Ultimo backup: %1$s. Vengono conservati i 5 più recenti.</string>
+    <string name="scheduled_backup_never">Ancora nessun backup. Vengono conservati i 5 più recenti.</string>
+    <string name="scheduled_backup_failed">Impossibile salvare il backup</string>
+
+    <!-- Modes -->
+    <string name="modes_label">Modalità</string>
+    <string name="modes_summary">Schermate Home diverse per il lavoro, la casa, l\u2019auto e altro</string>
+    <string name="modes_description">Ogni modalità ha le proprie icone, i propri widget, le proprie cartelle e la propria dock. Se più di una è adatta nello stesso momento, viene usata la prima dell\u2019elenco. Trascina per cambiare l\u2019ordine.</string>
+    <string name="modes_edit">Configura le modalità</string>
+    <string name="mode_first_name">Normale</string>
+    <string name="mode_add">Aggiungi una modalità</string>
+    <string name="mode_add_copy">Copia questa schermata Home</string>
+    <string name="mode_add_empty">Solo la dock</string>
+    <string name="mode_name">Nome</string>
+    <string name="mode_in_use">In uso ora</string>
+    <string name="mode_by_hand">La attivi tu</string>
+    <string name="mode_use_now">Usa ora questa modalità</string>
+    <string name="mode_wallpaper">Sfondo</string>
+    <string name="mode_wallpaper_description">Il tuo sfondo abituale. Tocca per scegliere un\u2019immagine per questa modalità.</string>
+    <string name="mode_wallpaper_description_needed">Un\u2019altra modalità ha un\u2019immagine propria. Scegline una anche qui, altrimenti quella resta quando passi a questa modalità.</string>
+    <string name="mode_wallpaper_set">Questa modalità ha un\u2019immagine propria. Tocca per cambiarla.</string>
+    <string name="mode_wallpaper_set_needs_others">Questa modalità ha un\u2019immagine propria. Scegline una anche per le altre modalità, altrimenti resta quando lasci questa modalità.</string>
+    <string name="mode_wallpaper_failed">Impossibile usare questa immagine</string>
+    <string name="mode_automatic">Cambio automatico</string>
+    <string name="mode_automatic_description">Ne basta una. Il launcher controlla quando guardi la schermata Home e torna alla modalità precedente quando nessuna è più valida.</string>
+    <string name="mode_time">A un orario stabilito</string>
+    <string name="mode_time_description">Per esempio nei giorni lavorativi dalle 9 alle 17</string>
+    <string name="mode_time_start">Dalle</string>
+    <string name="mode_time_end">Alle</string>
+    <string name="mode_bluetooth">Con un dispositivo Bluetooth</string>
+    <string name="mode_bluetooth_description">Per esempio la tua auto o le cuffie. Prima connetti il dispositivo, poi tocca qui.</string>
+    <string name="mode_bluetooth_none">Al momento non è connessa nessuna auto, cuffia o cassa. Connetti il dispositivo, poi torna qui.</string>
+    <string name="mode_wifi">Su una rete Wi-Fi</string>
+    <string name="mode_wifi_description">Tocca per usare la rete a cui sei connesso ora. Android chiede la tua posizione, perché solo così comunica il nome della rete.</string>
+    <string name="mode_wifi_unknown">Impossibile trovare il nome della rete. Controlla che il Wi-Fi sia connesso e che la posizione sia attiva.</string>
+    <string name="mode_wifi_no_permission">Serve l\u2019accesso alla tua posizione esatta. Il launcher la usa solo per leggere il nome della rete Wi-Fi.</string>
+    <string name="mode_trigger_remove">Rimuovi</string>
+    <string name="mode_delete">Elimina questa modalità</string>
+    <string name="mode_delete_confirmation">La schermata Home di \u201c%1$s\u201d andrà persa.</string>
+    <string name="action_switch_mode">Cambia modalità</string>
+
+    <!-- Reach mode -->
+    <string name="action_reach_mode">Abbassa la schermata Home (modalità a una mano)</string>
+
+    <!-- Commands in the search -->
+    <string name="commands_label">Comandi e conversione di unità</string>
+    <string name="commands_description">Scrivi \u201ctimer 10\u201d, \u201csveglia 7:30\u201d, \u201cchiama mamma\u201d, \u201csms a mamma ciao\u201d, \u201cnaviga aeroporto\u201d, \u201cdisinstalla\u201d o \u201cinfo app\u201d con un\u2019app, una modalità oppure \u201c10 km in mi\u201d</string>
+    <string name="command_timer">Avvia un timer: %1$s</string>
+    <string name="command_timers">Mostra i timer</string>
+    <string name="command_timers_hint">Oppure scrivi una durata, per esempio \u201ctimer 10\u201d</string>
+    <string name="command_alarm">Imposta una sveglia: %1$s</string>
+    <string name="command_alarms">Mostra le sveglie</string>
+    <string name="command_alarms_hint">Oppure scrivi un orario, per esempio \u201csveglia 7:30\u201d</string>
+    <string name="command_call">Chiama %1$s</string>
+    <string name="command_text">Scrivi a %1$s</string>
+    <string name="command_contacts_permission">Consenti l\u2019accesso ai contatti</string>
+    <string name="command_contacts_permission_hint">Attiva \u201cPersone\u201d nelle impostazioni di ricerca per usare qui i nomi</string>
+    <string name="command_navigate">Naviga verso %1$s</string>
+    <string name="command_app_info">Informazioni app: %1$s</string>
+    <string name="command_uninstall">Disinstalla %1$s</string>
+    <string name="command_mode">Passa a \u201c%1$s\u201d</string>
+
+    <!-- App care -->
+    <string name="app_care_label">Cura delle app</string>
+    <string name="app_care_summary">Una pausa prima di alcune app, le app che non usi</string>
+    <string name="speed_bumps_label">Dossi rallentatori</string>
+    <string name="speed_bumps_description">Queste app si aprono dopo una breve pausa che mostra quanto le hai usate oggi. Poi si aprono subito per 5 minuti. Le app aperte da una notifica non hanno pausa.</string>
+    <string name="speed_bumps_apps">App con una pausa</string>
+    <string name="speed_bumps_none">Tocca per scegliere le app</string>
+    <plurals name="speed_bumps_count">
+        <item quantity="one">%1$d app</item>
+        <item quantity="many">%1$d di app</item>
+        <item quantity="other">%1$d app</item>
+    </plurals>
+    <string name="speed_bumps_pause">Durata della pausa</string>
+    <plurals name="speed_bumps_seconds">
+        <item quantity="one">%1$d secondo</item>
+        <item quantity="many">%1$d di secondi</item>
+        <item quantity="other">%1$d secondi</item>
+    </plurals>
+    <string name="speed_bump_title">Aprire %1$s?</string>
+    <string name="speed_bump_text">Prima fai un respiro.</string>
+    <string name="speed_bump_not_used">Oggi non l\u2019hai ancora aperta.</string>
+    <plurals name="speed_bump_usage">
+        <item quantity="one">Oggi l\u2019hai aperta una volta, per %2$s.</item>
+        <item quantity="many">Oggi l\u2019hai aperta %1$d di volte, per %2$s.</item>
+        <item quantity="other">Oggi l\u2019hai aperta %1$d volte, per %2$s.</item>
+    </plurals>
+    <string name="speed_bump_less_than_minute">meno di un minuto</string>
+    <string name="speed_bump_minutes">%1$d min</string>
+    <string name="speed_bump_hours">%1$d h %2$d min</string>
+    <string name="speed_bump_open">Apri</string>
+    <string name="speed_bump_open_in">Apri tra %1$d</string>
+    <string name="speed_bump_cancel">Non ora</string>
+    <string name="app_janitor_label">Pulizia delle app</string>
+    <string name="app_janitor_open">Trova le app da rimuovere</string>
+    <string name="app_janitor_summary">Le app che non usi da molto e le app più grandi</string>
+    <string name="app_janitor_access">Consenti l\u2019accesso ai dati di utilizzo</string>
+    <string name="app_janitor_access_description">Solo così Android dice quando hai usato un\u2019app l\u2019ultima volta e quanto è grande. Nulla lascia il tuo telefono.</string>
+    <string name="app_janitor_none">Non ci sono app che puoi disinstallare.</string>
+    <string name="app_janitor_all_used">Hai usato o installato tutte queste app negli ultimi %1$d giorni.</string>
+    <plurals name="app_janitor_unused">
+        <item quantity="one">%1$d app non è stata usata per %2$d giorni. Occupa %3$s.</item>
+        <item quantity="many">%1$d di app non sono state usate per %2$d giorni. In tutto occupano %3$s.</item>
+        <item quantity="other">%1$d app non sono state usate per %2$d giorni. In tutto occupano %3$s.</item>
+    </plurals>
+    <string name="app_janitor_by_use">Non usate da più tempo</string>
+    <string name="app_janitor_by_size">Più grandi</string>
+    <string name="app_janitor_last_used">Ultimo utilizzo: %1$s</string>
+    <string name="app_janitor_never_used">Mai usata, per quanto ricorda Android</string>
+
+    <!-- Add-ons -->
+    <!-- Internet -->
+    <string name="online_label">Internet</string>
+    <string name="online_summary">Meteo, tassi di cambio, suggerimenti dal web e nuove versioni</string>
+    <string name="online_switch">Usa internet</string>
+    <string name="online_description">Il launcher va online solo per ciò che vedi qui. Se questa opzione è disattivata, non va mai online.</string>
+    <string name="online_needed">L\u2019accesso a internet è disattivato nelle impostazioni del launcher</string>
+    <string name="online_exchange_rates">Tassi di cambio</string>
+    <string name="online_exchange_rates_description">Scrivi \u201c45 usd\u201d o \u201c45 usd in eur\u201d nella ricerca. Tassi della Banca centrale europea forniti da frankfurter.dev.</string>
+    <string name="online_suggestions_description">Il motore di ricerca riceve ciò che scrivi nella ricerca</string>
+    <string name="online_search_engine">Motore di ricerca</string>
+    <string name="online_loading">Caricamento\u2026</string>
+    <string name="online_no_connection">Nessuna connessione</string>
+    <string name="updates_label">Nuove versioni</string>
+    <string name="updates_description">Chiede a GitHub una volta al giorno e mostra una notifica quando c\u2019è una nuova versione</string>
+    <!-- %1$s is a version like 1.0.2 -->
+    <string name="updates_ready">Ultimate Launcher %1$s è pronto</string>
+    <string name="updates_ready_description">Tocca per vedere le novità e scaricarlo</string>
+    <string name="updates_check">Cerca una nuova versione</string>
+    <string name="updates_checking">Controllo in corso\u2026</string>
+    <string name="updates_none">Hai la versione più recente</string>
+    <string name="online_try_again">Tocca per riprovare</string>
+    <string name="online_old_add_on">Ultimate Online non serve più</string>
+    <string name="online_old_add_on_description">Ora il launcher fa tutto da solo. Tocca per disinstallare l\u2019app.</string>
+    <string name="add_ons_label">Componenti aggiuntivi</string>
+    <string name="add_ons_description">Un componente aggiuntivo attivo riceve tutto ciò che scrivi nella ricerca. Attiva solo le app di cui ti fidi.</string>
+
+    <!-- Weather -->
+    <string name="weather_label">Meteo</string>
+    <string name="weather_choose_place">Scegli un luogo per il meteo</string>
+    <string name="weather_choose_place_description">Così appare anche nella schermata Home</string>
+    <string name="weather_now">%1$s, %2$s</string>
+    <string name="weather_in_place">%1$s: %2$s</string>
+    <string name="weather_high_low">Max %1$s, min %2$s</string>
+    <string name="weather_feels_like">Percepiti %1$s</string>
+    <string name="weather_wind_humidity">Vento %1$s, umidità %2$d%%</string>
+    <string name="weather_sun">Alba %1$s, tramonto %2$s</string>
+    <string name="weather_updated">Aggiornato alle %1$s</string>
+    <string name="weather_kmh">%1$d km/h</string>
+    <string name="weather_mph">%1$d mph</string>
+    <string name="weather_percent">%1$d%%</string>
+    <string name="weather_today">Oggi</string>
+    <string name="weather_next_hours">Prossime ore</string>
+    <string name="weather_next_days">Prossimi giorni</string>
+    <string name="weather_place">Luogo</string>
+    <string name="weather_use_location">Usa la mia posizione</string>
+    <string name="weather_use_location_description">Il meteo si sposta con te. Viene usata solo la posizione approssimativa.</string>
+    <string name="weather_my_location">La mia posizione</string>
+    <string name="weather_location_failed">La tua posizione non è stata trovata. Controlla che la posizione sia attiva oppure scrivi la tua città qui sotto.</string>
+    <string name="weather_location_denied">Senza accesso alla tua posizione, scrivi la tua città qui sotto</string>
+    <string name="weather_town">Paese o città</string>
+    <string name="weather_search">Cerca</string>
+    <string name="weather_no_places">Nessun luogo trovato con questo nome</string>
+    <string name="weather_show_at_home">Mostra nella schermata Home</string>
+    <string name="weather_show_at_home_description">Sotto la data in At a Glance</string>
+    <string name="weather_remove_place">Rimuovi %1$s</string>
+    <string name="weather_use_place">Usa %1$s per il meteo</string>
+    <string name="weather_use_place_description">Sostituisce il luogo che avevi scelto prima</string>
+    <string name="weather_source">Meteo di %1$s. Riceve le coordinate del luogo, arrotondate a circa un chilometro.</string>
+    <string name="weather_service">Servizio meteo</string>
+    <string name="weather_service_label">Ottieni il meteo da</string>
+    <!-- For example: Open-Meteo (free, no key) -->
+    <string name="weather_service_free">%1$s (gratis, senza chiave)</string>
+    <string name="weather_key">La tua chiave API</string>
+    <string name="weather_key_of">La tua chiave per %1$s</string>
+    <string name="weather_key_missing">Tocca per aggiungerla. Fino ad allora, il meteo arriva da Open-Meteo.</string>
+    <string name="weather_key_hint">Copia la chiave API dal tuo account e incollala qui. Una nuova chiave può impiegare qualche ora prima di funzionare.</string>
+    <string name="weather_get_key">Ottieni una chiave</string>
+    <string name="weather_get_key_description">Apre il sito web di %1$s</string>
+    <string name="weather_key_private">La tua chiave resta su questo telefono e viene inviata solo a %1$s. Non fa parte dei tuoi backup.</string>
+    <string name="weather_wrong_key">%1$s non accetta la tua chiave, oppure il tuo piano non include questa funzione. Una nuova chiave può impiegare qualche ora prima di funzionare.</string>
+    <string name="weather_limit">Per ora hai esaurito ciò che il tuo piano su %1$s consente</string>
+    <string name="weather_unknown_answer">Al momento %1$s non ha il meteo per questo luogo</string>
+    <string name="weather_clear">Sereno</string>
+    <string name="weather_partly_cloudy">Parzialmente nuvoloso</string>
+    <string name="weather_cloudy">Nuvoloso</string>
+    <string name="weather_fog">Nebbia</string>
+    <string name="weather_haze">Foschia</string>
+    <string name="weather_drizzle">Pioviggine</string>
+    <string name="weather_rain">Pioggia</string>
+    <string name="weather_snow">Neve</string>
+    <string name="weather_thunder">Temporale</string>
+
+    <!-- Crash reports -->
+    <string name="crash_channel">Arresti anomali</string>
+    <string name="crash_title">Il launcher si è arrestato</string>
+    <string name="crash_text">Tocca per condividere il report. Senza di te non viene inviato nulla.</string>
+    <string name="crash_heading">Ultimo arresto anomalo</string>
+    <string name="crash_description">Il report contiene la versione, il modello del telefono e il punto nel codice. Resta sul tuo telefono finché non lo condividi.</string>
+    <string name="crash_report_share">Condividi il report sull\u2019arresto</string>
+    <string name="crash_report_delete">Elimina il report sull\u2019arresto</string>
+    <string name="trouble_title">Il launcher non rispondeva</string>
+    <string name="trouble_heading">Se qualcosa va storto</string>
+    <string name="trouble_share">Condividi il report sul problema</string>
+    <string name="trouble_share_description">Dopo un blocco, o se la schermata Home non è tornata</string>
+    <string name="trouble_footer">Dice quando e dove il launcher si è bloccato o arrestato, con la sua versione, il modello del telefono e l\u2019aspetto che hai scelto. Non contiene le tue app, le cartelle o i messaggi, e senza di te non viene inviato nulla.</string>
+    <string name="currency_from">%1$s (cambio del %2$s)</string>
+
+    <!-- First use -->
+    <string name="ultimate_onboarding_welcome">Ti diamo il benvenuto in Ultimate Launcher</string>
+    <string name="ultimate_onboarding_swipe_up">Scorri verso l\u2019alto dal bordo inferiore per cercare, o da qualsiasi altro punto per tutte le app</string>
+    <string name="ultimate_onboarding_settings">Configura Ultimate Launcher</string>
+    <string name="ultimate_default_launcher_tip">Tocca per usare Ultimate Launcher come app Home</string>
+
+    <!-- Big icons and folders -->
+    <string name="item_size">Dimensioni</string>
+    <string name="item_size_normal">Normale</string>
+    <string name="item_size_wide">Larga</string>
+    <string name="item_size_tall">Alta</string>
+    <string name="item_size_large">Grande</string>
+    <string name="item_size_no_room">Qui non c\u2019è spazio per queste dimensioni. Prima fai un po\u2019 di spazio in questa pagina.</string>
+    <string name="item_size_shortcuts">Mostra le scorciatoie</string>
+    <string name="item_size_shortcuts_description">Azioni dell\u2019app che puoi toccare sull\u2019icona</string>
+
+    <string name="item_size_menu_description">Rende l\u2019icona più grande</string>
+    <string name="item_size_sheet_description">Quanto spazio occupa nella schermata Home</string>
+
+    <!-- App pairs -->
+    <string name="app_pair_create">Coppia di app</string>
+    <string name="app_pair_menu_description">Mette due app in un\u2019unica icona che le apre a schermo diviso</string>
+    <string name="app_pair_pick">Scegli la seconda app</string>
+    <string name="app_pair_same_app">Scegli un\u2019altra app dal tuo profilo personale</string>
+    <string name="app_pair_no_split">Il tuo telefono non ha aperto queste app a schermo diviso</string>
+
+    <!-- Folder styles -->
+    <string name="folder_style">Stile dell\u2019icona</string>
+    <string name="folder_style_grid">Griglia di 4</string>
+    <string name="folder_style_grid_nine">Griglia di 9</string>
+    <string name="folder_style_hero">Una app grande</string>
+    <string name="folder_style_honeycomb">Nido d\u2019ape</string>
+    <string name="folder_style_diamond">Rombo</string>
+    <string name="folder_style_stack">Pila</string>
+    <string name="folder_style_fan">Ventaglio</string>
+
+    <string name="open_folder_style">Apri le cartelle come</string>
+    <string name="open_folder_grid">Griglia</string>
+    <string name="open_folder_circle">Cerchio</string>
+    <string name="open_folder_arc">Arco per il pollice</string>
+    <string name="open_folder_edit">Modifica la cartella</string>
+
+    <!-- Video wallpaper -->
+    <string name="dim_wallpaper">Sfondo più scuro in modalità scura</string>
+    <string name="dim_wallpaper_description">Se il tuo telefono lo fa già, disattiva una delle due opzioni</string>
+    <string name="soft_wallpaper">Sfondo sfocato</string>
+    <string name="soft_wallpaper_description">Ammorbidisce lo sfondo della schermata Home per far risaltare icone e testi</string>
+    <string name="soft_wallpaper_strength">Sfocatura</string>
+    <string name="soft_wallpaper_strength_description">Quanto diventa morbido lo sfondo</string>
+    <string name="soft_wallpaper_access">Il launcher non può ancora vedere il tuo sfondo</string>
+    <string name="soft_wallpaper_access_description">Quindi non può sfocarlo. Android mostra lo sfondo solo alle app con accesso a tutti i file.</string>
+    <string name="soft_wallpaper_live">Android non mostra uno sfondo animato alle altre app, quindi il tuo non può essere sfocato. Con un\u2019immagine funziona.</string>
+    <string name="video_wallpaper_label">Sfondo video</string>
+    <string name="video_wallpaper_modes">Una modalità con un\u2019immagine propria sostituisce il video. Quando la modalità finisce, vedi la prima immagine del video. Tocca \u201cImposta come sfondo\u201d per riprodurlo di nuovo.</string>
+    <string name="video_wallpaper_choose">Scegli un video</string>
+    <string name="video_wallpaper_choose_other">Scegli un altro video</string>
+    <string name="video_wallpaper_copying">Copia del video in corso\u2026</string>
+    <string name="video_wallpaper_set">Imposta come sfondo</string>
+    <string name="video_wallpaper_in_use">In uso. Scegli un altro sfondo per disattivarlo.</string>
+    <string name="video_wallpaper_play">Riproduci</string>
+    <string name="video_wallpaper_loop">A ripetizione</string>
+    <string name="video_wallpaper_once">Una volta, ogni volta che appare la schermata Home</string>
+    <string name="video_wallpaper_save_power">Ferma con il Risparmio energetico</string>
+    <string name="video_wallpaper_save_power_description">Mostra un\u2019immagine fissa quando il Risparmio energetico è attivo</string>
+    <string name="video_wallpaper_not_playable">Questo video non può essere riprodotto</string>
+    <string name="video_wallpaper_no_space">Non c\u2019è abbastanza spazio libero per questo video</string>
+    <string name="video_wallpaper_not_supported">Il tuo telefono non supporta gli sfondi animati</string>
+
+    <!-- Glass -->
+    <string name="glass_label">Vetro</string>
+    <string name="glass_none">Senza vetro</string>
+    <string name="glass_clear">Trasparente</string>
+    <string name="glass_frosted">Vetro satinato</string>
+    <string name="glass_liquid">Vetro liquido</string>
+    <string name="glass_tone">Chiaro o scuro</string>
+    <string name="glass_tone_auto">Come il tema</string>
+    <string name="glass_tone_light">Chiaro</string>
+    <string name="glass_tone_dark">Scuro</string>
+    <string name="glass_transparency">Trasparenza</string>
+    <string name="glass_replaces_background">Rimuovi il fondo proprio dei widget</string>
+    <string name="glass_replaces_background_description">Altrimenti il vetro resta dietro</string>
+    <string name="glass_access">Il vetro non può ancora vedere il tuo sfondo</string>
+    <string name="glass_access_description">Quindi non può sfocarlo né deformarlo. Android mostra lo sfondo solo alle app con accesso a tutti i file.</string>
+    <string name="glass_access_allow">Consenti</string>
+    <string name="glass_access_question">Vuoi che il vetro veda il tuo sfondo?</string>
+    <string name="glass_access_steps">Android mostra lo sfondo solo alle app con accesso a tutti i file. Senza questo accesso, il vetro non può sfocare né deformare il tuo sfondo.\n\nAttiva l\u2019interruttore per %1$s nella schermata successiva, poi torna qui.</string>
+    <string name="glass_live_wallpaper">Android non mostra uno sfondo animato alle altre app, quindi il vetro non può sfocare né deformare il tuo. Con un\u2019immagine funziona.</string>
+    <string name="glass_color">Colore</string>
+    <string name="glass_color_description">Il colore che prende tutto ciò che è qui</string>
+    <string name="glass_more">Altri posti</string>
+    <string name="glass_dock_description">Dietro le icone in basso</string>
+    <string name="glass_search_description">Nella dock</string>
+    <string name="glass_drawer_description">Dietro l\u2019elenco di tutte le app</string>
+    <string name="glass_menus_description">Quando tieni premuta un\u2019icona o lo sfondo</string>
+    <string name="glass_side_dock_description">Con la forma \u201cFluttuante\u201d</string>
+    <string name="same_look_title">Stesso aspetto ovunque</string>
+    <string name="same_look">Usa un unico aspetto ovunque</string>
+    <string name="same_look_description">Per widget, cartelle, dock, menu delle app e menu tutti insieme</string>
+    <string name="same_look_footer">Disattiva l\u2019opzione e tutto torna com\u2019era prima.</string>
+    <string name="same_look_is_on">Hai scelto un unico aspetto per tutto. Tocca per cambiarlo.</string>
+    <string name="same_look_short">Uguale ovunque</string>
+    <string name="everywhere_color">Colore di tutto</string>
+    <string name="widget_color">Colore dei widget</string>
+    <string name="app_drawer_color_description">Dietro l\u2019elenco di tutte le app</string>
+    <string name="glass_widgets">Widget con vetro</string>
+    <string name="glass_widgets_description">Puoi anche tenere premuto un widget nella schermata Home e toccare \u201cDisattiva il vetro\u201d. Alcuni widget sono disegnati come un\u2019unica immagine, quindi il loro fondo non può essere rimosso. Stanno meglio senza vetro.</string>
+    <string name="glass_widget_turn_on">Attiva il vetro</string>
+    <string name="glass_widget_turn_off">Disattiva il vetro</string>
+
+    <string name="search_bar_like_dock">Come la dock</string>
+    <string name="search_bar_glass">Vetro per la barra di ricerca</string>
+
+    <!-- Dock styles -->
+    <string name="dock_style">Aspetto</string>
+    <string name="dock_style_color">Un colore</string>
+    <string name="dock_style_glass">Vetro</string>
+    <string name="dock_style_mint">Menta</string>
+    <string name="dock_style_blush">Cipria</string>
+    <string name="dock_style_sunset">Tramonto</string>
+    <string name="dock_style_night">Notte</string>
+    <string name="dock_style_metal">Metallo</string>
+    <string name="dock_style_theme">Colori del tema</string>
+    <string name="dock_style_shelf">Mensola</string>
+    <string name="dock_style_picture">Immagine personale</string>
+    <string name="dock_shadow">Ombra</string>
+    <string name="side_dock_label">Pannello dinamico</string>
+    <string name="side_dock_switch">Usa il pannello dinamico</string>
+    <string name="side_dock_description">Scorri dal lato dello schermo verso l\u2019interno per aprire un pannello con le app che hai scelto</string>
+    <string name="side_dock_on">On</string>
+    <string name="side_dock_off">Off</string>
+    <string name="side_dock_open">Apri il pannello dinamico</string>
+    <string name="side_dock_edit">Scegli cosa c\u2019è nel pannello dinamico</string>
+    <string name="side_dock_removed">%1$s non è più nel pannello dinamico</string>
+    <string name="side_dock_contents">Nel pannello</string>
+    <string name="side_dock_contents_description">Nel pannello aperto, tieni premuta un\u2019icona per spostarla o trascinala fuori per rimuoverla.</string>
+    <string name="side_dock_choose_apps">Scegli le app</string>
+    <string name="side_dock_add_action">Aggiungi altro</string>
+    <string name="side_dock_add_action_description">Per esempio un sito web, una nuova chat in un\u2019app, un widget o la torcia</string>
+    <string name="side_dock_place">Posto</string>
+    <string name="side_dock_edge">Lato dello schermo</string>
+    <string name="side_dock_left">Sinistra</string>
+    <string name="side_dock_right">Destra</string>
+    <string name="side_dock_height">Distanza dall\u2019alto</string>
+    <string name="side_dock_handle">Mostra la striscia sul bordo</string>
+    <string name="side_dock_handle_description">Tieni premuta la striscia per spostarla. Senza di essa, scorri comunque dallo stesso punto.</string>
+    <string name="side_dock_handle_length">Lunghezza della striscia</string>
+    <string name="side_dock_handle_transparency">Trasparenza della striscia</string>
+    <string name="side_dock_shape">Forma</string>
+    <string name="side_dock_shape_edge">Cresce dal bordo</string>
+    <string name="side_dock_shape_floating">Fluttuante</string>
+    <string name="side_dock_everywhere">Anche nelle altre app</string>
+    <string name="side_dock_everywhere_description">Apre il pannello da qualsiasi app, non solo dalla schermata Home</string>
+    <string name="side_dock_everywhere_purpose">aprire il pannello da altre app</string>
+    <string name="side_dock_color">Colore del pannello dinamico</string>
+    <string name="side_dock_icon_size">Dimensione delle icone</string>
+    <string name="side_dock_columns">Colonne</string>
+    <string name="action_side_dock">Apri il pannello dinamico</string>
+    <string name="calendar_day">Data di oggi sui calendari</string>
+    <string name="calendar_day_description">Anche per i calendari la cui icona mostra sempre lo stesso giorno</string>
+    <string name="dock_suggestions">App suggerite nella dock</string>
+    <string name="suggestions_places">Dove si trovano</string>
+    <string name="suggestions_in_drawer">Una riga sopra tutte le altre app</string>
+    <string name="suggestions_in_search">Una riga sotto le app recenti</string>
+    <string name="suggestions_clues">Su cosa si basano</string>
+    <string name="suggestions_private">Tutto ciò che viene appreso resta sul tuo telefono. Non è neanche nei backup.</string>
+    <string name="suggest_by_time">Ora e giorno</string>
+    <string name="suggest_by_time_description">Cosa apri a quest\u2019ora, in questo giorno della settimana o nel weekend</string>
+    <string name="suggest_by_sound">Cuffie e casse</string>
+    <string name="suggest_by_sound_description">Cosa apri mentre sono connesse</string>
+    <string name="suggest_by_power">Ricarica</string>
+    <string name="suggest_by_power_description">Cosa apri mentre il telefono è in carica</string>
+    <string name="suggest_by_order">L\u2019app precedente</string>
+    <string name="suggest_by_order_description">Cosa apri di solito subito dopo l\u2019ultima app</string>
+    <string name="suggestions_usage_description">Conta anche le app che apri dalle notifiche, dalle app recenti o da altre app</string>
+    <string name="suggestions_forget">Ricomincia da capo</string>
+    <string name="suggestions_forget_description">Dimentica quando e quanto spesso hai aperto le tue app</string>
+    <string name="suggestions_forget_question">Ci vorrà qualche giorno prima che i suggerimenti siano di nuovo adatti.</string>
+    <string name="suggestions_now">In questo momento</string>
+    <string name="suggestions_never">Non suggerire mai %1$s</string>
+    <string name="suggestion_source_own">Ultimate Launcher</string>
+    <string name="suggestion_often">La apri spesso</string>
+    <string name="suggestion_time">Spesso a quest\u2019ora</string>
+    <!-- The day is a weekday, like Monday -->
+    <string name="suggestion_day">Spesso di %1$s</string>
+    <string name="suggestion_weekend">Spesso nel weekend</string>
+    <string name="suggestion_power">Spesso durante la ricarica</string>
+    <string name="suggestion_after">Spesso dopo %1$s</string>
+    <string name="suggestion_new">Nuova sul tuo telefono</string>
+    <string name="suggestion_headphones">Con le cuffie</string>
+    <!-- The name of headphones or speakers -->
+    <string name="suggestion_sound">Con %1$s</string>
+    <string name="suggested_apps_widget">App suggerite</string>
+    <string name="suggested_apps_widget_description">Le app che potrebbero servirti dopo, su una o più righe</string>
+    <string name="suggested_apps_off">I suggerimenti sono disattivati. Tocca per attivarli.</string>
+    <string name="dock_suggestions_description">Riempie i posti vuoti con le app che usi spesso</string>
+    <string name="dock_folders">Trascina le app una sull\u2019altra per creare cartelle</string>
+    <string name="dock_folders_description">Quando questa opzione è disattivata, le altre app della dock fanno sempre spazio</string>
+    <string name="dock_choose_picture">Scegli un\u2019immagine</string>
+    <string name="dock_picture_failed">Questa immagine non può essere letta</string>
+
+    <!-- Locked apps -->
+    <string name="app_lock_label">App bloccate</string>
+    <string name="app_lock_description">Queste app chiedono l\u2019impronta, il volto o il PIN quando le apri dal launcher. Le notifiche e la panoramica delle app recenti le aprono comunque direttamente.</string>
+    <string name="app_lock_app">Blocca l\u2019app</string>
+    <string name="app_lock_app_description">Chiedi l\u2019impronta, il volto o il PIN prima di aprirla</string>
+    <string name="app_lock_hidden">Blocca anche le app nascoste</string>
+    <string name="app_lock_hidden_description">Chiede anche prima di mostrare l\u2019elenco delle app nascoste</string>
+    <string name="app_lock_every_time">Chiedi ogni volta</string>
+    <string name="app_lock_every_time_description">Altrimenti un\u2019app sbloccata resta aperta per te finché lo schermo non si spegne</string>
+    <string name="app_lock_open">Apri %1$s</string>
+    <string name="app_lock_settings">App bloccate e app nascoste</string>
+    <string name="app_lock_unlock">Sblocca</string>
+    <string name="app_lock_no_screen_lock">Il tuo telefono non ha un blocco schermo</string>
+    <string name="app_lock_no_screen_lock_description">Prima imposta un PIN, una sequenza o una password. Altrimenti le app bloccate si aprono come tutte le altre.</string>
+
+    <!-- Gestures with three to five fingers -->
+    <string name="multi_finger_label">Gesti con 3-5 dita</string>
+    <string name="multi_finger_switch">Usa da 3 a 5 dita</string>
+    <string name="multi_finger_description">Questi gesti funzionano ovunque nella schermata Home, anche sopra icone e widget.</string>
+    <string name="multi_finger_off">Off</string>
+    <string name="multi_finger_on">On</string>
+    <string name="multi_finger_3">Tre dita</string>
+    <string name="multi_finger_4">Quattro dita</string>
+    <string name="multi_finger_5">Cinque dita</string>
+    <string name="gesture_bottom_edge_swipe">Scorri in alto dal bordo inferiore</string>
+    <string name="multi_finger_swipe_up">Scorri in alto</string>
+    <string name="multi_finger_swipe_down">Scorri in basso</string>
+    <string name="multi_finger_swipe_left">Scorri a sinistra</string>
+    <string name="multi_finger_swipe_right">Scorri a destra</string>
+    <string name="multi_finger_tap">Tocca</string>
+    <string name="multi_finger_double_tap">Tocca due volte</string>
+    <string name="multi_finger_touch">Tocco</string>
+    <string name="gesture_sensitivity">Sensibilità</string>
+    <string name="gesture_sensitivity_low">Bassa, movimenti lunghi</string>
+    <string name="gesture_sensitivity_normal">Normale</string>
+    <string name="gesture_sensitivity_high">Alta, movimenti brevi</string>
+    <string name="gesture_vibration">Vibrazione</string>
+
+    <!-- Actions for gestures -->
+    <string name="action_group_apps">App</string>
+    <string name="action_group_phone">Telefono</string>
+    <string name="action_group_sound">Suono e musica</string>
+    <string name="action_shortcut">Apri qualcosa in un\u2019app</string>
+    <string name="action_shortcut_description">Per esempio una nuova chat o una nuova nota</string>
+    <string name="action_shortcut_named">%1$s: %2$s</string>
+    <string name="action_website">Apri un sito web</string>
+    <string name="action_left_page">Apri la pagina a sinistra</string>
+    <string name="action_wallpaper">Mostra solo lo sfondo</string>
+    <string name="action_previous_app">Apri l\u2019app precedente</string>
+    <string name="action_previous_app_none">Non c\u2019è ancora un\u2019app precedente</string>
+    <string name="action_internet">Mostra Wi-Fi e dati mobili</string>
+    <string name="action_vibrate">Passa dalla suoneria alla vibrazione e viceversa</string>
+    <string name="action_vibrate_on">Ora il telefono vibra</string>
+    <string name="action_vibrate_off">Ora il telefono squilla</string>
+    <string name="action_vibrate_blocked">Non è possibile mentre \u201cNon disturbare\u201d è attivo</string>
+    <string name="action_previous_track">Brano precedente</string>
+    <string name="gestures_one_finger">Un dito</string>
+    <string name="gestures_two_fingers">Due dita</string>
+    <string name="gestures_buttons">Pulsanti</string>
+    <string name="gestures_touch">Tocco</string>
+    <string name="swipe_sensitivity">Sensibilità dello scorrimento</string>
+    <string name="icon_swipes">Scorrimenti su questa icona</string>
+    <string name="folder_swipe_opens">Apri la cartella</string>
+    <string name="action_screenshot">Acquisisci uno screenshot</string>
+    <string name="action_screenshot_hint">acquisire uno screenshot</string>
+    <string name="action_volume">Mostra il cursore del volume</string>
+    <string name="action_brightness">Luminosità</string>
+    <string name="action_brightness_automatic">Luminosità automatica</string>
+    <string name="action_brightness_permission">Per cambiare la luminosità, consenti a Ultimate Launcher di modificare le impostazioni di sistema. Tocca \u201cApri impostazioni\u201d e attiva l\u2019interruttore.</string>
+    <string name="action_flashlight">Accendi o spegni la torcia</string>
+    <string name="action_flashlight_busy">La fotocamera è in uso, quindi la torcia non può essere accesa</string>
+    <string name="action_play_pause">Riproduci o metti in pausa la musica</string>
+    <string name="action_next_track">Brano successivo</string>
+    <string name="action_power_menu">Apri il menu del tasto di accensione</string>
+    <string name="action_power_menu_hint">aprire il menu del tasto di accensione</string>
+    <string name="action_not_supported">Questo telefono non supporta questa azione</string>
+
+    <!-- Page manager -->
+    <string name="pages_label">Pagine</string>
+    <string name="pages_open">Gestione pagine</string>
+    <string name="page_strip_tip">Tocca una pagina per aprirla, oppure tienila premuta e trascinala in un altro posto. La casetta indica la tua pagina principale.</string>
+    <string name="pages_hint">Tieni premuta una pagina per spostarla</string>
+    <string name="pages_done">Fine</string>
+    <string name="pages_add">Aggiungi una pagina</string>
+    <string name="pages_number">Pagina %1$d</string>
+    <string name="pages_number_home">Pagina %1$d, pagina principale</string>
+    <string name="pages_is_home">Pagina principale</string>
+    <string name="pages_make_home">Rendi principale questa pagina</string>
+    <string name="pages_hide">Nascondi la pagina</string>
+    <string name="pages_show">Mostra di nuovo la pagina</string>
+    <string name="pages_delete">Elimina la pagina</string>
+    <string name="pages_deleted">Pagina eliminata</string>
+    <string name="pages_move_back">Sposta in avanti</string>
+    <string name="pages_move_forward">Sposta indietro</string>
+    <string name="pages_hidden">Pagine nascoste</string>
+    <string name="pages_hidden_description">Tocca una pagina per mostrarla di nuovo. Le sue icone e i suoi widget vengono conservati.</string>
+    <string name="pages_at_a_glance">At a Glance è in questa pagina. Disattivalo prima di nascondere o eliminare la pagina.</string>
+    <string name="pages_last">La schermata Home deve avere almeno una pagina</string>
+
+    <!-- About -->
+    <string name="whats_new_label">Novità di questa versione</string>
+    <string name="whats_new_earlier">Mostra le modifiche precedenti</string>
+    <!-- The first line is the title. -->
+    <string-array name="whats_new">
+        <item>Il launcher parla altre quattordici lingue\nTedesco, italiano, francese, portoghese, olandese, spagnolo, russo, norvegese, cinese, giapponese, coreano, indonesiano, hindi e bengalese. Usa la lingua del telefono. Da Android 13 puoi sceglierne un\u2019altra solo per il launcher nelle impostazioni, in \u201cLingua\u201d. Se un testo suona strano, segnalalo su GitHub.</item>
+        <item>Scrivi i comandi nella tua lingua\nLa ricerca capisce \u201ctimer 10\u201d, \u201csveglia 7:30\u201d o \u201cchiama mamma\u201d, e anche orari come \u201c7 di mattina\u201d. I comandi in inglese funzionano ancora.</item>
+        <item>Cartelle dentro le cartelle\nMetti una cartella dentro un\u2019altra: trascinala lì e tienila ferma un momento, oppure tienila premuta e tocca \u201cSposta in una cartella\u201d. Si apre nello stesso posto, e il tasto Indietro ti riporta alla cartella che la contiene. Si attiva in \u201cCartelle\u201d.</item>
+        <item>Icone scure\nLe tue icone possono avere un fondo nero e restare riconoscibili: i simboli mantengono i loro colori, quelli bianchi prendono il colore che avevano dietro. Cambiano insieme alla modalità scura oppure restano sempre scure. Trovi l\u2019opzione in \u201cIcone\u201d.</item>
+        <item>Nascondi la barra di navigazione\nLa linea o i pulsanti in basso ora possono sparire dalla schermata Home, e la dock usa lo spazio. Scorrendo in alto dal bordo inferiore tornano per un momento. Trovi l\u2019opzione in \u201cSchermata Home\u201d.</item>
+        <item>Più spazio per la tua dock\nIl suo fondo ora può arrivare fino ai bordi dello schermo, e le sue icone hanno uno spazio proprio ai lati. Lo spazio ai lati della schermata Home non cambia più il menu delle app, che ha il suo.</item>
+        <item>Il fondo della dock è più facile da trovare\nIl suo interruttore ora è sempre nella pagina \u201cDock\u201d, anche quando tutto ha lo stesso aspetto, e anche lì si può disattivare.</item>
+        <item>Pacchetti icone con simboli piccoli\nAlcuni pacchetti icone, come Monocons, lasciano molto spazio intorno ai simboli, quindi sembravano più piccoli delle altre icone. Ora il launcher se ne accorge e li ingrandisce. Un nuovo cursore sotto i pacchetti icone regola ulteriormente le dimensioni.</item>
+        <item>Smartspacer si adatta a ogni griglia\nIl suo testo era tagliato all\u2019inizio nelle schermate Home con molte righe.</item>
+        <item>Sai quando escono nuove versioni\nUna volta al giorno il launcher chiede a GitHub se c\u2019è una nuova versione e mostra una notifica che apre il download. Puoi anche controllare tu in \u201cInformazioni\u201d, o disattivare la funzione in \u201cInternet\u201d.</item>
+        <item>Discover si apre con il tuo effetto di scorrimento\nQuando scorri verso Google Discover, la schermata Home ora segue il tuo dito come qualsiasi altra pagina, con l\u2019effetto di scorrimento che hai scelto in \u201cSchermata Home\u201d, e la pagina successiva entra allo stesso modo. Poi Google si apre su di essa. Lo fa anche la pagina informativa, pure al ritorno.</item>
+        <item>Versione 1.0\nLa prima versione completa. Grazie a chi ha provato il launcher lungo il percorso!</item>
+        <item>Una guida nelle impostazioni\nBrevi passaggi per tutto ciò che il launcher sa fare, dal primo scorrimento al passaggio a un nuovo telefono, e cosa aiuta se Android blocca un\u2019autorizzazione. Ognuno ha un pulsante per le impostazioni giuste, e li trova anche la ricerca nelle impostazioni.</item>
+        <item>I backup mostrano la tua pagina principale\nL\u2019immagine di un backup e di una schermata Home precedente ora mostra la pagina che si apre con il tasto Home, anche dopo che hai cambiato l\u2019ordine delle pagine.</item>
+        <item>Sono tornati i nomi delle cartelle grandi\nDalla versione 0.25.0 una cartella larga, alta o grande non aveva un nome, e non lo riprendeva neanche a dimensioni normali. Le coppie di app perdevano il loro dopo aver tenuto il telefono in orizzontale.</item>
+        <item>Le app mancanti si vedono bene\nDopo aver ripristinato un backup, il posto di un\u2019app che non è sul tuo telefono era quasi invisibile e senza nome. Ora ha un\u2019icona grigia con il suo nome e un piccolo segno di download, anche con le icone a tema. Toccala per ottenere l\u2019app o per rimuovere l\u2019icona. La pagina di ripristino ti dice i nomi di queste app prima di iniziare.</item>
+        <item>\u201cTorna indietro\u201d ora è sicuro\nToccandolo una seconda volta mentre era ancora al lavoro, il launcher poteva chiudersi e lo sfondo della schermata di blocco andare perso. Ora mostra che è occupato, e i temi si aspettano a vicenda. Torna anche la schermata di blocco se prima avevi provato un tema senza sfondo.</item>
+        <item>Tanti temi di seguito\nOgni nuovo tema lasciava in memoria la vecchia schermata Home, quindi il launcher ne occupava sempre di più e poteva bloccarsi. Ora quelle vecchie spariscono subito. Inoltre un tema aspetta solo qualche secondo che Android cambi lo sfondo, invece di anche mezzo minuto, e la schermata Home si riavvia una volta invece di anche cinque. Se dovesse bloccarsi di nuovo, \u201cCondividi il report sul problema\u201d nel check-up dice dove.</item>
+        <item>Comodo da usare in orizzontale\nI nomi di app, cartelle e coppie di app ora sono accanto alle icone quando tieni il telefono in orizzontale, invece di mancare. Il menu delle app mostra più app per riga su tutta la larghezza, e la modifica delle pagine usa tutto lo schermo. Si attiva in \u201cIn orizzontale\u201d nelle impostazioni della schermata Home.</item>
+        <item>Impostazioni su due lati\nSu un tablet, un telefono aperto o un telefono tenuto in orizzontale, tutte le sezioni restano a sinistra mentre la pagina aperta è a destra.</item>
+        <item>App di lavoro a modo tuo\nTienile in una scheda separata o mettile tra le altre app. Un gesto, il pannello dinamico o una modalità possono metterle in pausa e riattivarle, e hanno la loro piccola valigetta in ogni elenco delle impostazioni.</item>
+        <item>Pagina più chiara per le app di lavoro in pausa\nOra ha l\u2019aspetto del tuo menu delle app, e il suo pulsante non è più dietro la barra di ricerca.</item>
+        <item>Facile da vedere e da usare\nUna nuova pagina nelle impostazioni per chi vuole più semplicità: icone e nomi più grandi ovunque in un colpo solo, nomi in grassetto, fondi pieni invece del vetro e pulsanti per la ricerca e il menu delle app accanto ai punti delle pagine.</item>
+        <item>Meno movimento\nPagine, cartelle, menu, menu delle app e app appaiono e svaniscono in dissolvenza invece di volare, saltare e ingrandirsi. Si attiva in \u201cFacile da vedere e da usare\u201d.</item>
+        <item>I colori del tema per tutto\nWidget, cartelle, menu, menu delle app, pannello dinamico e barra di ricerca ora possono avere i colori del tuo tema, come già poteva la dock. Li usano anche i temi casuali e quelli dal tuo sfondo, con due nuove schermate Home: \u201cCarte colorate\u201d e \u201cColori ovunque\u201d.</item>
+        <item>I tuoi test di velocità\nIl check-up mostra gli ultimi 10 test con ciò che era attivo durante ognuno. Puoi eliminarne uno alla volta o tutti.</item>
+        <item>Meglio con screen reader e testo grande\nLa ricerca, il menu delle app e il pannello dinamico si aprono senza scorrere, le anteprime non leggono più icone che non puoi toccare, e menu e impostazioni fanno spazio a un testo molto grande.</item>
+        <item>Check-up: quanto è veloce il tuo launcher?\nLa nuova pagina in fondo alle impostazioni mostra quanto impiega il launcher ad avviarsi, quanta memoria usa e quanto lavora. Il test di velocità muove da solo le pagine, il menu delle app e una cartella e ti dice quanto è stato fluido, così puoi confrontarlo con altre impostazioni. Più sotto vedi quali delle cose che hai attivato costano di più.</item>
+        <item>Avvio più rapido\nOra Android prepara le parti giuste del launcher al momento dell\u2019installazione, e le tue icone arrivano prima di tutto ciò che può aspettare.</item>
+        <item>Molte meno autorizzazioni\n30 autorizzazioni che Android non concede mai a un\u2019app normale sono sparite dall\u2019elenco. Nulla di ciò che usi ne aveva bisogno.</item>
+        <item>Sei modelli completi da cui partire\n\u201cConfigurazione rapida\u201d in cima alle impostazioni cambia in un colpo solo la griglia, la dock, il menu delle app, i gesti e l\u2019aspetto: Classico, Fianco a fianco, Vetro liquido, Minimale, Tutto a portata di mano o Grande e semplice. Scegli tu cosa può cambiare; le tue app, le cartelle e i widget restano, e un tocco riporta la schermata Home di prima.</item>
+        <item>Una guida iniziale per i nuovi utenti\nChi installa il launcher ora riceve aiuto nei primi passi: portare un backup da questo launcher o da un altro, scegliere un modello, consentire ciò che serve e imparare le mosse più importanti. Puoi riaprirla in \u201cConfigurazione rapida\u201d.</item>
+        <item>Una nuova griglia lascia tutto al suo posto\nQuando cambi il numero di righe e colonne, ciò che ci sta ancora resta dov\u2019è, e i widget mantengono le dimensioni se c\u2019è spazio. Le app e i widget che non entrano più in una dock più piccola passano nella schermata Home invece di sparire. Con molte colonne le icone non si toccano più.</item>
+        <item>Il tuo menu delle icone\nScegli cosa vedi quando tieni premuta un\u2019icona, e in che ordine. Ci sono anche nuove voci: cambiare l\u2019icona, nascondere l\u2019app, bloccarla, aggiungerla al pannello dinamico e condividerla. Trovi tutto nelle impostazioni in \u201cMenu popup\u201d.</item>
+        <item>Tutto su un\u2019app in un solo foglio\nTieni premuta un\u2019icona e tocca \u201cPersonalizza\u201d: nome, icona, blocco, scorrimenti, cartella, suggerimenti e pausa prima dell\u2019apertura sono tutti in un unico posto. Una cartella ha il suo foglio con il suo aspetto, e le modifiche si vedono subito.</item>
+        <item>Temi nel menu della schermata Home\nTieni premuto un punto vuoto e tocca \u201cTemi\u201d per cambiare tutto l\u2019aspetto. Ora le impostazioni mostrano cosa fa ogni voce di questo menu, e puoi trascinare le voci al loro posto.</item>
+        <item>Annulla quando nascondi un\u2019app\nQuando nascondi un\u2019app dal suo menu, puoi farla tornare subito con un tocco.</item>
+        <item>Sposta le pagine con piccole immagini\nAttiva \u201cModifica schermata Home\u201d nelle impostazioni del menu della schermata Home. Quando lo usi, vedi piccole immagini delle pagine sotto di esse. Toccane una per aprirla, oppure tienila premuta e trascinala in un altro posto. La casetta indica la tua pagina principale.</item>
+        <item>Suggerimenti nei colori del tuo tema\nI piccoli suggerimenti nella schermata Home, per esempio quello sul ridimensionamento dei widget, ora si abbinano al tuo tema e si leggono bene in chiaro e in scuro.</item>
+        <item>Suggerimenti che sanno quando ti serve un\u2019app\nLe app suggerite ora si basano sull\u2019ora e sul giorno, sulle tue cuffie, sul fatto che il telefono sia in carica e sull\u2019app che avevi aperto prima. Le impostazioni in \u201cSuggerimenti\u201d mostrano quelle migliori per questo momento e perché ci sono, e ogni indizio si può disattivare. Tutto resta sul tuo telefono.</item>
+        <item>Nuovo widget: app suggerite\nMetti nella schermata Home le app che potrebbero servirti dopo, su una riga o quante ne vuoi. Hanno l\u2019aspetto delle altre icone, e le app che sono già in quella pagina o nella dock vengono escluse.</item>
+        <item>Suggerimenti nella ricerca\nSotto le app recenti, la ricerca ora ha una riga con le app per questo momento. Quando connetti le cuffie, mostra cosa apri di solito con quelle.</item>
+        <item>Sfondo sfocato\nAmmorbidisci lo sfondo dietro le icone, poco o tanto. Ora è più veloce e segue lo sfondo quando giri le pagine. Lo trovi nelle impostazioni in \u201cSchermata Home\u201d.</item>
+        <item>At a Glance in cinque stili\nDue righe, una riga, un orologio grande, un giorno grande o il meteo in grande. Scegline uno nelle impostazioni in \u201cAt a Glance\u201d. Anche i temi casuali ne scelgono uno, e alcuni dei temi pronti hanno il loro.</item>
+        <item>Più cose da vedere a colpo d\u2019occhio\nPioggia e neve prima che inizino, la prossima sveglia e il prossimo appuntamento se attivi \u201cEventi del calendario\u201d. Il brano in riproduzione ora ha i pulsanti per metterlo in pausa e saltarlo. Prima viene ciò che accade entro un\u2019ora, e scorrendo vedi il resto.</item>
+        <item>At a Glance non blocca più il cambio di pagina\nQuando non c\u2019è altro da vedere, scorrendo lì giri la pagina della schermata Home come in qualsiasi altro punto. \u201cTocca per configurare\u201d sparisce dopo che hai aperto le sue impostazioni.</item>
+        <item>Meno batteria con i widget impilati\nI widget impilati si ridisegnavano di continuo se avevi scelto angoli personalizzati per i widget. Ora lo fanno solo quando cambia qualcosa.</item>
+        <item>Tema dal mio sfondo\nIl launcher guarda i colori del tuo sfondo e quante cose vi si vedono, e ti mostra i temi che gli stanno bene. Tocca \u201cAltre idee\u201d per vederne altri, oppure scegli un\u2019immagine che ti piace e guarda come potrebbe diventare il tuo telefono. Lo trovi nelle impostazioni in \u201cTemi\u201d.</item>
+        <item>Cartelle rotonde con quante app vuoi\nIl cerchio e l\u2019arco ora funzionano con qualsiasi numero di app in una cartella. Con più app le icone diventano un po\u2019 più piccole o compare un secondo anello, e le cartelle molto piene hanno più pagine: scorri per passare alla successiva. Anche le coppie di app possono stare nelle cartelle rotonde.</item>
+        <item>I punti di notifica seguono il tema\nPunti e numeri ora hanno il colore principale del tuo tema, e provare i temi non disattiva più i numeri.</item>
+        <item>Temi casuali con più idee\nOra solo circa la metà ha una dock. Gli altri hanno vetro fluttuante, carte semplici, linee sottili o nient\u2019altro che icone. Cambiano anche l\u2019effetto di scorrimento, la dimensione delle icone, le cartelle, i menu e il posto di At a Glance, e tutto si abbina allo sfondo. Sotto l\u2019immagine vedi cosa contiene un tema.</item>
+        <item>Una dock nei colori del tema\nUn nuovo aspetto per la dock che si abbina sempre ai tuoi colori, in chiaro e in scuro. Lo trovi nelle impostazioni della dock.</item>
+        <item>Nuovi colori per Prisma\nBlu, turchese e viola con una striscia di rame, e linee sottili come vetro intagliato che mostrano come il vetro liquido le deforma.</item>
+        <item>Barra di stato nei temi scuri\nL\u2019orologio e i simboli in alto ora guardano la parte di sfondo proprio dietro di loro. Così non sono mai neri su qualcosa di scuro, con nessun tema.</item>
+        <item>Tre temi per il vetro liquido\nLaghetto di carpe, Prisma e Pioggia hanno sfondi pieni di linee e bordi. Così puoi vedere come la dock, le cartelle e i widget li deformano. Anche i temi casuali possono avere questi sfondi.</item>
+        <item>Temi per la schermata di blocco\nAttiva \u201cAnche nella schermata di blocco\u201d quando apri un tema, e il suo sfondo sarà su entrambe. Funziona anche con i temi casuali e con il nuovo tema ogni giorno.</item>
+        <item>14 nuovi temi\nSaturno, neon, marmo dorato, un loto, uno skyline di notte e altro. Tutti hanno una versione chiara e una scura, e il launcher disegna gli sfondi da solo.</item>
+        <item>Più sorprese nei temi casuali\nCi sono 17 nuovi tipi di sfondo, e nessuno torna prima che sia toccato a tutti gli altri.</item>
+        <item>Un nuovo tema ogni giorno\nAttivalo in \u201cTemi\u201d e il tuo telefono avrà un aspetto diverso ogni mattina. Scegli tu cosa resta uguale, per esempio le icone.</item>
+        <item>Un unico colore del testo ovunque\nI nomi sotto tutte le icone, At a Glance, la barra di stato e i testi sul vetro ora hanno lo stesso colore: scuro su uno sfondo chiaro, chiaro su uno scuro. Dove la lettura è difficile, intorno al testo c\u2019è un leggero alone o un\u2019ombra.</item>
+        <item>Trasparenza dei menu popup\nRendi più o meno trasparenti i menu che si aprono quando tieni premuta un\u2019icona o lo sfondo. Trovi l\u2019opzione nelle impostazioni in \u201cMenu popup\u201d.</item>
+        <item>I temi seguono la modalità scura\nOgni tema pronto e casuale ora ha una versione chiara e una scura con il proprio sfondo, e cambia insieme al telefono. Se ne preferisci una, toccala per tenerla.</item>
+        <item>Tutte le icone nei colori del tema\nUn tema con icone a tema ora cambia tutte le icone, anche delle app che non hanno un\u2019icona a tema, e le icone che hai scelto tu.</item>
+        <item>Dimensioni e posizione di At a Glance\nIngrandisci o rimpicciolisci la data e il meteo in cima alla prima pagina, e mettili a sinistra, al centro o a destra. Trovi l\u2019opzione nelle impostazioni in \u201cAt a Glance\u201d.</item>
+        <item>Correzioni\nIl launcher non si arresta più se una schermata si chiude mentre scorri indietro. Una dock con un colore non è più nera mentre tutto il resto è chiaro. Il pannello dinamico è bianco in modalità chiara. Quando attivi At a Glance, le icone della prima riga si spostano in un posto libero e non vengono più rimosse.</item>
+        <item>Nuovo menu delle impostazioni\nTutto è ordinato in base alla parte del launcher che cambia. Tocca una parte del piccolo telefono in alto per arrivarci, oppure usa la ricerca. Ogni impostazione ora dice cosa fa.</item>
+        <item>Temi\nCambia tutto l\u2019aspetto con un tocco: dieci temi pronti, o uno casuale. Salva il tuo aspetto, condividilo come file e apri i temi di altri. \u201cTorna indietro\u201d ripristina l\u2019aspetto di prima.</item>
+        <item>Un unico aspetto ovunque\nUn solo interruttore dà a widget, cartelle, dock, barra di ricerca, menu delle app e menu lo stesso vetro o colore. Lo trovi nelle impostazioni in \u201cVetro\u201d.</item>
+        <item>Vetro per il menu delle app e i menu\nAnche il menu delle app e i menu di icone, widget e schermata Home possono essere di vetro, o avere un colore proprio.</item>
+        <item>Quattro stili per i menu\nI menu che si aprono quando tieni premuta un\u2019icona o lo sfondo possono essere carte, una carta sola, un elenco compatto o riquadri. Li trovi nelle impostazioni in \u201cMenu popup\u201d.</item>
+        <item>Impila widget\nTieni premuto un widget e tocca \u201cImpila widget\u201d per metterne altri nello stesso posto. Poi scorri di lato per passare dall\u2019uno all\u2019altro.</item>
+        <item>Angoli dei widget\nL\u2019interruttore \u201cAngoli smussati\u201d ora fa quello che dice, e puoi scegliere quanto sono rotondi gli angoli. Trovi entrambi nelle impostazioni in \u201cWidget\u201d.</item>
+        <item>Copia la tua schermata Home da qualsiasi launcher\nArrivi da One UI Home o da un altro launcher su questo telefono? Ora Ultimate Launcher può leggere dallo schermo le sue pagine, le cartelle, i widget e la dock e ricrearli qui. Non ti serve un backup. Lo trovi nelle impostazioni in \u201cBackup e ripristino\u201d, \u201cRipristina da un altro launcher\u201d.</item>
+        <item>Il pannello dinamico si apre di nuovo nelle altre app\nÈ il nuovo nome della dock nascosta. Dopo che il telefono era stato bloccato una volta, si apriva solo nella schermata Home. Ora resta disponibile anche in tutte le altre app.</item>
+        <item>Guarda dove inizia una lettera\nFermati su una lettera al bordo del menu delle app, e la prima app con quella lettera salta.</item>
+        <item>Menu delle app a pagine\nScorri tra le tue app da un lato all\u2019altro invece che in alto e in basso. Attiva \u201cPagine affiancate\u201d nelle impostazioni in \u201cMenu delle app\u201d.</item>
+        <item>Un pannello dinamico come un notch\nIl pannello dinamico ora cresce dal bordo dello schermo in nero profondo. Sposta la sua striscia a qualsiasi altezza, e scegli quanto è lunga e trasparente. Se preferisci l\u2019aspetto di vetro, scegli la forma \u201cFluttuante\u201d.</item>
+        <item>Le cartelle aperte si leggono bene\nLe icone e i nomi in una cartella di vetro aperta ora diventano chiari quando lo sfondo dietro è scuro, anche in modalità chiara. Lo stesso fa il logo di Google nella barra di ricerca della dock.</item>
+        <item>La barra di stato è tornata\nLa barra con l\u2019ora e la batteria si vede di nuovo nella schermata Home, e resta anche dopo aver aperto il menu delle app. Se vuoi nasconderla, disattiva \u201cMostra la barra di stato\u201d nelle impostazioni in \u201cSchermata Home\u201d.</item>
+        <item>Chiaro e scuro hanno un aspetto diverso\nLe icone a tema e il vetro ora seguono il tema: simboli luminosi e vetro lattiginoso in modalità chiara, colori più profondi e vetro fumé in modalità scura. In modalità scura anche lo sfondo diventa un po\u2019 più scuro. Puoi disattivarlo nelle impostazioni in \u201cSchermata Home\u201d.</item>
+        <item>Un pannello dinamico\nScorri dal lato dello schermo verso l\u2019interno per aprire un pannello con le app, le scorciatoie e le azioni che scegli, anche mentre usi un\u2019altra app. Attivalo nelle impostazioni in \u201cDock\u201d, \u201cPannello dinamico\u201d.</item>
+        <item>I widget restano al loro posto\nI widget non spariscono più per un po\u2019 dopo la modifica di alcune impostazioni.</item>
+        <item>Backup migliori\nUn backup ora contiene anche le tue icone, i caratteri e le immagini, e uno sfondo video. Prima di ripristinarne uno, vedi cosa contiene. I widget mantengono le loro impostazioni, e le app che non sono sul telefono lasciano un\u2019icona che le installa. Puoi anche condividere un backup.</item>
+        <item>Arrivi da un altro launcher?\nPorta con te la tua schermata Home con un backup di Nova Launcher o di un altro launcher. Lo trovi nelle impostazioni in \u201cBackup e ripristino\u201d.</item>
+        <item>Usa il tuo servizio meteo\nPaghi per AccuWeather, OpenWeather o un altro servizio? Aggiungi la tua chiave nelle impostazioni in \u201cInternet\u201d, \u201cMeteo\u201d.</item>
+        <item>Numeri sulle cartelle\nCon il contatore delle notifiche attivo, ora anche le cartelle mostrano il numero, non solo un punto. Punti e numeri possono abbinarsi al sistema o al tuo sfondo: trovi entrambi i colori nelle impostazioni in \u201cGenerale\u201d, \u201cPunti di notifica\u201d.</item>
+        <item>Le icone a tema senza fondo si vedono bene\nOra sono chiare su uno sfondo, una dock, una cartella o un menu delle app scuri, e scure su quelli luminosi, qualunque sia il tema del launcher.</item>
+        <item>Facile da leggere sul vetro\nIl testo e le icone sul vetro, come la barra di ricerca e i widget, diventano chiari o scuri così puoi leggerli su qualsiasi sfondo.</item>
+        <item>Impostazioni riparate\n\u201cImpostazioni avanzate delle icone\u201d si apre di nuovo, e l\u2019opacità delle cartelle chiuse funziona di nuovo.</item>
+        <item>Le cartelle tornano alle dimensioni normali\nUna cartella alta riportata alle dimensioni normali risultava tagliata a metà. Ora ha di nuovo l\u2019aspetto giusto.</item>
+        <item>I widget hanno un menu\nTieni premuto un widget per modificarlo, ridimensionarlo o rimuoverlo, o per attivare o disattivare il suo vetro. Non devi più trascinarlo in alto. Tienilo premuto e muovilo per metterlo altrove.</item>
+        <item>La barra di ricerca si abbina alla dock\nQuando cambi il vetro della dock, cambia anche la sua barra di ricerca. Per tenere la barra di ricerca senza vetro, disattiva \u201cVetro per la barra di ricerca\u201d nelle impostazioni in \u201cDock\u201d.</item>
+        <item>Spostare le app nella dock è facile\nLe altre app fanno spazio appena trascini un\u2019app sopra di loro. Per creare di nuovo cartelle in quel modo, attiva \u201cTrascina le app una sull\u2019altra per creare cartelle\u201d nelle impostazioni in \u201cDock\u201d.</item>
+        <item>Solo le tue app nella dock\nLe app suggerite non riempiono più i posti vuoti. Puoi riattivarle nelle impostazioni in \u201cDock\u201d.</item>
+        <item>Il calendario mostra la data di oggi\nOra funziona anche con calendari come quello di Samsung.</item>
+        <item>La ricerca si apre subito\nToccando la barra di ricerca non compare più prima il menu delle app. Google apre il suo campo di ricerca con la tastiera, non il browser o la sua pagina iniziale.</item>
+        <item>Più azioni per i gesti\nTorna all\u2019app precedente, avvia qualcosa dentro un\u2019app come una nuova chat, apri un sito web, passa dalla suoneria alla vibrazione, mostra Wi-Fi e dati mobili, o guarda solo lo sfondo.</item>
+        <item>Scorrimenti sulle cartelle\nTieni premuta una cartella e tocca \u201cPersonalizza\u201d per scegliere cosa fa uno scorrimento in alto, in basso, a sinistra o a destra su di essa. Le icone delle app potevano già farlo, e ora funzionano anche gli scorrimenti lenti.</item>
+        <item>Icone per le azioni\nMetti qualsiasi azione nella schermata Home come icona: apri i widget, tocca \u201cUltimate Launcher\u201d e aggiungi \u201cAzioni\u201d.</item>
+        <item>Scegli tu quanto scorrere\n\u201cSensibilità dello scorrimento\u201d è in fondo alla pagina \u201cGesti\u201d.</item>
+    </string-array>
+    <string name="open_source_licenses">Licenze</string>
+    <string name="license_libraries">Librerie</string>
+    <string name="license_own">Il nostro codice</string>
+    <string name="license_base">Android e altri progetti</string>
+    <string name="license_base_notice">Apache License 2.0</string>
+
+    <!-- Settings -->
+    <string name="weather_from_google">Meteo di Google</string>
+    <string name="settings_back">Indietro</string>
+    <string name="settings_more">Altro</string>
+    <string name="settings_search">Cerca in tutte le impostazioni</string>
+    <string name="settings_search_clear">Cancella</string>
+    <string name="settings_search_nothing">Nessuna impostazione trovata</string>
+    <string name="search_settings_label">Ricerca</string>
+    <string name="search_settings_summary">App recenti, cosa trova la ricerca, le barre di ricerca</string>
+    <string name="search_bars">Barre di ricerca</string>
+    <string name="search_drawer_label">Barra di ricerca nel menu delle app</string>
+    <string name="search_dock_label">Barra di ricerca nella dock</string>
+    <string name="search_bar_show">Mostra la barra di ricerca</string>
+    <string name="search_two_parts">Due parti</string>
+    <string name="search_two_parts_description">Mette due ricerche, app o widget l\u2019uno accanto all\u2019altro</string>
+    <string name="search_part_opens">Apre</string>
+    <string name="search_part_left">Parte sinistra</string>
+    <string name="search_part_right">Parte destra</string>
+    <string name="search_part_share">Larghezza della parte sinistra</string>
+    <string name="search_part_swap">Scambia sinistra e destra</string>
+    <string name="search_part_names">Mostra i nomi</string>
+    <string name="search_part_searches">Ricerche</string>
+    <string name="search_part_apps">App</string>
+    <string name="search_part_websites">Siti web</string>
+    <string name="search_part_website_description">Si apre nel tuo browser</string>
+    <string name="search_part_other_app">Scegli un\u2019altra app</string>
+    <string name="search_part_widget">Scegli un widget</string>
+    <string name="search_part_widget_description">Mostra il widget di un\u2019app con i suoi pulsanti</string>
+    <!-- The name of a widget -->
+    <string name="search_part_widget_name">Widget: %1$s</string>
+    <string name="search_part_open_app">Apri l\u2019app</string>
+    <string name="google_search_allow_widget">Consenti questa opzione perché Google apra il suo campo di ricerca</string>
+    <string name="search_target_launcher_description">App, contatti, file e web nella ricerca del launcher</string>
+    <string name="settings_search_apps">Cerca app</string>
+    <string name="move_up">Sposta su</string>
+    <string name="move_down">Sposta giù</string>
+    <string name="drag_to_move">Trascina per spostare</string>
+    <string name="choose_all">Scegli tutto</string>
+    <string name="choose_none">Non scegliere nulla</string>
+    <string name="choose_others">Scegli invece le altre</string>
+    <string name="folder_rename">Rinomina la cartella</string>
+    <string name="folder_delete">Elimina la cartella</string>
+    <string name="folder_delete_question">Le app in \u201c%1$s\u201d restano sul tuo telefono.</string>
+    <string name="folder_in_it">In questa cartella</string>
+    <string name="folder_show_used">Mostra le app delle altre cartelle</string>
+    <string name="folder_hide_used">Nascondi le app delle altre cartelle</string>
+    <string name="dark_icons">Icone scure</string>
+    <string name="dark_icons_description">Gli stessi simboli e colori su un fondo nero. Non per le icone a tema e per le icone che hai scelto tu.</string>
+    <string name="dark_icons_off">Off</string>
+    <string name="dark_icons_in_dark_mode">In modalità scura</string>
+    <string name="dark_icons_always">Sempre</string>
+    <string name="themed_icons_group">Quali icone</string>
+    <string name="show_component_names">Mostra i nomi tecnici delle app</string>
+    <string name="show_component_names_description">Quando cambi il nome o l\u2019icona di un\u2019app</string>
+
+
+    <!-- Page left of the home screen -->
+    <string name="left_page">Pagina a sinistra</string>
+    <string name="left_page_swipe">Scorri a destra sulla prima pagina</string>
+    <string name="left_page_shows">Mostra</string>
+    <string name="left_page_google">Google (Discover)</string>
+    <string name="left_page_google_opens">Apre l\u2019app Google con le tue storie di Discover. Google permette solo ai launcher preinstallati sul telefono di mostrarle subito accanto alla schermata Home</string>
+    <string name="left_page_info">Pagina informativa</string>
+    <string name="left_page_info_description">Apre la pagina del launcher con l\u2019ora, la batteria e lo spazio di archiviazione</string>
+    <string name="left_page_missing">Questa app non è installata o è disattivata. Scegli qualcos\u2019altro qui sotto</string>
+
+    <!-- What the search finds -->
+    <string name="search_mode">La ricerca trova</string>
+    <string name="search_mode_everything">Tutto ciò che è scelto sopra</string>
+    <string name="search_mode_apps">Solo le app</string>
+    <string name="search_typos">Perdona gli errori di battitura</string>
+    <string name="search_typos_description">Trova \u201cCalendario\u201d quando scrivi \u201ccalendrio\u201d</string>
+    <string name="search_settings_found">Impostazioni del telefono e del launcher</string>
+    <string name="recent_searches">Ricerche recenti</string>
+    <string name="recent_searches_remove">Rimuovi dalle ricerche recenti</string>
+    <string name="search_start_title">Inizia a cercare</string>
+    <string name="search_start_text">Trova app, persone, impostazioni e altro</string>
+    <string name="search_nothing_found">Nessun risultato per \u201c%1$s\u201d</string>
+    <string name="search_show_all">Mostra tutto (altri %1$d)</string>
+    <string name="search_action">Azione del launcher</string>
+    <string name="search_chat">Chatta con %1$s</string>
+    <string name="search_fill">Inserisci \u201c%1$s\u201d nella casella di ricerca</string>
+    <string name="search_open_website">Apri %1$s</string>
+    <string name="search_settings_title">Impostazioni</string>
+    <string name="search_phone_setting">Impostazioni del telefono</string>
+    <string name="search_launcher_setting">Impostazioni del launcher \u203a %1$s</string>
+
+    <!-- Settings of the phone, and other words for them -->
+    <string name="phone_setting_wifi">Wi-Fi</string>
+    <string name="phone_setting_wifi_words">internet, wireless, rete, wlan</string>
+    <string name="phone_setting_bluetooth">Bluetooth</string>
+    <string name="phone_setting_bluetooth_words">cuffie, accoppia, dispositivi connessi</string>
+    <string name="phone_setting_mobile_network">Rete mobile</string>
+    <string name="phone_setting_mobile_network_words">sim, roaming, dati mobili, cellulare, 4g, 5g</string>
+    <string name="phone_setting_data_usage">Utilizzo dati</string>
+    <string name="phone_setting_data_usage_words">dati mobili, limite dati, risparmio dati</string>
+    <string name="phone_setting_hotspot">Hotspot e tethering</string>
+    <string name="phone_setting_hotspot_words">condividi internet, hotspot wifi</string>
+    <string name="phone_setting_airplane_mode">Modalità aereo</string>
+    <string name="phone_setting_airplane_mode_words">modalità volo, offline</string>
+    <string name="phone_setting_nfc">NFC</string>
+    <string name="phone_setting_nfc_words">contactless, paga con un tocco</string>
+    <string name="phone_setting_vpn">VPN</string>
+    <string name="phone_setting_vpn_words">rete privata virtuale</string>
+    <string name="phone_setting_cast">Trasmissione</string>
+    <string name="phone_setting_cast_words">mirroring dello schermo, smart view, tv</string>
+    <string name="phone_setting_display">Display</string>
+    <string name="phone_setting_display_words">schermo, luminosità, risoluzione, frequenza di aggiornamento, spegnimento schermo, dimensioni carattere</string>
+    <string name="phone_setting_dark_theme">Tema scuro</string>
+    <string name="phone_setting_dark_theme_words">modalità scura, modalità notte, nero</string>
+    <string name="phone_setting_night_light">Luminosità notturna</string>
+    <string name="phone_setting_night_light_words">comfort visivo, luce blu</string>
+    <string name="phone_setting_sound">Suoni</string>
+    <string name="phone_setting_sound_words">volume, suoneria, vibrazione, silenzioso</string>
+    <string name="phone_setting_do_not_disturb">Non disturbare</string>
+    <string name="phone_setting_do_not_disturb_words">silenzioso, silenzio, dnd</string>
+    <string name="phone_setting_notifications">Notifiche</string>
+    <string name="phone_setting_notifications_words">badge, suoni di notifica</string>
+    <string name="phone_setting_battery">Batteria</string>
+    <string name="phone_setting_battery_words">energia, ricarica, utilizzo batteria</string>
+    <string name="phone_setting_battery_saver">Risparmio energetico</string>
+    <string name="phone_setting_battery_saver_words">risparmio batteria, basso consumo</string>
+    <string name="phone_setting_storage">Spazio di archiviazione</string>
+    <string name="phone_setting_storage_words">spazio, memoria, libera spazio</string>
+    <string name="phone_setting_apps">Gestisci app</string>
+    <string name="phone_setting_apps_words">applicazioni, autorizzazioni app, disinstalla app, svuota cache</string>
+    <string name="phone_setting_default_apps">App predefinite</string>
+    <string name="phone_setting_default_apps_words">app browser, app telefono, apri link</string>
+    <string name="phone_setting_home_app">App Home predefinita</string>
+    <string name="phone_setting_home_app_words">launcher</string>
+    <string name="phone_setting_location">Posizione</string>
+    <string name="phone_setting_location_words">gps, localizzazione</string>
+    <string name="phone_setting_security">Sicurezza</string>
+    <string name="phone_setting_security_words">impronta, sblocco con il volto, pin, password, blocco schermo</string>
+    <string name="phone_setting_privacy">Privacy</string>
+    <string name="phone_setting_privacy_words">autorizzazioni, accesso alla fotocamera, accesso al microfono</string>
+    <string name="phone_setting_accounts">Account</string>
+    <string name="phone_setting_accounts_words">account google, account samsung, sincronizzazione</string>
+    <string name="phone_setting_accessibility">Accessibilità</string>
+    <string name="phone_setting_accessibility_words">talkback, ingrandimento, udito, vista</string>
+    <string name="phone_setting_language">Lingua</string>
+    <string name="phone_setting_language_words">regione, traduci</string>
+    <string name="phone_setting_keyboard">Tastiera</string>
+    <string name="phone_setting_keyboard_words">immissione, digitazione, correzione automatica</string>
+    <string name="phone_setting_date">Data e ora</string>
+    <string name="phone_setting_date_words">orologio, fuso orario, 24 ore</string>
+    <string name="phone_setting_print">Stampa</string>
+    <string name="phone_setting_print_words">stampante</string>
+    <string name="phone_setting_update">Aggiornamento software</string>
+    <string name="phone_setting_update_words">aggiornamento di sistema, aggiornamento android, aggiornamento di sicurezza</string>
+    <string name="phone_setting_about">Informazioni sul telefono</string>
+    <string name="phone_setting_about_words">modello del telefono, versione android, numero di serie, imei, numero build</string>
+    <string name="phone_setting_developer">Opzioni sviluppatore</string>
+    <string name="phone_setting_developer_words">debug usb, scala animazione</string>
+
+    <!-- Donations -->
+    <string name="support_label">Sostienimi su Ko-fi</string>
+    <string name="support_paypal">Sostienimi con PayPal</string>
+    <string name="support_description">Se Ultimate Launcher ha reso più bello usare il tuo telefono, una piccola donazione su Ko-fi o PayPal mi aiuta a continuare a lavorarci. Se non puoi donare, consigliarlo a un amico vale altrettanto. Grazie per il tuo sostegno!</string>
+
+    <!-- Icons -->
+    <string name="icon_pack_frame_label">Stesso stile per tutte le icone</string>
+    <string name="icon_pack_symbol_size">Dimensione dei simboli</string>
+    <string name="icon_pack_symbol_size_description">Solo per le icone del pacchetto che hanno un simbolo su un fondo. Al 100%, sono grandi come quelle delle altre app.</string>
+    <string name="icon_pack_frame_description">Le app che non sono nel pacchetto icone prendono il suo fondo</string>
+    <string name="suggested_icons">Suggerimenti</string>
+    <string name="own_icon">Una mia immagine</string>
+    <string name="own_icon_description">Scegli un\u2019immagine dal tuo telefono</string>
+    <string name="own_icon_error">Questa immagine non può essere aperta</string>
+    <string name="icons_of_other_apps">Icone di altre app</string>
+    <string name="icon_search">Cerca icone</string>
+    <string name="icon_search_nothing">Nessuna icona trovata</string>
+    <string name="use_icon_pack">Usare questo pacchetto icone?</string>
+    <string name="own_shape">La mia forma</string>
+    <string name="own_shape_create">Crea la mia forma</string>
+    <string name="own_shape_edit">Modifica la mia forma</string>
+    <string name="own_shape_same_corners">Tutti gli angoli sono uguali</string>
+    <string name="own_shape_corner_size">Dimensione</string>
+    <string name="own_shape_copy">Copia la forma</string>
+    <string name="own_shape_paste">Incolla una forma</string>
+    <string name="own_shape_paste_error">Non c\u2019è nessuna forma da incollare</string>
+
+    <!-- Status bar -->
+    <string name="navigation_bar">Barra di navigazione</string>
+    <string name="show_navigation_bar">Mostra la barra di navigazione</string>
+    <string name="show_navigation_bar_description">La linea o i pulsanti in fondo alla schermata Home. Se è nascosta, la dock può usare lo spazio, e scorrendo in alto dal bordo inferiore la barra torna per un momento.</string>
+    <string name="show_status_bar_description">L\u2019ora, le notifiche e la batteria in cima alla schermata Home</string>
+
+    <!-- Colors -->
+    <string name="automatic">Automatico</string>
+    <string name="pure_black_label">Nero puro</string>
+    <string name="pure_black_description">Con il tema scuro, i fondi sono neri invece che grigio scuro. Così si risparmia energia sulla maggior parte dei telefoni.</string>
+    <string name="colors_following">Segue</string>
+    <string name="color_of_phone">Sistema</string>
+    <string name="colors_following_description">\u201cSistema\u201d usa i colori Material You del tuo telefono. \u201cSfondo\u201d prende il colore dall\u2019immagine. Entrambi cambiano insieme al tuo sfondo.</string>
+    <string name="color_of_wallpaper">Sfondo %1$d</string>
+    <string name="colors_ready_made">Colori pronti</string>
+    <string name="colors_own">Il tuo colore</string>
+    <string name="color_code">Codice colore</string>
+    <string name="color_style_balanced">Equilibrato</string>
+    <string name="color_style_calm">Tenue</string>
+    <string name="color_style_true_to_color">Fedele al colore</string>
+    <string name="color_style_black_and_white">Bianco e nero</string>
+
+    <!-- Fonts -->
+    <string name="fonts_label">Caratteri</string>
+    <string name="font_main">Carattere</string>
+    <string name="fonts_several_label">Caratteri diversi</string>
+    <string name="fonts_several_description">Scegli un carattere per ogni tipo di testo</string>
+    <string name="font_for_names">Nomi delle app</string>
+    <string name="font_for_headings">Titoli</string>
+    <string name="font_for_buttons">Pulsanti e schede</string>
+    <string name="font_for_text">Testo</string>
+    <string name="font_for_important_text">Testo importante</string>
+    <string name="font_search">Cerca caratteri</string>
+    <string name="font_thickness">Spessore</string>
+    <string name="font_width">Larghezza</string>
+    <string name="font_roundness">Rotondità</string>
+    <string name="fonts_own">I tuoi caratteri</string>
+    <string name="font_files">File TTF e OTF</string>
+    <string name="font_invalid">Questo file non è un carattere</string>
+    <string name="fonts_phone">Sul tuo telefono</string>
+    <string name="font_of_phone">Carattere del tuo telefono</string>
+    <string name="font_condensed">Condensato</string>
+    <string name="font_serif">Con grazie</string>
+    <string name="font_monospace">Monospazio</string>
+    <string name="font_casual">Informale</string>
+    <string name="font_cursive">Corsivo</string>
+    <string name="fonts_popular">Caratteri Google più usati</string>
+    <string name="fonts_google">Tutti i caratteri Google</string>
+    <string name="font_preview_text">Buongiorno! Sarà una giornata di sole con 24 gradi.</string>
+    <string name="font_preview_camera">Fotocamera</string>
+    <string name="font_preview_music">Musica</string>
+    <string name="font_preview_photos">Foto</string>
+    <string name="font_preview_mail">Mail</string>
+
+    <!-- Settings: areas -->
+    <string name="settings_map">Tocca una parte dello schermo per cambiarla</string>
+    <string name="settings_step_less">Meno</string>
+    <string name="settings_step_more">Più</string>
+    <string name="settings_reset_one">Torna al valore predefinito: %1$s</string>
+    <string name="sections_look">Aspetto e stile</string>
+    <string name="sections_places">Sul tuo schermo</string>
+    <string name="sections_use">Come lo usi</string>
+    <string name="sections_launcher">Il launcher stesso</string>
+    <string name="support_title">Sostieni il progetto</string>
+    <string name="themes_label">Temi</string>
+    <string name="themes_now">Il tuo aspetto attuale</string>
+    <string name="themes_now_description">Icone, colori, caratteri, vetro e sfondo. Le tue app e i widget restano come sono, qualunque cosa tu scelga qui.</string>
+    <string name="themes_wallpaper">Tema dal mio sfondo</string>
+    <string name="themes_wallpaper_description">Trova colori, icone e vetro che si abbinano all\u2019immagine che hai o che ti piace</string>
+    <string name="themes_wallpaper_in_current">Nel tuo sfondo</string>
+    <string name="themes_wallpaper_in_picture">Nella tua immagine</string>
+    <string name="themes_wallpaper_more">Altre idee</string>
+    <string name="themes_wallpaper_pick">Scegli un\u2019altra immagine</string>
+    <string name="themes_wallpaper_current">Torna al mio sfondo</string>
+    <string name="themes_wallpaper_error">Il launcher non può leggere questa immagine</string>
+    <string name="themes_wallpaper_hidden">Il launcher non può vedere il tuo sfondo</string>
+    <string name="themes_wallpaper_hidden_description">Conosce solo i colori principali. Se può vedere anche l\u2019immagine, le idee sono più adatte e le anteprime sono reali. Android la mostra solo alle app con accesso a tutti i file.</string>
+    <string name="themes_wallpaper_live">Il tuo sfondo è animato, quindi il launcher conosce solo i suoi colori principali.</string>
+    <string name="wallpaper_gray">Bianco e nero</string>
+    <string name="wallpaper_detail_little">Tranquillo, con molto spazio libero</string>
+    <string name="wallpaper_detail_some">Qualche dettaglio</string>
+    <string name="wallpaper_detail_much">Pieno di dettagli</string>
+    <string name="themes_ready">Temi pronti</string>
+    <string name="themes_ready_description">Aspetti completi e coordinati, con uno sfondo</string>
+    <string name="themes_random">Tema casuale</string>
+    <string name="themes_random_description">Mescola a caso colori, icone, vetro e caratteri</string>
+    <string name="daily_theme">Un nuovo tema ogni giorno</string>
+    <string name="daily_theme_description">Cambia da solo la mattina presto, mentre lo schermo è spento</string>
+    <string name="daily_theme_source">Temi da</string>
+    <string name="daily_theme_source_description">Nessun tema o sfondo torna prima che sia toccato a tutti gli altri</string>
+    <string name="daily_theme_random">Casuale</string>
+    <string name="daily_theme_keep">Questi restano come sono ora</string>
+    <string name="daily_theme_no_own">Non hai ancora salvato nessun tema.</string>
+    <string name="daily_theme_now">Cambialo ora</string>
+    <string name="daily_theme_now_description">Mostra il prossimo tema senza aspettare domani</string>
+    <string name="daily_theme_before">Il mio aspetto, %1$s</string>
+    <string name="daily_theme_look_saved">Il tuo aspetto attuale è salvato in \u201cI miei temi\u201d</string>
+    <string name="themes_own">I miei temi</string>
+    <string name="themes_own_description">Aspetti che hai salvato o ricevuto da altri</string>
+    <string name="themes_own_empty">Salva il tuo aspetto qui sopra e comparirà qui.</string>
+    <string name="themes_colors">Colori rapidi</string>
+    <string name="themes_colors_footer">Icone, punti, cartelle e tutto il resto seguono questo colore. Sostituisce i colori che hai scelto per i singoli elementi.</string>
+    <string name="themes_colors_from">Colori da</string>
+    <string name="themes_colors_own_description">Lo stesso ovunque usi il colore del launcher</string>
+    <string name="theme_save">Salva</string>
+    <string name="theme_share">Condividi</string>
+    <string name="theme_undo">Torna indietro</string>
+    <string name="theme_undone">È tornato il tuo aspetto di prima</string>
+    <string name="theme_apply">Usa questo tema</string>
+    <string name="theme_applied">Fatto. \u201cTorna indietro\u201d ripristina il tuo aspetto di prima.</string>
+    <string name="theme_name">Nome del tema</string>
+    <string name="theme_default_name">Il mio tema %1$d</string>
+    <string name="theme_saved">Salvato in \u201cI miei temi\u201d</string>
+    <string name="theme_save_file">Salva il file</string>
+    <string name="theme_saved_to_file">Il tema è salvato</string>
+    <string name="theme_file_error">Impossibile salvare il tema</string>
+    <string name="theme_rename">Rinomina</string>
+    <string name="theme_delete_question">Eliminare \u201c%1$s\u201d?</string>
+    <string name="theme_delete_description">L\u2019aspetto della tua schermata Home resta com\u2019è.</string>
+    <string name="theme_open">Apri un file di tema</string>
+    <string name="theme_open_description">Da un amico o da un altro telefono. Il nome finisce con \u201claunchertheme\u201d.</string>
+    <string name="theme_open_error">Questo non è un tema, oppure il file è danneggiato</string>
+    <string name="theme_follows_phone">Cambia insieme al telefono</string>
+    <string name="theme_follows_phone_description">Chiaro quando il telefono è chiaro, scuro quando è scuro</string>
+    <string name="theme_with_wallpaper">Usa anche il suo sfondo</string>
+    <string name="theme_with_wallpaper_description">Altrimenti resta il tuo</string>
+    <string name="theme_lock_screen">Anche nella schermata di blocco</string>
+    <string name="theme_lock_screen_description">Altrimenti la schermata di blocco mantiene il suo sfondo</string>
+    <string name="daily_theme_lock_screen_description">Ogni nuovo tema cambia anche lo sfondo della schermata di blocco</string>
+    <string name="theme_lock_screen_lost">Ti serve ancora lo sfondo della schermata di blocco?</string>
+    <string name="theme_wallpaper_lost">Ti serve ancora il tuo sfondo?</string>
+    <string name="theme_wallpaper_blocked">Il launcher non può vederlo, quindi \u201cTorna indietro\u201d non può ripristinarlo. Android lo mostra solo alle app con accesso a tutti i file.</string>
+    <string name="theme_wallpaper_live">Il tuo sfondo è animato o è un video. \u201cTorna indietro\u201d non può ripristinarlo, quindi dovresti sceglierlo di nuovo.</string>
+    <string name="theme_wallpaper_error">L\u2019aspetto è cambiato, ma il tuo telefono non ha consentito un altro sfondo</string>
+    <string name="theme_not_applied">Non è cambiato nulla. Forse il tuo telefono non ha più spazio di archiviazione.</string>
+    <string name="theme_needs_icon_pack">Questo tema usa il pacchetto icone \u201c%1$s\u201d, che non è sul tuo telefono. Al suo posto avrai le icone normali.</string>
+    <string name="theme_shuffle">Mescola</string>
+    <string name="setup_label">Intorno alla dock</string>
+    <string name="setup_glass_pieces">Vetro fluttuante</string>
+    <string name="setup_plain_pieces">Carte semplici</string>
+    <string name="setup_outlines">Linee sottili</string>
+    <string name="setup_bare">Solo icone</string>
+    <string name="setup_panel">Dock di vetro</string>
+    <string name="setup_tray">Vassoio</string>
+    <string name="setup_gradient">Dock colorata</string>
+    <string name="setup_colorful_pieces">Carte colorate</string>
+    <string name="setup_colorful">Colori ovunque</string>
+    <string name="theme_keep">Mantieni questi quando mescoli</string>
+    <string name="theme_part_colors">Colori</string>
+    <string name="theme_part_icons">Icone</string>
+    <string name="theme_part_glass">Dock e vetro</string>
+    <string name="theme_part_font">Carattere</string>
+    <string name="theme_aurora">Aurora</string>
+    <string name="theme_dunes">Dune</string>
+    <string name="theme_midnight">Mezzanotte</string>
+    <string name="theme_paper">Carta</string>
+    <string name="theme_candy">Caramella</string>
+    <string name="theme_peaks">Vette</string>
+    <string name="theme_mosaic">Mosaico</string>
+    <string name="theme_orbit">Orbita</string>
+    <string name="theme_ocean">Oceano</string>
+    <string name="theme_koi">Laghetto di carpe</string>
+    <string name="theme_prism">Prisma</string>
+    <string name="theme_rain">Pioggia</string>
+    <string name="theme_saturn">Saturno</string>
+    <string name="theme_neon">Neon</string>
+    <string name="theme_marble">Marmo dorato</string>
+    <string name="theme_lotus">Loto</string>
+    <string name="theme_galaxy">Galassia</string>
+    <string name="theme_sunset">Tramonto</string>
+    <string name="theme_forest">Bosco nella nebbia</string>
+    <string name="theme_skyline">Skyline</string>
+    <string name="theme_silk">Seta</string>
+    <string name="theme_jungle">Giungla</string>
+    <string name="theme_lake">Lago di montagna</string>
+    <string name="theme_balloons">Palloncini</string>
+    <string name="theme_window">Vetrata</string>
+    <string name="theme_crystal">Cristallo</string>
+    <string name="theme_standard">Standard</string>
+    <string name="themes_description">Cambia tutto l\u2019aspetto con un tocco, o salva e condividi il tuo</string>
+    <string name="language_label">Lingua</string>
+    <string name="language_summary">La lingua del launcher, se ne vuoi una diversa da quella del telefono</string>
+    <string name="language_phone">Come il telefono</string>
+    <string name="look_label">Colori e caratteri</string>
+    <string name="look_description">Chiaro o scuro, il colore principale, i caratteri e le animazioni</string>
+    <string name="icons_description">Pacchetti icone, forme e icone a tema</string>
+    <string name="glass_description">Un unico aspetto per dock, cartelle, widget e altro</string>
+    <string name="menus_label">Menu popup</string>
+    <string name="menus_description">I menu che si aprono quando tieni premuta un\u2019icona o lo sfondo</string>
+    <string name="home_screen_summary">Griglia, dimensione delle icone, sfondo, barra di stato e pagine</string>
+    <string name="widgets_summary">Fondo, angoli e dimensioni dei widget</string>
+    <string name="dock_summary">La barra in basso con le sue icone e la barra di ricerca</string>
+    <string name="side_dock_summary">Un pannello con le tue app che si apre dal lato</string>
+    <string name="app_drawer_summary">L\u2019elenco con tutte le tue app</string>
+    <string name="folders_summary">Forma, fondo e dimensioni delle cartelle</string>
+    <string name="smartspace_summary">Data, meteo e altro in cima alla prima pagina</string>
+    <string name="gestures_summary">Cosa fanno tocchi, scorrimenti e pizzichi</string>
+    <string name="notification_dots_summary">Punti o numeri sulle app con qualcosa di nuovo</string>
+    <string name="quickstep_summary">La schermata con le tue app recenti</string>
+    <string name="backup_and_restore_summary">Salva la tua configurazione o copiala da un altro launcher</string>
+    <string name="about_summary">Versione, novità e licenze</string>
+
+    <!-- Settings: groups -->
+    <string name="icons_look">Aspetto delle icone</string>
+    <string name="icons_calendar">Calendario</string>
+    <string name="icons_more">Altro</string>
+    <string name="home_pages">Pagine</string>
+    <string name="home_movement">Inclinazione</string>
+    <string name="sideways">In orizzontale</string>
+    <string name="sideways_description">La schermata Home ruota insieme al telefono</string>
+    <string name="names_beside_icons">Nomi accanto alle icone</string>
+    <string name="names_beside_icons_description">Sotto le icone non c\u2019è spazio per i nomi quando il telefono è in orizzontale. Senza questa opzione si vedono solo le icone.</string>
+    <string name="drawer_columns_sideways">Colonne in orizzontale</string>
+    <string name="drawer_columns_sideways_description">Quante app stanno una accanto all\u2019altra quando tieni il telefono in orizzontale</string>
+    <string name="widgets_background">Fondo</string>
+    <string name="widgets_shape">Forma e dimensioni</string>
+    <string name="folder_background">Fondo</string>
+    <string name="folders_in_folders">Cartelle dentro le cartelle</string>
+    <string name="folders_in_folders_allow">Consenti cartelle dentro le cartelle</string>
+    <string name="folders_in_folders_description">Trascina una cartella su un\u2019altra e tienila lì un momento, oppure tieni premuta una cartella e tocca \u201cSposta in una cartella\u201d. Se disattivi l\u2019opzione, quelle che hai restano.</string>
+    <string name="move_into_folder">Sposta in una cartella</string>
+    <string name="dock_margins">Spazio intorno al fondo</string>
+    <string name="dock_margins_description">Quanto il fondo resta lontano dai bordi dello schermo e dalle icone</string>
+    <string name="dock_margin_left_description">Spazio dal bordo sinistro dello schermo. 0 è lo spazio abituale, e al minimo tocca il bordo.</string>
+    <string name="dock_margin_right_description">Spazio dal bordo destro dello schermo. 0 è lo spazio abituale, e al minimo tocca il bordo.</string>
+    <string name="dock_side_space">Spazio accanto alle icone</string>
+    <string name="dock_side_space_description">Solo per le icone nella dock. Di meno le avvicina ai bordi dello schermo, di più le avvicina tra loro.</string>
+    <string name="dock_margin_top_description">Spazio sopra il fondo</string>
+    <string name="dock_margin_bottom_description">Spazio dal bordo inferiore dello schermo</string>
+    <string name="drawer_apps">App</string>
+    <string name="drawer_scrolling">Scorrimento</string>
+    <string name="gestures_more_fingers">Da tre a cinque dita</string>
+    <string name="search_how">Come cerca</string>
+    <string name="menus_arrangement">Disposizione</string>
+    <string name="menus_arrangement_description">Tieni premuta un\u2019icona o un punto vuoto della schermata Home per vederla</string>
+    <string name="menu_of_icons">Menu di icone, cartelle e widget</string>
+    <string name="menu_of_home">Menu della schermata Home</string>
+    <string name="menu_style_cards">Carte</string>
+    <string name="menu_style_one">Una carta</string>
+    <string name="menu_style_compact">Elenco compatto</string>
+    <string name="menu_style_tiles">Riquadri</string>
+    <string name="menu_color">Colore dei menu</string>
+    <string name="menu_color_description">Dietro le righe dei menu</string>
+    <string name="menu_own_transparency">Regola la trasparenza</string>
+    <string name="menu_own_transparency_description">Dà ai menu popup una trasparenza propria, anche con \u201cUsa un unico aspetto ovunque\u201d</string>
+    <string name="menu_transparency_description">Quanto della schermata Home vedi attraverso i menu</string>
+    <string name="menus_contents">Cosa c\u2019è nei menu</string>
+    <string name="menu_entries">Attiva ciò che ti serve e trascinalo al suo posto</string>
+    <string name="menu_of_apps">Menu delle icone</string>
+    <string name="menu_of_apps_description">Scegli cosa vedi quando tieni premuta un\u2019icona, e in che ordine</string>
+    <string name="menu_of_apps_footer">Un\u2019icona mostra solo ciò che ha senso per lei. Per esempio, un\u2019app preinstallata sul telefono non può essere disinstallata.</string>
+    <string name="icon_menu_info_description">Apre la pagina dell\u2019app nelle impostazioni del telefono</string>
+    <string name="icon_menu_edit_description">Nome, icona, blocco, scorrimenti e altro in un solo foglio</string>
+    <string name="icon_menu_widgets_description">I widget dell\u2019app</string>
+    <string name="icon_menu_group">Cartella o categoria</string>
+    <string name="icon_menu_group_description">Dove si trova l\u2019app nel menu delle app</string>
+    <string name="icon_menu_remove_description">Toglie l\u2019icona dalla schermata Home. L\u2019app resta sul tuo telefono.</string>
+    <string name="icon_menu_uninstall_description">Elimina l\u2019app dal tuo telefono</string>
+    <string name="icon_menu_store_description">Apre la pagina dell\u2019app nello store da cui proviene</string>
+    <string name="icon_menu_never_suggest_description">L\u2019app non compare più nei suggerimenti</string>
+    <string name="icon_menu_change_icon">Cambia icona</string>
+    <string name="icon_menu_change_icon_description">Va direttamente alla scelta delle icone</string>
+    <string name="icon_menu_hide">Nascondi l\u2019app</string>
+    <string name="icon_menu_hide_description">L\u2019app non è più nel menu delle app</string>
+    <string name="icon_menu_hidden">%1$s è nascosta</string>
+    <string name="icon_menu_locked">%1$s è bloccata</string>
+    <string name="icon_menu_unlock">Rimuovi il blocco</string>
+    <string name="icon_menu_panel">Aggiungi al pannello</string>
+    <string name="icon_menu_panel_description">Mette l\u2019app nel pannello dinamico, se è attivo</string>
+    <string name="icon_menu_in_panel">%1$s è nel pannello</string>
+    <string name="icon_menu_share">Condividi l\u2019app</string>
+    <string name="icon_menu_share_description">Invia un link alla pagina dell\u2019app nello store</string>
+    <string name="home_menu_carousel_description">I tuoi ultimi sfondi, per tornare a uno di essi con un tocco</string>
+    <string name="home_menu_lock_description">Nulla può essere spostato o rimosso finché non la sblocchi</string>
+    <string name="home_menu_arrange_description">Mostra tutte le pagine più piccole, per disporle</string>
+    <string name="home_menu_wallpaper_description">Apre gli sfondi del tuo telefono</string>
+    <string name="home_menu_themes_description">Cambia tutto l\u2019aspetto con un tocco</string>
+    <string name="home_menu_widgets_description">L\u2019elenco di tutti i widget</string>
+    <string name="home_menu_apps_description">Apre il menu delle app</string>
+    <string name="home_menu_settings_description">Le impostazioni del launcher. Questa voce resta sempre nel menu.</string>
+    <string name="home_menu_modes_description">Solo se hai più di una modalità</string>
+    <string name="home_menu_pages_description">Aggiungi, sposta, nascondi ed elimina le pagine</string>
+    <string name="home_menu_phone_settings_description">Le impostazioni del tuo telefono</string>
+    <string name="home_menu_main_page_description">La pagina a cui ti porta il tasto Home</string>
+    <string name="app_sheet_name">Nome</string>
+    <string name="app_sheet_folder_description">Le sue cartelle nel menu delle app</string>
+    <string name="app_sheet_category_description">La sua categoria nel menu delle app</string>
+    <string name="app_sheet_opening">Apertura dell\u2019app</string>
+    <string name="app_sheet_pause">Pausa prima dell\u2019apertura</string>
+    <string name="app_sheet_pause_description">Una breve attesa che mostra quanto l\u2019hai usata oggi</string>
+    <string name="app_sheet_never_suggest">Non suggerire mai</string>
+    <string name="app_sheet_panel">Nel pannello dinamico</string>
+    <string name="app_sheet_panel_description">Si apre anche dal lato dello schermo</string>
+    <string name="folder_cover">Apri la prima app con un tocco</string>
+    <string name="folder_cover_description">La cartella ha l\u2019aspetto della sua prima app. Scorri in alto su di essa per aprire la cartella.</string>
+
+    <!-- Settings: what each of them does -->
+    <string name="theme_description">Rende il launcher chiaro, scuro o uguale al tuo telefono</string>
+    <string name="accent_color_description">Colora pulsanti, menu e icone a tema</string>
+    <string name="font_main_description">Le lettere in tutto il launcher</string>
+    <string name="animation_speed_description">Quanto velocemente si aprono e si chiudono app e cartelle</string>
+    <string name="app_closing_animation_description">Cosa vedi quando un\u2019app torna alla schermata Home</string>
+    <string name="icon_pack_description">Sostituisce le icone delle tue app con quelle di un pacchetto</string>
+    <string name="icon_shape_description">Ritaglia tutte le icone nella stessa forma</string>
+    <string name="themed_icon_description">Disegna le icone nei colori del launcher</string>
+    <string name="shadow_bg_icons_description">Mette un\u2019ombra morbida sotto ogni icona</string>
+    <string name="background_lightness_description">Quanto è chiaro il fondo che ricevono queste icone</string>
+    <string name="reset_custom_icons_description">Ridà a tutte le app l\u2019icona che avevano prima che ne scegliessi un\u2019altra</string>
+    <string name="show_notification_count_description">Mostra quante notifiche ha un\u2019app, al posto di un punto</string>
+    <string name="notification_dots_color_description">Per i punti e i numeri su icone e cartelle</string>
+    <string name="notification_dots_text_color_description">Per il numero stesso</string>
+    <string name="home_screen_grid_description">Quante icone stanno una accanto all\u2019altra e una sotto l\u2019altra</string>
+    <string name="horizontal_padding_description">Spazio a sinistra e a destra delle icone</string>
+    <string name="vertical_padding_description">Spazio sopra e sotto le icone</string>
+    <string name="auto_add_shortcuts_description">Mette un\u2019icona nella schermata Home quando installi un\u2019app</string>
+    <string name="home_icon_size_description">Per le icone e le cartelle nella schermata Home e nella dock</string>
+    <string name="home_labels_description">Mostra il nome sotto ogni icona nella schermata Home</string>
+    <string name="label_size_description">Quanto sono grandi i nomi sotto le icone</string>
+    <string name="home_screen_text_color_description">Rende chiari o scuri tutti i testi della schermata Home. \u201cAutomatico\u201d sceglie ciò che si legge bene sulla maggior parte dello sfondo.</string>
+    <string name="video_wallpaper_hint">Il video viene riprodotto senza audio, e solo mentre vedi la schermata Home. Consuma più batteria di un\u2019immagine.</string>
+    <string name="categories_hint">Sposta le app che sono nel posto sbagliato. Puoi anche tenere premuta un\u2019app nel menu delle app.</string>
+    <string name="video_wallpaper_description">Riproduce uno dei tuoi video come sfondo</string>
+    <string name="wallpaper_scrolling_description">Sposta un po\u2019 lo sfondo quando passi a un\u2019altra pagina</string>
+    <string name="show_sys_ui_scrim_description">Scurisce la parte alta dello sfondo per rendere più leggibile la barra di stato</string>
+    <string name="dark_status_bar_description">Mostra in nero l\u2019orologio e i simboli in alto, dove lo sfondo è abbastanza chiaro</string>
+    <string name="page_effect_description">Come si muovono le pagine quando scorri di lato, e come si apre Discover o la pagina informativa</string>
+    <string name="page_indicator_height_description">Spazio per i punti che mostrano in quale pagina sei</string>
+    <string name="left_page_description">Mostra un\u2019altra pagina quando scorri a destra sulla prima</string>
+    <string name="left_page_shows_description">Cosa vedi in quella pagina</string>
+    <string name="pan_to_move_sensitivity_description">Quanto devi inclinare il telefono</string>
+    <string name="remove_all_views_description">Svuota tutte le pagine. Le app restano sul tuo telefono.</string>
+    <string name="force_rounded_widgets_description">Dà a tutti i widget gli stessi angoli. Disattiva l\u2019opzione per mantenere la forma data dalla loro app.</string>
+    <string name="readable_widget_texts">Testo leggibile</string>
+    <string name="readable_widget_texts_description">Cambia il colore di testi e simboli nei widget che quasi non si vedrebbero sul loro fondo</string>
+    <string name="widget_corners_description">Da squadrati a molto rotondi. Alcuni widget disegnano gli angoli in un\u2019immagine, e questi possono solo diventare più rotondi.</string>
+    <string name="widget_padding_description">Spazio intorno a ogni widget</string>
+    <string name="allow_widget_overlap_description">Ti permette di mettere un widget sopra le icone e altri widget</string>
+    <string name="show_hotseat_description">La fila di icone che resta in fondo a ogni pagina</string>
+    <string name="hotseat_background_description">Mette una barra dietro le icone della dock</string>
+    <string name="hotseat_bg_color_description">Il colore di quella barra</string>
+    <string name="dock_shadow_description">Fa fluttuare la barra un po\u2019 sopra lo sfondo</string>
+    <string name="hotseat_bg_corner_radius_description">Quanto sono rotondi gli angoli della barra</string>
+    <string name="background_opacity_description">Un valore basso lascia trasparire lo sfondo</string>
+    <string name="dock_search_bar_description">Cosa apre e che aspetto ha</string>
+    <string name="dock_icons_description">Quante icone stanno una accanto all\u2019altra nella dock</string>
+    <string name="dock_rows_description">Una seconda riga ti dà spazio per altre icone</string>
+    <string name="dock_pages_description">Scorri la dock di lato per vedere le sue altre pagine</string>
+    <string name="hotseat_bottom_space_description">Spazio tra la dock e il fondo dello schermo</string>
+    <string name="dock_labels_description">Mostra il nome sotto ogni icona della dock</string>
+    <string name="drawer_layout_description">Un elenco di tutte le app, o un riquadro per ogni categoria</string>
+    <string name="app_drawer_folder_description">Raggruppa le app del menu in cartelle</string>
+    <string name="categories_description">Scegli quali app stanno in quale categoria</string>
+    <string name="categories_per_row_description">Quanti riquadri stanno uno accanto all\u2019altro</string>
+    <string name="drawer_search_place_description">Dove si trova la barra di ricerca nel menu delle app</string>
+    <string name="auto_show_keyboard_description">Ti permette di scrivere subito dopo aver aperto il menu delle app</string>
+    <string name="drawer_search_background_description">Mette una barra rotonda dietro il testo di ricerca</string>
+    <string name="drawer_sort_description">Per nome, per uso o per data di installazione</string>
+    <string name="hidden_apps_description">App che non sono nel menu delle app</string>
+    <string name="app_lock_short_description">App che si aprono solo con la tua impronta o il PIN</string>
+    <string name="suggestions_description">Propone le app che potrebbero servirti dopo</string>
+    <string name="work_apps">App di lavoro</string>
+    <string name="work_tab">Scheda separata per le app di lavoro</string>
+    <string name="work_tab_description">Senza questa opzione stanno tra le tue app, con una piccola valigetta sopra</string>
+    <string name="work_apps_none">Questo telefono non ha app di lavoro</string>
+    <string name="action_work_apps">Metti in pausa o riattiva le app di lavoro</string>
+    <string name="mode_pauses_work">Metti in pausa le app di lavoro</string>
+    <string name="mode_pauses_work_description">Non inviano notifiche mentre questa modalità è in uso, e tornano quando ne inizia un\u2019altra</string>
+    <string name="work_profile_tab_background_description">Per il selettore tra le tue app e quelle di lavoro</string>
+    <string name="work_profile_tab_container_description">Mette una barra dietro le due schede</string>
+    <string name="app_drawer_columns_description">Quante app stanno una accanto all\u2019altra</string>
+    <string name="row_height_description">Spazio tra le righe di app</string>
+    <string name="app_drawer_indent_description">Spazio a sinistra e a destra delle app</string>
+    <string name="top_padding_description">Spazio sopra la prima riga</string>
+    <string name="drawer_icon_size_description">Per le icone nel menu delle app</string>
+    <string name="drawer_labels_description">Mostra il nome sotto ogni app nel menu delle app</string>
+    <string name="twoline_description">Mostra i nomi lunghi su due righe, così non vengono tagliati</string>
+    <string name="show_scrollbar_description">Mostra a che punto dell\u2019elenco sei</string>
+    <string name="app_drawer_haptic_feedback_description">Vibra un po\u2019 a ogni lettera mentre scorri</string>
+    <string name="folder_shape_description">Il contorno delle cartelle chiuse</string>
+    <string name="folder_color_description">Cosa c\u2019è dietro le icone piccole</string>
+    <string name="folder_preview_opacity_description">Per le cartelle chiuse. Un valore basso lascia trasparire lo sfondo.</string>
+    <string name="folder_opacity_description">Per le cartelle aperte. Un valore basso lascia trasparire lo sfondo.</string>
+    <string name="max_folder_columns_description">Quante app stanno una accanto all\u2019altra in una cartella aperta</string>
+    <string name="max_folder_rows_description">Quante righe ha una cartella aperta prima di avere una seconda pagina</string>
+    <string name="folder_labels_description">Mostra i nomi sotto le app in una cartella aperta</string>
+    <string name="gesture_bottom_edge_swipe_description">Inizia dal fondo dello schermo</string>
+    <string name="gesture_swipe_up_description">Inizia da qualsiasi altro punto della schermata Home</string>
+    <string name="gesture_swipe_down_description">Con un dito, ovunque nella schermata Home</string>
+    <string name="gesture_double_tap_description">Su un punto vuoto della schermata Home</string>
+    <string name="gesture_two_finger_swipe_up_description">Con entrambe le dita contemporaneamente</string>
+    <string name="gesture_two_finger_swipe_down_description">Con entrambe le dita contemporaneamente</string>
+    <string name="gesture_pinch_in_description">Avvicina due dita tra loro</string>
+    <string name="gesture_pinch_out_description">Allontana due dita tra loro</string>
+    <string name="gesture_home_tap_description">Mentre sei già nella schermata Home</string>
+    <string name="gesture_back_tap_description">Mentre non c\u2019è altro di aperto nella schermata Home</string>
+    <string name="multi_finger_short_description">Tocchi, scorrimenti e pizzichi con più dita</string>
+    <string name="swipe_sensitivity_description">Quanto devono muoversi le tue dita</string>
+    <string name="sleep_mode_description">Come il launcher spegne lo schermo</string>
+    <string name="gesture_vibration_description">Vibra quando un gesto viene riconosciuto</string>
+    <string name="side_dock_edge_description">Da dove arriva il pannello</string>
+    <string name="side_dock_height_description">In che punto di questo lato scorri per aprirlo</string>
+    <string name="side_dock_handle_length_description">Una striscia più lunga è più facile da colpire</string>
+    <string name="side_dock_handle_transparency_description">Un valore alto rende la striscia quasi invisibile</string>
+    <string name="side_dock_shape_description">Quella sul bordo è bianca in modalità chiara e nera in modalità scura</string>
+    <string name="side_dock_color_description">Cosa c\u2019è dietro le icone</string>
+    <string name="side_dock_icon_size_description">Per le app nel pannello</string>
+    <string name="side_dock_columns_description">Quante app stanno una accanto all\u2019altra</string>
+    <string name="side_dock_names_description">Mostra il nome sotto ogni app nel pannello</string>
+    <string name="what_to_apply_first_description">Quale viene usato se un\u2019app ha un\u2019icona a tema in entrambi</string>
+    <string name="transparent_background_icons_description">Mostra solo il simbolo, senza una forma colorata dietro</string>
+    <string name="smartspace_size">Dimensioni</string>
+    <string name="smartspace_size_description">Rende il testo e i simboli più grandi o più piccoli. Può riempire l\u2019altezza di una riga della schermata Home o del widget.</string>
+    <string name="position_center">Centro</string>
+    <string name="smartspace_position_description">Su quale lato della riga si trovano la data e il meteo</string>
+    <string name="smartspace_mode_description">Quale app riempie questo posto</string>
+    <string name="smartspace_date_description">Mostra il giorno e il mese</string>
+    <string name="smartspace_time_description">Mostra l\u2019ora accanto alla data</string>
+    <string name="smartspace_time_format_description">12 o 24 ore</string>
+    <string name="maximum_number_of_targets_description">Più schede informative significano più scorrimenti</string>
+    <string name="smartspace_weather_description">La temperatura nel luogo che hai scelto</string>
+    <string name="weather_from_google_description">Ciò che mostra il widget di Google</string>
+    <string name="smartspace_torch_description">Ti avvisa finché la torcia è accesa</string>
+    <string name="smartspace_battery_description">Mostra quando il telefono è in carica o la batteria è scarica</string>
+    <string name="smartspace_onboarding_description">Mostra cosa sa fare questo launcher finché non l\u2019hai visto</string>
+    <string name="smartspace_now_playing_description">Il brano in riproduzione, con pulsanti per metterlo in pausa e saltarlo</string>
+    <string name="speed_bumps_apps_description">Quelle che vuoi aprire meno spesso</string>
+    <string name="speed_bumps_pause_description">Quanto aspetti prima che l\u2019app si apra</string>
+    <string name="recents_background_description">Ti permette di scegliere quanto dello sfondo vedi dietro le app recenti</string>
+    <string name="override_window_corner_radius_description">Per i telefoni in cui gli angoli delle app aperte non combaciano con lo schermo</string>
+    <string name="enable_taskbar_description">Mostra una barra con le app mentre un\u2019altra app è aperta</string>
+    <string name="recents_screenshot_description">Acquisisce un\u2019immagine dell\u2019app</string>
+    <string name="recents_share_description">Invia un\u2019immagine dell\u2019app a qualcuno</string>
+    <string name="recents_lens_description">Cerca con Google Lens ciò che è sullo schermo</string>
+    <string name="recents_clear_all_description">Chiude tutte le app recenti</string>
+    <string name="prediction_mode_description">Chi sceglie le app suggerite</string>
+    <string name="dismissed_prediction_apps_description">App che non vuoi vedere lì</string>
+    <string name="folder_animation_speed_description">Quanto velocemente si aprono le cartelle</string>
+    <string name="vibration_feedback_level_description">Quanto forte vibra il launcher quando tocchi e trascini</string>
+    <string name="recent_apps_description">Mostra le app che hai usato per ultime quando si apre la ricerca</string>
+    <string name="recent_apps_rows_description">Una riga contiene tante app quante ne stanno una accanto all\u2019altra</string>
+    <string name="search_apps_description">Trova le tue app e le loro scorciatoie</string>
+    <string name="search_phone_settings_description">Trova le impostazioni del tuo telefono, per esempio il Wi-Fi</string>
+    <string name="search_history_description">Propone ciò che hai cercato in precedenza</string>
+    <string name="search_calculator_description">Calcola ciò che scrivi, per esempio 12*7</string>
+    <string name="search_mode_description">Tutto ciò che è sul tuo telefono, o solo le app</string>
+    <string name="hidden_apps_in_search_description">Se la ricerca trova le app che hai nascosto</string>
+    <string name="search_drawer_description">La sua posizione, oppure nascondila</string>
+    <string name="max_results_description">Il massimo che vedi prima di continuare a scorrere</string>
+    <string name="max_web_suggestion_delay_description">Dopo questo tempo gli altri risultati arrivano senza di loro</string>
+    <string name="web_engine_description">Da dove arrivano i suggerimenti e dove vanno le ricerche</string>
+    <string name="search_all_files_description">Trova tutto ciò che è salvato sul tuo telefono</string>
+    <string name="search_photos_description">Trova immagini e video in base al nome</string>
+    <string name="search_music_description">Trova brani e registrazioni in base al nome</string>
+    <string name="search_in_all_files">Già in tutti i file</string>
+    <string name="search_bar_show_description">Mette una barra di ricerca nella dock</string>
+    <string name="search_part_opens_description">Cosa avvia un tocco sulla barra di ricerca</string>
+    <string name="search_part_left_description">Cosa avvia un tocco sulla parte sinistra</string>
+    <string name="search_part_right_description">Cosa avvia un tocco sulla parte destra</string>
+    <string name="search_part_share_description">Quanta larghezza prende la parte sinistra</string>
+    <string name="search_part_swap_description">Quella sinistra passa a destra e viceversa</string>
+    <string name="dock_search_style_description">Di cosa è fatta la barra di ricerca</string>
+    <string name="search_part_names_description">Mostra il nome accanto al simbolo</string>
+    <string name="apply_accent_color_description">Colora i simboli come il resto del launcher</string>
+    <string name="corner_radius_description">Da squadrata a completamente rotonda</string>
+    <string name="qsb_hotseat_stroke_width_description">Una linea sottile intorno alla barra di ricerca</string>
+    <string name="search_outline_color_description">Il colore di quella linea</string>
+    <string name="max_people_description">Quanti contatti mostra al massimo una ricerca</string>
+    <string name="glass_tone_description">Che colore ha il vetro</string>
+    <string name="glass_transparency_description">Quanto dello sfondo ci vedi attraverso</string>
+    <string name="weather_description">Per la schermata Home, i widget e la ricerca</string>
+    <string name="own_shape_same_corners_description">Disattiva l\u2019opzione per dare a ogni angolo una dimensione propria</string>
+    <string name="font_italic_description">Lettere inclinate verso destra</string>
+    <string name="font_thickness_description">Da sottile a grassetto</string>
+    <string name="font_width_description">Da lettere strette a larghe</string>
+    <string name="font_roundness_description">Quanto sono rotonde le estremità delle lettere</string>
+    <string name="restore_part_home_description">Pagine, icone, cartelle e widget</string>
+    <string name="edit_menu_items_description">Scegli cosa vedi quando tieni premuto un punto vuoto, e in che ordine</string>
+
+    <!-- At a Glance -->
+    <string name="glance_on_home_description">Nella prima riga. Puoi anche aggiungerlo ovunque come widget.</string>
+    <string name="glance_weather_place">Luogo per il meteo</string>
+    <string name="glance_weather_place_description">La temperatura e la pioggia si riferiscono a questo luogo</string>
+    <string name="glance_widget_description">La data, il meteo e cosa succede in questo momento</string>
+    <string name="glance_style">Stile</string>
+    <string name="glance_style_description">Come sono disposti la data, il meteo e tutto il resto</string>
+    <string name="glance_style_two_lines">Due righe</string>
+    <string name="glance_style_one_line">Una riga</string>
+    <string name="glance_style_clock">Orologio grande</string>
+    <string name="glance_style_day">Giorno grande</string>
+    <string name="glance_style_weather">Meteo grande</string>
+    <string name="glance_rain">Pioggia e neve</string>
+    <string name="glance_rain_description">Ti dice quando inizia nelle prossime ore, e quando finisce</string>
+    <!-- For example "Rain until 3:00 PM" -->
+    <string name="glance_rain_until">%1$s fino alle %2$s</string>
+    <!-- For example "Light rain at 3:00 PM" -->
+    <string name="glance_rain_from">%1$s alle %2$s</string>
+    <string name="glance_rain_dry">Poi asciutto</string>
+    <string name="glance_rain_chance">%1$d%% di probabilità</string>
+    <string name="glance_events">Eventi del calendario</string>
+    <string name="glance_events_description">Il prossimo appuntamento, da tre ore prima dell\u2019inizio</string>
+    <string name="glance_event_now">Ora</string>
+    <string name="glance_event_untitled">Appuntamento</string>
+    <string name="glance_alarm">Prossima sveglia</string>
+    <string name="glance_alarm_description">Scorri per vederla se ne suona una nelle prossime 14 ore</string>
+    <string name="glance_alarm_at">Sveglia alle %1$s</string>
+    <string name="glance_music_previous">Brano precedente</string>
+    <string name="glance_music_pause">Pausa</string>
+    <string name="glance_music_play">Riproduci</string>
+    <string name="glance_music_next">Brano successivo</string>
+    <string name="glance_tips">Consigli</string>
+    <string name="glance_tip_setup">Qualcosa che hai attivato richiede la tua autorizzazione</string>
+    <string name="glance_google_settings">Impostazioni di Google</string>
+    <string name="glance_access_title">Il tuo telefono non lo consente ancora</string>
+    <string name="glance_access_calendar">Il launcher deve leggere il tuo calendario. Nessun suo dato lascia il tuo telefono.</string>
+    <string name="glance_access_music">Il launcher deve vedere le notifiche per scoprire cosa è in riproduzione.</string>
+    <string name="glance_access_google">Il widget di Google deve essere consentito una volta. Non viene aggiunto alla tua schermata Home.</string>
+
+    <!-- Quick setup: ready-made launchers to start with -->
+    <string name="quick_setup_label">Configurazione rapida</string>
+    <string name="quick_setup_summary">Griglia, dock, menu delle app, gesti e aspetto in un colpo solo</string>
+    <string name="preset_classic">Classico</string>
+    <string name="preset_classic_description">Il launcher Android che conosci, ordinato e veloce da usare.</string>
+    <string name="preset_sides">Fianco a fianco</string>
+    <string name="preset_sides_description">Gira le pagine ovunque, nella schermata Home e nel menu delle app.</string>
+    <string name="preset_liquid">Vetro liquido</string>
+    <string name="preset_liquid_description">Vetro trasparente che deforma lo sfondo, e app ordinate in base a cosa servono.</string>
+    <string name="preset_minimal">Minimale</string>
+    <string name="preset_minimal_description">Solo un orologio e qualche simbolo. Tutto il resto è a uno scorrimento di distanza.</string>
+    <string name="preset_everything">Tutto a portata di mano</string>
+    <string name="preset_everything_description">Icone piccole, più posti per le app e più gesti, per chi usa molte cose insieme.</string>
+    <string name="preset_large">Grande e semplice</string>
+    <string name="preset_large_description">Facile da leggere e facile da toccare, per genitori, nonni o occhi stanchi.</string>
+    <string name="preset_grid">%1$d \u00d7 %2$d icone, e %3$d nella dock</string>
+    <string name="preset_drawer_list">Un lungo elenco di tutte le app, con le lettere sul lato</string>
+    <string name="preset_dock_search">Una barra di ricerca nella dock</string>
+    <string name="preset_own_icons">Icone nei loro colori, con i nomi</string>
+    <string name="preset_drawer_pages">Un menu delle app con pagine da girare</string>
+    <string name="preset_drawer_pill">Una piccola barra di ricerca in fondo al menu delle app</string>
+    <string name="preset_free_dock">Icone della dock direttamente sullo sfondo</string>
+    <string name="preset_drawer_categories">Un menu delle app con gruppi, per esempio per giochi e foto</string>
+    <string name="preset_swipe_search">Scorri in basso ovunque per cercare</string>
+    <string name="preset_glass_dock">Dock, cartelle, widget e menu fatti dello stesso vetro</string>
+    <string name="preset_no_names">Simboli senza nomi né fondi</string>
+    <string name="preset_clock">L\u2019ora al centro, in lettere sottili</string>
+    <string name="preset_double_tap">Tocca due volte per spegnere lo schermo</string>
+    <string name="preset_two_search">Una seconda pagina nella dock e due barre di ricerca affiancate</string>
+    <string name="preset_panel">Il pannello dinamico sul lato dello schermo</string>
+    <string name="preset_multi_finger">Gesti con tre-cinque dita</string>
+    <string name="preset_big_icons">Icone, nomi e cartelle grandi</string>
+    <string name="preset_big_clock">L\u2019ora in numeri grandi</string>
+    <string name="preset_locked">Una schermata Home bloccata, così nulla si sposta per errore</string>
+    <string name="preset_use">Usa questo modello</string>
+    <string name="preset_done">Tutto pronto. Dai un\u2019occhiata alla tua schermata Home</string>
+    <string name="preset_undo">Torna a prima dell\u2019ultimo modello</string>
+    <string name="preset_undo_description">Com\u2019era tutto il %1$s</string>
+    <string name="preset_undo_question">La schermata Home e tutte le impostazioni tornano com\u2019erano allora. Ciò che hai cambiato dopo va perso. Il launcher si riavvia.</string>
+    <string name="preset_parts">Cosa cambiare</string>
+    <string name="preset_parts_footer">La dock, la barra di ricerca e il menu delle app cambiano sempre. Le tue app, le cartelle e i widget restano, e puoi tornare indietro più tardi da questa schermata.</string>
+    <string name="preset_part_look">Aspetto</string>
+    <string name="preset_part_look_description">Colori, vetro, forma delle icone, menu e carattere</string>
+    <string name="preset_part_wallpaper">Sfondo</string>
+    <string name="preset_part_wallpaper_description">Quello nell\u2019immagine, che cambia con il tema scuro</string>
+    <string name="preset_part_grid">Griglia</string>
+    <string name="preset_part_grid_description">Il numero di colonne e righe. Alcune icone possono spostarsi in un altro posto.</string>
+    <string name="preset_part_gestures">Gesti</string>
+    <string name="preset_part_gestures_description">Scorrimenti, doppio tocco e pizzico. Disattiva l\u2019opzione per mantenere i tuoi.</string>
+    <string name="layout_history_before_preset">Prima di una configurazione rapida</string>
+
+    <!-- The setup guide for new users -->
+    <string name="welcome_again">Apri la guida iniziale</string>
+    <string name="welcome_again_description">I primi passi dall\u2019inizio, uno dopo l\u2019altro</string>
+    <string name="welcome_position">Passo %1$d di %2$d</string>
+    <string name="welcome_skip">Salta</string>
+    <string name="welcome_hello">Ti diamo il benvenuto in %1$s</string>
+    <string name="welcome_hello_description">Rendiamo tuo questo telefono. Bastano pochi passi, e puoi cambiare tutto più tardi.</string>
+    <string name="welcome_start">Iniziamo</string>
+    <string name="welcome_home">La tua schermata Home</string>
+    <string name="welcome_home_description">Porta con te icone, cartelle e widget, oppure inizia con una schermata Home nuova.</string>
+    <string name="welcome_backup">Ho un backup</string>
+    <string name="welcome_backup_description">Di questo launcher o di un altro, per esempio Nova Launcher</string>
+    <string name="welcome_fresh">Inizia da zero</string>
+    <string name="welcome_preset">Scegli un modello</string>
+    <string name="welcome_preset_description">Scorri per vederli tutti. È solo l\u2019inizio: ogni parte ha le sue impostazioni.</string>
+    <string name="welcome_keep">Lascia tutto com\u2019è</string>
+    <string name="welcome_access">Cosa deve consentire Android</string>
+    <string name="welcome_access_description">Tutto questo è facoltativo. Puoi farlo anche più tardi nelle impostazioni.</string>
+    <string name="welcome_access_footer">Ciò che vede il launcher resta sul tuo telefono.</string>
+    <string name="welcome_default">App Home predefinita</string>
+    <string name="welcome_default_description">Si apre quando premi Home o esci da un\u2019app scorrendo in alto</string>
+    <string name="welcome_dots_description">Mostra sulle icone quali app hanno qualcosa di nuovo</string>
+    <string name="welcome_usage_description">Per suggerimenti di app migliori, e per trovare le app che non usi</string>
+    <string name="welcome_reports">Nuove versioni e report sugli arresti</string>
+    <string name="welcome_reports_description">Una notifica quando c\u2019è una nuova versione, e una con un report da condividere se il launcher dovesse arrestarsi in modo anomalo</string>
+    <string name="welcome_allow">Consenti</string>
+    <string name="welcome_allowed">Consentito</string>
+    <string name="welcome_next">Avanti</string>
+    <string name="welcome_moves">È tutto pronto</string>
+    <string name="welcome_moves_description">Queste mosse sono tutto ciò che devi sapere.</string>
+    <string name="welcome_moves_footer">Puoi scegliere un\u2019altra azione per ogni scorrimento in \u201cGesti\u201d nelle impostazioni. La guida che trovi lì ha altri consigli.</string>
+    <string name="welcome_move_up">Scorri in alto da qualsiasi altro punto</string>
+    <string name="welcome_move_hold">Tieni premuto un punto vuoto</string>
+    <string name="welcome_move_hold_description">Widget, sfondi, temi e tutte le impostazioni</string>
+    <string name="welcome_move_icon">Tieni premuta un\u2019icona</string>
+    <string name="welcome_move_icon_description">Le sue scorciatoie, e sposta, rinomina, nascondi o blocca l\u2019app</string>
+    <string name="welcome_finish">Vai alla schermata Home</string>
+
+    <!-- Check-up -->
+    <string name="checkup_label">Check-up</string>
+    <string name="checkup_summary">Test di velocità, memoria e cosa costa di più</string>
+    <string name="figure_unknown">Non ancora misurato</string>
+    <string name="figure_none">\u2013</string>
+    <string name="figure_seconds">%1$s s</string>
+    <string name="figure_start">Avvio</string>
+    <string name="figure_start_description">Finché la schermata Home è pronta con tutte le icone, dopo che Android aveva chiuso il launcher</string>
+    <string name="figure_smoothness">Fluidità</string>
+    <string name="figure_smoothness_description">Immagini arrivate in tempo nell\u2019ultimo test di velocità</string>
+    <string name="figure_memory">Memoria</string>
+    <string name="figure_memory_description">Quella che il launcher usa ora, su %1$s di questo telefono</string>
+    <string name="figure_work">Lavoro</string>
+    <string name="figure_work_description">Per quanta parte del tempo ha tenuto occupato il processore. Avviato: %1$s</string>
+    <string name="figure_work_early">Per quanta parte del tempo ha tenuto occupato il processore. Servono 10 minuti dopo un avvio</string>
+    <string name="speed_test_label">Test di velocità</string>
+    <string name="speed_test_start">Avvia il test di velocità</string>
+    <string name="speed_test_description">Gira le pagine e apre da solo il menu delle app e una cartella, per circa 15 secondi</string>
+    <string name="speed_test_footer">Non toccare lo schermo durante il test, altrimenti si interrompe. Provalo per esempio con e senza vetro liquido, per vedere cosa gestisce meglio il tuo telefono.</string>
+    <string name="speed_test_running">Test di velocità\u2026 tocca lo schermo per interromperlo</string>
+    <string name="speed_tests_label">I tuoi test</string>
+    <string name="speed_tests_footer">Vengono conservati gli ultimi %1$d test. Con uno nuovo, il più vecchio sparisce.</string>
+    <string name="speed_test_time">%1$s (%2$s)</string>
+    <string name="speed_test_with">Con: %1$s</string>
+    <string name="speed_test_without">Non era attivo nulla di particolare</string>
+    <string name="speed_test_delete">Elimina il test: %1$s</string>
+    <string name="speed_tests_delete">Elimina tutti i test</string>
+    <string name="speed_tests_delete_question">I valori di tutti i test andranno persi. Le tue impostazioni restano come sono.</string>
+    <string name="speed_test_pages">Pagine</string>
+    <string name="speed_test_drawer">Menu delle app</string>
+    <string name="speed_test_folders">Cartelle</string>
+    <string name="costs_label">Cosa costa di più</string>
+    <string name="costs_footer">Tutto questo va bene su un telefono veloce. Se il tuo diventa lento o caldo, o la batteria si scarica in fretta, inizia da qui.</string>
+    <string name="costs_none">Nulla di particolare</string>
+    <string name="costs_none_description">Non è attivo nulla che richieda molta energia o memoria</string>
+    <string name="cost_video">Sfondo video</string>
+    <string name="cost_video_description">Richiede energia per tutto il tempo in cui vedi la schermata Home</string>
+    <string name="cost_live_wallpaper">Sfondo animato</string>
+    <string name="cost_live_wallpaper_description">Appartiene a un\u2019altra app, e può richiedere energia per tutto il tempo in cui vedi la schermata Home</string>
+    <string name="cost_liquid_glass">Vetro liquido</string>
+    <string name="cost_liquid_glass_description">Il lavoro maggiore per ogni immagine quando qualcosa si muove. Il vetro satinato ne richiede meno</string>
+    <string name="cost_widgets">Molti widget</string>
+    <string name="cost_widgets_description">Richiedono memoria, e l\u2019avvio dura un po\u2019 di più</string>
+    <string name="cost_panel">Pannello dinamico nelle altre app</string>
+    <string name="cost_panel_description">Il launcher resta in memoria mentre usi altre app</string>
+    <string name="cost_slow_animations">Animazioni lente</string>
+    <string name="cost_slow_animations_description">Le hai scelte tu, ma fanno sembrare il launcher più lento di quanto sia</string>
+    <string name="code_label">Preparato da Android</string>
+    <string name="code_title">Codice del launcher</string>
+    <string name="code_ready">Pronto. Android ha tradotto le parti più necessarie, quindi il launcher si avvia più in fretta</string>
+    <string name="code_planned">Non ancora pronto. Android lo fa da solo mentre il telefono è in carica e non lo usi, e poi il launcher si avvia più in fretta</string>
+    <string name="code_unknown">Android non dice nulla al riguardo</string>
+    <string name="checkup_share">Condividi i valori</string>
+    <string name="checkup_share_description">Come breve testo con i valori, la versione e il modello del tuo telefono. Nulla su di te o sulle tue app</string>
+
+    <!-- Easy to see and use -->
+    <string name="ease_label">Facile da vedere e da usare</string>
+    <string name="ease_summary">Icone più grandi, fondi pieni, meno movimento e screen reader</string>
+    <string name="ease_see">Vedere</string>
+    <string name="ease_size">Dimensione di icone e nomi</string>
+    <string name="ease_size_description">Nella schermata Home, nella dock, nelle cartelle e nel menu delle app, finché c\u2019è spazio. Le dimensioni che hai scelto per ogni posto restano</string>
+    <string name="ease_grid_description">Con meno colonne c\u2019è più spazio per icone e nomi grandi</string>
+    <string name="ease_size_normal">Normale</string>
+    <string name="ease_size_large">Grande</string>
+    <string name="ease_size_very_large">Molto grande</string>
+    <string name="ease_bold">Nomi in grassetto</string>
+    <string name="ease_bold_description">Nomi di app e cartelle più spessi, con qualsiasi carattere</string>
+    <string name="ease_solid">Fondi pieni</string>
+    <string name="ease_solid_description">Un solo colore dietro a tutto invece del vetro. Le tue impostazioni del vetro restano, e tornano quando disattivi questa opzione</string>
+    <string name="ease_solid_is_on">Questi sono attivi, quindi ora non vedi né vetro né trasparenza</string>
+    <string name="ease_move">Movimento</string>
+    <string name="ease_motion">Meno movimento</string>
+    <string name="ease_motion_description">Pagine, cartelle, menu, menu delle app e app appaiono e svaniscono in dissolvenza invece di volare, saltare e ingrandirsi. Lo sfondo resta fermo</string>
+    <string name="ease_touch">Tocco</string>
+    <string name="ease_buttons">Pulsanti invece di scorrimenti</string>
+    <string name="ease_buttons_description">Pulsanti rotondi accanto ai punti delle pagine aprono la ricerca e il menu delle app, e il pannello dinamico se lo usi</string>
+    <string name="ease_gestures_description">I tocchi possono fare le stesse cose degli scorrimenti, per esempio un doppio tocco nella schermata Home</string>
+    <string name="ease_reader">Screen reader</string>
+    <string name="ease_reader_footer">Le azioni sono nel menu che il tuo screen reader riserva loro. In TalkBack, tocca con tre dita per aprirlo e scegli \u201cAzioni\u201d.</string>
+    <string name="ease_reader_state">Screen reader</string>
+    <string name="ease_reader_on">Ora ne è attivo uno</string>
+    <string name="ease_reader_off">Ora non ne è attivo nessuno</string>
+    <string name="ease_reader_home">In un punto libero della schermata Home</string>
+    <string name="ease_reader_home_description">Azioni per la ricerca, il menu delle app, il pannello dinamico, i widget, lo sfondo e le impostazioni, così non ti serve nessuno scorrimento</string>
+    <string name="ease_reader_icons">Su icone, cartelle e widget</string>
+    <string name="ease_reader_icons_description">Azioni per spostarli, per creare cartelle, per cambiarne le dimensioni, per rimuoverli e per aprire il loro menu</string>
+    <string name="ease_android">Impostazioni di Android</string>
+    <string name="ease_android_description">Screen reader, dimensioni del testo, contrasto e ingrandimento per tutto il telefono</string>
+
+    <!-- The guide in the settings. Each line of the steps gets a number -->
+    <string name="guide_label">Guida</string>
+    <string name="guide_summary">Cosa sa fare il launcher, e come</string>
+    <string name="guide_moves">Le mosse più importanti</string>
+    <string name="guide_moves_change">Scegli altre azioni</string>
+    <string name="guide_open">Apri: %1$s</string>
+    <string name="guide_home_app">App Home</string>
+    <string name="guide_look">Rendilo tuo</string>
+    <string name="guide_themes">Un nuovo aspetto con un tocco</string>
+    <string name="guide_themes_summary">Temi pronti, casuali e uno dal tuo sfondo</string>
+    <string name="guide_themes_steps">Tocca un tema per vederlo, poi tocca \u201cUsa questo tema\u201d. Le tue app e i widget restano dove sono.\n\u201cTema casuale\u201d ne mescola uno nuovo ogni volta che tocchi \u201cMescola\u201d.\n\u201cTema dal mio sfondo\u201d trova colori che si abbinano alla tua immagine.\nTocca \u201cTorna indietro\u201d se preferivi il tuo aspetto di prima.</string>
+    <string name="guide_pages">Aggiungi, sposta e nascondi le pagine</string>
+    <string name="guide_pages_summary">La gestione pagine mostra tutte le pagine insieme</string>
+    <string name="guide_pages_steps">Tieni premuto un punto vuoto della schermata Home e tocca \u201cGestione pagine\u201d.\nTieni premuta una pagina per spostarla. Sotto puoi nasconderla, eliminarla o renderla la pagina che si apre con il tasto Home.\nSe ti servono più posti per le icone, scegli più colonne e righe.</string>
+    <string name="guide_folders">Cartelle e icone grandi</string>
+    <string name="guide_folders_summary">Le app in una cartella grande si aprono con un tocco</string>
+    <string name="guide_folders_steps">Trascina un\u2019app su un\u2019altra per creare una cartella.\nTieni premuta la cartella e tocca \u201cDimensioni\u201d per renderla grande, larga o alta. Funziona anche con le app.\n\u201cPersonalizza\u201d nello stesso menu contiene il suo nome e un widget da mostrare con la cartella aperta.</string>
+    <string name="guide_icons">Cambia le icone</string>
+    <string name="guide_icons_summary">Per una sola app, o per tutte</string>
+    <string name="guide_icons_steps">Tieni premuta un\u2019app e tocca \u201cPersonalizza\u201d, poi \u201cCambia icona\u201d.\nPer tutte le app insieme, scegli un pacchetto icone, una forma o icone nei colori del tuo tema.</string>
+    <string name="guide_widgets">Widget e pile</string>
+    <string name="guide_widgets_summary">Più widget possono condividere un posto</string>
+    <string name="guide_widgets_steps">Tieni premuto un punto vuoto della schermata Home e tocca \u201cWidget\u201d.\nTieni premuto un widget per modificarlo, ridimensionarlo o rimuoverlo.\nTocca \u201cImpila widget\u201d nello stesso menu per metterne altri al suo posto. Scorri di lato per passare dall\u2019uno all\u2019altro.</string>
+    <string name="guide_glass">Vetro</string>
+    <string name="guide_glass_summary">Trasparente, satinato o liquido, per dock, cartelle, widget e menu</string>
+    <string name="guide_glass_steps">Attiva \u201cUsa un unico aspetto ovunque\u201d per dare a tutto lo stesso vetro.\nPer escludere un widget, tienilo premuto e tocca \u201cDisattiva il vetro\u201d.</string>
+    <string name="guide_quick">Più veloce ogni giorno</string>
+    <string name="guide_search">Trova qualsiasi cosa</string>
+    <string name="guide_search_summary">App, contatti, file, impostazioni, calcoli e comandi</string>
+    <string name="guide_search_steps">Apri la ricerca e inizia a scrivere. Le tue app recenti sono già lì prima che tu scriva.\nIl tasto Invio della tastiera apre il risultato migliore.\nProva \u201ctimer 10\u201d, \u201cchiama mamma\u201d o \u201c12*7\u201d.</string>
+    <string name="guide_panel">Il pannello dinamico</string>
+    <string name="guide_panel_summary">Le tue app preferite sul lato dello schermo</string>
+    <string name="guide_panel_steps">Attivalo e scegli cosa contiene.\nScorri verso l\u2019interno dalla striscia sul lato dello schermo per aprirlo.\n\u201cAnche nelle altre app\u201d ti permette di aprirlo ovunque tu sia.</string>
+    <string name="guide_icon_menu">Di più da un\u2019icona</string>
+    <string name="guide_icon_menu_summary">Scorrimenti, coppie di app e blocchi</string>
+    <string name="guide_icon_menu_steps">Tieni premuta un\u2019app e tocca \u201cPersonalizza\u201d. Lì puoi scegliere cosa fa uno scorrimento sulla sua icona, bloccare l\u2019app o nasconderla.\n\u201cCoppia di app\u201d nello stesso menu crea un\u2019icona che apre due app una accanto all\u2019altra.\nPuoi scegliere tu cosa c\u2019è in questo menu.</string>
+    <string name="guide_modes">Modalità</string>
+    <string name="guide_modes_summary">Un\u2019altra schermata Home per il lavoro, per l\u2019auto o per la sera</string>
+    <string name="guide_modes_steps">Tocca \u201cAggiungi una modalità\u201d e disponi la sua schermata Home come preferisci. L\u2019altra resta com\u2019è.\nScegli quando inizia da sola: a un orario stabilito, con un dispositivo Bluetooth o su una rete Wi-Fi.</string>
+    <string name="guide_glance">Data e meteo</string>
+    <string name="guide_glance_summary">In cima alla prima pagina</string>
+    <string name="guide_glance_steps">Attiva ciò che vuoi vedere, per esempio il meteo, gli appuntamenti, le sveglie o la musica.\nTocca \u201cLuogo per il meteo\u201d e scegli la tua città.\nStile, dimensioni e posizione li decidi tu.</string>
+    <string name="guide_safe">Tieni tutto al sicuro</string>
+    <string name="guide_backup">Salva tutto</string>
+    <string name="guide_backup_summary">In un unico file, a mano o automaticamente</string>
+    <string name="guide_backup_steps">\u201cCrea un backup\u201d salva la tua schermata Home, le tue impostazioni e lo sfondo.\n\u201cEsegui il backup in una cartella\u201d lo fa da solo e conserva i 5 più recenti.</string>
+    <string name="guide_new_phone">Passa a un nuovo telefono</string>
+    <string name="guide_new_phone_summary">La tua schermata Home viene con te</string>
+    <string name="guide_new_phone_steps">Crea un backup sul vecchio telefono e invia il file a quello nuovo.\nInstalla lì il launcher. Nei primi passi, tocca \u201cHo un backup\u201d e scegli il file.\nLe app che mancano ancora hanno un\u2019icona grigia. Toccala per installare l\u2019app.</string>
+    <string name="guide_earlier">Annulla un errore</string>
+    <string name="guide_earlier_summary">Vengono conservate le ultime 20 schermate Home</string>
+    <string name="guide_earlier_steps">È andata persa un\u2019icona, un widget o un\u2019intera pagina? Scegli la schermata Home di prima.</string>
+    <string name="guide_help">Se qualcosa non funziona</string>
+    <string name="guide_restricted">Android blocca un\u2019autorizzazione</string>
+    <string name="guide_restricted_summary">\u201cImpostazioni con limitazioni\u201d, o un interruttore che resta grigio</string>
+    <string name="guide_restricted_steps">Prova una volta ad attivare l\u2019interruttore, così appare il messaggio.\nApri le informazioni sull\u2019app con il pulsante qui sotto. Tocca i tre puntini in alto, poi \u201cConsenti impostazioni con limitazioni\u201d.\nTorna indietro e attiva l\u2019interruttore.</string>
+    <string name="guide_no_glass">Il vetro sembra piatto</string>
+    <string name="guide_no_glass_summary">Non può vedere il tuo sfondo</string>
+    <string name="guide_no_glass_steps">La pagina sul vetro ti dice se manca un\u2019autorizzazione. Toccala per concederla.\nAndroid non mostra mai uno sfondo animato alle altre app. Usa invece un\u2019immagine.</string>
+    <string name="guide_no_dots">Nessun punto sulle icone</string>
+    <string name="guide_no_dots_summary">Hanno bisogno dell\u2019accesso alle notifiche</string>
+    <string name="guide_no_dots_steps">Attiva l\u2019accesso alle notifiche per il launcher.\nSe solo un\u2019app non ha punti, controlla nelle sue informazioni se può inviare notifiche.</string>
+    <string name="guide_no_feed">Nessuna notizia nella pagina a sinistra</string>
+    <string name="guide_no_feed_summary">Google decide chi può mostrarle</string>
+    <string name="guide_no_feed_steps">Google permette solo ai launcher preinstallati sul telefono di mostrare Discover subito accanto alla schermata Home. Per questo si apre invece la sua app.\nPer questa pagina puoi scegliere anche la pagina informativa o un\u2019altra app.</string>
+    <string name="guide_other_home">È tornata la vecchia schermata Home</string>
+    <string name="guide_other_home_summary">Un altro launcher è l\u2019app Home</string>
+    <string name="guide_other_home_steps">Scegli Ultimate Launcher come app Home nelle impostazioni del tuo telefono.</string>
+    <string name="guide_slow">Il launcher è lento o si è bloccato</string>
+    <string name="guide_slow_summary">Guarda cosa costa di più</string>
+    <string name="guide_slow_steps">Il check-up misura quanto è fluido tutto e dice cosa puoi disattivare.\nDopo un blocco, tocca lì \u201cCondividi il report sul problema\u201d. Non contiene le tue app, le cartelle o i messaggi.</string>
+</resources>

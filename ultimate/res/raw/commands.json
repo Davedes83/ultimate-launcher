@@ -1,0 +1,363 @@
+{
+  "en": {
+    "commands": {
+      "timer": ["timer {x}", "{x} timer", "timer for {x}"],
+      "show_timers": ["timer"],
+      "alarm": ["alarm {x}", "alarm at {x}", "alarm for {x}", "wake me {x}", "wake me up {x}", "wake me at {x}", "wake me up at {x}"],
+      "show_alarms": ["alarm"],
+      "call": ["call {x}", "phone {x}", "dial {x}"],
+      "text": ["text {x}", "sms {x}"],
+      "navigate": ["navigate {x}", "navigate to {x}", "directions {x}", "directions to {x}"],
+      "info": ["info {x}"],
+      "uninstall": ["uninstall {x}"]
+    },
+    "units": {
+      "hours": ["hours", "hour", "hrs", "hr", "h"],
+      "minutes": ["minutes", "minute", "mins", "min", "m"],
+      "seconds": ["seconds", "second", "secs", "sec", "s"],
+      "am": ["am", "a.m."],
+      "pm": ["pm", "p.m."]
+    },
+    "small_words": ["for", "at", "called"],
+    "and": ["and"]
+  },
+  "de": {
+    "commands": {
+      "timer": ["timer {x}", "{x} timer", "timer auf {x}", "stelle einen timer auf {x}", "stell timer auf {x}", "starte timer {x}"],
+      "show_timers": ["timer", "kurzzeitwecker"],
+      "alarm": ["wecker {x}", "wecker um {x}", "weck mich um {x}", "wecke mich um {x}", "stell den wecker auf {x}", "alarm {x}"],
+      "show_alarms": ["wecker", "alarm", "alarme"],
+      "call": ["{x} anrufen", "ruf {x} an", "rufe {x} an", "anrufen {x}", "telefoniere mit {x}"],
+      "text": ["sms an {x}", "nachricht an {x}", "sms {x}", "schreibe eine sms an {x}", "schreib eine nachricht an {x}", "sende eine sms an {x}"],
+      "navigate": ["navigiere zu {x}", "navigiere nach {x}", "navigiere zum {x}", "navigiere zur {x}", "route nach {x}", "navigation {x}"],
+      "info": ["app-info {x}", "app info {x}", "appinfo {x}", "info {x}"],
+      "uninstall": ["{x} deinstallieren", "deinstalliere {x}", "deinstallieren {x}", "app {x} löschen"]
+    },
+    "units": {
+      "hours": ["stunden", "stunde", "std", "std.", "h", "uhr"],
+      "minutes": ["minuten", "minute", "min", "min.", "m"],
+      "seconds": ["sekunden", "sekunde", "sek", "sek.", "s"],
+      "am": ["morgens", "vormittags", "früh"],
+      "pm": ["nachmittags", "abends"],
+      "noon": ["mittags"],
+      "night": ["nachts"]
+    },
+    "small_words": ["um", "auf", "für", "von", "gegen", "in", "ab"],
+    "and": ["und"],
+    "half_before": ["halb"]
+  },
+  "it": {
+    "commands": {
+      "timer": ["timer {x}", "timer di {x}", "imposta un timer di {x}", "imposta timer {x}", "avvia timer {x}", "conto alla rovescia {x}"],
+      "show_timers": ["timer", "conto alla rovescia"],
+      "alarm": ["sveglia {x}", "sveglia alle {x}", "svegliami alle {x}", "imposta la sveglia alle {x}", "metti la sveglia alle {x}"],
+      "show_alarms": ["sveglia", "sveglie"],
+      "call": ["chiama {x}", "telefona a {x}", "chiamare {x}", "chiamata a {x}"],
+      "text": ["sms a {x}", "messaggio a {x}", "manda un sms a {x}", "invia un messaggio a {x}", "scrivi a {x}", "sms {x}"],
+      "navigate": ["naviga verso {x}", "naviga {x}", "portami a {x}", "indicazioni per {x}", "percorso per {x}", "navigatore {x}"],
+      "info": ["info app {x}", "informazioni app {x}", "info {x}"],
+      "uninstall": ["disinstalla {x}", "disinstallare {x}", "elimina app {x}", "elimina l'app {x}"]
+    },
+    "units": {
+      "hours": ["ore", "ora", "h"],
+      "minutes": ["minuti", "minuto", "min", "m"],
+      "seconds": ["secondi", "secondo", "sec", "s"],
+      "am": ["di mattina", "del mattino", "am"],
+      "pm": ["del pomeriggio", "di pomeriggio", "di sera", "della sera", "pm"],
+      "night": ["di notte", "della notte"]
+    },
+    "small_words": ["alle", "all'", "per", "di", "da", "tra", "fra", "a"],
+    "and": ["e"]
+  },
+  "fr": {
+    "commands": {
+      "timer": ["minuteur {x}", "minuterie {x}", "timer {x}", "mets un minuteur de {x}", "lance un minuteur de {x}", "compte à rebours {x}"],
+      "show_timers": ["minuteur", "minuteurs", "minuterie", "timer"],
+      "alarm": ["réveil {x}", "alarme {x}", "réveil à {x}", "réveille-moi à {x}", "mets un réveil à {x}", "mets une alarme à {x}"],
+      "show_alarms": ["réveil", "réveils", "alarme", "alarmes"],
+      "call": ["appeler {x}", "appelle {x}", "appel {x}", "téléphoner à {x}", "téléphone à {x}"],
+      "text": ["sms à {x}", "message à {x}", "envoyer un sms à {x}", "envoie un message à {x}", "texto à {x}", "sms {x}"],
+      "navigate": ["itinéraire vers {x}", "naviguer vers {x}", "navigation vers {x}", "itinéraire {x}", "emmène-moi à {x}"],
+      "info": ["infos appli {x}", "info appli {x}", "infos application {x}", "info {x}"],
+      "uninstall": ["désinstaller {x}", "désinstalle {x}", "supprimer l'appli {x}", "supprimer l'application {x}"]
+    },
+    "units": {
+      "hours": ["heures", "heure", "h"],
+      "minutes": ["minutes", "minute", "min", "mn", "m"],
+      "seconds": ["secondes", "seconde", "sec", "s"],
+      "am": ["du matin"],
+      "pm": ["de l'après-midi", "de l’après-midi", "du soir"],
+      "night": ["de la nuit"]
+    },
+    "small_words": ["à", "a", "pour", "de", "dans", "vers"],
+    "and": ["et"]
+  },
+  "pt": {
+    "commands": {
+      "timer": ["timer {x}", "temporizador {x}", "timer de {x}", "iniciar timer de {x}", "definir timer de {x}", "coloca um timer de {x}"],
+      "show_timers": ["timer", "timers", "temporizador"],
+      "alarm": ["alarme {x}", "despertador {x}", "alarme às {x}", "me acorde às {x}", "me acorda às {x}", "definir alarme para {x}"],
+      "show_alarms": ["alarme", "alarmes", "despertador"],
+      "call": ["ligar para {x}", "ligue para {x}", "liga para {x}", "ligar pra {x}", "telefonar para {x}"],
+      "text": ["sms para {x}", "mensagem para {x}", "enviar sms para {x}", "enviar mensagem para {x}", "mandar mensagem para {x}", "sms {x}"],
+      "navigate": ["navegar para {x}", "navegar até {x}", "rota para {x}", "me leve para {x}", "navegar {x}"],
+      "info": ["info do app {x}", "informações do app {x}", "info app {x}", "info {x}"],
+      "uninstall": ["desinstalar {x}", "desinstale {x}", "desinstala {x}", "remover app {x}", "excluir app {x}"]
+    },
+    "units": {
+      "hours": ["horas", "hora", "h", "hs"],
+      "minutes": ["minutos", "minuto", "min", "m"],
+      "seconds": ["segundos", "segundo", "seg", "s"],
+      "am": ["da manhã", "da madrugada", "am"],
+      "pm": ["da tarde", "pm"],
+      "night": ["da noite"]
+    },
+    "small_words": ["às", "as", "para", "por", "de", "em", "à", "daqui a"],
+    "and": ["e"]
+  },
+  "nl": {
+    "commands": {
+      "timer": ["timer {x}", "timer van {x}", "zet een timer op {x}", "start timer {x}", "kookwekker {x}"],
+      "show_timers": ["timer", "timers", "kookwekker"],
+      "alarm": ["wekker {x}", "wekker om {x}", "maak me wakker om {x}", "zet de wekker op {x}", "zet wekker {x}", "alarm {x}"],
+      "show_alarms": ["wekker", "wekkers", "alarm"],
+      "call": ["bel {x}", "{x} bellen", "bellen {x}", "bel naar {x}"],
+      "text": ["sms {x}", "sms naar {x}", "bericht naar {x}", "stuur een sms naar {x}", "stuur een bericht naar {x}", "stuur bericht aan {x}"],
+      "navigate": ["navigeer naar {x}", "route naar {x}", "breng me naar {x}", "navigatie naar {x}", "navigeren naar {x}"],
+      "info": ["app-info {x}", "app info {x}", "appinfo {x}", "info {x}"],
+      "uninstall": ["verwijder {x}", "{x} verwijderen", "deïnstalleer {x}", "{x} deïnstalleren", "verwijderen {x}", "verwijder app {x}"]
+    },
+    "units": {
+      "hours": ["uur", "uren", "u", "h"],
+      "minutes": ["minuten", "minuut", "min", "m"],
+      "seconds": ["seconden", "seconde", "sec", "s"],
+      "am": ["'s ochtends", "’s ochtends", "'s morgens", "’s morgens"],
+      "pm": ["'s avonds", "’s avonds"],
+      "noon": ["'s middags", "’s middags"],
+      "night": ["'s nachts"]
+    },
+    "small_words": ["om", "voor", "op", "van", "over", "in"],
+    "and": ["en"],
+    "half_before": ["half"]
+  },
+  "ru": {
+    "commands": {
+      "timer": ["таймер {x}", "таймер на {x}", "поставь таймер на {x}", "поставить таймер на {x}", "запусти таймер на {x}", "засеки {x}"],
+      "show_timers": ["таймер", "таймеры"],
+      "alarm": ["будильник {x}", "будильник на {x}", "разбуди меня в {x}", "разбуди в {x}", "поставь будильник на {x}", "поставить будильник на {x}"],
+      "show_alarms": ["будильник", "будильники"],
+      "call": ["звонок {x}", "вызов {x}", "позвони {x}", "позвонить {x}", "набери {x}", "набрать {x}"],
+      "text": ["смс {x}", "sms {x}", "сообщение {x}", "отправь смс {x}", "написать {x}", "напиши {x}"],
+      "navigate": ["маршрут {x}", "навигация {x}", "маршрут до {x}", "проложи маршрут до {x}", "проложить маршрут до {x}", "как доехать до {x}"],
+      "info": ["о приложении {x}", "сведения о приложении {x}", "информация о приложении {x}", "инфо {x}"],
+      "uninstall": ["удалить {x}", "удали {x}", "удалить приложение {x}", "деинсталлировать {x}"]
+    },
+    "units": {
+      "hours": ["часов", "часа", "час", "ч", "ч."],
+      "minutes": ["минут", "минуты", "минуту", "минута", "мин", "мин.", "м"],
+      "seconds": ["секунд", "секунды", "секунду", "секунда", "сек", "сек.", "с"],
+      "am": ["утра"],
+      "pm": ["вечера"],
+      "noon": ["дня"],
+      "night": ["ночи"]
+    },
+    "small_words": ["на", "в", "во", "через", "к"],
+    "and": ["и"]
+  },
+  "zh": {
+    "commands": {
+      "timer": ["倒计时{x}", "{x}倒计时", "计时{x}", "定时{x}", "计时器{x}", "{x}计时器", "定时器{x}"],
+      "show_timers": ["计时器", "倒计时", "定时器"],
+      "alarm": ["闹钟{x}", "{x}闹钟", "{x}的闹钟", "设置{x}的闹钟", "{x}叫我起床", "{x}叫醒我"],
+      "show_alarms": ["闹钟", "闹铃"],
+      "call": ["打电话给{x}", "给{x}打电话", "呼叫{x}", "拨打{x}", "致电{x}"],
+      "text": ["发短信给{x}", "给{x}发短信", "短信{x}", "发消息给{x}", "给{x}发消息", "发信息给{x}"],
+      "navigate": ["导航到{x}", "导航去{x}", "导航{x}", "去{x}的路线", "前往{x}"],
+      "info": ["应用信息{x}", "{x}的应用信息", "{x}应用信息", "应用详情{x}"],
+      "uninstall": ["卸载{x}", "卸载应用{x}", "删除应用{x}"]
+    },
+    "units": {
+      "hours": ["小时", "个小时", "钟头", "个钟头", "时", "点", "点钟", "h"],
+      "minutes": ["分钟", "分", "min", "m"],
+      "seconds": ["秒", "秒钟", "s"],
+      "am": ["上午", "早上", "早晨", "清晨", "凌晨"],
+      "pm": ["下午", "傍晚"],
+      "noon": ["中午"],
+      "night": ["晚上", "夜里", "半夜", "深夜"]
+    },
+    "small_words": ["在", "到", "为", "大约"],
+    "half": ["半"],
+    "spaces": false
+  },
+  "ja": {
+    "commands": {
+      "timer": ["タイマー{x}", "{x}タイマー", "{x}のタイマー", "タイマーを{x}にセット", "{x}のタイマーをセット"],
+      "show_timers": ["タイマー", "たいまー"],
+      "alarm": ["アラーム{x}", "{x}のアラーム", "{x}にアラーム", "{x}に起こして", "目覚まし{x}", "{x}に目覚まし"],
+      "show_alarms": ["アラーム", "目覚まし", "目覚まし時計"],
+      "call": ["{x}に電話", "{x}に電話する", "{x}に電話をかける", "{x}へ電話", "電話{x}", "{x}に発信"],
+      "text": ["{x}にメッセージ", "メッセージ{x}", "{x}にメッセージを送る", "{x}にsms", "sms{x}", "{x}にショートメール"],
+      "navigate": ["{x}までナビ", "ナビ{x}", "{x}への行き方", "{x}までの経路", "{x}へナビ"],
+      "info": ["アプリ情報{x}", "{x}のアプリ情報", "{x}アプリ情報"],
+      "uninstall": ["{x}をアンインストール", "アンインストール{x}", "{x}アンインストール", "{x}をアンインストールする"]
+    },
+    "units": {
+      "hours": ["時間", "時", "h"],
+      "minutes": ["分", "分間", "min", "m"],
+      "seconds": ["秒", "秒間", "s"],
+      "am": ["午前", "朝"],
+      "pm": ["午後", "夕方"],
+      "noon": ["昼"],
+      "night": ["夜", "深夜"]
+    },
+    "small_words": ["あと", "今から", "約"],
+    "and": ["と"],
+    "half": ["半"],
+    "spaces": false
+  },
+  "es": {
+    "commands": {
+      "timer": ["temporizador {x}", "temporizador de {x}", "pon un temporizador de {x}", "iniciar temporizador de {x}", "timer {x}"],
+      "show_timers": ["temporizador", "temporizadores", "timer"],
+      "alarm": ["alarma {x}", "alarma a las {x}", "despiértame a las {x}", "pon una alarma a las {x}", "poner alarma a las {x}", "despertador {x}"],
+      "show_alarms": ["alarma", "alarmas", "despertador"],
+      "call": ["llamar a {x}", "llama a {x}", "llamar {x}", "llamada a {x}"],
+      "text": ["sms a {x}", "mensaje a {x}", "enviar sms a {x}", "enviar mensaje a {x}", "manda un mensaje a {x}", "sms {x}"],
+      "navigate": ["navegar a {x}", "navega a {x}", "ruta a {x}", "llévame a {x}", "indicaciones para {x}", "navegar {x}"],
+      "info": ["info de la aplicación {x}", "información de la aplicación {x}", "info de la app {x}", "info app {x}", "info {x}"],
+      "uninstall": ["desinstalar {x}", "desinstala {x}", "eliminar aplicación {x}", "eliminar app {x}", "quitar app {x}"]
+    },
+    "units": {
+      "hours": ["horas", "hora", "h"],
+      "minutes": ["minutos", "minuto", "min", "m"],
+      "seconds": ["segundos", "segundo", "seg", "s"],
+      "am": ["de la mañana", "de la madrugada", "am", "a. m.", "a.m."],
+      "pm": ["de la tarde", "pm", "p. m.", "p.m."],
+      "noon": ["del mediodía"],
+      "night": ["de la noche"]
+    },
+    "small_words": ["a las", "a la", "a", "para", "por", "de", "en", "dentro de"],
+    "and": ["y"]
+  },
+  "id": {
+    "commands": {
+      "timer": ["timer {x}", "pasang timer {x}", "setel timer {x}", "mulai timer {x}", "hitung mundur {x}"],
+      "show_timers": ["timer", "pengatur waktu"],
+      "alarm": ["alarm {x}", "alarm jam {x}", "pasang alarm jam {x}", "setel alarm jam {x}", "bangunkan saya jam {x}", "bangunkan aku jam {x}"],
+      "show_alarms": ["alarm", "weker"],
+      "call": ["telepon {x}", "telpon {x}", "hubungi {x}", "panggil {x}"],
+      "text": ["sms {x}", "sms ke {x}", "kirim sms ke {x}", "kirim pesan ke {x}", "pesan ke {x}"],
+      "navigate": ["navigasi ke {x}", "rute ke {x}", "arah ke {x}", "petunjuk arah ke {x}", "antar saya ke {x}"],
+      "info": ["info aplikasi {x}", "detail aplikasi {x}", "info {x}"],
+      "uninstall": ["uninstal {x}", "hapus aplikasi {x}", "copot {x}", "copot aplikasi {x}", "hapus instalan {x}"]
+    },
+    "units": {
+      "hours": ["jam", "j"],
+      "minutes": ["menit", "mnt", "min", "m"],
+      "seconds": ["detik", "dtk", "dt", "s"],
+      "am": ["pagi"],
+      "pm": ["sore"],
+      "noon": ["siang"],
+      "night": ["malam"]
+    },
+    "small_words": ["jam", "pukul", "pk", "pk.", "selama", "untuk", "pada", "dalam"],
+    "and": ["dan"]
+  },
+  "nb": {
+    "commands": {
+      "timer": ["timer {x}", "timer på {x}", "sett timer på {x}", "start timer på {x}", "nedtelling {x}", "tidtaker {x}"],
+      "show_timers": ["timer", "tidtaker", "nedtelling"],
+      "alarm": ["alarm {x}", "alarm klokka {x}", "vekk meg klokka {x}", "vekk meg kl {x}", "sett alarm på {x}", "vekkerklokke {x}"],
+      "show_alarms": ["alarm", "alarmer", "vekkerklokke"],
+      "call": ["ring {x}", "ring til {x}", "ring opp {x}", "telefoner til {x}"],
+      "text": ["sms til {x}", "melding til {x}", "send sms til {x}", "send melding til {x}", "send en melding til {x}", "sms {x}"],
+      "navigate": ["naviger til {x}", "veibeskrivelse til {x}", "rute til {x}", "kjør til {x}", "vis vei til {x}"],
+      "info": ["appinfo {x}", "app-info {x}", "app info {x}", "appinformasjon {x}", "info {x}"],
+      "uninstall": ["avinstaller {x}", "avinstallere {x}", "slett appen {x}", "fjern appen {x}"]
+    },
+    "units": {
+      "hours": ["timer", "time", "t", "h"],
+      "minutes": ["minutter", "minutt", "min", "m"],
+      "seconds": ["sekunder", "sekund", "sek", "s"],
+      "am": ["om morgenen", "om formiddagen"],
+      "pm": ["om ettermiddagen", "om kvelden"],
+      "night": ["om natten"]
+    },
+    "small_words": ["på", "kl", "kl.", "klokka", "klokken", "i", "til", "om"],
+    "and": ["og"],
+    "half_before": ["halv"]
+  },
+  "ko": {
+    "commands": {
+      "timer": ["타이머 {x}", "{x} 타이머", "{x} 타이머 맞춰줘", "{x} 타이머 설정", "타이머 {x} 시작"],
+      "show_timers": ["타이머", "카운트다운"],
+      "alarm": ["알람 {x}", "{x} 알람", "{x}에 알람", "{x}에 깨워줘", "{x} 알람 맞춰줘", "{x} 알람 설정"],
+      "show_alarms": ["알람", "자명종"],
+      "call": ["{x}에게 전화", "{x}한테 전화", "전화 {x}", "{x}에게 전화 걸기", "{x}에게 전화해줘", "{x} 전화"],
+      "text": ["{x}에게 문자", "문자 {x}", "{x}한테 문자", "{x}에게 문자 보내기", "{x}에게 메시지", "메시지 {x}"],
+      "navigate": ["{x} 길찾기", "{x}까지 길찾기", "길찾기 {x}", "{x}까지 안내", "{x} 가는 길"],
+      "info": ["앱 정보 {x}", "{x} 앱 정보", "애플리케이션 정보 {x}"],
+      "uninstall": ["{x} 삭제", "삭제 {x}", "{x} 앱 삭제", "{x} 제거", "앱 삭제 {x}"]
+    },
+    "units": {
+      "hours": ["시간", "시", "h"],
+      "minutes": ["분", "분간", "min", "m"],
+      "seconds": ["초", "초간", "s"],
+      "am": ["오전", "아침", "새벽"],
+      "pm": ["오후", "저녁"],
+      "noon": ["낮"],
+      "night": ["밤"]
+    },
+    "small_words": ["앞으로", "지금부터", "약"],
+    "half": ["반"],
+    "spaces": false
+  },
+  "hi": {
+    "commands": {
+      "timer": ["टाइमर {x}", "{x} का टाइमर", "{x} का टाइमर लगाओ", "{x} ka timer", "{x} ka timer lagao", "timer lagao {x}"],
+      "show_timers": ["टाइमर", "timer"],
+      "alarm": ["अलार्म {x}", "{x} का अलार्म", "{x} का अलार्म लगाओ", "{x} ka alarm", "{x} ka alarm lagao", "alarm lagao {x}"],
+      "show_alarms": ["अलार्म", "alarm"],
+      "call": ["{x} को कॉल करें", "{x} को कॉल करो", "कॉल {x}", "{x} को फोन करो", "{x} ko call karo", "{x} ko phone karo"],
+      "text": ["मैसेज {x}", "{x} को मैसेज करो", "{x} को मैसेज भेजो", "{x} ko message karo", "{x} ko message bhejo", "message {x}"],
+      "navigate": ["{x} का रास्ता", "{x} का रास्ता दिखाओ", "नेविगेट {x}", "{x} ka rasta", "{x} ka rasta dikhao", "{x} le chalo"],
+      "info": ["ऐप की जानकारी {x}", "{x} ऐप की जानकारी", "ऐप इन्फो {x}", "app info {x}", "{x} app info", "{x} app ki jankari"],
+      "uninstall": ["{x} अनइंस्टॉल करें", "{x} अनइंस्टॉल करो", "अनइंस्टॉल {x}", "{x} ऐप हटाओ", "{x} uninstall karo", "{x} app hatao"]
+    },
+    "units": {
+      "hours": ["घंटे", "घंटा", "घंटों", "बजे", "बजकर", "ghante", "ghanta", "baje", "h"],
+      "minutes": ["मिनट", "मिनटों", "मि", "minute", "minat", "min", "m"],
+      "seconds": ["सेकंड", "सेकेंड", "से", "second", "sec", "s"],
+      "am": ["सुबह", "सवेरे", "subah", "savere", "am", "सुबह के", "subah ke"],
+      "pm": ["शाम", "shaam", "sham", "pm", "शाम को", "शाम के", "shaam ko", "shaam ke", "sham ko", "sham ke"],
+      "noon": ["दोपहर", "dopahar", "दोपहर को", "दोपहर के", "dopahar ko", "dopahar ke"],
+      "night": ["रात", "raat", "रात को", "रात के", "raat ko", "raat ke"]
+    },
+    "small_words": ["अगले", "ठीक", "करीब", "agle", "theek", "karib"],
+    "and": ["और", "aur"]
+  },
+  "bn": {
+    "commands": {
+      "timer": ["টাইমার {x}", "{x} টাইমার", "{x} টাইমার দাও", "{x}এর টাইমার", "{x} timer dao", "timer dao {x}"],
+      "show_timers": ["টাইমার", "timer"],
+      "alarm": ["অ্যালার্ম {x}", "{x} অ্যালার্ম", "{x} অ্যালার্ম দাও", "{x} জাগিয়ে দিও", "{x} alarm dao", "alarm dao {x}"],
+      "show_alarms": ["অ্যালার্ম", "alarm"],
+      "call": ["{x}কে কল করুন", "{x}কে কল করো", "কল {x}", "{x}কে ফোন করো", "{x} ke call koro", "{x} ke phone koro"],
+      "text": ["মেসেজ {x}", "{x}কে মেসেজ করো", "{x}কে মেসেজ পাঠাও", "{x} ke message koro", "{x} ke message pathao", "message {x}"],
+      "navigate": ["{x} যাওয়ার রাস্তা", "{x} যাওয়ার পথ", "নেভিগেট {x}", "{x} jaoar rasta", "{x} jabar rasta", "{x} niye cholo"],
+      "info": ["অ্যাপের তথ্য {x}", "{x} অ্যাপের তথ্য", "অ্যাপ ইনফো {x}", "app info {x}", "{x} app info", "{x} apper tottho"],
+      "uninstall": ["{x} আনইনস্টল করুন", "{x} আনইনস্টল করো", "আনইনস্টল {x}", "{x} অ্যাপ মুছে দাও", "{x} uninstall koro", "{x} app muche dao"]
+    },
+    "units": {
+      "hours": ["ঘণ্টা", "ঘন্টা", "টা", "টায়", "টার", "ghonta", "ghanta", "ta", "tay", "h"],
+      "minutes": ["মিনিট", "মিনিটের", "মি", "minute", "minit", "min", "m"],
+      "seconds": ["সেকেন্ড", "সেকেন্ডের", "সে", "second", "sec", "s"],
+      "am": ["সকাল", "সকালে", "ভোর", "ভোরে", "sokal", "sokale", "bhor", "bhore", "am"],
+      "pm": ["বিকেল", "বিকেলে", "সন্ধ্যা", "সন্ধ্যায়", "bikel", "bikele", "sondha", "sondhay", "pm"],
+      "noon": ["দুপুর", "দুপুরে", "dupur", "dupure"],
+      "night": ["রাত", "রাতে", "raat", "raate"]
+    },
+    "small_words": ["আগামী", "ঠিক", "প্রায়", "agami", "thik", "pray"],
+    "and": ["ও", "আর", "ar"]
+  }
+}

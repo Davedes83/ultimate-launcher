@@ -1,0 +1,1887 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Texts of Ultimate Launcher's own features -->
+<resources>
+    <!-- Search -->
+    <string name="recent_apps_label">Недавние приложения</string>
+    <string name="recent_apps_usage_access_title">Все недавние приложения</string>
+    <string name="recent_apps_usage_access_subtitle">Нажмите, чтобы включить доступ к данным об использовании</string>
+    <string name="recent_apps_usage_access_description">Без доступа к данным об использовании видны только приложения, открытые из лаунчера</string>
+    <string name="recent_apps_rows">Ряды недавних приложений</string>
+
+    <!-- Gestures -->
+    <string name="gesture_pinch_in">Свести пальцы</string>
+    <string name="gesture_pinch_out">Развести пальцы</string>
+    <string name="action_home_menu">Открыть меню главного экрана</string>
+    <string name="action_launcher_settings">Открыть настройки лаунчера</string>
+
+    <!-- Home screen scroll effects -->
+    <string name="page_effect_label">Эффект прокрутки</string>
+    <string name="page_effect_slide">Сдвиг</string>
+    <string name="page_effect_cube">Куб</string>
+    <string name="page_effect_stack">Стопка карт</string>
+    <string name="page_effect_zoom">Масштаб</string>
+    <string name="page_effect_fade">Растворение</string>
+    <string name="page_effect_tilt">Наклон</string>
+    <string name="page_effect_flip">Переворот</string>
+    <string name="page_effect_wheel">Колесо</string>
+    <string name="page_effect_accordion">Гармошка</string>
+
+    <!-- App drawer order -->
+    <string name="drawer_sort_label">Сортировать приложения</string>
+    <string name="drawer_sort_name">По имени (А\u2013Я)</string>
+    <string name="drawer_sort_name_reversed">По имени (Я\u2013А)</string>
+    <string name="drawer_sort_most_used">По частоте использования</string>
+    <string name="drawer_sort_last_installed">Сначала новые</string>
+    <string name="drawer_sort_last_updated">По дате обновления</string>
+    <string name="drawer_sort_usage_access_description">Включите доступ к данным об использовании, чтобы сортировать по времени в каждом приложении. До этого первыми идут приложения, которые вы чаще всего открываете из лаунчера.</string>
+
+    <!-- Animations -->
+    <string name="animations_label">Анимация</string>
+    <string name="animation_speed_label">Скорость анимации</string>
+    <string name="animation_speed_very_fast">Очень быстро</string>
+    <string name="animation_speed_fast">Быстро</string>
+    <string name="animation_speed_normal">Обычно</string>
+    <string name="animation_speed_slow">Медленно</string>
+    <string name="animation_speed_very_slow">Очень медленно</string>
+
+    <!-- Settings home -->
+    <string name="usage_access_label">Доступ к данным об использовании</string>
+    <string name="crash_notifications_tip">Нажмите, чтобы разрешить уведомления: вы узнаете о новых версиях и получите отчёт, если в лаунчере произойдёт сбой</string>
+
+    <!-- Usage access steps -->
+    <string name="usage_access_reason">С доступом к данным об использовании поиск показывает все недавние приложения, а меню приложений может сортировать их по частоте использования. Эти сведения остаются на вашем телефоне.</string>
+    <string name="usage_access_on">Доступ к данным об использовании включён. Теперь можно вернуться.</string>
+    <string name="usage_access_step_switch">Включите доступ к данным об использовании</string>
+    <string name="usage_access_step_switch_description">Нажмите на переключатель на следующем экране</string>
+    <string name="usage_access_blocked">Если Android сообщает, что доступ запрещён</string>
+    <string name="usage_access_step_app_info">1. Откройте сведения о приложении</string>
+    <string name="usage_access_step_app_info_description">Нажмите на три точки вверху справа, затем \u00abРазрешить доступ к настройкам\u00bb. Три точки появляются только после того, как вы один раз попробовали переключатель.</string>
+    <string name="usage_access_step_retry">2. Попробуйте переключатель ещё раз</string>
+    <string name="usage_access_step_retry_description">Теперь он работает, и сделать это нужно только один раз</string>
+
+    <!-- Widget popups -->
+    <string name="action_widget">Показать виджет</string>
+    <string name="action_widget_named">Показать виджет: %1$s</string>
+    <string name="pick_widget">Выбрать виджет</string>
+    <string name="widget_size_in_cells">%1$d \u00d7 %2$d</string>
+    <string name="show_widget_not_found">Этот виджет больше недоступен</string>
+
+    <!-- Info page -->
+    <string name="action_info_page">Открыть страницу сведений</string>
+    <string name="info_page_alarm">Следующий будильник</string>
+    <string name="info_page_no_alarm">Будильник не установлен</string>
+    <string name="info_page_battery">Батарея: %1$d%%</string>
+    <string name="info_page_battery_details">%1$s, %2$d \u00b0C</string>
+    <string name="info_page_charging">Заряжается</string>
+    <string name="info_page_charged">Полностью заряжена</string>
+    <string name="info_page_not_charging">Не заряжается</string>
+    <string name="info_page_storage">Хранилище</string>
+    <string name="info_page_memory">Память</string>
+    <string name="info_page_free">Свободно %1$s из %2$s</string>
+    <string name="info_page_screen_time">Время использования сегодня: %1$s</string>
+    <plurals name="info_page_opens">
+        <item quantity="one">Приложения открыты %d раз</item>
+        <item quantity="few">Приложения открыты %d раза</item>
+        <item quantity="many">Приложения открыты %d раз</item>
+        <item quantity="other">Приложения открыты %d раза</item>
+    </plurals>
+    <string name="info_page_screen_time_off">Время использования сегодня</string>
+    <string name="info_page_screen_time_off_description">Нажмите, чтобы разрешить доступ к данным об использовании. Эти сведения остаются на вашем телефоне.</string>
+    <string name="duration_minutes">%1$d мин</string>
+    <string name="duration_hours_minutes">%1$d ч %2$d мин</string>
+
+    <!-- Notifications widget -->
+    <string name="notifications_widget_label">Уведомления</string>
+    <string name="notifications_widget_description">Ваши последние уведомления на главном экране. Нажмите на уведомление, чтобы открыть его.</string>
+    <string name="notifications_widget_empty">Нет уведомлений</string>
+    <string name="notifications_widget_no_access">Нажмите, чтобы разрешить доступ к уведомлениям</string>
+    <string name="notifications_widget_dismiss">Закрыть</string>
+
+    <!-- Widgets in folders -->
+    <string name="folder_widget_label">Виджет</string>
+    <string name="folder_widget_description">Выберите виджет, который будет виден вместе с открытой папкой</string>
+    <string name="folder_widget_remove">Не показывать виджет</string>
+
+    <!-- The menu of a widget -->
+    <string name="widget_edit">Изменить</string>
+
+    <!-- Widget stacks -->
+    <string name="recent_wallpaper">Недавние обои %1$d</string>
+    <string name="wallpaper_error">Телефон не разрешил сменить обои</string>
+    <string name="stack_widgets">Сложить виджеты в стопку</string>
+    <string name="stack_widgets_settings">Этот виджет ещё раз спросит о своих настройках для места в стопке</string>
+    <string name="widget_stack_label">Стопка виджетов</string>
+    <string name="widget_stack_description">Несколько виджетов в одном месте. Смахивайте вбок, чтобы переключаться между ними.</string>
+    <string name="widget_stack_empty">Нажмите, чтобы добавить виджеты</string>
+    <string name="widget_stack_widgets">Виджеты</string>
+    <string name="widget_stack_add">Добавить виджет</string>
+    <string name="widget_stack_add_description">В одном месте их может быть сколько угодно</string>
+    <string name="widget_stack_remove">Убрать %1$s</string>
+    <string name="widget_stack_rotation">Менять виджеты автоматически</string>
+    <string name="widget_stack_rotation_description">Когда следующий виджет появляется без смахивания</string>
+    <string name="widget_stack_rotation_off">Никогда</string>
+    <string name="widget_stack_rotation_on_return">При каждом возвращении на главный экран</string>
+    <string name="widget_stack_rotation_timer">Каждые 30 секунд</string>
+    <string name="widget_stack_position">Виджет %1$d из %2$d</string>
+    <string name="widget_stack_next">Следующий виджет</string>
+    <string name="widget_stack_previous">Предыдущий виджет</string>
+    <string name="widget_stack_edit">Изменить стопку</string>
+    <string name="widget_not_available">Этот виджет больше недоступен</string>
+
+    <!-- App drawer tabs, letters and categories -->
+    <string name="drawer_navigation_heading">Поиск приложений</string>
+    <string name="drawer_pages_label">Страницы рядом</string>
+    <string name="drawer_pages_description">Смахивайте влево или вправо от страницы к странице вместо прокрутки вверх и вниз</string>
+    <string name="drawer_tabs_label">Показывать папки как вкладки</string>
+    <string name="drawer_tabs_description">Папки или категории меню приложений становятся вкладками внизу. Смахивайте вбок, чтобы сменить вкладку.</string>
+    <string name="drawer_tab_all">Все</string>
+    <string name="drawer_letters_label">Буквы у края</string>
+    <string name="drawer_letters_description">Проведите пальцем по буквам, чтобы быстро перейти к нужным приложениям. Работает, когда приложения отсортированы по имени.</string>
+    <string name="drawer_folders_by_category">Разложить приложения по папкам</string>
+    <string name="drawer_folders_by_category_description">Создаёт папку для каждой категории. Потом папки можно изменить.</string>
+    <string name="drawer_folders_by_category_confirmation">Приложения, которые ещё не лежат в папках, раскладываются по категориям. Это происходит на вашем телефоне. Ваши собственные папки останутся как есть.</string>
+    <plurals name="drawer_folders_by_category_done">
+        <item quantity="one">Разложено %d приложение</item>
+        <item quantity="few">Разложено %d приложения</item>
+        <item quantity="many">Разложено %d приложений</item>
+        <item quantity="other">Разложено %d приложения</item>
+    </plurals>
+
+    <!-- The layouts of the app drawer -->
+    <string name="drawer_search_place">Положение</string>
+    <string name="drawer_search_bottom">Небольшая панель внизу</string>
+    <string name="drawer_search_top">Вверху</string>
+    <string name="drawer_search_hidden">Скрыта</string>
+    <string name="drawer_search_like_dock">Те же иконки, что в док-панели</string>
+    <string name="drawer_search_like_dock_description">Показывает логотип и кнопки панели поиска из док-панели</string>
+    <string name="drawer_search_finds">Что находит поиск</string>
+    <string name="drawer_layout_label">Вид</string>
+    <string name="drawer_layout_list">Все приложения</string>
+    <string name="drawer_layout_categories">Категории</string>
+    <string name="drawer_folder">Папка</string>
+    <string name="drawer_folder_apps">Выбрать приложения</string>
+    <string name="drawer_folder_choice">В каких папках меню приложений оно должно быть?</string>
+    <string name="drawer_folder_to_home">Добавить на главный экран</string>
+    <string name="drawer_folder_on_home">Папка уже на главном экране</string>
+    <string name="category_label">Категория</string>
+    <string name="category_choice">Где оно должно быть в меню приложений?</string>
+    <string name="categories_label">Приложения в каждой категории</string>
+    <string name="categories_reset">Отменить мои изменения</string>
+    <string name="category_automatic">Новые приложения сами находят своё место. Это происходит на вашем телефоне, и никакие данные никуда не отправляются.</string>
+    <string name="categories_per_row">Категорий в ряду</string>
+    <string name="category_new_label">Показывать новые приложения</string>
+    <string name="category_new_description">Приложения, установленные за последние 30 дней, получают свою плитку вверху.</string>
+    <string name="category_new">Новые</string>
+    <string name="category_social">Общение</string>
+    <string name="category_work">Работа и заметки</string>
+    <string name="category_photos">Фото</string>
+    <string name="category_video">Видео</string>
+    <string name="category_music">Музыка и аудио</string>
+    <string name="category_games">Игры</string>
+    <string name="category_money">Деньги</string>
+    <string name="category_shopping">Покупки и еда</string>
+    <string name="category_travel">Путешествия</string>
+    <string name="category_health">Здоровье и спорт</string>
+    <string name="category_reading">Новости и книги</string>
+    <string name="category_learning">Обучение</string>
+    <string name="category_home">Дом и семья</string>
+    <string name="category_tools">Инструменты</string>
+    <string name="category_other">Другое</string>
+    <string name="all_on_home_label">Без меню приложений</string>
+    <string name="all_on_home_description">Размещает все приложения на главном экране, в папке для каждой категории. Смахивание вверх открывает поиск. Когда вы отключите этот режим, ваш обычный главный экран вернётся.</string>
+
+    <!-- Nicknames -->
+    <string name="app_nicknames_label">Прозвища для поиска</string>
+    <string name="app_nicknames_example">Например: ff, браузер</string>
+
+    <!-- Earlier layouts and scheduled backups -->
+    <string name="layout_history_label">Прежние главные экраны</string>
+    <string name="layout_history_subtitle">Верните главный экран таким, каким он был до изменения</string>
+    <string name="layout_history_description">Копия сохраняется на этом телефоне каждый раз, когда вы меняете иконки, виджеты или папки. Хранятся 20 последних.</string>
+    <string name="layout_history_empty">Пока ничего не сохранено. Копия сохраняется через несколько секунд после того, как вы что-то изменили и ушли с главного экрана.</string>
+    <string name="layout_history_before_restore">Сохранено перед восстановлением резервной копии</string>
+    <string name="layout_history_before_delete">Сохранено перед удалением страницы</string>
+    <string name="backup_create_description">Сохраните главный экран, настройки и обои в одном файле</string>
+    <string name="backup_restore_description">Из файла этого лаунчера</string>
+    <string name="backup_unreadable">В этом файле нет резервной копии, которую может прочитать лаунчер</string>
+    <string name="other_launcher_restore">Восстановить из другого лаунчера</string>
+    <string name="other_launcher_restore_description">Перенесите главный экран из One UI, Nova Launcher и других</string>
+    <string name="other_launcher_from_backup">Из файла резервной копии</string>
+    <string name="other_launcher_create">Создайте резервную копию в другом лаунчере</string>
+    <string name="other_launcher_create_description">Найдите в его настройках \u00abРезервное копирование\u00bb или \u00abЭкспорт\u00bb и сохраните файл на этом телефоне.</string>
+    <string name="other_launcher_choose">Выберите резервную копию</string>
+    <string name="other_launcher_choose_description">Вы увидите, что в ней есть, прежде чем что-либо изменится.</string>
+    <string name="other_launcher_what">Переносит страницы, папки, виджеты и док-панель. Ваши настройки здесь останутся как есть.</string>
+    <string name="other_launcher_works_with">Работает с</string>
+    <string name="other_launcher_nova">Переносит и набор иконок, если он есть на этом телефоне</string>
+    <string name="other_launcher_others">Лаунчеры на основе стандартного лаунчера Android</string>
+    <string name="other_launcher_others_description">Многие сохраняют главный экран одинаково. Просто попробуйте свой файл. Если его не удастся прочитать, ничего не изменится.</string>
+
+    <!-- Copying the home screen of another launcher from the screen. For example: Copy from One UI Home -->
+    <string name="copy_screen_title">Скопировать из %1$s</string>
+    <string name="copy_screen_from">Из лаунчера на этом телефоне</string>
+    <string name="copy_screen_from_description">Копирует его главный экран таким, какой он сейчас. Резервная копия не нужна.</string>
+    <!-- The name in the accessibility settings of the phone -->
+    <string name="copy_screen_label">Копирование главного экрана</string>
+    <string name="copy_screen_service_description">Один раз считывает главный экран другого лаунчера, чтобы Ultimate Launcher мог его скопировать. Страницы листаются и папки открываются сами.\n\nРаботает, только если вы выбрали лаунчер в Ultimate Launcher в разделе \u00abВосстановить из другого лаунчера\u00bb. Отключается сразу после завершения. Всё, что считано, остаётся на вашем телефоне.</string>
+    <string name="copy_screen_steps">Как это работает</string>
+    <string name="copy_screen_step_access">1. Включите доступ</string>
+    <!-- %1$s is the name in the accessibility settings -->
+    <string name="copy_screen_step_access_description">Android откроет настройки специальных возможностей. Выберите там \u00ab%1$s\u00bb и включите доступ. На телефоне Samsung он находится в разделе \u00abУстановленные приложения\u00bb.</string>
+    <string name="copy_screen_step_wait">2. Немного подождите</string>
+    <string name="copy_screen_step_wait_description">%1$s откроется. Страницы будут листаться, а папки открываться сами. Не касайтесь экрана до завершения.</string>
+    <string name="copy_screen_step_check">3. Посмотрите, что найдено</string>
+    <string name="copy_screen_step_check_description">Ничего не изменится, пока вы не нажмёте \u00abВосстановить\u00bb. Доступ отключится сам.</string>
+    <string name="copy_screen_private">Копируются приложения, папки, виджеты и док-панель. Ярлыки контактов и сайтов не копируются. Всё остаётся на этом телефоне.</string>
+    <string name="copy_screen_start">Открыть настройки специальных возможностей</string>
+    <string name="copy_screen_running">Копирование: %1$s</string>
+    <string name="copy_screen_wait">Не касайтесь экрана</string>
+    <string name="copy_screen_stop">Остановить</string>
+    <string name="copy_screen_stopped">Вы остановили копирование, поэтому из %1$s ничего не скопировано.</string>
+    <string name="copy_screen_nothing">Не удалось ничего прочитать из %1$s. Попробуйте ещё раз и не касайтесь экрана во время копирования.</string>
+    <string name="copy_screen_missing">Если чего-то не хватает</string>
+    <string name="copy_screen_report">Поделиться отчётом</string>
+    <string name="copy_screen_report_description">Текст с названиями и расположением всего, что есть на том главном экране. Содержимого ваших виджетов в нём нет.</string>
+    <string name="backup_part_home">Главный экран и настройки</string>
+    <string name="backup_part_home_description">А также ваши режимы, темы, папки, собственные иконки и шрифты</string>
+    <string name="backup_live_wallpaper">Живые обои другого приложения нельзя сохранить</string>
+    <string name="backup_wallpaper_access">Лаунчер пока не видит ваши обои</string>
+    <string name="backup_wallpaper_access_description">Поэтому он не может их сохранить. Android показывает обои только приложениям с доступом ко всем файлам.</string>
+    <string name="backup_private">По резервной копии видно, какими приложениями вы пользуетесь, поэтому делитесь ею только с теми, кому доверяете.</string>
+    <string name="backup_save">Сохранить в файл</string>
+    <string name="backup_share">Поделиться</string>
+    <string name="backup_unknown_time">Резервная копия</string>
+    <!-- For example: Home screen of Nova Launcher -->
+    <string name="backup_from">Главный экран %1$s</string>
+    <string name="backup_from_other">Главный экран другого лаунчера</string>
+    <!-- For example: Pixel 9, version 0.16.0 -->
+    <string name="backup_origin">%1$s, версия %2$s</string>
+    <string name="backup_part_other">Главный экран</string>
+    <string name="backup_part_other_description">Страницы, папки, виджеты и док-панель. Ваши настройки останутся как есть.</string>
+    <string name="backup_without_wallpaper">В этой резервной копии нет обоев</string>
+    <string name="backup_restore_undo">Лаунчер перезапустится. Текущий главный экран сначала сохранится в разделе \u00abПрежние главные экраны\u00bb.</string>
+    <string name="backup_restoring">Восстановление\u2026</string>
+    <string name="backup_too_new">Эта резервная копия создана в более новой версии лаунчера. Сначала обновите лаунчер.</string>
+    <string name="backup_missing_apps_description">На их месте останется серая иконка. Нажмите на неё, чтобы установить приложение.</string>
+    <plurals name="backup_missing_apps">
+        <item quantity="one">%d приложения нет на этом телефоне</item>
+        <item quantity="few">%d приложений нет на этом телефоне</item>
+        <item quantity="many">%d приложений нет на этом телефоне</item>
+        <item quantity="other">%d приложения нет на этом телефоне</item>
+    </plurals>
+    <plurals name="backup_pages">
+        <item quantity="one">%d страница</item>
+        <item quantity="few">%d страницы</item>
+        <item quantity="many">%d страниц</item>
+        <item quantity="other">%d страницы</item>
+    </plurals>
+    <plurals name="backup_apps">
+        <item quantity="one">%d приложение</item>
+        <item quantity="few">%d приложения</item>
+        <item quantity="many">%d приложений</item>
+        <item quantity="other">%d приложения</item>
+    </plurals>
+    <plurals name="backup_folders">
+        <item quantity="one">%d папка</item>
+        <item quantity="few">%d папки</item>
+        <item quantity="many">%d папок</item>
+        <item quantity="other">%d папки</item>
+    </plurals>
+    <plurals name="backup_widgets">
+        <item quantity="one">%d виджет</item>
+        <item quantity="few">%d виджета</item>
+        <item quantity="many">%d виджетов</item>
+        <item quantity="other">%d виджета</item>
+    </plurals>
+    <plurals name="widget_stack_missing">
+        <item quantity="one">Не хватает %d виджета из резервной копии</item>
+        <item quantity="few">Не хватает %d виджетов из резервной копии</item>
+        <item quantity="many">Не хватает %d виджетов из резервной копии</item>
+        <item quantity="other">Не хватает %d виджета из резервной копии</item>
+    </plurals>
+    <string name="widget_stack_missing_description">Android спросит вас, прежде чем лаунчер сможет их добавить.</string>
+    <string name="widget_stack_missing_add">Добавить</string>
+    <string name="scheduled_backup_heading">Автоматическое резервное копирование</string>
+    <string name="scheduled_backup_label">Сохранять копии в папку</string>
+    <string name="scheduled_backup_description">Сохраняет всё само, чтобы у вас всегда была свежая резервная копия</string>
+    <string name="scheduled_backup_off">Отключено</string>
+    <string name="scheduled_backup_daily">Каждый день</string>
+    <string name="scheduled_backup_weekly">Каждую неделю</string>
+    <string name="scheduled_backup_folder">Папка</string>
+    <string name="scheduled_backup_no_folder">Нажмите, чтобы выбрать, куда сохранять резервные копии</string>
+    <string name="scheduled_backup_folder_lost">Лаунчер больше не может использовать эту папку. Нажмите, чтобы выбрать её снова.</string>
+    <string name="scheduled_backup_now">Создать копию сейчас</string>
+    <string name="scheduled_backup_running">Создание копии\u2026</string>
+    <string name="scheduled_backup_last">Последняя резервная копия: %1$s. Хранятся 5 последних.</string>
+    <string name="scheduled_backup_never">Резервных копий пока нет. Хранятся 5 последних.</string>
+    <string name="scheduled_backup_failed">Не удалось сохранить резервную копию</string>
+
+    <!-- Modes -->
+    <string name="modes_label">Режимы</string>
+    <string name="modes_summary">Разные главные экраны для работы, дома, автомобиля и не только</string>
+    <string name="modes_description">У каждого режима свои иконки, виджеты, папки и док-панель. Если подходят сразу несколько, используется первый в списке. Перетащите, чтобы изменить порядок.</string>
+    <string name="modes_edit">Настроить режимы</string>
+    <string name="mode_first_name">Обычный</string>
+    <string name="mode_add">Добавить режим</string>
+    <string name="mode_add_copy">Скопировать этот главный экран</string>
+    <string name="mode_add_empty">Только док-панель</string>
+    <string name="mode_name">Название</string>
+    <string name="mode_in_use">Используется сейчас</string>
+    <string name="mode_by_hand">Вы включаете его сами</string>
+    <string name="mode_use_now">Включить этот режим сейчас</string>
+    <string name="mode_wallpaper">Обои</string>
+    <string name="mode_wallpaper_description">Ваши обычные обои. Нажмите, чтобы выбрать изображение для этого режима.</string>
+    <string name="mode_wallpaper_description_needed">У другого режима своё изображение. Выберите изображение и здесь, иначе то останется при переходе в этот режим.</string>
+    <string name="mode_wallpaper_set">У этого режима своё изображение. Нажмите, чтобы изменить его.</string>
+    <string name="mode_wallpaper_set_needs_others">У этого режима своё изображение. Выберите изображения и для других режимов, иначе оно останется при выходе из этого режима.</string>
+    <string name="mode_wallpaper_failed">Не удалось использовать это изображение</string>
+    <string name="mode_automatic">Включать автоматически</string>
+    <string name="mode_automatic_description">Достаточно одного условия. Лаунчер проверяет их, когда вы смотрите на главный экран, и возвращается к прежнему режиму, когда ни одно больше не подходит.</string>
+    <string name="mode_time">В заданное время</string>
+    <string name="mode_time_description">Например, в рабочие дни с 9:00 до 17:00</string>
+    <string name="mode_time_start">С</string>
+    <string name="mode_time_end">До</string>
+    <string name="mode_bluetooth">При подключении по Bluetooth</string>
+    <string name="mode_bluetooth_description">Например, к автомобилю или наушникам. Сначала подключите устройство, затем нажмите здесь.</string>
+    <string name="mode_bluetooth_none">Сейчас не подключены ни автомобиль, ни наушники, ни колонка. Подключите устройство и вернитесь.</string>
+    <string name="mode_wifi">В сети Wi-Fi</string>
+    <string name="mode_wifi_description">Нажмите, чтобы использовать текущую сеть. Android запросит доступ к местоположению, потому что только тогда сообщает название сети.</string>
+    <string name="mode_wifi_unknown">Не удалось узнать название сети. Проверьте, что Wi-Fi подключён, а геолокация включена.</string>
+    <string name="mode_wifi_no_permission">Нужен доступ к вашему точному местоположению. Лаунчер использует его только для того, чтобы узнать название сети Wi-Fi.</string>
+    <string name="mode_trigger_remove">Убрать</string>
+    <string name="mode_delete">Удалить этот режим</string>
+    <string name="mode_delete_confirmation">Главный экран режима \u00ab%1$s\u00bb будет потерян.</string>
+    <string name="action_switch_mode">Сменить режим</string>
+
+    <!-- Reach mode -->
+    <string name="action_reach_mode">Сдвинуть главный экран вниз (режим одной руки)</string>
+
+    <!-- Commands in the search -->
+    <string name="commands_label">Команды и перевод единиц</string>
+    <string name="commands_description">Введите \u00abтаймер 10\u00bb, \u00abбудильник 7:30\u00bb, \u00abзвонок мама\u00bb, \u00abсмс мама привет\u00bb, \u00abмаршрут аэропорт\u00bb, \u00abудалить\u00bb или \u00abо приложении\u00bb с названием приложения, режим или \u00ab10 km in mi\u00bb</string>
+    <string name="command_timer">Запустить таймер: %1$s</string>
+    <string name="command_timers">Показать таймеры</string>
+    <string name="command_timers_hint">Или введите время, например \u00abтаймер 10\u00bb</string>
+    <string name="command_alarm">Установить будильник: %1$s</string>
+    <string name="command_alarms">Показать будильники</string>
+    <string name="command_alarms_hint">Или введите время, например \u00abбудильник 7:30\u00bb</string>
+    <string name="command_call">Позвонить: %1$s</string>
+    <string name="command_text">Написать: %1$s</string>
+    <string name="command_contacts_permission">Разрешить доступ к контактам</string>
+    <string name="command_contacts_permission_hint">Включите \u00abЛюди\u00bb в настройках поиска, чтобы использовать здесь имена</string>
+    <string name="command_navigate">Маршрут: %1$s</string>
+    <string name="command_app_info">О приложении: %1$s</string>
+    <string name="command_uninstall">Удалить %1$s</string>
+    <string name="command_mode">Перейти в режим \u00ab%1$s\u00bb</string>
+
+    <!-- App care -->
+    <string name="app_care_label">Забота о приложениях</string>
+    <string name="app_care_summary">Пауза перед некоторыми приложениями и поиск ненужных приложений</string>
+    <string name="speed_bumps_label">Лежачие полицейские</string>
+    <string name="speed_bumps_description">Эти приложения открываются после короткой паузы, которая показывает, сколько вы пользовались ими сегодня. Затем в течение 5 минут они открываются сразу. Приложения, открытые из уведомления, запускаются без паузы.</string>
+    <string name="speed_bumps_apps">Приложения с паузой</string>
+    <string name="speed_bumps_none">Нажмите, чтобы выбрать приложения</string>
+    <plurals name="speed_bumps_count">
+        <item quantity="one">%1$d приложение</item>
+        <item quantity="few">%1$d приложения</item>
+        <item quantity="many">%1$d приложений</item>
+        <item quantity="other">%1$d приложения</item>
+    </plurals>
+    <string name="speed_bumps_pause">Длительность паузы</string>
+    <plurals name="speed_bumps_seconds">
+        <item quantity="one">%1$d секунда</item>
+        <item quantity="few">%1$d секунды</item>
+        <item quantity="many">%1$d секунд</item>
+        <item quantity="other">%1$d секунды</item>
+    </plurals>
+    <string name="speed_bump_title">Открыть %1$s?</string>
+    <string name="speed_bump_text">Сначала сделайте вдох.</string>
+    <string name="speed_bump_not_used">Сегодня вы его ещё не открывали.</string>
+    <plurals name="speed_bump_usage">
+        <item quantity="one">Сегодня вы открыли его %1$d раз, время: %2$s.</item>
+        <item quantity="few">Сегодня вы открыли его %1$d раза, время: %2$s.</item>
+        <item quantity="many">Сегодня вы открыли его %1$d раз, время: %2$s.</item>
+        <item quantity="other">Сегодня вы открыли его %1$d раза, время: %2$s.</item>
+    </plurals>
+    <string name="speed_bump_less_than_minute">меньше минуты</string>
+    <string name="speed_bump_minutes">%1$d мин</string>
+    <string name="speed_bump_hours">%1$d ч %2$d мин</string>
+    <string name="speed_bump_open">Открыть</string>
+    <string name="speed_bump_open_in">Открыть через %1$d</string>
+    <string name="speed_bump_cancel">Не сейчас</string>
+    <string name="app_janitor_label">Уборка приложений</string>
+    <string name="app_janitor_open">Найти приложения для удаления</string>
+    <string name="app_janitor_summary">Приложения, которыми вы давно не пользовались, и самые большие приложения</string>
+    <string name="app_janitor_access">Разрешить доступ к данным об использовании</string>
+    <string name="app_janitor_access_description">Только тогда Android сообщает, когда вы последний раз пользовались приложением и сколько места оно занимает. Данные не покидают ваш телефон.</string>
+    <string name="app_janitor_none">Нет приложений, которые можно удалить.</string>
+    <string name="app_janitor_all_used">Все эти приложения вы использовали или установили за последние %1$d дней.</string>
+    <plurals name="app_janitor_unused">
+        <item quantity="one">%1$d приложение не использовалось %2$d дней. Занимает %3$s.</item>
+        <item quantity="few">%1$d приложения не использовались %2$d дней. Вместе занимают %3$s.</item>
+        <item quantity="many">%1$d приложений не использовались %2$d дней. Вместе занимают %3$s.</item>
+        <item quantity="other">%1$d приложения не использовались %2$d дней. Вместе занимают %3$s.</item>
+    </plurals>
+    <string name="app_janitor_by_use">Дольше всего не использовались</string>
+    <string name="app_janitor_by_size">Самые большие</string>
+    <string name="app_janitor_last_used">Последнее использование: %1$s</string>
+    <string name="app_janitor_never_used">Ни разу не использовалось, насколько помнит Android</string>
+
+    <!-- Add-ons -->
+    <!-- Internet -->
+    <string name="online_label">Интернет</string>
+    <string name="online_summary">Погода, курсы валют, веб-подсказки и новые версии</string>
+    <string name="online_switch">Использовать интернет</string>
+    <string name="online_description">Лаунчер выходит в интернет только ради того, что вы видите здесь. Если это отключено, он никогда не выходит в интернет.</string>
+    <string name="online_needed">Доступ в интернет отключён в настройках лаунчера</string>
+    <string name="online_exchange_rates">Курсы валют</string>
+    <string name="online_exchange_rates_description">Введите в поиске \u00ab45 usd\u00bb или \u00ab45 usd in eur\u00bb. Курсы Европейского центрального банка предоставляет frankfurter.dev.</string>
+    <string name="online_suggestions_description">Поисковая система получает то, что вы вводите в поиске</string>
+    <string name="online_search_engine">Поисковая система</string>
+    <string name="online_loading">Загрузка\u2026</string>
+    <string name="online_no_connection">Нет подключения</string>
+    <string name="updates_label">Новые версии</string>
+    <string name="updates_description">Раз в день проверяет GitHub и показывает уведомление, когда выходит новая версия</string>
+    <!-- %1$s is a version like 1.0.2 -->
+    <string name="updates_ready">Доступна версия Ultimate Launcher %1$s</string>
+    <string name="updates_ready_description">Нажмите, чтобы узнать, что нового, и скачать её</string>
+    <string name="updates_check">Проверить наличие новой версии</string>
+    <string name="updates_checking">Проверка\u2026</string>
+    <string name="updates_none">У вас последняя версия</string>
+    <string name="online_try_again">Нажмите, чтобы повторить</string>
+    <string name="online_old_add_on">Ultimate Online больше не нужен</string>
+    <string name="online_old_add_on_description">Теперь лаунчер делает это сам. Нажмите, чтобы удалить приложение.</string>
+    <string name="add_ons_label">Дополнения</string>
+    <string name="add_ons_description">Включённое дополнение получает всё, что вы вводите в поиске. Включайте только те приложения, которым доверяете.</string>
+
+    <!-- Weather -->
+    <string name="weather_label">Погода</string>
+    <string name="weather_choose_place">Выберите место для погоды</string>
+    <string name="weather_choose_place_description">Тогда она появится и на главном экране</string>
+    <string name="weather_now">%1$s, %2$s</string>
+    <string name="weather_in_place">%1$s: %2$s</string>
+    <string name="weather_high_low">Макс. %1$s, мин. %2$s</string>
+    <string name="weather_feels_like">Ощущается как %1$s</string>
+    <string name="weather_wind_humidity">Ветер %1$s, влажность %2$d%%</string>
+    <string name="weather_sun">Восход %1$s, закат %2$s</string>
+    <string name="weather_updated">Обновлено в %1$s</string>
+    <string name="weather_kmh">%1$d км/ч</string>
+    <string name="weather_mph">%1$d миль/ч</string>
+    <string name="weather_percent">%1$d%%</string>
+    <string name="weather_today">Сегодня</string>
+    <string name="weather_next_hours">Ближайшие часы</string>
+    <string name="weather_next_days">Ближайшие дни</string>
+    <string name="weather_place">Место</string>
+    <string name="weather_use_location">Использовать моё местоположение</string>
+    <string name="weather_use_location_description">Погода следует за вами. Используется только приблизительное местоположение.</string>
+    <string name="weather_my_location">Моё местоположение</string>
+    <string name="weather_location_failed">Местоположение не определено. Проверьте, что геолокация включена, или введите свой город ниже.</string>
+    <string name="weather_location_denied">Без доступа к местоположению введите свой город ниже</string>
+    <string name="weather_town">Город или посёлок</string>
+    <string name="weather_search">Найти</string>
+    <string name="weather_no_places">Место с таким названием не найдено</string>
+    <string name="weather_show_at_home">Показывать на главном экране</string>
+    <string name="weather_show_at_home_description">Под датой в виджете \u00abСамое главное\u00bb</string>
+    <string name="weather_remove_place">Убрать %1$s</string>
+    <string name="weather_use_place">Использовать для погоды: %1$s</string>
+    <string name="weather_use_place_description">Заменяет место, выбранное ранее</string>
+    <string name="weather_source">Погоду предоставляет %1$s. Служба получает координаты места, округлённые примерно до километра.</string>
+    <string name="weather_service">Служба погоды</string>
+    <string name="weather_service_label">Источник погоды</string>
+    <!-- For example: Open-Meteo (free, no key) -->
+    <string name="weather_service_free">%1$s (бесплатно, без ключа)</string>
+    <string name="weather_key">Ваш API-ключ</string>
+    <string name="weather_key_of">Ваш ключ для %1$s</string>
+    <string name="weather_key_missing">Нажмите, чтобы добавить его. До этого погоду предоставляет Open-Meteo.</string>
+    <string name="weather_key_hint">Скопируйте API-ключ из своего аккаунта и вставьте сюда. Новый ключ может заработать через несколько часов.</string>
+    <string name="weather_get_key">Получить ключ</string>
+    <string name="weather_get_key_description">Открывает сайт %1$s</string>
+    <string name="weather_key_private">Ваш ключ остаётся на этом телефоне и отправляется только в %1$s. В резервные копии он не входит.</string>
+    <string name="weather_wrong_key">%1$s не принимает ваш ключ, или это не входит в ваш тариф. Новый ключ может заработать через несколько часов.</string>
+    <string name="weather_limit">Лимит вашего тарифа в %1$s пока исчерпан</string>
+    <string name="weather_unknown_answer">У %1$s сейчас нет погоды для этого места</string>
+    <string name="weather_clear">Ясно</string>
+    <string name="weather_partly_cloudy">Переменная облачность</string>
+    <string name="weather_cloudy">Облачно</string>
+    <string name="weather_fog">Туман</string>
+    <string name="weather_haze">Дымка</string>
+    <string name="weather_drizzle">Морось</string>
+    <string name="weather_rain">Дождь</string>
+    <string name="weather_snow">Снег</string>
+    <string name="weather_thunder">Гроза</string>
+
+    <!-- Crash reports -->
+    <string name="crash_channel">Сбои</string>
+    <string name="crash_title">Лаунчер остановился</string>
+    <string name="crash_text">Нажмите, чтобы поделиться отчётом. Без вас ничего не отправляется.</string>
+    <string name="crash_heading">Последний сбой</string>
+    <string name="crash_description">В отчёте есть версия, модель телефона и место в коде. Он остаётся на вашем телефоне, пока вы им не поделитесь.</string>
+    <string name="crash_report_share">Поделиться отчётом о сбое</string>
+    <string name="crash_report_delete">Удалить отчёт о сбое</string>
+    <string name="trouble_title">Лаунчер не отвечал</string>
+    <string name="trouble_heading">Если что-то пошло не так</string>
+    <string name="trouble_share">Поделиться отчётом о проблеме</string>
+    <string name="trouble_share_description">После зависания или если главный экран не вернулся</string>
+    <string name="trouble_footer">В нём указано, когда и где лаунчер завис или остановился, его версия, модель вашего телефона и выбранное оформление. Ваших приложений, папок и сообщений в нём нет, и без вас ничего не отправляется.</string>
+    <string name="currency_from">%1$s (курс на %2$s)</string>
+
+    <!-- First use -->
+    <string name="ultimate_onboarding_welcome">Добро пожаловать в Ultimate Launcher</string>
+    <string name="ultimate_onboarding_swipe_up">Смахните вверх от нижнего края, чтобы открыть поиск, или из любого другого места, чтобы увидеть все приложения</string>
+    <string name="ultimate_onboarding_settings">Настройте Ultimate Launcher</string>
+    <string name="ultimate_default_launcher_tip">Нажмите, чтобы сделать Ultimate Launcher главным приложением</string>
+
+    <!-- Big icons and folders -->
+    <string name="item_size">Размер</string>
+    <string name="item_size_normal">Обычный</string>
+    <string name="item_size_wide">Широкий</string>
+    <string name="item_size_tall">Высокий</string>
+    <string name="item_size_large">Большой</string>
+    <string name="item_size_no_room">Для этого размера здесь нет места. Сначала освободите место на этой странице.</string>
+    <string name="item_size_shortcuts">Показывать ярлыки</string>
+    <string name="item_size_shortcuts_description">Действия приложения, которые можно нажать прямо на иконке</string>
+
+    <string name="item_size_menu_description">Делает иконку больше</string>
+    <string name="item_size_sheet_description">Сколько места она занимает на главном экране</string>
+
+    <!-- App pairs -->
+    <string name="app_pair_create">Пара приложений</string>
+    <string name="app_pair_menu_description">Объединяет два приложения в одну иконку, которая открывает их на разделённом экране</string>
+    <string name="app_pair_pick">Выберите второе приложение</string>
+    <string name="app_pair_same_app">Выберите другое приложение из личного профиля</string>
+    <string name="app_pair_no_split">Телефон не открыл эти приложения на разделённом экране</string>
+
+    <!-- Folder styles -->
+    <string name="folder_style">Стиль иконки</string>
+    <string name="folder_style_grid">Сетка из 4</string>
+    <string name="folder_style_grid_nine">Сетка из 9</string>
+    <string name="folder_style_hero">Одно большое приложение</string>
+    <string name="folder_style_honeycomb">Соты</string>
+    <string name="folder_style_diamond">Ромб</string>
+    <string name="folder_style_stack">Стопка</string>
+    <string name="folder_style_fan">Веер</string>
+
+    <string name="open_folder_style">Открывать папки как</string>
+    <string name="open_folder_grid">Сетка</string>
+    <string name="open_folder_circle">Круг</string>
+    <string name="open_folder_arc">Дуга для большого пальца</string>
+    <string name="open_folder_edit">Изменить папку</string>
+
+    <!-- Video wallpaper -->
+    <string name="dim_wallpaper">Затемнять обои в тёмном режиме</string>
+    <string name="dim_wallpaper_description">Если телефон уже это делает, отключите одно из двух</string>
+    <string name="soft_wallpaper">Размытые обои</string>
+    <string name="soft_wallpaper_description">Делает обои главного экрана мягче, чтобы иконки и тексты выделялись</string>
+    <string name="soft_wallpaper_strength">Размытие</string>
+    <string name="soft_wallpaper_strength_description">Насколько мягкими станут обои</string>
+    <string name="soft_wallpaper_access">Лаунчер пока не видит ваши обои</string>
+    <string name="soft_wallpaper_access_description">Поэтому он не может их размыть. Android показывает обои только приложениям с доступом ко всем файлам.</string>
+    <string name="soft_wallpaper_live">Android не показывает живые обои другим приложениям, поэтому ваши нельзя размыть. С изображением это работает.</string>
+    <string name="video_wallpaper_label">Видеообои</string>
+    <string name="video_wallpaper_modes">Режим со своим изображением заменяет видео. Когда режим закончится, вы увидите первый кадр видео. Нажмите \u00abУстановить как обои\u00bb, чтобы видео снова воспроизводилось.</string>
+    <string name="video_wallpaper_choose">Выбрать видео</string>
+    <string name="video_wallpaper_choose_other">Выбрать другое видео</string>
+    <string name="video_wallpaper_copying">Копирование видео\u2026</string>
+    <string name="video_wallpaper_set">Установить как обои</string>
+    <string name="video_wallpaper_in_use">Используются. Выберите другие обои, чтобы отключить их.</string>
+    <string name="video_wallpaper_play">Воспроизведение</string>
+    <string name="video_wallpaper_loop">Снова и снова</string>
+    <string name="video_wallpaper_once">Один раз при каждом появлении главного экрана</string>
+    <string name="video_wallpaper_save_power">Останавливать в режиме энергосбережения</string>
+    <string name="video_wallpaper_save_power_description">Показывает неподвижное изображение, пока включён режим энергосбережения</string>
+    <string name="video_wallpaper_not_playable">Это видео нельзя воспроизвести</string>
+    <string name="video_wallpaper_no_space">Недостаточно свободного места для этого видео</string>
+    <string name="video_wallpaper_not_supported">Ваш телефон не поддерживает живые обои</string>
+
+    <!-- Glass -->
+    <string name="glass_label">Стекло</string>
+    <string name="glass_none">Без стекла</string>
+    <string name="glass_clear">Прозрачное</string>
+    <string name="glass_frosted">Матовое стекло</string>
+    <string name="glass_liquid">Жидкое стекло</string>
+    <string name="glass_tone">Светлое или тёмное</string>
+    <string name="glass_tone_auto">Как в теме</string>
+    <string name="glass_tone_light">Светлое</string>
+    <string name="glass_tone_dark">Тёмное</string>
+    <string name="glass_transparency">Прозрачность</string>
+    <string name="glass_replaces_background">Убрать собственный фон виджетов</string>
+    <string name="glass_replaces_background_description">Иначе стекло будет за ним</string>
+    <string name="glass_access">Стекло пока не видит ваши обои</string>
+    <string name="glass_access_description">Поэтому оно не может их размыть или исказить. Android показывает обои только приложениям с доступом ко всем файлам.</string>
+    <string name="glass_access_allow">Разрешить</string>
+    <string name="glass_access_question">Показать стеклу ваши обои?</string>
+    <string name="glass_access_steps">Android показывает обои только приложениям с доступом ко всем файлам. Без него это стекло не может размыть или исказить ваши обои.\n\nВключите переключатель для %1$s на следующем экране и вернитесь.</string>
+    <string name="glass_live_wallpaper">Android не показывает живые обои другим приложениям, поэтому стекло не может размыть или исказить ваши. С изображением это работает.</string>
+    <string name="glass_color">Цвет</string>
+    <string name="glass_color_description">Цвет, который получит всё, что есть здесь</string>
+    <string name="glass_more">Другие места</string>
+    <string name="glass_dock_description">За иконками внизу</string>
+    <string name="glass_search_description">В док-панели</string>
+    <string name="glass_drawer_description">За списком всех приложений</string>
+    <string name="glass_menus_description">Когда вы удерживаете иконку или обои</string>
+    <string name="glass_side_dock_description">С формой \u00abПлавающая\u00bb</string>
+    <string name="same_look_title">Единое оформление</string>
+    <string name="same_look">Единое оформление везде</string>
+    <string name="same_look_description">Сразу для виджетов, папок, док-панели, меню приложений и всплывающих меню</string>
+    <string name="same_look_footer">Отключите, и всё снова будет выглядеть как раньше.</string>
+    <string name="same_look_is_on">Вы выбрали единое оформление для всего. Нажмите, чтобы изменить его.</string>
+    <string name="same_look_short">Везде одинаково</string>
+    <string name="everywhere_color">Цвет для всего</string>
+    <string name="widget_color">Цвет виджетов</string>
+    <string name="app_drawer_color_description">За списком всех приложений</string>
+    <string name="glass_widgets">Виджеты со стеклом</string>
+    <string name="glass_widgets_description">Можно также удерживать виджет на главном экране и нажать \u00abОтключить стекло\u00bb. Некоторые виджеты рисуются как одно изображение, поэтому их фон нельзя убрать. Без стекла они выглядят лучше.</string>
+    <string name="glass_widget_turn_on">Включить стекло</string>
+    <string name="glass_widget_turn_off">Отключить стекло</string>
+
+    <string name="search_bar_like_dock">Как у док-панели</string>
+    <string name="search_bar_glass">Стекло для панели поиска</string>
+
+    <!-- Dock styles -->
+    <string name="dock_style">Оформление</string>
+    <string name="dock_style_color">Один цвет</string>
+    <string name="dock_style_glass">Стекло</string>
+    <string name="dock_style_mint">Мята</string>
+    <string name="dock_style_blush">Румянец</string>
+    <string name="dock_style_sunset">Закат</string>
+    <string name="dock_style_night">Ночь</string>
+    <string name="dock_style_metal">Металл</string>
+    <string name="dock_style_theme">Цвета темы</string>
+    <string name="dock_style_shelf">Полка</string>
+    <string name="dock_style_picture">Своё изображение</string>
+    <string name="dock_shadow">Тень</string>
+    <string name="side_dock_label">Динамическая панель</string>
+    <string name="side_dock_switch">Использовать динамическую панель</string>
+    <string name="side_dock_description">Смахните от бокового края экрана, чтобы открыть панель с приложениями по вашему выбору</string>
+    <string name="side_dock_on">Включена</string>
+    <string name="side_dock_off">Отключена</string>
+    <string name="side_dock_open">Открыть динамическую панель</string>
+    <string name="side_dock_edit">Выбрать, что есть в динамической панели</string>
+    <string name="side_dock_removed">%1$s больше нет в динамической панели</string>
+    <string name="side_dock_contents">В панели</string>
+    <string name="side_dock_contents_description">В открытой панели удерживайте иконку, чтобы переместить её, или вытащите её наружу, чтобы убрать.</string>
+    <string name="side_dock_choose_apps">Выбрать приложения</string>
+    <string name="side_dock_add_action">Добавить что-то ещё</string>
+    <string name="side_dock_add_action_description">Например, сайт, новый чат в приложении, виджет или фонарик</string>
+    <string name="side_dock_place">Место</string>
+    <string name="side_dock_edge">Сторона экрана</string>
+    <string name="side_dock_left">Слева</string>
+    <string name="side_dock_right">Справа</string>
+    <string name="side_dock_height">Расстояние сверху</string>
+    <string name="side_dock_handle">Показывать полоску у края</string>
+    <string name="side_dock_handle_description">Удерживайте полоску, чтобы переместить её. Без неё смахивать нужно в том же месте.</string>
+    <string name="side_dock_handle_length">Длина полоски</string>
+    <string name="side_dock_handle_transparency">Прозрачность полоски</string>
+    <string name="side_dock_shape">Форма</string>
+    <string name="side_dock_shape_edge">Вырастает из края</string>
+    <string name="side_dock_shape_floating">Плавающая</string>
+    <string name="side_dock_everywhere">И в других приложениях</string>
+    <string name="side_dock_everywhere_description">Открывает панель из любого приложения, а не только с главного экрана</string>
+    <string name="side_dock_everywhere_purpose">открывать панель из других приложений</string>
+    <string name="side_dock_color">Цвет динамической панели</string>
+    <string name="side_dock_icon_size">Размер иконок</string>
+    <string name="side_dock_columns">Столбцы</string>
+    <string name="action_side_dock">Открыть динамическую панель</string>
+    <string name="calendar_day">Сегодняшняя дата на календарях</string>
+    <string name="calendar_day_description">И для календарей, иконка которых всегда показывает один и тот же день</string>
+    <string name="dock_suggestions">Рекомендуемые приложения в док-панели</string>
+    <string name="suggestions_places">Где они видны</string>
+    <string name="suggestions_in_drawer">Ряд над всеми остальными приложениями</string>
+    <string name="suggestions_in_search">Ряд под недавними приложениями</string>
+    <string name="suggestions_clues">На чём они основаны</string>
+    <string name="suggestions_private">Всё, что удалось узнать, остаётся на вашем телефоне. В резервных копиях этого тоже нет.</string>
+    <string name="suggest_by_time">Время и день</string>
+    <string name="suggest_by_time_description">Что вы открываете в это время суток, в этот день недели или в выходные</string>
+    <string name="suggest_by_sound">Наушники и колонки</string>
+    <string name="suggest_by_sound_description">Что вы открываете, пока они подключены</string>
+    <string name="suggest_by_power">Зарядка</string>
+    <string name="suggest_by_power_description">Что вы открываете, пока телефон заряжается</string>
+    <string name="suggest_by_order">Предыдущее приложение</string>
+    <string name="suggest_by_order_description">Что вы обычно открываете сразу после последнего приложения</string>
+    <string name="suggestions_usage_description">Учитывает и приложения, которые вы открываете из уведомлений, недавних приложений или других приложений</string>
+    <string name="suggestions_forget">Начать заново</string>
+    <string name="suggestions_forget_description">Забывает, когда и как часто вы открывали приложения</string>
+    <string name="suggestions_forget_question">Рекомендациям понадобится несколько дней, чтобы снова стать точными.</string>
+    <string name="suggestions_now">Прямо сейчас</string>
+    <string name="suggestions_never">Никогда не рекомендовать %1$s</string>
+    <string name="suggestion_source_own">Ultimate Launcher</string>
+    <string name="suggestion_often">Вы часто его открываете</string>
+    <string name="suggestion_time">Часто в это время</string>
+    <!-- The day is a weekday, like Monday -->
+    <string name="suggestion_day">Часто в этот день: %1$s</string>
+    <string name="suggestion_weekend">Часто в выходные</string>
+    <string name="suggestion_power">Часто во время зарядки</string>
+    <string name="suggestion_after">Часто после %1$s</string>
+    <string name="suggestion_new">Новое на вашем телефоне</string>
+    <string name="suggestion_headphones">С наушниками</string>
+    <!-- The name of headphones or speakers -->
+    <string name="suggestion_sound">Подключено: %1$s</string>
+    <string name="suggested_apps_widget">Рекомендуемые приложения</string>
+    <string name="suggested_apps_widget_description">Приложения, которые могут понадобиться вам дальше, в один или несколько рядов</string>
+    <string name="suggested_apps_off">Рекомендации отключены. Нажмите, чтобы включить их.</string>
+    <string name="dock_suggestions_description">Заполняет пустые места приложениями, которыми вы часто пользуетесь</string>
+    <string name="dock_folders">Создавать папки, перетаскивая приложения друг на друга</string>
+    <string name="dock_folders_description">Если это отключено, другие приложения в док-панели всегда расступаются</string>
+    <string name="dock_choose_picture">Выбрать изображение</string>
+    <string name="dock_picture_failed">Не удаётся прочитать это изображение</string>
+
+    <!-- Locked apps -->
+    <string name="app_lock_label">Заблокированные приложения</string>
+    <string name="app_lock_description">Эти приложения запрашивают отпечаток пальца, лицо или PIN-код, когда вы открываете их из лаунчера. Из уведомлений и обзора недавних приложений они по-прежнему открываются сразу.</string>
+    <string name="app_lock_app">Заблокировать приложение</string>
+    <string name="app_lock_app_description">Запрашивать отпечаток пальца, лицо или PIN-код перед открытием</string>
+    <string name="app_lock_hidden">Блокировать и скрытые приложения</string>
+    <string name="app_lock_hidden_description">Запрашивает их и перед показом списка скрытых приложений</string>
+    <string name="app_lock_every_time">Спрашивать каждый раз</string>
+    <string name="app_lock_every_time_description">Иначе разблокированное приложение остаётся доступным, пока экран не выключится</string>
+    <string name="app_lock_open">Открыть %1$s</string>
+    <string name="app_lock_settings">Заблокированные и скрытые приложения</string>
+    <string name="app_lock_unlock">Разблокировать</string>
+    <string name="app_lock_no_screen_lock">На телефоне не настроена блокировка экрана</string>
+    <string name="app_lock_no_screen_lock_description">Сначала задайте PIN-код, графический ключ или пароль. Без этого заблокированные приложения открываются как все остальные.</string>
+
+    <!-- Gestures with three to five fingers -->
+    <string name="multi_finger_label">Жесты 3\u20135 пальцами</string>
+    <string name="multi_finger_switch">Использовать от 3 до 5 пальцев</string>
+    <string name="multi_finger_description">Эти жесты работают везде на главном экране, в том числе поверх иконок и виджетов.</string>
+    <string name="multi_finger_off">Отключено</string>
+    <string name="multi_finger_on">Включено</string>
+    <string name="multi_finger_3">Три пальца</string>
+    <string name="multi_finger_4">Четыре пальца</string>
+    <string name="multi_finger_5">Пять пальцев</string>
+    <string name="gesture_bottom_edge_swipe">Смахнуть вверх от нижнего края</string>
+    <string name="multi_finger_swipe_up">Смахнуть вверх</string>
+    <string name="multi_finger_swipe_down">Смахнуть вниз</string>
+    <string name="multi_finger_swipe_left">Смахнуть влево</string>
+    <string name="multi_finger_swipe_right">Смахнуть вправо</string>
+    <string name="multi_finger_tap">Нажать</string>
+    <string name="multi_finger_double_tap">Нажать дважды</string>
+    <string name="multi_finger_touch">Касание</string>
+    <string name="gesture_sensitivity">Чувствительность</string>
+    <string name="gesture_sensitivity_low">Низкая, длинные движения</string>
+    <string name="gesture_sensitivity_normal">Обычная</string>
+    <string name="gesture_sensitivity_high">Высокая, короткие движения</string>
+    <string name="gesture_vibration">Вибрация</string>
+
+    <!-- Actions for gestures -->
+    <string name="action_group_apps">Приложения</string>
+    <string name="action_group_phone">Телефон</string>
+    <string name="action_group_sound">Звук и музыка</string>
+    <string name="action_shortcut">Открыть что-то в приложении</string>
+    <string name="action_shortcut_description">Например, новый чат или новую заметку</string>
+    <string name="action_shortcut_named">%1$s: %2$s</string>
+    <string name="action_website">Открыть сайт</string>
+    <string name="action_left_page">Открыть страницу слева</string>
+    <string name="action_wallpaper">Показать только обои</string>
+    <string name="action_previous_app">Открыть предыдущее приложение</string>
+    <string name="action_previous_app_none">Предыдущего приложения пока нет</string>
+    <string name="action_internet">Показать Wi-Fi и мобильный интернет</string>
+    <string name="action_vibrate">Переключить звонок и вибрацию</string>
+    <string name="action_vibrate_on">Теперь телефон вибрирует</string>
+    <string name="action_vibrate_off">Теперь телефон звонит</string>
+    <string name="action_vibrate_blocked">Это невозможно, пока включён режим \u00abНе беспокоить\u00bb</string>
+    <string name="action_previous_track">Предыдущая песня</string>
+    <string name="gestures_one_finger">Один палец</string>
+    <string name="gestures_two_fingers">Два пальца</string>
+    <string name="gestures_buttons">Кнопки</string>
+    <string name="gestures_touch">Касание</string>
+    <string name="swipe_sensitivity">Чувствительность смахивания</string>
+    <string name="icon_swipes">Смахивания на этой иконке</string>
+    <string name="folder_swipe_opens">Открыть папку</string>
+    <string name="action_screenshot">Сделать скриншот</string>
+    <string name="action_screenshot_hint">сделать скриншот</string>
+    <string name="action_volume">Показать регулятор громкости</string>
+    <string name="action_brightness">Яркость</string>
+    <string name="action_brightness_automatic">Автоматическая яркость</string>
+    <string name="action_brightness_permission">Чтобы менять яркость, разрешите Ultimate Launcher изменять системные настройки. Нажмите \u00abОткрыть настройки\u00bb и включите переключатель.</string>
+    <string name="action_flashlight">Включить или выключить фонарик</string>
+    <string name="action_flashlight_busy">Камера используется, поэтому фонарик нельзя включить</string>
+    <string name="action_play_pause">Включить музыку или поставить на паузу</string>
+    <string name="action_next_track">Следующая песня</string>
+    <string name="action_power_menu">Открыть меню кнопки питания</string>
+    <string name="action_power_menu_hint">открыть меню кнопки питания</string>
+    <string name="action_not_supported">Этот телефон не поддерживает это действие</string>
+
+    <!-- Page manager -->
+    <string name="pages_label">Страницы</string>
+    <string name="pages_open">Менеджер страниц</string>
+    <string name="page_strip_tip">Нажмите на страницу, чтобы открыть её, или удерживайте и перетащите в другое место. Домик отмечает главную страницу.</string>
+    <string name="pages_hint">Удерживайте страницу, чтобы переместить её</string>
+    <string name="pages_done">Готово</string>
+    <string name="pages_add">Добавить страницу</string>
+    <string name="pages_number">Страница %1$d</string>
+    <string name="pages_number_home">Страница %1$d, главная</string>
+    <string name="pages_is_home">Главная страница</string>
+    <string name="pages_make_home">Сделать главной страницей</string>
+    <string name="pages_hide">Скрыть страницу</string>
+    <string name="pages_show">Снова показать страницу</string>
+    <string name="pages_delete">Удалить страницу</string>
+    <string name="pages_deleted">Страница удалена</string>
+    <string name="pages_move_back">Переместить вперёд</string>
+    <string name="pages_move_forward">Переместить назад</string>
+    <string name="pages_hidden">Скрытые страницы</string>
+    <string name="pages_hidden_description">Нажмите на страницу, чтобы снова показать её. Её иконки и виджеты сохраняются.</string>
+    <string name="pages_at_a_glance">На этой странице находится \u00abСамое главное\u00bb. Сначала отключите этот виджет, чтобы скрыть или удалить страницу.</string>
+    <string name="pages_last">На главном экране должна быть хотя бы одна страница</string>
+
+    <!-- About -->
+    <string name="whats_new_label">Что нового в этой версии</string>
+    <string name="whats_new_earlier">Показать прежние изменения</string>
+    <!-- The first line is the title. -->
+    <string-array name="whats_new">
+        <item>Лаунчер говорит ещё на четырнадцати языках\nНемецкий, итальянский, французский, португальский, нидерландский, испанский, русский, норвежский, китайский, японский, корейский, индонезийский, хинди и бенгальский. Он использует язык телефона. Начиная с Android 13 можно выбрать другой язык только для лаунчера: в настройках, раздел \u00abЯзык\u00bb. Если какой-то текст звучит странно, сообщите об этом на GitHub.</item>
+        <item>Вводите команды на своём языке\nПоиск понимает \u00abтаймер 10\u00bb, \u00abбудильник 7:30\u00bb или \u00abзвонок мама\u00bb, а также время вроде \u00ab8 вечера\u00bb. Команды на английском по-прежнему работают.</item>
+        <item>Папки в папках\nПоложите одну папку в другую: перетащите её туда и немного подержите или удерживайте её и нажмите \u00abПереместить в папку\u00bb. Она открывается на том же месте, а \u00abНазад\u00bb возвращает к внешней папке. Включается в разделе \u00abПапки\u00bb.</item>
+        <item>Тёмные иконки\nИконки могут получить чёрный фон и остаться узнаваемыми: символы сохраняют свои цвета, а белые получают цвет, который был за ними. Они меняются вместе с тёмным режимом или всегда остаются тёмными. Это в разделе \u00abИконки\u00bb.</item>
+        <item>Скрытие панели навигации\nПолоска или кнопки внизу теперь могут исчезать с главного экрана, а док-панель занимает их место. Смахните вверх от нижнего края, чтобы ненадолго вернуть их. Это в разделе \u00abГлавный экран\u00bb.</item>
+        <item>Больше места для док-панели\nЕё фон теперь может доходить до краёв экрана, а у иконок есть собственный отступ по бокам. Отступ по бокам главного экрана больше не меняет меню приложений: у него свой.</item>
+        <item>Фон док-панели легче найти\nЕго переключатель теперь всегда на странице \u00abДок-панель\u00bb, даже когда всё оформлено одинаково, и отключить фон можно там же.</item>
+        <item>Наборы иконок с маленькими символами\nНекоторые наборы иконок, например Monocons, оставляют много места вокруг символов, поэтому они казались меньше других иконок. Теперь лаунчер это замечает и увеличивает их. Новый ползунок под наборами иконок меняет размер ещё точнее.</item>
+        <item>Smartspacer подходит к любой сетке\nНа главных экранах с большим числом рядов его текст обрезался в начале.</item>
+        <item>Вы узнаёте о новых версиях\nРаз в день лаунчер спрашивает у GitHub, есть ли новая версия, и показывает уведомление, которое открывает загрузку. Можно проверить и самостоятельно в разделе \u00abО программе\u00bb или отключить это в разделе \u00abИнтернет\u00bb.</item>
+        <item>Discover открывается с вашим эффектом прокрутки\nКогда вы смахиваете к Google Discover, главный экран теперь движется за пальцем, как любая другая страница, с эффектом прокрутки, выбранным в разделе \u00abГлавный экран\u00bb, и следующая страница появляется так же. Затем поверх неё открывается Google. Страница сведений делает то же самое, в том числе на обратном пути.</item>
+        <item>Версия 1.0\nПервая полная версия. Спасибо всем, кто пробовал лаунчер на пути к ней!</item>
+        <item>Руководство в настройках\nКороткие шаги обо всём, что умеет лаунчер, от первого смахивания до перехода на новый телефон, и помощь, если Android блокирует разрешение. В каждом пункте есть кнопка к нужным настройкам, и поиск по настройкам тоже их находит.</item>
+        <item>Резервные копии показывают главную страницу\nНа изображении резервной копии и прежнего главного экрана теперь видна страница, которую открывает кнопка \u00abДомой\u00bb, даже если вы изменили порядок страниц.</item>
+        <item>Названия больших папок вернулись\nС версии 0.25.0 у широкой, высокой или большой папки не было названия, и оно не возвращалось даже при обычном размере. Пары приложений теряли свои названия после поворота телефона.</item>
+        <item>Недостающие приложения легко заметить\nПосле восстановления резервной копии место приложения, которого нет на телефоне, было почти невидимым и без названия. Теперь там серая иконка с названием и маленьким знаком загрузки, в том числе с тематическими иконками. Нажмите на неё, чтобы установить приложение или убрать иконку. Страница восстановления называет эти приложения ещё до начала.</item>
+        <item>\u00abВернуть как было\u00bb теперь безопасно\nПовторное нажатие во время работы могло закрыть лаунчер и потерять обои экрана блокировки. Теперь видно, что идёт работа, а темы ждут друг друга. Экран блокировки возвращается, и если сначала вы попробовали тему без обоев.</item>
+        <item>Много тем подряд\nКаждая новая тема оставляла в памяти старый главный экран, поэтому лаунчеру требовалось всё больше памяти, и он мог зависнуть. Теперь старые исчезают сразу. Кроме того, тема ждёт смены обоев всего несколько секунд, а не до полуминуты, и главный экран перезапускается один раз, а не до пяти. Если лаунчер всё же зависнет, \u00abПоделиться отчётом о проблеме\u00bb в разделе проверки покажет, где именно.</item>
+        <item>Удобно в горизонтальном режиме\nКогда вы держите телефон горизонтально, названия приложений, папок и пар приложений теперь видны рядом с иконками, а не пропадают. Меню приложений показывает больше приложений в ряду на всю ширину, а изменение страниц занимает весь экран. Включите это в пункте \u00abГоризонтальный режим\u00bb в настройках главного экрана.</item>
+        <item>Настройки из двух частей\nНа планшете, раскрытом складном телефоне или при горизонтальном положении все разделы остаются слева, а открытая страница находится справа.</item>
+        <item>Рабочие приложения, как удобно вам\nДержите их на отдельной вкладке или среди остальных приложений. Жест, динамическая панель или режим могут приостановить их и вернуть, а в каждом списке настроек у них есть маленький портфель.</item>
+        <item>Понятнее страница приостановленных рабочих приложений\nТеперь она выглядит как ваше меню приложений, а её кнопка больше не прячется за панелью поиска.</item>
+        <item>Легко видеть и управлять\nНовая страница настроек для всех, кому хочется проще: сразу везде крупные иконки и названия, полужирные названия, сплошной фон вместо стекла и кнопки поиска и меню приложений рядом с точками страниц.</item>
+        <item>Меньше движения\nСтраницы, папки, меню, меню приложений и приложения плавно появляются и исчезают, а не летают, прыгают и увеличиваются. Включается в разделе \u00abЛегко видеть и управлять\u00bb.</item>
+        <item>Цвета темы для всего\nВиджеты, папки, меню, меню приложений, динамическая панель и панель поиска теперь могут быть в цветах вашей темы, как раньше могла док-панель. Случайные темы и темы из ваших обоев тоже это используют, а ещё появились два новых главных экрана: \u00abЦветные карточки\u00bb и \u00abЦвет повсюду\u00bb.</item>
+        <item>Ваши тесты скорости\nПроверка показывает 10 последних тестов и то, что было включено во время каждого. Можно удалить отдельные тесты или все сразу.</item>
+        <item>Удобнее с программами чтения с экрана и крупным текстом\nПоиск, меню приложений и динамическая панель открываются без смахивания, в предпросмотре больше не озвучиваются иконки, которые нельзя нажать, а меню и настройки вмещают очень крупный текст.</item>
+        <item>Проверка: насколько быстр ваш лаунчер?\nНовая страница в конце настроек показывает, сколько времени лаунчер запускается, сколько памяти использует и сколько работает. Тест скорости сам двигает страницы, меню приложений и папку и сообщает, насколько плавно это было, чтобы вы могли сравнить с другими настройками. Ниже видно, что из включённого требует больше всего ресурсов.</item>
+        <item>Быстрый запуск\nТеперь Android подготавливает нужные части лаунчера при установке, а ваши иконки появляются раньше всего, что может подождать.</item>
+        <item>Намного меньше разрешений\nИз списка исчезли 30 разрешений, которые Android никогда не даёт обычному приложению. Ничему из того, чем вы пользуетесь, они не были нужны.</item>
+        <item>Шесть готовых шаблонов для начала\n\u00abБыстрая настройка\u00bb вверху настроек сразу меняет сетку, док-панель, меню приложений, жесты и оформление: \u00abКлассика\u00bb, \u00abБок о бок\u00bb, \u00abЖидкое стекло\u00bb, \u00abМинимализм\u00bb, \u00abВсё под рукой\u00bb или \u00abКрупно и просто\u00bb. Вы сами решаете, что из этого можно менять. Приложения, папки и виджеты остаются, а одно нажатие возвращает прежний главный экран.</item>
+        <item>Мастер настройки для новых пользователей\nТе, кто устанавливает лаунчер, теперь получают помощь на первых шагах: перенести резервную копию из этого или другого лаунчера, выбрать шаблон, разрешить нужное и узнать самые важные движения. Открыть его снова можно в разделе \u00abБыстрая настройка\u00bb.</item>
+        <item>Новая сетка сохраняет всё на местах\nКогда вы меняете число рядов и столбцов, всё, что помещается, остаётся на месте, а виджеты сохраняют размер, если хватает места. Приложения и виджеты, которые не помещаются в уменьшенную док-панель, переходят на главный экран, а не исчезают. При большом числе столбцов иконки больше не касаются друг друга.</item>
+        <item>Своё меню для иконок\nВыберите, что вы видите, когда удерживаете иконку, и в каком порядке. Есть и новые пункты: сменить иконку, скрыть приложение, заблокировать его, добавить в динамическую панель и поделиться им. Это в настройках, в разделе \u00abВсплывающие меню\u00bb.</item>
+        <item>Всё о приложении на одном листе\nУдерживайте иконку и нажмите \u00abНастроить\u00bb: название, иконка, блокировка, смахивания, папка, рекомендации и пауза перед открытием собраны в одном месте. У папки есть свой лист с её оформлением, и изменения видны сразу.</item>
+        <item>Темы в меню главного экрана\nУдерживайте пустое место и нажмите \u00abТемы\u00bb, чтобы изменить всё оформление. Настройки теперь показывают, что делает каждый пункт этого меню, и пункты можно перетаскивать на нужное место.</item>
+        <item>Отмена при скрытии приложения\nЕсли вы скрыли приложение через его меню, его можно сразу вернуть одним нажатием.</item>
+        <item>Перемещайте страницы с помощью маленьких изображений\nВключите \u00abИзменить главный экран\u00bb в настройках меню главного экрана. Тогда под страницами будут видны их маленькие изображения. Нажмите на изображение, чтобы открыть страницу, или удерживайте и перетащите в другое место. Домик отмечает главную страницу.</item>
+        <item>Подсказки в цветах вашей темы\nНебольшие подсказки на главном экране, например об изменении размера виджетов, теперь подходят к вашей теме и хорошо читаются в светлом и тёмном вариантах.</item>
+        <item>Рекомендации, которые знают, когда нужно приложение\nРекомендуемые приложения теперь учитывают время и день, наушники, зарядку телефона и предыдущее открытое приложение. Настройки в разделе \u00abРекомендации\u00bb показывают лучшие на этот момент и почему они там, и каждый признак можно отключить. Всё это остаётся на вашем телефоне.</item>
+        <item>Новый виджет: рекомендуемые приложения\nРазместите на главном экране приложения, которые могут понадобиться дальше, в один ряд или сколько угодно. Они выглядят как остальные иконки, а приложения, которые уже есть на этой странице или в док-панели, не повторяются.</item>
+        <item>Рекомендации в поиске\nПод недавними приложениями в поиске теперь есть ряд приложений для этого момента. Когда вы подключаете наушники, он показывает, что вы с ними открываете.</item>
+        <item>Размытые обои\nСделайте обои за иконками мягче, немного или сильно. Теперь это быстрее, и размытие следует за обоями, когда вы листаете страницы. Это в настройках, в разделе \u00abГлавный экран\u00bb.</item>
+        <item>\u00abСамое главное\u00bb в пяти стилях\nДве строки, одна строка, крупные часы, крупный день или крупная погода. Выберите стиль в настройках, в разделе \u00abСамое главное\u00bb. Случайные темы тоже выбирают стиль, а у некоторых готовых тем есть свой.</item>
+        <item>Больше полезного с одного взгляда\nДождь и снег до их начала, следующий будильник и следующая встреча, если включить \u00abСобытия календаря\u00bb. У песни, которая сейчас играет, теперь есть кнопки паузы и перехода дальше. Сначала показано то, что случится в ближайший час, а остальное видно при смахивании.</item>
+        <item>\u00abСамое главное\u00bb больше не мешает листать страницы\nКогда в виджете больше нечего смотреть, смахивание на нём листает страницу главного экрана, как и в любом другом месте. \u00abНажмите для настройки\u00bb исчезает после того, как вы открыли его настройки.</item>
+        <item>Меньше расход батареи со стопками виджетов\nВиджеты в стопке постоянно перерисовывались, если вы выбрали для виджетов свои углы. Теперь это происходит, только когда что-то меняется.</item>
+        <item>Тема из моих обоев\nЛаунчер смотрит на цвета ваших обоев и на то, сколько на них деталей, и показывает подходящие темы. Нажмите \u00abДругие идеи\u00bb, чтобы увидеть ещё, или выберите понравившееся изображение и посмотрите, как с ним мог бы выглядеть телефон. Это в настройках, в разделе \u00abТемы\u00bb.</item>
+        <item>Круглые папки с любым числом приложений\nКруг и дуга теперь работают при любом числе приложений в папке. Если приложений больше, иконки становятся чуть меньше или появляется второе кольцо, а в очень полных папках есть несколько страниц: смахните, чтобы перейти к следующей. Пары приложений тоже могут быть в круглых папках.</item>
+        <item>Точки уведомлений следуют теме\nТочки и числа теперь основного цвета вашей темы, а при просмотре тем числа больше не отключаются.</item>
+        <item>Случайные темы с новыми идеями\nДок-панель теперь есть примерно у половины из них. У остальных плавающее стекло, простые карточки, тонкие линии или только иконки. Меняются и эффект прокрутки, размер иконок, папки, меню и место виджета \u00abСамое главное\u00bb, и всё это подходит к обоям. Под изображением видно, из чего состоит тема.</item>
+        <item>Док-панель в цветах темы\nНовое оформление док-панели, которое всегда подходит к вашим цветам, в светлом и тёмном вариантах. Это в настройках док-панели.</item>
+        <item>Новые цвета для темы \u00abПризма\u00bb\nСиний, бирюзовый и фиолетовый с полосой меди и тонкие линии, как у гранёного стекла, которые показывают, как их искажает жидкое стекло.</item>
+        <item>Строка состояния в тёмных темах\nЧасы и символы вверху теперь учитывают ту часть обоев, которая прямо за ними. Поэтому они никогда не бывают чёрными на тёмном фоне ни с одной темой.</item>
+        <item>Три темы для жидкого стекла\nУ тем \u00abПруд с карпами\u00bb, \u00abПризма\u00bb и \u00abДождь\u00bb обои полны линий и граней. Так видно, как их искажают док-панель, папки и виджеты. Такие обои могут быть и у случайных тем.</item>
+        <item>Темы для экрана блокировки\nВключите \u00abИ на экране блокировки\u00bb, когда открываете тему, и её обои появятся на обоих экранах. Это работает и со случайными темами, и с новой темой каждый день.</item>
+        <item>14 новых тем\nСатурн, неон, золотой мрамор, лотос, ночной город и другие. У каждой есть светлый и тёмный варианты, а обои лаунчер рисует сам.</item>
+        <item>Больше сюрпризов в случайных темах\nПоявилось 17 новых видов обоев, и ни один не повторяется, пока не покажутся все остальные.</item>
+        <item>Новая тема каждый день\nВключите это в разделе \u00abТемы\u00bb, и телефон каждое утро будет выглядеть по-новому. Вы выбираете, что остаётся прежним, например иконки.</item>
+        <item>Один цвет текста везде\nНазвания под всеми иконками, \u00abСамое главное\u00bb, строка состояния и тексты на стекле теперь одного цвета: тёмного на светлых обоях, светлого на тёмных. Там, где это трудно прочитать, вокруг текста есть мягкое свечение или тень.</item>
+        <item>Прозрачность всплывающих меню\nСделайте меню, которые открываются при удержании иконки или обоев, более или менее прозрачными. Это в настройках, в разделе \u00abВсплывающие меню\u00bb.</item>
+        <item>Темы следуют тёмному режиму\nУ каждой готовой и случайной темы теперь есть светлый и тёмный варианты со своими обоями, и она меняется вместе с телефоном. Если один вариант нравится больше, нажмите на него, чтобы оставить.</item>
+        <item>Все иконки в цветах темы\nТема с тематическими иконками теперь меняет все иконки, в том числе у приложений без тематической иконки и те, что вы выбрали сами.</item>
+        <item>Размер и положение виджета \u00abСамое главное\u00bb\nУвеличьте или уменьшите дату и погоду вверху первой страницы и разместите их слева, по центру или справа. Это в настройках, в разделе \u00abСамое главное\u00bb.</item>
+        <item>Исправления\nЛаунчер больше не даёт сбой, если экран закрывается, пока вы смахиваете назад. Одноцветная док-панель больше не чёрная, когда всё остальное светлое. Динамическая панель в светлом режиме белая. При включении виджета \u00abСамое главное\u00bb иконки первого ряда переходят на свободное место, а не удаляются.</item>
+        <item>Новое меню настроек\nВсё разложено по частям лаунчера, которые меняются. Нажмите на часть маленького телефона вверху, чтобы перейти туда, или воспользуйтесь поиском. Теперь каждая настройка объясняет, что она делает.</item>
+        <item>Темы\nМеняйте всё оформление одним нажатием: десять готовых тем или случайная. Сохраняйте своё оформление, делитесь им в виде файла и открывайте темы других. \u00abВернуть как было\u00bb возвращает прежнее оформление.</item>
+        <item>Единое оформление везде\nОдин переключатель придаёт виджетам, папкам, док-панели, её панели поиска, меню приложений и всплывающим меню одинаковое стекло или цвет. Он находится в настройках, в разделе \u00abСтекло\u00bb.</item>
+        <item>Стекло для меню приложений и всплывающих меню\nМеню приложений и меню иконок, виджетов и главного экрана тоже могут быть стеклянными или иметь свой цвет.</item>
+        <item>Четыре стиля меню\nМеню, которые открываются при удержании иконки или обоев, могут быть карточками, одной карточкой, компактным списком или плитками. Это в настройках, в разделе \u00abВсплывающие меню\u00bb.</item>
+        <item>Стопки виджетов\nУдерживайте виджет и нажмите \u00abСложить виджеты в стопку\u00bb, чтобы разместить несколько в одном месте. Затем смахивайте вбок, чтобы переключаться между ними.</item>
+        <item>Углы виджетов\nПереключатель \u00abСкруглённые углы\u00bb теперь делает то, что обещает, и можно выбрать, насколько круглыми будут углы. И то и другое в настройках, в разделе \u00abВиджеты\u00bb.</item>
+        <item>Скопируйте главный экран из любого лаунчера\nПереходите с One UI Home или другого лаунчера на этом телефоне? Ultimate Launcher теперь может считать с экрана его страницы, папки, виджеты и док-панель и воссоздать их здесь. Резервная копия не нужна. Это в настройках, в разделе \u00abРезервные копии и восстановление\u00bb, \u00abВосстановить из другого лаунчера\u00bb.</item>
+        <item>Динамическая панель снова открывается в других приложениях\nЭто новое название скрытой док-панели. После первой блокировки телефона она открывалась только на главном экране. Теперь она остаётся доступной и во всех других приложениях.</item>
+        <item>Видно, где начинается буква\nОстановитесь на букве у края меню приложений, и первое приложение на эту букву подпрыгнет.</item>
+        <item>Меню приложений со страницами\nЛистайте приложения из стороны в сторону, а не вверх и вниз. Включите \u00abСтраницы рядом\u00bb в настройках, в разделе \u00abМеню приложений\u00bb.</item>
+        <item>Динамическая панель как вырез\nДинамическая панель теперь вырастает из края экрана в глубоком чёрном цвете. Переместите её полоску на любую высоту и выберите длину и прозрачность. Если вам больше нравится стекло, выберите форму \u00abПлавающая\u00bb.</item>
+        <item>Открытые папки легко читать\nИконки и названия в открытой стеклянной папке теперь становятся светлыми, когда обои за ней тёмные, даже в светлом режиме. Логотип Google на панели поиска в док-панели ведёт себя так же.</item>
+        <item>Строка состояния вернулась\nСтрока со временем и батареей снова видна на главном экране и остаётся после открытия меню приложений. Чтобы скрыть её, отключите \u00abПоказывать строку состояния\u00bb в настройках, в разделе \u00abГлавный экран\u00bb.</item>
+        <item>Светлый и тёмный варианты различаются\nТематические иконки и стекло теперь следуют теме: яркие символы и молочное стекло в светлом режиме, глубокие цвета и дымчатое стекло в тёмном. В тёмном режиме обои тоже становятся чуть темнее. Это можно отключить в настройках, в разделе \u00abГлавный экран\u00bb.</item>
+        <item>Динамическая панель\nСмахните от бокового края экрана, чтобы открыть панель с приложениями, ярлыками и действиями по вашему выбору, даже когда вы пользуетесь другим приложением. Включите её в настройках, в разделе \u00abДок-панель\u00bb, \u00abДинамическая панель\u00bb.</item>
+        <item>Виджеты остаются на месте\nВиджеты больше не пропадают на время после изменения некоторых настроек.</item>
+        <item>Резервные копии стали лучше\nРезервная копия теперь включает и ваши собственные иконки, шрифты и изображения, а также видеообои. Перед восстановлением видно, что в ней есть. Виджеты сохраняют свои настройки, а приложения, которых нет на телефоне, оставляют иконку для их установки. Резервной копией можно и поделиться.</item>
+        <item>Переходите с другого лаунчера?\nПеренесите главный экран с помощью резервной копии из Nova Launcher или другого лаунчера. Это в настройках, в разделе \u00abРезервные копии и восстановление\u00bb.</item>
+        <item>Своя служба погоды\nВы платите за AccuWeather, OpenWeather или другую службу? Добавьте свой ключ в настройках, в разделе \u00abИнтернет\u00bb, \u00abПогода\u00bb.</item>
+        <item>Числа на папках\nКогда счётчик уведомлений включён, папки теперь тоже показывают число, а не только точку. Точки и числа могут подходить к системе или вашим обоям: оба цвета есть в настройках, в разделе \u00abОбщие\u00bb, \u00abТочки уведомлений\u00bb.</item>
+        <item>Тематические иконки без фона легко увидеть\nТеперь они светлые на тёмных обоях, док-панели, папке или меню приложений и тёмные на светлых, какой бы ни была тема лаунчера.</item>
+        <item>Легко читать на стекле\nТекст и иконки на стекле, например на панели поиска и в виджетах, становятся светлыми или тёмными, чтобы их можно было прочитать на любых обоях.</item>
+        <item>Исправленные настройки\n\u00abДополнительные настройки иконок\u00bb снова открываются, и прозрачность закрытых папок снова работает.</item>
+        <item>Папки возвращаются к обычному размеру\nВысокая папка, которой вернули обычный размер, обрезалась наполовину. Теперь она снова выглядит правильно.</item>
+        <item>У виджетов есть меню\nУдерживайте виджет, чтобы изменить его, его размер или убрать его, а также чтобы включить или отключить его стекло. Больше не нужно перетаскивать его вверх. Удерживайте и двигайте виджет, чтобы переместить его в другое место.</item>
+        <item>Панель поиска подходит к док-панели\nКогда вы меняете стекло док-панели, меняется и её панель поиска. Чтобы оставить панель поиска без стекла, отключите \u00abСтекло для панели поиска\u00bb в настройках, в разделе \u00abДок-панель\u00bb.</item>
+        <item>Перемещать приложения в док-панели легко\nДругие приложения расступаются, как только вы перетаскиваете приложение поверх них. Чтобы снова создавать папки таким способом, включите \u00abСоздавать папки, перетаскивая приложения друг на друга\u00bb в настройках, в разделе \u00abДок-панель\u00bb.</item>
+        <item>Только ваши приложения в док-панели\nРекомендуемые приложения больше не заполняют пустые места. Их можно снова включить в настройках, в разделе \u00abДок-панель\u00bb.</item>
+        <item>Календарь показывает сегодняшнюю дату\nТеперь это работает и с такими календарями, как у Samsung.</item>
+        <item>Поиск открывается сразу\nНажатие на панель поиска больше не показывает сначала меню приложений. Google открывает поле поиска с клавиатурой, а не браузер или свою главную страницу.</item>
+        <item>Больше действий для жестов\nВернитесь к предыдущему приложению, начните что-то внутри приложения, например новый чат, откройте сайт, переключите звонок и вибрацию, покажите Wi-Fi и мобильный интернет или посмотрите только на обои.</item>
+        <item>Смахивания на папках\nУдерживайте папку и нажмите \u00abНастроить\u00bb, чтобы выбрать, что делает смахивание вверх, вниз, влево или вправо на ней. Иконки приложений уже так умели, а теперь работают и медленные смахивания.</item>
+        <item>Иконки для действий\nРазместите любое действие на главном экране в виде иконки: откройте виджеты, нажмите \u00abUltimate Launcher\u00bb и добавьте \u00abКоманды\u00bb.</item>
+        <item>Вы выбираете, как далеко смахивать\n\u00abЧувствительность смахивания\u00bb находится в конце страницы \u00abЖесты\u00bb.</item>
+    </string-array>
+    <string name="open_source_licenses">Лицензии</string>
+    <string name="license_libraries">Библиотеки</string>
+    <string name="license_own">Наш собственный код</string>
+    <string name="license_base">Android и другие проекты</string>
+    <string name="license_base_notice">Apache License 2.0</string>
+
+    <!-- Settings -->
+    <string name="weather_from_google">Погода от Google</string>
+    <string name="settings_back">Назад</string>
+    <string name="settings_more">Ещё</string>
+    <string name="settings_search">Поиск по всем настройкам</string>
+    <string name="settings_search_clear">Очистить</string>
+    <string name="settings_search_nothing">Настройки не найдены</string>
+    <string name="search_settings_label">Поиск</string>
+    <string name="search_settings_summary">Недавние приложения, что находит поиск, панели поиска</string>
+    <string name="search_bars">Панели поиска</string>
+    <string name="search_drawer_label">Панель поиска в меню приложений</string>
+    <string name="search_dock_label">Панель поиска в док-панели</string>
+    <string name="search_bar_show">Показывать панель поиска</string>
+    <string name="search_two_parts">Две части</string>
+    <string name="search_two_parts_description">Размещает рядом два поиска, приложения или виджета</string>
+    <string name="search_part_opens">Открывает</string>
+    <string name="search_part_left">Левая часть</string>
+    <string name="search_part_right">Правая часть</string>
+    <string name="search_part_share">Ширина левой части</string>
+    <string name="search_part_swap">Поменять левую и правую местами</string>
+    <string name="search_part_names">Показывать названия</string>
+    <string name="search_part_searches">Поиск</string>
+    <string name="search_part_apps">Приложения</string>
+    <string name="search_part_websites">Сайты</string>
+    <string name="search_part_website_description">Открывается в вашем браузере</string>
+    <string name="search_part_other_app">Выбрать другое приложение</string>
+    <string name="search_part_widget">Выбрать виджет</string>
+    <string name="search_part_widget_description">Показывает виджет приложения с его собственными кнопками</string>
+    <!-- The name of a widget -->
+    <string name="search_part_widget_name">Виджет: %1$s</string>
+    <string name="search_part_open_app">Открыть приложение</string>
+    <string name="google_search_allow_widget">Разрешите это, чтобы Google открывал своё поле поиска</string>
+    <string name="search_target_launcher_description">Приложения, контакты, файлы и интернет в собственном поиске лаунчера</string>
+    <string name="settings_search_apps">Поиск приложений</string>
+    <string name="move_up">Переместить вверх</string>
+    <string name="move_down">Переместить вниз</string>
+    <string name="drag_to_move">Перетащите, чтобы переместить</string>
+    <string name="choose_all">Выбрать все</string>
+    <string name="choose_none">Снять выбор</string>
+    <string name="choose_others">Выбрать вместо них остальные</string>
+    <string name="folder_rename">Переименовать папку</string>
+    <string name="folder_delete">Удалить папку</string>
+    <string name="folder_delete_question">Приложения из папки \u00ab%1$s\u00bb останутся на вашем телефоне.</string>
+    <string name="folder_in_it">В этой папке</string>
+    <string name="folder_show_used">Показать приложения из других папок</string>
+    <string name="folder_hide_used">Скрыть приложения из других папок</string>
+    <string name="dark_icons">Тёмные иконки</string>
+    <string name="dark_icons_description">Те же символы и цвета на чёрном фоне. Не для тематических иконок и иконок, выбранных вами.</string>
+    <string name="dark_icons_off">Отключены</string>
+    <string name="dark_icons_in_dark_mode">В тёмном режиме</string>
+    <string name="dark_icons_always">Всегда</string>
+    <string name="themed_icons_group">Какие иконки</string>
+    <string name="show_component_names">Показывать технические имена приложений</string>
+    <string name="show_component_names_description">При изменении названия или иконки приложения</string>
+
+
+    <!-- Page left of the home screen -->
+    <string name="left_page">Страница слева</string>
+    <string name="left_page_swipe">Смахните вправо на первой странице</string>
+    <string name="left_page_shows">Показывает</string>
+    <string name="left_page_google">Google (Discover)</string>
+    <string name="left_page_google_opens">Открывает приложение Google с вашей лентой Discover. Google разрешает показывать её рядом с главным экраном только лаунчерам, которые были предустановлены на телефоне</string>
+    <string name="left_page_info">Страница сведений</string>
+    <string name="left_page_info_description">Открывает страницу лаунчера со временем, батареей и хранилищем</string>
+    <string name="left_page_missing">Это приложение не установлено или отключено. Выберите что-нибудь другое ниже</string>
+
+    <!-- What the search finds -->
+    <string name="search_mode">Поиск находит</string>
+    <string name="search_mode_everything">Всё, что выбрано выше</string>
+    <string name="search_mode_apps">Только приложения</string>
+    <string name="search_typos">Прощать опечатки</string>
+    <string name="search_typos_description">Находит \u00abКалендарь\u00bb, когда вы вводите \u00abкалендраь\u00bb</string>
+    <string name="search_settings_found">Настройки телефона и лаунчера</string>
+    <string name="recent_searches">Недавние запросы</string>
+    <string name="recent_searches_remove">Убрать из недавних запросов</string>
+    <string name="search_start_title">Начните поиск</string>
+    <string name="search_start_text">Находите приложения, людей, настройки и многое другое</string>
+    <string name="search_nothing_found">По запросу \u00ab%1$s\u00bb ничего не найдено</string>
+    <string name="search_show_all">Показать все (ещё %1$d)</string>
+    <string name="search_action">Действие лаунчера</string>
+    <string name="search_chat">Чат: %1$s</string>
+    <string name="search_fill">Вставить \u00ab%1$s\u00bb в поле поиска</string>
+    <string name="search_open_website">Открыть %1$s</string>
+    <string name="search_settings_title">Настройки</string>
+    <string name="search_phone_setting">Настройки телефона</string>
+    <string name="search_launcher_setting">Настройки лаунчера \u203a %1$s</string>
+
+    <!-- Settings of the phone, and other words for them -->
+    <string name="phone_setting_wifi">Wi-Fi</string>
+    <string name="phone_setting_wifi_words">интернет, беспроводная сеть, сеть, wlan, вайфай</string>
+    <string name="phone_setting_bluetooth">Bluetooth</string>
+    <string name="phone_setting_bluetooth_words">наушники, сопряжение, подключённые устройства, блютус</string>
+    <string name="phone_setting_mobile_network">Мобильная сеть</string>
+    <string name="phone_setting_mobile_network_words">sim, сим-карта, роуминг, мобильный интернет, сотовая связь, 4g, 5g</string>
+    <string name="phone_setting_data_usage">Передача данных</string>
+    <string name="phone_setting_data_usage_words">мобильный интернет, лимит трафика, экономия трафика</string>
+    <string name="phone_setting_hotspot">Точка доступа и модем</string>
+    <string name="phone_setting_hotspot_words">раздать интернет, точка доступа wifi</string>
+    <string name="phone_setting_airplane_mode">Режим полёта</string>
+    <string name="phone_setting_airplane_mode_words">авиарежим, самолёт, офлайн</string>
+    <string name="phone_setting_nfc">NFC</string>
+    <string name="phone_setting_nfc_words">бесконтактная оплата, оплата телефоном</string>
+    <string name="phone_setting_vpn">VPN</string>
+    <string name="phone_setting_vpn_words">виртуальная частная сеть</string>
+    <string name="phone_setting_cast">Трансляция</string>
+    <string name="phone_setting_cast_words">дублирование экрана, smart view, телевизор</string>
+    <string name="phone_setting_display">Экран</string>
+    <string name="phone_setting_display_words">дисплей, яркость, разрешение, частота обновления, отключение экрана, размер шрифта</string>
+    <string name="phone_setting_dark_theme">Тёмная тема</string>
+    <string name="phone_setting_dark_theme_words">тёмный режим, ночной режим, чёрный</string>
+    <string name="phone_setting_night_light">Ночная подсветка</string>
+    <string name="phone_setting_night_light_words">защита глаз, синий свет</string>
+    <string name="phone_setting_sound">Звук</string>
+    <string name="phone_setting_sound_words">громкость, рингтон, вибрация, без звука</string>
+    <string name="phone_setting_do_not_disturb">Не беспокоить</string>
+    <string name="phone_setting_do_not_disturb_words">без звука, тишина, dnd</string>
+    <string name="phone_setting_notifications">Уведомления</string>
+    <string name="phone_setting_notifications_words">значки, звуки уведомлений</string>
+    <string name="phone_setting_battery">Батарея</string>
+    <string name="phone_setting_battery_words">питание, аккумулятор, зарядка, расход батареи</string>
+    <string name="phone_setting_battery_saver">Режим энергосбережения</string>
+    <string name="phone_setting_battery_saver_words">экономия заряда, низкий расход энергии</string>
+    <string name="phone_setting_storage">Хранилище</string>
+    <string name="phone_setting_storage_words">место, память, освободить место</string>
+    <string name="phone_setting_apps">Управление приложениями</string>
+    <string name="phone_setting_apps_words">программы, разрешения приложений, удалить приложения, очистить кеш</string>
+    <string name="phone_setting_default_apps">Приложения по умолчанию</string>
+    <string name="phone_setting_default_apps_words">браузер, приложение для звонков, открытие ссылок</string>
+    <string name="phone_setting_home_app">Главное приложение по умолчанию</string>
+    <string name="phone_setting_home_app_words">лаунчер, launcher</string>
+    <string name="phone_setting_location">Геолокация</string>
+    <string name="phone_setting_location_words">gps, местоположение</string>
+    <string name="phone_setting_security">Безопасность</string>
+    <string name="phone_setting_security_words">отпечаток пальца, распознавание лица, пин-код, пароль, блокировка экрана</string>
+    <string name="phone_setting_privacy">Конфиденциальность</string>
+    <string name="phone_setting_privacy_words">разрешения, доступ к камере, доступ к микрофону</string>
+    <string name="phone_setting_accounts">Аккаунты</string>
+    <string name="phone_setting_accounts_words">аккаунт google, аккаунт samsung, синхронизация</string>
+    <string name="phone_setting_accessibility">Специальные возможности</string>
+    <string name="phone_setting_accessibility_words">talkback, увеличение, слух, зрение</string>
+    <string name="phone_setting_language">Язык</string>
+    <string name="phone_setting_language_words">регион, перевод</string>
+    <string name="phone_setting_keyboard">Клавиатура</string>
+    <string name="phone_setting_keyboard_words">ввод, набор текста, автозамена</string>
+    <string name="phone_setting_date">Дата и время</string>
+    <string name="phone_setting_date_words">часы, часовой пояс, 24-часовой формат</string>
+    <string name="phone_setting_print">Печать</string>
+    <string name="phone_setting_print_words">принтер</string>
+    <string name="phone_setting_update">Обновление ПО</string>
+    <string name="phone_setting_update_words">обновление системы, обновление android, обновление безопасности</string>
+    <string name="phone_setting_about">О телефоне</string>
+    <string name="phone_setting_about_words">модель телефона, версия android, серийный номер, imei, номер сборки</string>
+    <string name="phone_setting_developer">Для разработчиков</string>
+    <string name="phone_setting_developer_words">отладка по usb, скорость анимации</string>
+
+    <!-- Donations -->
+    <string name="support_label">Поддержать меня на Ko-fi</string>
+    <string name="support_paypal">Поддержать меня через PayPal</string>
+    <string name="support_description">Если с Ultimate Launcher вашим телефоном приятнее пользоваться, небольшое пожертвование через Ko-fi или PayPal поможет мне продолжать работу. Если вы не можете пожертвовать, рассказать о нём друзьям значит не меньше. Спасибо за вашу поддержку!</string>
+
+    <!-- Icons -->
+    <string name="icon_pack_frame_label">Один стиль для всех иконок</string>
+    <string name="icon_pack_symbol_size">Размер символов</string>
+    <string name="icon_pack_symbol_size_description">Только для иконок набора, у которых есть символ на фоне. При 100% они такого же размера, как у других приложений.</string>
+    <string name="icon_pack_frame_description">Приложения, которых нет в наборе иконок, получают его фон</string>
+    <string name="suggested_icons">Рекомендации</string>
+    <string name="own_icon">Своё изображение</string>
+    <string name="own_icon_description">Выберите изображение на телефоне</string>
+    <string name="own_icon_error">Не удаётся открыть это изображение</string>
+    <string name="icons_of_other_apps">Иконки других приложений</string>
+    <string name="icon_search">Поиск иконок</string>
+    <string name="icon_search_nothing">Иконки не найдены</string>
+    <string name="use_icon_pack">Использовать этот набор иконок?</string>
+    <string name="own_shape">Своя форма</string>
+    <string name="own_shape_create">Создать свою форму</string>
+    <string name="own_shape_edit">Изменить свою форму</string>
+    <string name="own_shape_same_corners">Все углы одинаковые</string>
+    <string name="own_shape_corner_size">Размер</string>
+    <string name="own_shape_copy">Скопировать форму</string>
+    <string name="own_shape_paste">Вставить форму</string>
+    <string name="own_shape_paste_error">Нет формы для вставки</string>
+
+    <!-- Status bar -->
+    <string name="navigation_bar">Панель навигации</string>
+    <string name="show_navigation_bar">Показывать панель навигации</string>
+    <string name="show_navigation_bar_description">Полоска или кнопки внизу главного экрана. Если панель скрыта, док-панель может занять её место, а смахивание вверх от нижнего края ненадолго её возвращает.</string>
+    <string name="show_status_bar_description">Время, уведомления и батарея вверху главного экрана</string>
+
+    <!-- Colors -->
+    <string name="automatic">Автоматически</string>
+    <string name="pure_black_label">Чистый чёрный</string>
+    <string name="pure_black_description">В тёмной теме фон чёрный, а не тёмно-серый. На большинстве телефонов это экономит энергию.</string>
+    <string name="colors_following">Источник</string>
+    <string name="color_of_phone">Система</string>
+    <string name="colors_following_description">\u00abСистема\u00bb использует цвета Material You вашего телефона. \u00abОбои\u00bb берут цвет из изображения. Оба варианта меняются вместе с обоями.</string>
+    <string name="color_of_wallpaper">Обои %1$d</string>
+    <string name="colors_ready_made">Готовые цвета</string>
+    <string name="colors_own">Свой цвет</string>
+    <string name="color_code">Код цвета</string>
+    <string name="color_style_balanced">Сбалансированный</string>
+    <string name="color_style_calm">Спокойный</string>
+    <string name="color_style_true_to_color">Точный цвет</string>
+    <string name="color_style_black_and_white">Чёрно-белый</string>
+
+    <!-- Fonts -->
+    <string name="fonts_label">Шрифты</string>
+    <string name="font_main">Шрифт</string>
+    <string name="fonts_several_label">Разные шрифты</string>
+    <string name="fonts_several_description">Выберите шрифт для каждого вида текста</string>
+    <string name="font_for_names">Названия приложений</string>
+    <string name="font_for_headings">Заголовки</string>
+    <string name="font_for_buttons">Кнопки и вкладки</string>
+    <string name="font_for_text">Текст</string>
+    <string name="font_for_important_text">Важный текст</string>
+    <string name="font_search">Поиск шрифтов</string>
+    <string name="font_thickness">Толщина</string>
+    <string name="font_width">Ширина</string>
+    <string name="font_roundness">Округлость</string>
+    <string name="fonts_own">Ваши шрифты</string>
+    <string name="font_files">Файлы TTF и OTF</string>
+    <string name="font_invalid">Этот файл не является шрифтом</string>
+    <string name="fonts_phone">На вашем телефоне</string>
+    <string name="font_of_phone">Шрифт вашего телефона</string>
+    <string name="font_condensed">Узкий</string>
+    <string name="font_serif">С засечками</string>
+    <string name="font_monospace">Моноширинный</string>
+    <string name="font_casual">Непринуждённый</string>
+    <string name="font_cursive">Рукописный</string>
+    <string name="fonts_popular">Популярные шрифты Google</string>
+    <string name="fonts_google">Все шрифты Google</string>
+    <string name="font_preview_text">Доброе утро! День будет солнечным, 24 градуса.</string>
+    <string name="font_preview_camera">Камера</string>
+    <string name="font_preview_music">Музыка</string>
+    <string name="font_preview_photos">Фото</string>
+    <string name="font_preview_mail">Почта</string>
+
+    <!-- Settings: areas -->
+    <string name="settings_map">Нажмите на часть экрана, чтобы изменить её</string>
+    <string name="settings_step_less">Меньше</string>
+    <string name="settings_step_more">Больше</string>
+    <string name="settings_reset_one">Вернуть по умолчанию: %1$s</string>
+    <string name="sections_look">Внешний вид</string>
+    <string name="sections_places">На вашем экране</string>
+    <string name="sections_use">Как вы им пользуетесь</string>
+    <string name="sections_launcher">Сам лаунчер</string>
+    <string name="support_title">Поддержать проект</string>
+    <string name="themes_label">Темы</string>
+    <string name="themes_now">Ваше оформление сейчас</string>
+    <string name="themes_now_description">Иконки, цвета, шрифты, стекло и обои. Приложения и виджеты останутся как есть, что бы вы здесь ни выбрали.</string>
+    <string name="themes_wallpaper">Тема из моих обоев</string>
+    <string name="themes_wallpaper_description">Подбирает цвета, иконки и стекло к изображению, которое у вас есть или вам нравится</string>
+    <string name="themes_wallpaper_in_current">В ваших обоях</string>
+    <string name="themes_wallpaper_in_picture">В вашем изображении</string>
+    <string name="themes_wallpaper_more">Другие идеи</string>
+    <string name="themes_wallpaper_pick">Выбрать другое изображение</string>
+    <string name="themes_wallpaper_current">Вернуться к моим обоям</string>
+    <string name="themes_wallpaper_error">Лаунчер не может прочитать это изображение</string>
+    <string name="themes_wallpaper_hidden">Лаунчер не видит ваши обои</string>
+    <string name="themes_wallpaper_hidden_description">Он знает только основные цвета. Если он увидит и изображение, идеи подойдут лучше, а предпросмотр будет настоящим. Android показывает его только приложениям с доступом ко всем файлам.</string>
+    <string name="themes_wallpaper_live">У вас живые обои, поэтому лаунчер знает только их основные цвета.</string>
+    <string name="wallpaper_gray">Чёрно-белые</string>
+    <string name="wallpaper_detail_little">Спокойные, с большим свободным пространством</string>
+    <string name="wallpaper_detail_some">Немного деталей</string>
+    <string name="wallpaper_detail_much">Много деталей</string>
+    <string name="themes_ready">Готовые темы</string>
+    <string name="themes_ready_description">Цельное, согласованное оформление с обоями</string>
+    <string name="themes_random">Случайная тема</string>
+    <string name="themes_random_description">Случайно сочетает цвета, иконки, стекло и шрифты</string>
+    <string name="daily_theme">Новая тема каждый день</string>
+    <string name="daily_theme_description">Меняется сама рано утром, пока экран выключен</string>
+    <string name="daily_theme_source">Откуда брать темы</string>
+    <string name="daily_theme_source_description">Ни одна тема и ни одни обои не повторяются, пока не покажутся все остальные</string>
+    <string name="daily_theme_random">Случайные</string>
+    <string name="daily_theme_keep">Это останется как сейчас</string>
+    <string name="daily_theme_no_own">Вы ещё не сохранили ни одной темы.</string>
+    <string name="daily_theme_now">Сменить сейчас</string>
+    <string name="daily_theme_now_description">Показывает следующую тему, не дожидаясь завтра</string>
+    <string name="daily_theme_before">Моё оформление, %1$s</string>
+    <string name="daily_theme_look_saved">Текущее оформление сохранено в разделе \u00abМои темы\u00bb</string>
+    <string name="themes_own">Мои темы</string>
+    <string name="themes_own_description">Оформление, которое вы сохранили или получили от других</string>
+    <string name="themes_own_empty">Сохраните своё оформление выше, и оно появится здесь.</string>
+    <string name="themes_colors">Быстрые цвета</string>
+    <string name="themes_colors_footer">Иконки, точки, папки и всё остальное следуют этому цвету. Он заменяет цвета, которые вы выбрали для отдельных элементов.</string>
+    <string name="themes_colors_from">Цвета из</string>
+    <string name="themes_colors_own_description">Одинаковый везде, где вы используете цвет лаунчера</string>
+    <string name="theme_save">Сохранить</string>
+    <string name="theme_share">Поделиться</string>
+    <string name="theme_undo">Вернуть как было</string>
+    <string name="theme_undone">Прежнее оформление возвращено</string>
+    <string name="theme_apply">Использовать эту тему</string>
+    <string name="theme_applied">Готово. \u00abВернуть как было\u00bb возвращает прежнее оформление.</string>
+    <string name="theme_name">Название темы</string>
+    <string name="theme_default_name">Моя тема %1$d</string>
+    <string name="theme_saved">Сохранено в разделе \u00abМои темы\u00bb</string>
+    <string name="theme_save_file">Сохранить файл</string>
+    <string name="theme_saved_to_file">Тема сохранена</string>
+    <string name="theme_file_error">Не удалось сохранить тему</string>
+    <string name="theme_rename">Переименовать</string>
+    <string name="theme_delete_question">Удалить \u00ab%1$s\u00bb?</string>
+    <string name="theme_delete_description">Оформление главного экрана останется как есть.</string>
+    <string name="theme_open">Открыть файл темы</string>
+    <string name="theme_open_description">От друга или с другого телефона. Имя заканчивается на \u00ablaunchertheme\u00bb.</string>
+    <string name="theme_open_error">Это не тема, или файл повреждён</string>
+    <string name="theme_follows_phone">Менять вместе с телефоном</string>
+    <string name="theme_follows_phone_description">Светлая, пока телефон в светлом режиме, и тёмная, пока он в тёмном</string>
+    <string name="theme_with_wallpaper">Использовать и её обои</string>
+    <string name="theme_with_wallpaper_description">Иначе останутся ваши</string>
+    <string name="theme_lock_screen">И на экране блокировки</string>
+    <string name="theme_lock_screen_description">Иначе на экране блокировки останутся прежние обои</string>
+    <string name="daily_theme_lock_screen_description">Каждая новая тема меняет и обои экрана блокировки</string>
+    <string name="theme_lock_screen_lost">Вам ещё нужны обои экрана блокировки?</string>
+    <string name="theme_wallpaper_lost">Вам ещё нужны ваши обои?</string>
+    <string name="theme_wallpaper_blocked">Лаунчер их не видит, поэтому \u00abВернуть как было\u00bb не сможет их вернуть. Android показывает их только приложениям с доступом ко всем файлам.</string>
+    <string name="theme_wallpaper_live">У вас живые обои или видео. \u00abВернуть как было\u00bb не сможет их вернуть, и вам придётся выбрать их снова.</string>
+    <string name="theme_wallpaper_error">Оформление изменилось, но телефон не разрешил сменить обои</string>
+    <string name="theme_not_applied">Ничего не изменилось. Возможно, на телефоне закончилось место в хранилище.</string>
+    <string name="theme_needs_icon_pack">Эта тема использует набор иконок \u00ab%1$s\u00bb, которого нет на вашем телефоне. Вместо него будут обычные иконки.</string>
+    <string name="theme_shuffle">Перемешать</string>
+    <string name="setup_label">Вокруг док-панели</string>
+    <string name="setup_glass_pieces">Плавающее стекло</string>
+    <string name="setup_plain_pieces">Простые карточки</string>
+    <string name="setup_outlines">Тонкие линии</string>
+    <string name="setup_bare">Только иконки</string>
+    <string name="setup_panel">Стеклянная док-панель</string>
+    <string name="setup_tray">Поднос</string>
+    <string name="setup_gradient">Цветная док-панель</string>
+    <string name="setup_colorful_pieces">Цветные карточки</string>
+    <string name="setup_colorful">Цвет повсюду</string>
+    <string name="theme_keep">Сохранять это при перемешивании</string>
+    <string name="theme_part_colors">Цвета</string>
+    <string name="theme_part_icons">Иконки</string>
+    <string name="theme_part_glass">Док-панель и стекло</string>
+    <string name="theme_part_font">Шрифт</string>
+    <string name="theme_aurora">Сияние</string>
+    <string name="theme_dunes">Дюны</string>
+    <string name="theme_midnight">Полночь</string>
+    <string name="theme_paper">Бумага</string>
+    <string name="theme_candy">Конфета</string>
+    <string name="theme_peaks">Вершины</string>
+    <string name="theme_mosaic">Мозаика</string>
+    <string name="theme_orbit">Орбита</string>
+    <string name="theme_ocean">Океан</string>
+    <string name="theme_koi">Пруд с карпами</string>
+    <string name="theme_prism">Призма</string>
+    <string name="theme_rain">Дождь</string>
+    <string name="theme_saturn">Сатурн</string>
+    <string name="theme_neon">Неон</string>
+    <string name="theme_marble">Золотой мрамор</string>
+    <string name="theme_lotus">Лотос</string>
+    <string name="theme_galaxy">Галактика</string>
+    <string name="theme_sunset">Закат</string>
+    <string name="theme_forest">Туманный лес</string>
+    <string name="theme_skyline">Город</string>
+    <string name="theme_silk">Шёлк</string>
+    <string name="theme_jungle">Джунгли</string>
+    <string name="theme_lake">Горное озеро</string>
+    <string name="theme_balloons">Воздушные шары</string>
+    <string name="theme_window">Витраж</string>
+    <string name="theme_crystal">Кристалл</string>
+    <string name="theme_standard">Стандарт</string>
+    <string name="themes_description">Измените всё оформление одним нажатием или сохраните своё и поделитесь им</string>
+    <string name="language_label">Язык</string>
+    <string name="language_summary">Язык лаунчера, если нужен не такой, как на телефоне</string>
+    <string name="language_phone">Как на телефоне</string>
+    <string name="look_label">Цвета и шрифты</string>
+    <string name="look_description">Светлая или тёмная, основной цвет, шрифты и анимация</string>
+    <string name="icons_description">Наборы иконок, формы и тематические иконки</string>
+    <string name="glass_description">Единое оформление для док-панели, папок, виджетов и не только</string>
+    <string name="menus_label">Всплывающие меню</string>
+    <string name="menus_description">Меню, которые открываются при удержании иконки или обоев</string>
+    <string name="home_screen_summary">Сетка, размер иконок, обои, строка состояния и страницы</string>
+    <string name="widgets_summary">Фон, углы и размер виджетов</string>
+    <string name="dock_summary">Панель внизу с иконками и панелью поиска</string>
+    <string name="side_dock_summary">Панель с вашими приложениями, которая открывается сбоку</string>
+    <string name="app_drawer_summary">Список всех ваших приложений</string>
+    <string name="folders_summary">Форма, фон и размер папок</string>
+    <string name="smartspace_summary">Дата, погода и другое вверху первой страницы</string>
+    <string name="gestures_summary">Что делают нажатия, смахивания и щипки</string>
+    <string name="notification_dots_summary">Точки или числа на приложениях, где есть что-то новое</string>
+    <string name="quickstep_summary">Экран с недавними приложениями</string>
+    <string name="backup_and_restore_summary">Сохраните свою настройку или скопируйте её из другого лаунчера</string>
+    <string name="about_summary">Версия, новости и лицензии</string>
+
+    <!-- Settings: groups -->
+    <string name="icons_look">Оформление иконок</string>
+    <string name="icons_calendar">Календарь</string>
+    <string name="icons_more">Ещё</string>
+    <string name="home_pages">Страницы</string>
+    <string name="home_movement">Наклон</string>
+    <string name="sideways">Горизонтальный режим</string>
+    <string name="sideways_description">Главный экран поворачивается вместе с телефоном</string>
+    <string name="names_beside_icons">Названия рядом с иконками</string>
+    <string name="names_beside_icons_description">Когда телефон в горизонтальном положении, под иконками для них нет места. Без этого видны только иконки.</string>
+    <string name="drawer_columns_sideways">Столбцы в горизонтальном режиме</string>
+    <string name="drawer_columns_sideways_description">Сколько приложений стоит рядом, когда вы держите телефон горизонтально</string>
+    <string name="widgets_background">Фон</string>
+    <string name="widgets_shape">Форма и размер</string>
+    <string name="folder_background">Фон</string>
+    <string name="folders_in_folders">Папки в папках</string>
+    <string name="folders_in_folders_allow">Разрешить папки в папках</string>
+    <string name="folders_in_folders_description">Перетащите папку на другую и немного подержите там или удерживайте папку и нажмите \u00abПереместить в папку\u00bb. Если вы это отключите, уже созданные останутся.</string>
+    <string name="move_into_folder">Переместить в папку</string>
+    <string name="dock_margins">Отступы вокруг фона</string>
+    <string name="dock_margins_description">Насколько фон отстоит от краёв экрана и от иконок</string>
+    <string name="dock_margin_left_description">Отступ от левого края экрана. 0 \u2014 обычный отступ, при минимальном значении фон касается края.</string>
+    <string name="dock_margin_right_description">Отступ от правого края экрана. 0 \u2014 обычный отступ, при минимальном значении фон касается края.</string>
+    <string name="dock_side_space">Отступ по бокам от иконок</string>
+    <string name="dock_side_space_description">Только для иконок в док-панели. Меньше \u2014 ближе к краям экрана, больше \u2014 ближе друг к другу.</string>
+    <string name="dock_margin_top_description">Отступ над фоном</string>
+    <string name="dock_margin_bottom_description">Отступ от нижнего края экрана</string>
+    <string name="drawer_apps">Приложения</string>
+    <string name="drawer_scrolling">Прокрутка</string>
+    <string name="gestures_more_fingers">От трёх до пяти пальцев</string>
+    <string name="search_how">Как работает поиск</string>
+    <string name="menus_arrangement">Расположение</string>
+    <string name="menus_arrangement_description">Удерживайте иконку или пустое место на главном экране, чтобы увидеть его</string>
+    <string name="menu_of_icons">Меню иконок, папок и виджетов</string>
+    <string name="menu_of_home">Меню главного экрана</string>
+    <string name="menu_style_cards">Карточки</string>
+    <string name="menu_style_one">Одна карточка</string>
+    <string name="menu_style_compact">Компактный список</string>
+    <string name="menu_style_tiles">Плитки</string>
+    <string name="menu_color">Цвет меню</string>
+    <string name="menu_color_description">За строками меню</string>
+    <string name="menu_own_transparency">Настроить прозрачность</string>
+    <string name="menu_own_transparency_description">Задаёт всплывающим меню собственную прозрачность, даже с настройкой \u00abЕдиное оформление везде\u00bb</string>
+    <string name="menu_transparency_description">Насколько главный экран виден сквозь меню</string>
+    <string name="menus_contents">Что есть в меню</string>
+    <string name="menu_entries">Включите нужное и перетащите на место</string>
+    <string name="menu_of_apps">Меню иконок</string>
+    <string name="menu_of_apps_description">Выберите, что вы видите, когда удерживаете иконку, и в каком порядке</string>
+    <string name="menu_of_apps_footer">Иконка показывает только то, что для неё имеет смысл. Например, предустановленное на телефоне приложение нельзя удалить.</string>
+    <string name="icon_menu_info_description">Открывает страницу приложения в настройках телефона</string>
+    <string name="icon_menu_edit_description">Название, иконка, блокировка, смахивания и другое на одном листе</string>
+    <string name="icon_menu_widgets_description">Виджеты приложения</string>
+    <string name="icon_menu_group">Папка или категория</string>
+    <string name="icon_menu_group_description">Где приложение находится в меню приложений</string>
+    <string name="icon_menu_remove_description">Убирает иконку с главного экрана. Приложение остаётся на телефоне.</string>
+    <string name="icon_menu_uninstall_description">Удаляет приложение с телефона</string>
+    <string name="icon_menu_store_description">Открывает страницу приложения в магазине, из которого оно установлено</string>
+    <string name="icon_menu_never_suggest_description">Приложение больше не появляется в рекомендациях</string>
+    <string name="icon_menu_change_icon">Сменить иконку</string>
+    <string name="icon_menu_change_icon_description">Сразу открывает выбор иконок</string>
+    <string name="icon_menu_hide">Скрыть приложение</string>
+    <string name="icon_menu_hide_description">Приложения больше нет в меню приложений</string>
+    <string name="icon_menu_hidden">Приложение %1$s скрыто</string>
+    <string name="icon_menu_locked">Приложение %1$s заблокировано</string>
+    <string name="icon_menu_unlock">Снять блокировку</string>
+    <string name="icon_menu_panel">Добавить в панель</string>
+    <string name="icon_menu_panel_description">Помещает приложение в динамическую панель, если она включена</string>
+    <string name="icon_menu_in_panel">Приложение %1$s в панели</string>
+    <string name="icon_menu_share">Поделиться приложением</string>
+    <string name="icon_menu_share_description">Отправляет ссылку на страницу приложения в магазине</string>
+    <string name="home_menu_carousel_description">Ваши последние обои, чтобы вернуться к ним одним нажатием</string>
+    <string name="home_menu_lock_description">Ничего нельзя переместить или убрать, пока вы не снимете блокировку</string>
+    <string name="home_menu_arrange_description">Показывает все страницы в уменьшенном виде, чтобы их упорядочить</string>
+    <string name="home_menu_wallpaper_description">Открывает обои вашего телефона</string>
+    <string name="home_menu_themes_description">Измените всё оформление одним нажатием</string>
+    <string name="home_menu_widgets_description">Список всех виджетов</string>
+    <string name="home_menu_apps_description">Открывает меню приложений</string>
+    <string name="home_menu_settings_description">Настройки лаунчера. Этот пункт всегда остаётся в меню.</string>
+    <string name="home_menu_modes_description">Только если у вас больше одного режима</string>
+    <string name="home_menu_pages_description">Добавляйте, перемещайте, скрывайте и удаляйте страницы</string>
+    <string name="home_menu_phone_settings_description">Настройки вашего телефона</string>
+    <string name="home_menu_main_page_description">Страница, на которую ведёт кнопка \u00abДомой\u00bb</string>
+    <string name="app_sheet_name">Название</string>
+    <string name="app_sheet_folder_description">Его папки в меню приложений</string>
+    <string name="app_sheet_category_description">Его категория в меню приложений</string>
+    <string name="app_sheet_opening">Открытие приложения</string>
+    <string name="app_sheet_pause">Пауза перед открытием</string>
+    <string name="app_sheet_pause_description">Короткое ожидание, которое показывает, сколько вы пользовались им сегодня</string>
+    <string name="app_sheet_never_suggest">Никогда не рекомендовать</string>
+    <string name="app_sheet_panel">В динамической панели</string>
+    <string name="app_sheet_panel_description">Открывается и с боковой стороны экрана</string>
+    <string name="folder_cover">Открывать первое приложение нажатием</string>
+    <string name="folder_cover_description">Папка выглядит как её первое приложение. Смахните на ней вверх, чтобы открыть папку.</string>
+
+    <!-- Settings: what each of them does -->
+    <string name="theme_description">Делает лаунчер светлым, тёмным или таким же, как телефон</string>
+    <string name="accent_color_description">Окрашивает кнопки, меню и тематические иконки</string>
+    <string name="font_main_description">Буквы во всём лаунчере</string>
+    <string name="animation_speed_description">Насколько быстро открываются и закрываются приложения и папки</string>
+    <string name="app_closing_animation_description">Что вы видите, когда приложение возвращается на главный экран</string>
+    <string name="icon_pack_description">Заменяет иконки приложений иконками из набора</string>
+    <string name="icon_shape_description">Придаёт всем иконкам одну форму</string>
+    <string name="themed_icon_description">Рисует иконки в цветах лаунчера</string>
+    <string name="shadow_bg_icons_description">Добавляет мягкую тень под каждую иконку</string>
+    <string name="background_lightness_description">Насколько светлый фон получают эти иконки</string>
+    <string name="reset_custom_icons_description">Возвращает всем приложениям иконки, которые были до того, как вы выбрали другие</string>
+    <string name="show_notification_count_description">Показывает число уведомлений приложения вместо точки</string>
+    <string name="notification_dots_color_description">Для точек и чисел на иконках и папках</string>
+    <string name="notification_dots_text_color_description">Для самого числа</string>
+    <string name="home_screen_grid_description">Сколько иконок помещается рядом и друг под другом</string>
+    <string name="horizontal_padding_description">Отступ слева и справа от иконок</string>
+    <string name="vertical_padding_description">Отступ над иконками и под ними</string>
+    <string name="auto_add_shortcuts_description">Добавляет иконку на главный экран, когда вы устанавливаете приложение</string>
+    <string name="home_icon_size_description">Для иконок и папок на главном экране и в док-панели</string>
+    <string name="home_labels_description">Показывает название под каждой иконкой на главном экране</string>
+    <string name="label_size_description">Насколько крупные названия под иконками</string>
+    <string name="home_screen_text_color_description">Делает все тексты на главном экране светлыми или тёмными. \u00abАвтоматически\u00bb выбирает то, что легко читать на большей части обоев.</string>
+    <string name="video_wallpaper_hint">Видео воспроизводится без звука и только пока вы видите главный экран. Оно расходует больше заряда, чем изображение.</string>
+    <string name="categories_hint">Переместите приложения, которые попали не туда. Можно также удерживать приложение в меню приложений.</string>
+    <string name="video_wallpaper_description">Воспроизводит одно из ваших видео в качестве обоев</string>
+    <string name="wallpaper_scrolling_description">Немного сдвигает обои, когда вы переходите на другую страницу</string>
+    <string name="show_sys_ui_scrim_description">Затемняет верх обоев, чтобы строку состояния было легче читать</string>
+    <string name="dark_status_bar_description">Показывает часы и символы вверху чёрными там, где обои для этого достаточно светлые</string>
+    <string name="page_effect_description">Как двигаются страницы, когда вы смахиваете вбок, и как открывается Discover или страница сведений</string>
+    <string name="page_indicator_height_description">Место для точек, которые показывают, на какой вы странице</string>
+    <string name="left_page_description">Показывает другую страницу, когда вы смахиваете вправо на первой</string>
+    <string name="left_page_shows_description">Что вы видите на этой странице</string>
+    <string name="pan_to_move_sensitivity_description">Насколько нужно наклонить телефон</string>
+    <string name="remove_all_views_description">Очищает все страницы. Приложения остаются на телефоне.</string>
+    <string name="force_rounded_widgets_description">Придаёт всем виджетам одинаковые углы. Отключите, чтобы сохранить форму, заданную их приложением.</string>
+    <string name="readable_widget_texts">Читаемый текст</string>
+    <string name="readable_widget_texts_description">Меняет цвет текста и символов в виджетах, которые почти не видны на их фоне</string>
+    <string name="widget_corners_description">От прямых до очень круглых. Некоторые виджеты рисуют углы на изображении, и такие углы можно только сильнее скруглить.</string>
+    <string name="widget_padding_description">Отступ вокруг каждого виджета</string>
+    <string name="allow_widget_overlap_description">Позволяет разместить виджет поверх иконок и других виджетов</string>
+    <string name="show_hotseat_description">Ряд иконок, который остаётся внизу каждой страницы</string>
+    <string name="hotseat_background_description">Добавляет полосу за иконками в док-панели</string>
+    <string name="hotseat_bg_color_description">Цвет этой полосы</string>
+    <string name="dock_shadow_description">Полоса словно парит немного над обоями</string>
+    <string name="hotseat_bg_corner_radius_description">Насколько скруглены углы полосы</string>
+    <string name="background_opacity_description">При низком значении просвечивают обои</string>
+    <string name="dock_search_bar_description">Что она открывает и как выглядит</string>
+    <string name="dock_icons_description">Сколько иконок помещается рядом в док-панели</string>
+    <string name="dock_rows_description">Второй ряд даёт место для дополнительных иконок</string>
+    <string name="dock_pages_description">Смахните док-панель вбок, чтобы увидеть другие её страницы</string>
+    <string name="hotseat_bottom_space_description">Отступ между док-панелью и нижним краем экрана</string>
+    <string name="dock_labels_description">Показывает название под каждой иконкой в док-панели</string>
+    <string name="drawer_layout_description">Один список всех приложений или плитка для каждой категории</string>
+    <string name="app_drawer_folder_description">Объединяйте приложения в меню приложений в папки</string>
+    <string name="categories_description">Выберите, какие приложения в какой категории</string>
+    <string name="categories_per_row_description">Сколько плиток помещается рядом</string>
+    <string name="drawer_search_place_description">Где находится панель поиска в меню приложений</string>
+    <string name="auto_show_keyboard_description">Позволяет вводить текст сразу после открытия меню приложений</string>
+    <string name="drawer_search_background_description">Добавляет скруглённую полосу за текстом поиска</string>
+    <string name="drawer_sort_description">По имени, по использованию или по времени установки</string>
+    <string name="hidden_apps_description">Приложения, которых нет в меню приложений</string>
+    <string name="app_lock_short_description">Приложения, которые открываются только по отпечатку пальца или PIN-коду</string>
+    <string name="suggestions_description">Предлагает приложения, которые могут понадобиться вам дальше</string>
+    <string name="work_apps">Рабочие приложения</string>
+    <string name="work_tab">Отдельная вкладка для рабочих приложений</string>
+    <string name="work_tab_description">Без неё они находятся среди ваших приложений, с маленьким портфелем на иконке</string>
+    <string name="work_apps_none">На этом телефоне нет рабочих приложений</string>
+    <string name="action_work_apps">Приостановить или возобновить рабочие приложения</string>
+    <string name="mode_pauses_work">Приостановить рабочие приложения</string>
+    <string name="mode_pauses_work_description">Они не отправляют уведомления, пока действует этот режим, и возвращаются, когда включается другой</string>
+    <string name="work_profile_tab_background_description">Для переключателя между личными и рабочими приложениями</string>
+    <string name="work_profile_tab_container_description">Добавляет полосу за двумя вкладками</string>
+    <string name="app_drawer_columns_description">Сколько приложений помещается рядом</string>
+    <string name="row_height_description">Отступ между рядами приложений</string>
+    <string name="app_drawer_indent_description">Отступ слева и справа от приложений</string>
+    <string name="top_padding_description">Отступ над первым рядом</string>
+    <string name="drawer_icon_size_description">Для иконок в меню приложений</string>
+    <string name="drawer_labels_description">Показывает название под каждым приложением в меню приложений</string>
+    <string name="twoline_description">Показывает длинные названия в две строки, чтобы они не обрезались</string>
+    <string name="show_scrollbar_description">Показывает, где вы находитесь в списке</string>
+    <string name="app_drawer_haptic_feedback_description">Слегка вибрирует на каждой букве при прокрутке</string>
+    <string name="folder_shape_description">Контур закрытых папок</string>
+    <string name="folder_color_description">Что находится за маленькими иконками</string>
+    <string name="folder_preview_opacity_description">Для закрытых папок. При низком значении просвечивают обои.</string>
+    <string name="folder_opacity_description">Для открытых папок. При низком значении просвечивают обои.</string>
+    <string name="max_folder_columns_description">Сколько приложений помещается рядом в открытой папке</string>
+    <string name="max_folder_rows_description">Сколько рядов в открытой папке, прежде чем появится вторая страница</string>
+    <string name="folder_labels_description">Показывает названия под приложениями в открытой папке</string>
+    <string name="gesture_bottom_edge_swipe_description">Начните в самом низу экрана</string>
+    <string name="gesture_swipe_up_description">Начните в любом другом месте главного экрана</string>
+    <string name="gesture_swipe_down_description">Одним пальцем в любом месте главного экрана</string>
+    <string name="gesture_double_tap_description">На пустом месте главного экрана</string>
+    <string name="gesture_two_finger_swipe_up_description">Двумя пальцами одновременно</string>
+    <string name="gesture_two_finger_swipe_down_description">Двумя пальцами одновременно</string>
+    <string name="gesture_pinch_in_description">Сведите два пальца вместе</string>
+    <string name="gesture_pinch_out_description">Разведите два пальца в стороны</string>
+    <string name="gesture_home_tap_description">Когда вы уже на главном экране</string>
+    <string name="gesture_back_tap_description">Когда на главном экране больше ничего не открыто</string>
+    <string name="multi_finger_short_description">Нажатия, смахивания и щипки большим числом пальцев</string>
+    <string name="swipe_sensitivity_description">Какое расстояние должны пройти пальцы</string>
+    <string name="sleep_mode_description">Как лаунчер выключает экран</string>
+    <string name="gesture_vibration_description">Вибрирует, когда жест распознан</string>
+    <string name="side_dock_edge_description">С какой стороны появляется панель</string>
+    <string name="side_dock_height_description">Где на этой стороне нужно смахнуть, чтобы открыть её</string>
+    <string name="side_dock_handle_length_description">По длинной полоске легче попасть</string>
+    <string name="side_dock_handle_transparency_description">При высоком значении полоска почти невидима</string>
+    <string name="side_dock_shape_description">Та, что у края, белая в светлом режиме и чёрная в тёмном</string>
+    <string name="side_dock_color_description">Что находится за иконками</string>
+    <string name="side_dock_icon_size_description">Для приложений в панели</string>
+    <string name="side_dock_columns_description">Сколько приложений стоит рядом</string>
+    <string name="side_dock_names_description">Показывает название под каждым приложением в панели</string>
+    <string name="what_to_apply_first_description">Какой вариант используется, если у приложения есть тематическая иконка в обоих</string>
+    <string name="transparent_background_icons_description">Показывает только символ, без цветной формы за ним</string>
+    <string name="smartspace_size">Размер</string>
+    <string name="smartspace_size_description">Увеличивает или уменьшает текст и символы. Они могут занять высоту одного ряда главного экрана или всего виджета.</string>
+    <string name="position_center">По центру</string>
+    <string name="smartspace_position_description">С какой стороны ряда находятся дата и погода</string>
+    <string name="smartspace_mode_description">Какое приложение занимает это место</string>
+    <string name="smartspace_date_description">Показывает день и месяц</string>
+    <string name="smartspace_time_description">Показывает время рядом с датой</string>
+    <string name="smartspace_time_format_description">12 или 24 часа</string>
+    <string name="maximum_number_of_targets_description">Чем больше карточек, тем больше можно листать</string>
+    <string name="smartspace_weather_description">Температура в выбранном месте</string>
+    <string name="weather_from_google_description">То, что показывает собственный виджет Google</string>
+    <string name="smartspace_torch_description">Напоминает, пока фонарик включён</string>
+    <string name="smartspace_battery_description">Показывает, когда телефон заряжается или батарея разряжена</string>
+    <string name="smartspace_onboarding_description">Показывает, что умеет этот лаунчер, пока вы это не увидите</string>
+    <string name="smartspace_now_playing_description">Песня, которая сейчас играет, с кнопками паузы и перехода дальше</string>
+    <string name="speed_bumps_apps_description">Те, которые вы хотите открывать реже</string>
+    <string name="speed_bumps_pause_description">Сколько ждать, прежде чем приложение откроется</string>
+    <string name="recents_background_description">Позволяет выбрать, насколько видны обои за недавними приложениями</string>
+    <string name="override_window_corner_radius_description">Для телефонов, на которых углы открытых приложений не совпадают с экраном</string>
+    <string name="enable_taskbar_description">Показывает панель с приложениями, пока открыто другое приложение</string>
+    <string name="recents_screenshot_description">Делает снимок приложения</string>
+    <string name="recents_share_description">Отправляет кому-нибудь снимок приложения</string>
+    <string name="recents_lens_description">Ищет то, что на экране, с помощью Google Lens</string>
+    <string name="recents_clear_all_description">Закрывает все недавние приложения</string>
+    <string name="prediction_mode_description">Кто выбирает рекомендуемые приложения</string>
+    <string name="dismissed_prediction_apps_description">Приложения, которые вы не хотите там видеть</string>
+    <string name="folder_animation_speed_description">Насколько быстро открываются папки</string>
+    <string name="vibration_feedback_level_description">Насколько сильно лаунчер вибрирует при нажатии и перетаскивании</string>
+    <string name="recent_apps_description">Показывает последние использованные приложения при открытии поиска</string>
+    <string name="recent_apps_rows_description">В ряду столько приложений, сколько помещается рядом</string>
+    <string name="search_apps_description">Находит ваши приложения и ярлыки в них</string>
+    <string name="search_phone_settings_description">Находит настройки телефона, например Wi-Fi</string>
+    <string name="search_history_description">Предлагает то, что вы искали раньше</string>
+    <string name="search_calculator_description">Решает введённые примеры, например 12*7</string>
+    <string name="search_mode_description">Всё на вашем телефоне или только приложения</string>
+    <string name="hidden_apps_in_search_description">Находит ли поиск скрытые вами приложения</string>
+    <string name="search_drawer_description">Её место, или скройте её</string>
+    <string name="max_results_description">Сколько результатов видно до дальнейшей прокрутки</string>
+    <string name="max_web_suggestion_delay_description">По истечении этого времени остальные результаты появятся без них</string>
+    <string name="web_engine_description">Откуда берутся подсказки и куда отправляются запросы</string>
+    <string name="search_all_files_description">Находит всё, что сохранено на вашем телефоне</string>
+    <string name="search_photos_description">Находит изображения и видео по названию</string>
+    <string name="search_music_description">Находит песни и записи по названию</string>
+    <string name="search_in_all_files">Уже входит в поиск по всем файлам</string>
+    <string name="search_bar_show_description">Добавляет панель поиска в док-панель</string>
+    <string name="search_part_opens_description">Что запускает нажатие на панель поиска</string>
+    <string name="search_part_left_description">Что запускает нажатие на левую часть</string>
+    <string name="search_part_right_description">Что запускает нажатие на правую часть</string>
+    <string name="search_part_share_description">Какую долю ширины занимает левая часть</string>
+    <string name="search_part_swap_description">Левая переходит вправо, а правая влево</string>
+    <string name="dock_search_style_description">Из чего сделана панель поиска</string>
+    <string name="search_part_names_description">Показывает название рядом с символом</string>
+    <string name="apply_accent_color_description">Окрашивает символы, как и остальной лаунчер</string>
+    <string name="corner_radius_description">От прямых углов до полностью круглых</string>
+    <string name="qsb_hotseat_stroke_width_description">Тонкая линия вокруг панели поиска</string>
+    <string name="search_outline_color_description">Цвет этой линии</string>
+    <string name="max_people_description">Сколько контактов поиск показывает самое большее</string>
+    <string name="glass_tone_description">Какого цвета стекло</string>
+    <string name="glass_transparency_description">Насколько сквозь него видны обои</string>
+    <string name="weather_description">Для главного экрана, виджетов и поиска</string>
+    <string name="own_shape_same_corners_description">Отключите, чтобы задать каждому углу свой размер</string>
+    <string name="font_italic_description">Буквы с наклоном вправо</string>
+    <string name="font_thickness_description">От тонкого до полужирного</string>
+    <string name="font_width_description">От узких до широких букв</string>
+    <string name="font_roundness_description">Насколько скруглены концы букв</string>
+    <string name="restore_part_home_description">Страницы, иконки, папки и виджеты</string>
+    <string name="edit_menu_items_description">Выберите, что вы видите, когда удерживаете пустое место, и в каком порядке</string>
+
+    <!-- At a Glance -->
+    <string name="glance_on_home_description">В первом ряду. Можно также добавить его в любое место как виджет.</string>
+    <string name="glance_weather_place">Место для погоды</string>
+    <string name="glance_weather_place_description">Температура и дождь относятся к этому месту</string>
+    <string name="glance_widget_description">Дата, погода и то, что происходит прямо сейчас</string>
+    <string name="glance_style">Стиль</string>
+    <string name="glance_style_description">Как расположены дата, погода и всё остальное</string>
+    <string name="glance_style_two_lines">Две строки</string>
+    <string name="glance_style_one_line">Одна строка</string>
+    <string name="glance_style_clock">Крупные часы</string>
+    <string name="glance_style_day">Крупный день</string>
+    <string name="glance_style_weather">Крупная погода</string>
+    <string name="glance_rain">Дождь и снег</string>
+    <string name="glance_rain_description">Сообщает, когда они начнутся в ближайшие часы и когда закончатся</string>
+    <!-- For example "Rain until 3:00 PM" -->
+    <string name="glance_rain_until">%1$s до %2$s</string>
+    <!-- For example "Light rain at 3:00 PM" -->
+    <string name="glance_rain_from">%1$s в %2$s</string>
+    <string name="glance_rain_dry">Затем сухо</string>
+    <string name="glance_rain_chance">Вероятность %1$d%%</string>
+    <string name="glance_events">События календаря</string>
+    <string name="glance_events_description">Следующая встреча, начиная за три часа до неё</string>
+    <string name="glance_event_now">Сейчас</string>
+    <string name="glance_event_untitled">Встреча</string>
+    <string name="glance_alarm">Следующий будильник</string>
+    <string name="glance_alarm_description">Смахните, чтобы увидеть его, если он зазвонит в ближайшие 14 часов</string>
+    <string name="glance_alarm_at">Будильник в %1$s</string>
+    <string name="glance_music_previous">Предыдущая песня</string>
+    <string name="glance_music_pause">Пауза</string>
+    <string name="glance_music_play">Воспроизвести</string>
+    <string name="glance_music_next">Следующая песня</string>
+    <string name="glance_tips">Советы</string>
+    <string name="glance_tip_setup">Для чего-то включённого нужно ваше разрешение</string>
+    <string name="glance_google_settings">Настройки Google</string>
+    <string name="glance_access_title">Телефон пока не разрешает это</string>
+    <string name="glance_access_calendar">Лаунчеру нужно читать ваш календарь. Ничто из него не покидает ваш телефон.</string>
+    <string name="glance_access_music">Лаунчеру нужно видеть уведомления, чтобы узнать, что сейчас играет.</string>
+    <string name="glance_access_google">Виджет Google нужно один раз разрешить. На главный экран он не добавляется.</string>
+
+    <!-- Quick setup: ready-made launchers to start with -->
+    <string name="quick_setup_label">Быстрая настройка</string>
+    <string name="quick_setup_summary">Сетка, док-панель, меню приложений, жесты и оформление сразу</string>
+    <string name="preset_classic">Классика</string>
+    <string name="preset_classic_description">Знакомый лаунчер Android, аккуратный и быстрый в использовании.</string>
+    <string name="preset_sides">Бок о бок</string>
+    <string name="preset_sides_description">Листайте страницы везде: на главном экране и в меню приложений.</string>
+    <string name="preset_liquid">Жидкое стекло</string>
+    <string name="preset_liquid_description">Прозрачное стекло, которое искажает обои, и приложения, разложенные по назначению.</string>
+    <string name="preset_minimal">Минимализм</string>
+    <string name="preset_minimal_description">Только часы и несколько символов. До всего остального одно смахивание.</string>
+    <string name="preset_everything">Всё под рукой</string>
+    <string name="preset_everything_description">Маленькие иконки, больше мест для приложений и больше жестов для тех, кто пользуется многим сразу.</string>
+    <string name="preset_large">Крупно и просто</string>
+    <string name="preset_large_description">Легко читать и легко попасть пальцем: для родителей, бабушек, дедушек и уставших глаз.</string>
+    <string name="preset_grid">Иконки %1$d \u00d7 %2$d и %3$d в док-панели</string>
+    <string name="preset_drawer_list">Один длинный список всех приложений с буквами сбоку</string>
+    <string name="preset_dock_search">Панель поиска в док-панели</string>
+    <string name="preset_own_icons">Иконки в своих цветах, с названиями</string>
+    <string name="preset_drawer_pages">Меню приложений со страницами, которые можно листать</string>
+    <string name="preset_drawer_pill">Небольшая панель поиска внизу меню приложений</string>
+    <string name="preset_free_dock">Иконки док-панели прямо на обоях</string>
+    <string name="preset_drawer_categories">Меню приложений с группами, например для игр и фото</string>
+    <string name="preset_swipe_search">Смахните вниз в любом месте, чтобы открыть поиск</string>
+    <string name="preset_glass_dock">Док-панель, папки, виджеты и меню из одинакового стекла</string>
+    <string name="preset_no_names">Символы без названий и фона</string>
+    <string name="preset_clock">Время посередине тонкими цифрами</string>
+    <string name="preset_double_tap">Двойное нажатие выключает экран</string>
+    <string name="preset_two_search">Вторая страница в док-панели и две панели поиска рядом</string>
+    <string name="preset_panel">Динамическая панель сбоку экрана</string>
+    <string name="preset_multi_finger">Жесты тремя, четырьмя и пятью пальцами</string>
+    <string name="preset_big_icons">Большие иконки, названия и папки</string>
+    <string name="preset_big_clock">Время крупными цифрами</string>
+    <string name="preset_locked">Заблокированный главный экран, чтобы ничего не сдвинулось случайно</string>
+    <string name="preset_use">Использовать этот шаблон</string>
+    <string name="preset_done">Всё готово. Взгляните на главный экран</string>
+    <string name="preset_undo">Вернуть то, что было до последнего шаблона</string>
+    <string name="preset_undo_description">Как всё было: %1$s</string>
+    <string name="preset_undo_question">Главный экран и все настройки станут такими, какими были тогда. Всё, что вы изменили после этого, будет потеряно. Лаунчер перезапустится.</string>
+    <string name="preset_parts">Что изменить</string>
+    <string name="preset_parts_footer">Док-панель, панель поиска и меню приложений меняются всегда. Приложения, папки и виджеты остаются, и позже на этом экране можно вернуть всё назад.</string>
+    <string name="preset_part_look">Оформление</string>
+    <string name="preset_part_look_description">Цвета, стекло, форма иконок, меню и шрифт</string>
+    <string name="preset_part_wallpaper">Обои</string>
+    <string name="preset_part_wallpaper_description">Те, что на изображении, они меняются вместе с тёмной темой</string>
+    <string name="preset_part_grid">Сетка</string>
+    <string name="preset_part_grid_description">Число столбцов и рядов. Некоторые иконки могут переместиться.</string>
+    <string name="preset_part_gestures">Жесты</string>
+    <string name="preset_part_gestures_description">Смахивания, двойное нажатие и щипок. Отключите, чтобы сохранить свои.</string>
+    <string name="layout_history_before_preset">Перед быстрой настройкой</string>
+
+    <!-- The setup guide for new users -->
+    <string name="welcome_again">Открыть мастер настройки</string>
+    <string name="welcome_again_description">Первые шаги с самого начала, один за другим</string>
+    <string name="welcome_position">Шаг %1$d из %2$d</string>
+    <string name="welcome_skip">Пропустить</string>
+    <string name="welcome_hello">Добро пожаловать в %1$s</string>
+    <string name="welcome_hello_description">Сделаем этот телефон вашим. Понадобится всего несколько шагов, и позже всё можно изменить.</string>
+    <string name="welcome_start">Начать</string>
+    <string name="welcome_home">Ваш главный экран</string>
+    <string name="welcome_home_description">Перенесите иконки, папки и виджеты или начните с нового главного экрана.</string>
+    <string name="welcome_backup">У меня есть резервная копия</string>
+    <string name="welcome_backup_description">Из этого лаунчера или из другого, например Nova Launcher</string>
+    <string name="welcome_fresh">Начать с чистого листа</string>
+    <string name="welcome_preset">Выберите шаблон</string>
+    <string name="welcome_preset_description">Смахивайте, чтобы увидеть все. Это только начало: у каждой части есть свои настройки.</string>
+    <string name="welcome_keep">Оставить как есть</string>
+    <string name="welcome_access">Что должен разрешить Android</string>
+    <string name="welcome_access_description">Всё это необязательно. Это можно сделать и позже в настройках.</string>
+    <string name="welcome_access_footer">То, что видит лаунчер, остаётся на вашем телефоне.</string>
+    <string name="welcome_default">Главное приложение по умолчанию</string>
+    <string name="welcome_default_description">Открывается, когда вы нажимаете \u00abДомой\u00bb или смахиваете вверх из приложения</string>
+    <string name="welcome_dots_description">Показывает на иконках, в каких приложениях есть что-то новое</string>
+    <string name="welcome_usage_description">Для более точных рекомендаций и поиска приложений, которыми вы не пользуетесь</string>
+    <string name="welcome_reports">Новые версии и отчёты о сбоях</string>
+    <string name="welcome_reports_description">Уведомление о новой версии и ещё одно с отчётом, которым можно поделиться, если в лаунчере произойдёт сбой</string>
+    <string name="welcome_allow">Разрешить</string>
+    <string name="welcome_allowed">Разрешено</string>
+    <string name="welcome_next">Далее</string>
+    <string name="welcome_moves">Всё готово</string>
+    <string name="welcome_moves_description">Достаточно знать эти движения.</string>
+    <string name="welcome_moves_footer">Для каждого смахивания можно выбрать другое действие в настройках, в разделе \u00abЖесты\u00bb. В руководстве там же есть и другие советы.</string>
+    <string name="welcome_move_up">Смахните вверх в любом другом месте</string>
+    <string name="welcome_move_hold">Удерживайте пустое место</string>
+    <string name="welcome_move_hold_description">Виджеты, обои, темы и все настройки</string>
+    <string name="welcome_move_icon">Удерживайте иконку</string>
+    <string name="welcome_move_icon_description">Её ярлыки, а также перемещение, переименование, скрытие и блокировка приложения</string>
+    <string name="welcome_finish">Перейти на главный экран</string>
+
+    <!-- Check-up -->
+    <string name="checkup_label">Проверка</string>
+    <string name="checkup_summary">Тест скорости, память и что требует больше всего ресурсов</string>
+    <string name="figure_unknown">Ещё не измерено</string>
+    <string name="figure_none">\u2013</string>
+    <string name="figure_seconds">%1$s с</string>
+    <string name="figure_start">Запуск</string>
+    <string name="figure_start_description">Пока главный экран не появится со всеми иконками, после того как Android закрыл лаунчер</string>
+    <string name="figure_smoothness">Плавность</string>
+    <string name="figure_smoothness_description">Кадры, которые появились вовремя в последнем тесте скорости</string>
+    <string name="figure_memory">Память</string>
+    <string name="figure_memory_description">Сколько лаунчер использует сейчас из %1$s на этом телефоне</string>
+    <string name="figure_work">Работа</string>
+    <string name="figure_work_description">Какую долю времени он занимал процессор. Запуск: %1$s</string>
+    <string name="figure_work_early">Какую долю времени он занимал процессор. Для этого должно пройти 10 минут после запуска</string>
+    <string name="speed_test_label">Тест скорости</string>
+    <string name="speed_test_start">Начать тест скорости</string>
+    <string name="speed_test_description">Сам листает страницы и открывает меню приложений и папку около 15 секунд</string>
+    <string name="speed_test_footer">Не касайтесь экрана во время теста, иначе он остановится. Попробуйте, например, с жидким стеклом и без него, чтобы узнать, с чем телефон справляется лучше.</string>
+    <string name="speed_test_running">Тест скорости\u2026 коснитесь экрана, чтобы остановить его</string>
+    <string name="speed_tests_label">Ваши тесты</string>
+    <string name="speed_tests_footer">Хранятся последние %1$d тестов. С новым тестом исчезает самый старый.</string>
+    <string name="speed_test_time">%1$s (%2$s)</string>
+    <string name="speed_test_with">Включено: %1$s</string>
+    <string name="speed_test_without">Ничего особенного не было включено</string>
+    <string name="speed_test_delete">Удалить тест: %1$s</string>
+    <string name="speed_tests_delete">Удалить все тесты</string>
+    <string name="speed_tests_delete_question">Показатели всех тестов будут удалены. Ваши настройки останутся как есть.</string>
+    <string name="speed_test_pages">Страницы</string>
+    <string name="speed_test_drawer">Меню приложений</string>
+    <string name="speed_test_folders">Папки</string>
+    <string name="costs_label">Что требует больше всего ресурсов</string>
+    <string name="costs_footer">На быстром телефоне всё это не проблема. Если ваш телефон тормозит, греется или быстро разряжается, начните отсюда.</string>
+    <string name="costs_none">Ничего особенного</string>
+    <string name="costs_none_description">Не включено ничего, что требует много энергии или памяти</string>
+    <string name="cost_video">Видеообои</string>
+    <string name="cost_video_description">Постоянно расходуют энергию, пока вы видите главный экран</string>
+    <string name="cost_live_wallpaper">Живые обои</string>
+    <string name="cost_live_wallpaper_description">Они принадлежат другому приложению и могут постоянно расходовать энергию, пока вы видите главный экран</string>
+    <string name="cost_liquid_glass">Жидкое стекло</string>
+    <string name="cost_liquid_glass_description">Больше всего работы для каждого кадра при движении. Матовому стеклу нужно меньше</string>
+    <string name="cost_widgets">Много виджетов</string>
+    <string name="cost_widgets_description">Им нужна память, и запуск занимает чуть больше времени</string>
+    <string name="cost_panel">Динамическая панель в других приложениях</string>
+    <string name="cost_panel_description">Лаунчер остаётся в памяти, пока вы пользуетесь другими приложениями</string>
+    <string name="cost_slow_animations">Медленная анимация</string>
+    <string name="cost_slow_animations_description">Вы выбрали её сами, но с ней лаунчер кажется медленнее, чем есть</string>
+    <string name="code_label">Подготовлено системой Android</string>
+    <string name="code_title">Код лаунчера</string>
+    <string name="code_ready">Готово. Android преобразовал самые нужные части, поэтому лаунчер запускается быстрее</string>
+    <string name="code_planned">Ещё не готово. Android делает это сам, пока телефон заряжается и вы им не пользуетесь, и затем лаунчер запускается быстрее</string>
+    <string name="code_unknown">Android ничего об этом не сообщает</string>
+    <string name="checkup_share">Поделиться показателями</string>
+    <string name="checkup_share_description">Короткий текст с показателями, версией и моделью телефона. Ничего о вас или ваших приложениях</string>
+
+    <!-- Easy to see and use -->
+    <string name="ease_label">Легко видеть и управлять</string>
+    <string name="ease_summary">Крупные иконки, сплошной фон, меньше движения и программы чтения с экрана</string>
+    <string name="ease_see">Зрение</string>
+    <string name="ease_size">Размер иконок и названий</string>
+    <string name="ease_size_description">На главном экране, в док-панели, в папках и в меню приложений, насколько хватает места. Размеры, выбранные для отдельных мест, сохраняются</string>
+    <string name="ease_grid_description">При меньшем числе столбцов больше места для крупных иконок и названий</string>
+    <string name="ease_size_normal">Обычный</string>
+    <string name="ease_size_large">Крупный</string>
+    <string name="ease_size_very_large">Очень крупный</string>
+    <string name="ease_bold">Полужирные названия</string>
+    <string name="ease_bold_description">Более жирные названия приложений и папок при любом шрифте</string>
+    <string name="ease_solid">Сплошной фон</string>
+    <string name="ease_solid_description">Один цвет за всеми элементами вместо стекла. Ваши настройки стекла сохраняются и возвращаются, когда вы это отключаете</string>
+    <string name="ease_solid_is_on">Это включено, поэтому сейчас вы не видите ни стекла, ни прозрачности</string>
+    <string name="ease_move">Движение</string>
+    <string name="ease_motion">Меньше движения</string>
+    <string name="ease_motion_description">Страницы, папки, меню, меню приложений и приложения плавно появляются и исчезают, а не летают, прыгают и увеличиваются. Обои неподвижны</string>
+    <string name="ease_touch">Касание</string>
+    <string name="ease_buttons">Кнопки вместо смахиваний</string>
+    <string name="ease_buttons_description">Круглые кнопки рядом с точками страниц открывают поиск и меню приложений, а также динамическую панель, если вы ею пользуетесь</string>
+    <string name="ease_gestures_description">Нажатия могут делать то же, что и смахивания, например двойное нажатие на главном экране</string>
+    <string name="ease_reader">Программы чтения с экрана</string>
+    <string name="ease_reader_footer">Действия находятся в специальном меню вашей программы чтения с экрана. В TalkBack нажмите тремя пальцами, чтобы открыть его, и выберите \u00abДействия\u00bb.</string>
+    <string name="ease_reader_state">Программа чтения с экрана</string>
+    <string name="ease_reader_on">Сейчас включена</string>
+    <string name="ease_reader_off">Сейчас не включена</string>
+    <string name="ease_reader_home">На свободном месте главного экрана</string>
+    <string name="ease_reader_home_description">Действия для поиска, меню приложений, динамической панели, виджетов, обоев и настроек, чтобы не нужно было смахивать</string>
+    <string name="ease_reader_icons">На иконках, папках и виджетах</string>
+    <string name="ease_reader_icons_description">Действия, чтобы перемещать их, создавать папки, менять их размер, убирать их и открывать их меню</string>
+    <string name="ease_android">Настройки Android</string>
+    <string name="ease_android_description">Программы чтения с экрана, размер текста, контрастность и увеличение для всего телефона</string>
+
+    <!-- The guide in the settings. Each line of the steps gets a number -->
+    <string name="guide_label">Руководство</string>
+    <string name="guide_summary">Что умеет лаунчер и как это сделать</string>
+    <string name="guide_moves">Самые важные движения</string>
+    <string name="guide_moves_change">Выбрать другие действия</string>
+    <string name="guide_open">Открыть: %1$s</string>
+    <string name="guide_home_app">Главное приложение</string>
+    <string name="guide_look">Сделайте его своим</string>
+    <string name="guide_themes">Новое оформление одним нажатием</string>
+    <string name="guide_themes_summary">Готовые темы, случайные и тема из ваших обоев</string>
+    <string name="guide_themes_steps">Нажмите на тему, чтобы посмотреть её, затем \u00abИспользовать эту тему\u00bb. Приложения и виджеты останутся на своих местах.\n\u00abСлучайная тема\u00bb создаёт новую каждый раз, когда вы нажимаете \u00abПеремешать\u00bb.\n\u00abТема из моих обоев\u00bb подбирает цвета к вашему изображению.\nНажмите \u00abВернуть как было\u00bb, если прежнее оформление нравилось вам больше.</string>
+    <string name="guide_pages">Добавляйте, перемещайте и скрывайте страницы</string>
+    <string name="guide_pages_summary">Менеджер страниц показывает все страницы сразу</string>
+    <string name="guide_pages_steps">Удерживайте пустое место на главном экране и нажмите \u00abМенеджер страниц\u00bb.\nУдерживайте страницу, чтобы переместить её. Под ней можно скрыть её, удалить или сделать страницей, которую открывает кнопка \u00abДомой\u00bb.\nЕсли нужно больше мест для иконок, выберите больше столбцов и рядов.</string>
+    <string name="guide_folders">Папки и большие иконки</string>
+    <string name="guide_folders_summary">Приложения в большой папке открываются одним нажатием</string>
+    <string name="guide_folders_steps">Перетащите одно приложение на другое, чтобы создать папку.\nУдерживайте папку и нажмите \u00abРазмер\u00bb, чтобы сделать её большой, широкой или высокой. С приложениями это тоже работает.\nВ пункте \u00abНастроить\u00bb того же меню есть её название и виджет, который будет виден вместе с открытой папкой.</string>
+    <string name="guide_icons">Смена иконок</string>
+    <string name="guide_icons_summary">Для одного приложения или для всех</string>
+    <string name="guide_icons_steps">Удерживайте приложение и нажмите \u00abНастроить\u00bb, затем \u00abСменить иконку\u00bb.\nДля всех приложений сразу выберите набор иконок, форму или иконки в цветах вашей темы.</string>
+    <string name="guide_widgets">Виджеты и стопки</string>
+    <string name="guide_widgets_summary">Несколько виджетов могут занимать одно место</string>
+    <string name="guide_widgets_steps">Удерживайте пустое место на главном экране и нажмите \u00abВиджеты\u00bb.\nУдерживайте виджет, чтобы изменить его, его размер или убрать его.\nНажмите \u00abСложить виджеты в стопку\u00bb в том же меню, чтобы разместить на его месте ещё несколько. Смахивайте вбок, чтобы переключаться между ними.</string>
+    <string name="guide_glass">Стекло</string>
+    <string name="guide_glass_summary">Прозрачное, матовое или жидкое: для док-панели, папок, виджетов и меню</string>
+    <string name="guide_glass_steps">Включите \u00abЕдиное оформление везде\u00bb, чтобы всё получило одинаковое стекло.\nЧтобы исключить один виджет, удерживайте его и нажмите \u00abОтключить стекло\u00bb.</string>
+    <string name="guide_quick">Быстрее каждый день</string>
+    <string name="guide_search">Найдите что угодно</string>
+    <string name="guide_search_summary">Приложения, контакты, файлы, настройки, вычисления и команды</string>
+    <string name="guide_search_steps">Откройте поиск и начните вводить. Недавние приложения видны ещё до ввода.\nКлавиша ввода на клавиатуре открывает лучший результат.\nПопробуйте \u00abтаймер 10\u00bb, \u00abзвонок мама\u00bb или \u00ab12*7\u00bb.</string>
+    <string name="guide_panel">Динамическая панель</string>
+    <string name="guide_panel_summary">Любимые приложения сбоку экрана</string>
+    <string name="guide_panel_steps">Включите её и выберите, что в ней будет.\nСмахните от полоски сбоку экрана, чтобы открыть её.\n\u00abИ в других приложениях\u00bb позволяет открывать её где угодно.</string>
+    <string name="guide_icon_menu">Больше от одной иконки</string>
+    <string name="guide_icon_menu_summary">Смахивания, пары приложений и блокировка</string>
+    <string name="guide_icon_menu_steps">Удерживайте приложение и нажмите \u00abНастроить\u00bb. Там можно выбрать, что делает смахивание на его иконке, заблокировать приложение или скрыть его.\n\u00abПара приложений\u00bb в том же меню создаёт одну иконку, которая открывает два приложения рядом.\nВы сами выбираете, что есть в этом меню.</string>
+    <string name="guide_modes">Режимы</string>
+    <string name="guide_modes_summary">Другой главный экран для работы, автомобиля или вечера</string>
+    <string name="guide_modes_steps">Нажмите \u00abДобавить режим\u00bb и расположите всё на его главном экране, как вам нравится. Другой останется как есть.\nВыберите, когда он включается сам: в заданное время, при подключении по Bluetooth или в сети Wi-Fi.</string>
+    <string name="guide_glance">Дата и погода</string>
+    <string name="guide_glance_summary">Вверху первой страницы</string>
+    <string name="guide_glance_steps">Включите то, что хотите видеть, например погоду, встречи, будильники или музыку.\nНажмите \u00abМесто для погоды\u00bb и выберите свой город.\nСтиль, размер и положение зависят от вас.</string>
+    <string name="guide_safe">Берегите свои данные</string>
+    <string name="guide_backup">Сохраните всё</string>
+    <string name="guide_backup_summary">В одном файле, вручную или автоматически</string>
+    <string name="guide_backup_steps">\u00abСоздать резерв. копию\u00bb сохраняет главный экран, настройки и обои.\n\u00abСохранять копии в папку\u00bb делает это само и хранит 5 последних.</string>
+    <string name="guide_new_phone">Переход на новый телефон</string>
+    <string name="guide_new_phone_summary">Ваш главный экран перейдёт вместе с вами</string>
+    <string name="guide_new_phone_steps">Создайте резервную копию на старом телефоне и отправьте файл на новый.\nУстановите там лаунчер. На первых шагах нажмите \u00abУ меня есть резервная копия\u00bb и выберите файл.\nПриложения, которых ещё нет, получат серую иконку. Нажмите на неё, чтобы установить приложение.</string>
+    <string name="guide_earlier">Исправьте ошибку</string>
+    <string name="guide_earlier_summary">Хранятся последние 20 главных экранов</string>
+    <string name="guide_earlier_steps">Пропала иконка, виджет или целая страница? Выберите главный экран, который был до этого.</string>
+    <string name="guide_help">Если что-то не работает</string>
+    <string name="guide_restricted">Android блокирует разрешение</string>
+    <string name="guide_restricted_summary">\u00abНастройки с ограниченным доступом\u00bb или переключатель, который остаётся серым</string>
+    <string name="guide_restricted_steps">Один раз попробуйте включить переключатель, чтобы появилось сообщение.\nОткройте сведения о приложении кнопкой ниже. Нажмите на три точки вверху, затем \u00abРазрешить доступ к настройкам\u00bb.\nВернитесь и включите переключатель.</string>
+    <string name="guide_no_glass">Стекло выглядит обычным</string>
+    <string name="guide_no_glass_summary">Оно не видит ваши обои</string>
+    <string name="guide_no_glass_steps">Страница о стекле подскажет, если не хватает разрешения. Нажмите на него, чтобы разрешить.\nAndroid никогда не показывает живые обои другим приложениям. Используйте изображение.</string>
+    <string name="guide_no_dots">На иконках нет точек</string>
+    <string name="guide_no_dots_summary">Для них нужен доступ к уведомлениям</string>
+    <string name="guide_no_dots_steps">Включите доступ к уведомлениям для лаунчера.\nЕсли точек нет только у одного приложения, проверьте в сведениях о нём, может ли оно отправлять уведомления.</string>
+    <string name="guide_no_feed">Нет новостей на левой странице</string>
+    <string name="guide_no_feed_summary">Google решает, кто может их показывать</string>
+    <string name="guide_no_feed_steps">Google разрешает показывать Discover рядом с главным экраном только лаунчерам, которые были предустановлены на телефоне. Поэтому вместо этого открывается приложение Google.\nДля этой страницы можно выбрать и страницу сведений или другое приложение.</string>
+    <string name="guide_other_home">Вернулся старый главный экран</string>
+    <string name="guide_other_home_summary">Главным приложением стал другой лаунчер</string>
+    <string name="guide_other_home_steps">Выберите Ultimate Launcher главным приложением в настройках телефона.</string>
+    <string name="guide_slow">Лаунчер работает медленно или завис</string>
+    <string name="guide_slow_summary">Узнайте, что требует больше всего ресурсов</string>
+    <string name="guide_slow_steps">Проверка измеряет, насколько плавно всё работает, и подсказывает, что можно отключить.\nПосле зависания нажмите там \u00abПоделиться отчётом о проблеме\u00bb. Ваших приложений, папок и сообщений в нём нет.</string>
+</resources>

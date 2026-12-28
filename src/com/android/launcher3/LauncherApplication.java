@@ -17,6 +17,8 @@ package com.android.launcher3;
 
 import android.app.Application;
 
+import app.ultimatelauncher.util.AppLanguage;
+
 import com.android.launcher3.dagger.DaggerLauncherAppComponent;
 import com.android.launcher3.dagger.LauncherAppComponent;
 import com.android.launcher3.dagger.LauncherBaseAppComponent;
@@ -31,6 +33,7 @@ public class LauncherApplication extends Application {
     @Override
     public void onCreate() {
         super.onCreate();
+        AppLanguage.onStart(this);
         MainProcessInitializer.initialize(this);
     }
 

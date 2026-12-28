@@ -1,0 +1,1863 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Texts of Ultimate Launcher's own features -->
+<resources>
+    <!-- Search -->
+    <string name="recent_apps_label">Recente apps</string>
+    <string name="recent_apps_usage_access_title">Alle recente apps bekijken</string>
+    <string name="recent_apps_usage_access_subtitle">Tik om gebruikstoegang aan te zetten</string>
+    <string name="recent_apps_usage_access_description">Zonder gebruikstoegang zie je alleen apps die je via de launcher hebt geopend</string>
+    <string name="recent_apps_rows">Rijen met recente apps</string>
+
+    <!-- Gestures -->
+    <string name="gesture_pinch_in">Vingers samenknijpen</string>
+    <string name="gesture_pinch_out">Vingers spreiden</string>
+    <string name="action_home_menu">Menu van het startscherm openen</string>
+    <string name="action_launcher_settings">Launcherinstellingen openen</string>
+
+    <!-- Home screen scroll effects -->
+    <string name="page_effect_label">Scrolleffect</string>
+    <string name="page_effect_slide">Schuiven</string>
+    <string name="page_effect_cube">Kubus</string>
+    <string name="page_effect_stack">Stapel kaarten</string>
+    <string name="page_effect_zoom">Zoomen</string>
+    <string name="page_effect_fade">Vervagen</string>
+    <string name="page_effect_tilt">Kantelen</string>
+    <string name="page_effect_flip">Omdraaien</string>
+    <string name="page_effect_wheel">Wiel</string>
+    <string name="page_effect_accordion">Accordeon</string>
+
+    <!-- App drawer order -->
+    <string name="drawer_sort_label">Apps sorteren op</string>
+    <string name="drawer_sort_name">Naam (A tot Z)</string>
+    <string name="drawer_sort_name_reversed">Naam (Z tot A)</string>
+    <string name="drawer_sort_most_used">Meest gebruikt</string>
+    <string name="drawer_sort_last_installed">Nieuwste eerst</string>
+    <string name="drawer_sort_last_updated">Laatst geüpdatet</string>
+    <string name="drawer_sort_usage_access_description">Zet gebruikstoegang aan om te sorteren op de tijd die je in elke app doorbrengt. Tot die tijd staan de apps vooraan die je het vaakst via de launcher opent.</string>
+
+    <!-- Animations -->
+    <string name="animations_label">Animaties</string>
+    <string name="animation_speed_label">Animatiesnelheid</string>
+    <string name="animation_speed_very_fast">Heel snel</string>
+    <string name="animation_speed_fast">Snel</string>
+    <string name="animation_speed_normal">Normaal</string>
+    <string name="animation_speed_slow">Langzaam</string>
+    <string name="animation_speed_very_slow">Heel langzaam</string>
+
+    <!-- Settings home -->
+    <string name="usage_access_label">Gebruikstoegang</string>
+    <string name="crash_notifications_tip">Tik om meldingen toe te staan. Dan hoor je over nieuwe versies en krijg je een rapport als de launcher crasht</string>
+
+    <!-- Usage access steps -->
+    <string name="usage_access_reason">Met gebruikstoegang kan de zoekfunctie alle apps tonen die je kort geleden hebt gebruikt, en kan de app-lade sorteren op meest gebruikt. Deze informatie blijft op je telefoon.</string>
+    <string name="usage_access_on">Gebruikstoegang staat aan. Je kunt nu teruggaan.</string>
+    <string name="usage_access_step_switch">Gebruikstoegang aanzetten</string>
+    <string name="usage_access_step_switch_description">Tik op de schakelaar op het volgende scherm</string>
+    <string name="usage_access_blocked">Als Android zegt dat de toegang is geweigerd</string>
+    <string name="usage_access_step_app_info">1. App-info openen</string>
+    <string name="usage_access_step_app_info_description">Tik op de drie puntjes rechtsboven en dan op \u201cBeperkte instellingen toestaan\u201d. De drie puntjes verschijnen pas nadat je de schakelaar één keer hebt geprobeerd.</string>
+    <string name="usage_access_step_retry">2. De schakelaar opnieuw proberen</string>
+    <string name="usage_access_step_retry_description">Nu werkt het, en je hoeft dit maar één keer te doen</string>
+
+    <!-- Widget popups -->
+    <string name="action_widget">Een widget tonen</string>
+    <string name="action_widget_named">Widget tonen: %1$s</string>
+    <string name="pick_widget">Een widget kiezen</string>
+    <string name="widget_size_in_cells">%1$d \u00d7 %2$d</string>
+    <string name="show_widget_not_found">Deze widget is niet meer beschikbaar</string>
+
+    <!-- Info page -->
+    <string name="action_info_page">De infopagina openen</string>
+    <string name="info_page_alarm">Volgende wekker</string>
+    <string name="info_page_no_alarm">Geen wekker gezet</string>
+    <string name="info_page_battery">Batterij %1$d%%</string>
+    <string name="info_page_battery_details">%1$s, %2$d \u00b0C</string>
+    <string name="info_page_charging">Wordt opgeladen</string>
+    <string name="info_page_charged">Volledig opgeladen</string>
+    <string name="info_page_not_charging">Wordt niet opgeladen</string>
+    <string name="info_page_storage">Opslagruimte</string>
+    <string name="info_page_memory">Geheugen</string>
+    <string name="info_page_free">%1$s vrij van %2$s</string>
+    <string name="info_page_screen_time">Schermtijd vandaag: %1$s</string>
+    <plurals name="info_page_opens">
+        <item quantity="one">%d app geopend</item>
+        <item quantity="other">%d keer apps geopend</item>
+    </plurals>
+    <string name="info_page_screen_time_off">Schermtijd vandaag</string>
+    <string name="info_page_screen_time_off_description">Tik om gebruikstoegang toe te staan. Deze informatie blijft op je telefoon.</string>
+    <string name="duration_minutes">%1$d min</string>
+    <string name="duration_hours_minutes">%1$d u %2$d min</string>
+
+    <!-- Notifications widget -->
+    <string name="notifications_widget_label">Meldingen</string>
+    <string name="notifications_widget_description">Je nieuwste meldingen op het startscherm. Tik op een melding om die te openen.</string>
+    <string name="notifications_widget_empty">Geen meldingen</string>
+    <string name="notifications_widget_no_access">Tik om toegang tot meldingen toe te staan</string>
+    <string name="notifications_widget_dismiss">Sluiten</string>
+
+    <!-- Widgets in folders -->
+    <string name="folder_widget_label">Widget</string>
+    <string name="folder_widget_description">Kies een widget om bij de geopende map te tonen</string>
+    <string name="folder_widget_remove">Geen widget tonen</string>
+
+    <!-- The menu of a widget -->
+    <string name="widget_edit">Bewerken</string>
+
+    <!-- Widget stacks -->
+    <string name="recent_wallpaper">Recente achtergrondafbeelding %1$d</string>
+    <string name="wallpaper_error">Je telefoon stond geen andere achtergrondafbeelding toe</string>
+    <string name="stack_widgets">Widgets stapelen</string>
+    <string name="stack_widgets_settings">Deze widget vraagt nog een keer om zijn instellingen, voor zijn plek in de stapel</string>
+    <string name="widget_stack_label">Widgetstapel</string>
+    <string name="widget_stack_description">Meerdere widgets op één plek. Veeg opzij om ertussen te wisselen.</string>
+    <string name="widget_stack_empty">Tik om widgets toe te voegen</string>
+    <string name="widget_stack_widgets">Widgets</string>
+    <string name="widget_stack_add">Een widget toevoegen</string>
+    <string name="widget_stack_add_description">Je kunt er zoveel als je wilt op dezelfde plek hebben</string>
+    <string name="widget_stack_remove">%1$s verwijderen</string>
+    <string name="widget_stack_rotation">Widgets automatisch wisselen</string>
+    <string name="widget_stack_rotation_description">Wanneer de volgende widget verschijnt zonder te vegen</string>
+    <string name="widget_stack_rotation_off">Nooit</string>
+    <string name="widget_stack_rotation_on_return">Elke keer dat je terugkomt op het startscherm</string>
+    <string name="widget_stack_rotation_timer">Elke 30 seconden</string>
+    <string name="widget_stack_position">Widget %1$d van %2$d</string>
+    <string name="widget_stack_next">Volgende widget</string>
+    <string name="widget_stack_previous">Vorige widget</string>
+    <string name="widget_stack_edit">De stapel bewerken</string>
+    <string name="widget_not_available">Deze widget is niet meer beschikbaar</string>
+
+    <!-- App drawer tabs, letters and categories -->
+    <string name="drawer_navigation_heading">Apps vinden</string>
+    <string name="drawer_pages_label">Pagina\u2019s naast elkaar</string>
+    <string name="drawer_pages_description">Veeg naar links of rechts van pagina naar pagina in plaats van omhoog en omlaag te scrollen</string>
+    <string name="drawer_tabs_label">Mappen als tabbladen tonen</string>
+    <string name="drawer_tabs_description">Mappen of categorieën van de app-lade worden tabbladen onderaan. Veeg opzij om van tabblad te wisselen.</string>
+    <string name="drawer_tab_all">Alle</string>
+    <string name="drawer_letters_label">Letters aan de rand</string>
+    <string name="drawer_letters_description">Schuif met je duim over de letters om door de apps te springen. Dit werkt als de apps op naam zijn gesorteerd.</string>
+    <string name="drawer_folders_by_category">Apps in mappen sorteren</string>
+    <string name="drawer_folders_by_category_description">Maakt een map voor elke categorie. Je kunt de mappen daarna wijzigen.</string>
+    <string name="drawer_folders_by_category_confirmation">Apps die nog niet in een map zitten, worden op categorie gesorteerd. Dit gebeurt op je telefoon. Je eigen mappen blijven zoals ze zijn.</string>
+    <plurals name="drawer_folders_by_category_done">
+        <item quantity="one">%d app gesorteerd</item>
+        <item quantity="other">%d apps gesorteerd</item>
+    </plurals>
+
+    <!-- The layouts of the app drawer -->
+    <string name="drawer_search_place">Positie</string>
+    <string name="drawer_search_bottom">Kleine balk onderaan</string>
+    <string name="drawer_search_top">Bovenaan</string>
+    <string name="drawer_search_hidden">Verborgen</string>
+    <string name="drawer_search_like_dock">Dezelfde iconen als in het dock</string>
+    <string name="drawer_search_like_dock_description">Toont het logo en de knoppen van de zoekbalk in het dock</string>
+    <string name="drawer_search_finds">Wat de zoekfunctie vindt</string>
+    <string name="drawer_layout_label">Weergave</string>
+    <string name="drawer_layout_list">Alle apps</string>
+    <string name="drawer_layout_categories">Categorieën</string>
+    <string name="drawer_folder">Map</string>
+    <string name="drawer_folder_apps">Apps kiezen</string>
+    <string name="drawer_folder_choice">In welke mappen van de app-lade moet de app staan?</string>
+    <string name="drawer_folder_to_home">Toevoegen aan startscherm</string>
+    <string name="drawer_folder_on_home">De map staat op je startscherm</string>
+    <string name="category_label">Categorie</string>
+    <string name="category_choice">Waar moet de app in de app-lade staan?</string>
+    <string name="categories_label">Apps in elke categorie</string>
+    <string name="categories_reset">Mijn wijzigingen ongedaan maken</string>
+    <string name="category_automatic">Nieuwe apps vinden vanzelf hun plek. Dit gebeurt op je telefoon, en er wordt nergens iets naartoe gestuurd.</string>
+    <string name="categories_per_row">Categorieën per rij</string>
+    <string name="category_new_label">Nieuwe apps tonen</string>
+    <string name="category_new_description">Apps die je in de laatste 30 dagen hebt geïnstalleerd, krijgen bovenaan een eigen tegel.</string>
+    <string name="category_new">Nieuw</string>
+    <string name="category_social">Sociaal</string>
+    <string name="category_work">Werk en notities</string>
+    <string name="category_photos">Foto\u2019s</string>
+    <string name="category_video">Video</string>
+    <string name="category_music">Muziek en audio</string>
+    <string name="category_games">Games</string>
+    <string name="category_money">Geld</string>
+    <string name="category_shopping">Winkelen en eten</string>
+    <string name="category_travel">Reizen</string>
+    <string name="category_health">Gezondheid en sport</string>
+    <string name="category_reading">Nieuws en boeken</string>
+    <string name="category_learning">Leren</string>
+    <string name="category_home">Huis en gezin</string>
+    <string name="category_tools">Tools</string>
+    <string name="category_other">Overig</string>
+    <string name="all_on_home_label">Geen app-lade</string>
+    <string name="all_on_home_description">Zet alle apps op het startscherm, in een map voor elke categorie. Omhoog vegen opent de zoekfunctie. Je normale startscherm komt terug als je dit uitzet.</string>
+
+    <!-- Nicknames -->
+    <string name="app_nicknames_label">Bijnamen voor zoeken</string>
+    <string name="app_nicknames_example">Bijvoorbeeld: ff, browser</string>
+
+    <!-- Earlier layouts and scheduled backups -->
+    <string name="layout_history_label">Eerdere startschermen</string>
+    <string name="layout_history_subtitle">Ga terug naar hoe je startscherm was vóór een wijziging</string>
+    <string name="layout_history_description">Elke keer dat je iconen, widgets of mappen wijzigt, wordt een kopie op deze telefoon opgeslagen. De nieuwste 20 worden bewaard.</string>
+    <string name="layout_history_empty">Nog niets opgeslagen. Een kopie wordt opgeslagen een paar seconden nadat je iets hebt gewijzigd en het startscherm hebt verlaten.</string>
+    <string name="layout_history_before_restore">Opgeslagen vóór het terugzetten van een back-up</string>
+    <string name="layout_history_before_delete">Opgeslagen vóór het verwijderen van een pagina</string>
+    <string name="backup_create_description">Bewaar je startscherm, instellingen en achtergrondafbeelding in één bestand</string>
+    <string name="backup_restore_description">Uit een bestand van deze launcher</string>
+    <string name="backup_unreadable">Dit bestand bevat geen back-up die de launcher kan lezen</string>
+    <string name="other_launcher_restore">Herstellen vanuit een andere launcher</string>
+    <string name="other_launcher_restore_description">Neem je startscherm mee van One UI, Nova Launcher en andere</string>
+    <string name="other_launcher_from_backup">Uit een back-upbestand</string>
+    <string name="other_launcher_create">Maak een back-up in je andere launcher</string>
+    <string name="other_launcher_create_description">Zoek in de instellingen ervan naar \u201cBack-up\u201d of \u201cExporteren\u201d en sla het bestand op deze telefoon op.</string>
+    <string name="other_launcher_choose">Kies de back-up</string>
+    <string name="other_launcher_choose_description">Je ziet wat erin zit voordat er iets verandert.</string>
+    <string name="other_launcher_what">Neemt je pagina\u2019s, mappen, widgets en dock mee. Je instellingen hier blijven zoals ze zijn.</string>
+    <string name="other_launcher_works_with">Werkt met</string>
+    <string name="other_launcher_nova">Neemt ook het icoonpakket over, als het op deze telefoon staat</string>
+    <string name="other_launcher_others">Launchers die op die van Android zijn gebaseerd</string>
+    <string name="other_launcher_others_description">Veel launchers slaan het startscherm op dezelfde manier op. Probeer je bestand gewoon. Als het niet kan worden gelezen, verandert er niets.</string>
+
+    <!-- Copying the home screen of another launcher from the screen. For example: Copy from One UI Home -->
+    <string name="copy_screen_title">Kopiëren van %1$s</string>
+    <string name="copy_screen_from">Van een launcher op deze telefoon</string>
+    <string name="copy_screen_from_description">Kopieert het startscherm ervan zoals het nu is. Je hebt geen back-up nodig.</string>
+    <!-- The name in the accessibility settings of the phone -->
+    <string name="copy_screen_label">Een startscherm kopiëren</string>
+    <string name="copy_screen_service_description">Leest het startscherm van een andere launcher één keer, zodat Ultimate Launcher het kan kopiëren. De pagina\u2019s worden vanzelf omgeslagen en de mappen vanzelf geopend.\n\nHet werkt alleen nadat je in Ultimate Launcher een launcher hebt gekozen, onder \u201cHerstellen vanuit een andere launcher\u201d. Het zet zichzelf uit zodra het klaar is. Wat het leest, blijft op je telefoon.</string>
+    <string name="copy_screen_steps">Hoe het werkt</string>
+    <string name="copy_screen_step_access">1. De toegang aanzetten</string>
+    <!-- %1$s is the name in the accessibility settings -->
+    <string name="copy_screen_step_access_description">Android opent de toegankelijkheidsinstellingen. Kies daar \u201c%1$s\u201d en zet de toegang aan. Op een Samsung-telefoon staat het onder \u201cGeïnstalleerde apps\u201d.</string>
+    <string name="copy_screen_step_wait">2. Even wachten</string>
+    <string name="copy_screen_step_wait_description">%1$s wordt geopend. De pagina\u2019s slaan om en de mappen gaan vanzelf open. Raak het scherm niet aan tot het klaar is.</string>
+    <string name="copy_screen_step_check">3. Bekijken wat er is gevonden</string>
+    <string name="copy_screen_step_check_description">Er verandert niets voordat je op \u201cTerugzetten\u201d tikt. De toegang zet zichzelf uit.</string>
+    <string name="copy_screen_private">Apps, mappen, widgets en het dock worden gekopieerd. Snelkoppelingen naar een contact of website niet. Alles blijft op deze telefoon.</string>
+    <string name="copy_screen_start">Toegankelijkheidsinstellingen openen</string>
+    <string name="copy_screen_running">%1$s kopiëren</string>
+    <string name="copy_screen_wait">Raak het scherm niet aan</string>
+    <string name="copy_screen_stop">Stoppen</string>
+    <string name="copy_screen_stopped">Je hebt het gestopt, dus er is niets van %1$s gekopieerd.</string>
+    <string name="copy_screen_nothing">Er kon niets van %1$s worden gelezen. Probeer het opnieuw en raak het scherm ondertussen niet aan.</string>
+    <string name="copy_screen_missing">Als er iets ontbreekt</string>
+    <string name="copy_screen_report">Een rapport delen</string>
+    <string name="copy_screen_report_description">Een tekst met de namen en plekken van wat er op dat startscherm staat. Er staat niets in van wat je widgets tonen.</string>
+    <string name="backup_part_home">Startscherm en instellingen</string>
+    <string name="backup_part_home_description">Ook je modi, thema\u2019s, mappen, eigen iconen en lettertypen</string>
+    <string name="backup_live_wallpaper">Een live achtergrond van een andere app kan niet worden opgeslagen</string>
+    <string name="backup_wallpaper_access">De launcher kan je achtergrondafbeelding nog niet zien</string>
+    <string name="backup_wallpaper_access_description">Daarom kan de launcher die niet opslaan. Android toont de achtergrondafbeelding alleen aan apps met toegang tot alle bestanden.</string>
+    <string name="backup_private">Een back-up laat zien welke apps je gebruikt, dus deel die alleen met mensen die je vertrouwt.</string>
+    <string name="backup_save">Opslaan in een bestand</string>
+    <string name="backup_share">Delen</string>
+    <string name="backup_unknown_time">Back-up</string>
+    <!-- For example: Home screen of Nova Launcher -->
+    <string name="backup_from">Startscherm van %1$s</string>
+    <string name="backup_from_other">Startscherm van een andere launcher</string>
+    <!-- For example: Pixel 9, version 0.16.0 -->
+    <string name="backup_origin">%1$s, versie %2$s</string>
+    <string name="backup_part_other">Startscherm</string>
+    <string name="backup_part_other_description">Pagina\u2019s, mappen, widgets en dock. Je instellingen blijven zoals ze zijn.</string>
+    <string name="backup_without_wallpaper">Deze back-up bevat geen achtergrondafbeelding</string>
+    <string name="backup_restore_undo">De launcher start opnieuw. Je huidige startscherm wordt eerst opgeslagen, onder \u201cEerdere startschermen\u201d.</string>
+    <string name="backup_restoring">Herstellen\u2026</string>
+    <string name="backup_too_new">Deze back-up is van een nieuwere versie van de launcher. Update eerst de launcher.</string>
+    <string name="backup_missing_apps_description">Laten een grijs icoon achter op hun plek. Tik erop om de app te installeren.</string>
+    <plurals name="backup_missing_apps">
+        <item quantity="one">%d app staat niet op deze telefoon</item>
+        <item quantity="other">%d apps staan niet op deze telefoon</item>
+    </plurals>
+    <plurals name="backup_pages">
+        <item quantity="one">%d pagina</item>
+        <item quantity="other">%d pagina\u2019s</item>
+    </plurals>
+    <plurals name="backup_apps">
+        <item quantity="one">%d app</item>
+        <item quantity="other">%d apps</item>
+    </plurals>
+    <plurals name="backup_folders">
+        <item quantity="one">%d map</item>
+        <item quantity="other">%d mappen</item>
+    </plurals>
+    <plurals name="backup_widgets">
+        <item quantity="one">%d widget</item>
+        <item quantity="other">%d widgets</item>
+    </plurals>
+    <plurals name="widget_stack_missing">
+        <item quantity="one">%d widget uit je back-up ontbreekt</item>
+        <item quantity="other">%d widgets uit je back-up ontbreken</item>
+    </plurals>
+    <string name="widget_stack_missing_description">Android vraagt je toestemming voordat de launcher ze kan toevoegen.</string>
+    <string name="widget_stack_missing_add">Toevoegen</string>
+    <string name="scheduled_backup_heading">Automatische back-ups</string>
+    <string name="scheduled_backup_label">Back-up maken in een map</string>
+    <string name="scheduled_backup_description">Slaat alles vanzelf op, zodat je altijd een recente back-up hebt</string>
+    <string name="scheduled_backup_off">Uit</string>
+    <string name="scheduled_backup_daily">Elke dag</string>
+    <string name="scheduled_backup_weekly">Elke week</string>
+    <string name="scheduled_backup_folder">Map</string>
+    <string name="scheduled_backup_no_folder">Tik om te kiezen waar back-ups worden opgeslagen</string>
+    <string name="scheduled_backup_folder_lost">De launcher kan deze map niet meer gebruiken. Tik om de map opnieuw te kiezen.</string>
+    <string name="scheduled_backup_now">Nu een back-up maken</string>
+    <string name="scheduled_backup_running">Back-up maken\u2026</string>
+    <string name="scheduled_backup_last">Laatste back-up: %1$s. De nieuwste 5 worden bewaard.</string>
+    <string name="scheduled_backup_never">Nog geen back-up. De nieuwste 5 worden bewaard.</string>
+    <string name="scheduled_backup_failed">Kan de back-up niet opslaan</string>
+
+    <!-- Modes -->
+    <string name="modes_label">Modi</string>
+    <string name="modes_summary">Verschillende startschermen voor werk, thuis, de auto en meer</string>
+    <string name="modes_description">Elke modus heeft eigen iconen, widgets, mappen en een eigen dock. Als er meer dan één tegelijk past, wordt de eerste in de lijst gebruikt. Sleep om de volgorde te wijzigen.</string>
+    <string name="modes_edit">Modi instellen</string>
+    <string name="mode_first_name">Normaal</string>
+    <string name="mode_add">Een modus toevoegen</string>
+    <string name="mode_add_copy">Dit startscherm kopiëren</string>
+    <string name="mode_add_empty">Alleen het dock</string>
+    <string name="mode_name">Naam</string>
+    <string name="mode_in_use">Nu in gebruik</string>
+    <string name="mode_by_hand">Je schakelt er zelf naartoe</string>
+    <string name="mode_use_now">Deze modus nu gebruiken</string>
+    <string name="mode_wallpaper">Achtergrondafbeelding</string>
+    <string name="mode_wallpaper_description">Je gebruikelijke achtergrondafbeelding. Tik om een afbeelding voor deze modus te kiezen.</string>
+    <string name="mode_wallpaper_description_needed">Een andere modus heeft een eigen afbeelding. Kies er hier ook een, anders blijft die staan als je naar deze modus overschakelt.</string>
+    <string name="mode_wallpaper_set">Deze modus heeft een eigen afbeelding. Tik om die te wijzigen.</string>
+    <string name="mode_wallpaper_set_needs_others">Deze modus heeft een eigen afbeelding. Kies er ook een voor je andere modi, anders blijft die staan als je deze modus verlaat.</string>
+    <string name="mode_wallpaper_failed">Kan deze afbeelding niet gebruiken</string>
+    <string name="mode_automatic">Vanzelf overschakelen</string>
+    <string name="mode_automatic_description">Eén hiervan is genoeg. De launcher controleert dit als je naar het startscherm kijkt, en gaat terug naar de vorige modus als er geen meer past.</string>
+    <string name="mode_time">Op een vast tijdstip</string>
+    <string name="mode_time_description">Bijvoorbeeld op werkdagen van 9 tot 5</string>
+    <string name="mode_time_start">Van</string>
+    <string name="mode_time_end">Tot</string>
+    <string name="mode_bluetooth">Met een Bluetooth-apparaat</string>
+    <string name="mode_bluetooth_description">Bijvoorbeeld je auto of koptelefoon. Verbind het apparaat eerst en tik dan hier.</string>
+    <string name="mode_bluetooth_none">Er is nu geen auto, koptelefoon of speaker verbonden. Verbind het apparaat en kom dan terug.</string>
+    <string name="mode_wifi">Op een wifi-netwerk</string>
+    <string name="mode_wifi_description">Tik om het netwerk te gebruiken waarmee je nu verbonden bent. Android vraagt om je locatie, omdat het alleen dan de naam van het netwerk geeft.</string>
+    <string name="mode_wifi_unknown">Kan de naam van het netwerk niet vinden. Controleer of wifi is verbonden en locatie aanstaat.</string>
+    <string name="mode_wifi_no_permission">Hiervoor is toegang tot je exacte locatie nodig. De launcher gebruikt die alleen om de naam van het wifi-netwerk te lezen.</string>
+    <string name="mode_trigger_remove">Verwijderen</string>
+    <string name="mode_delete">Deze modus verwijderen</string>
+    <string name="mode_delete_confirmation">Het startscherm van \u201c%1$s\u201d gaat verloren.</string>
+    <string name="action_switch_mode">Modus wisselen</string>
+
+    <!-- Reach mode -->
+    <string name="action_reach_mode">Het startscherm omlaag schuiven (eenhandmodus)</string>
+
+    <!-- Commands in the search -->
+    <string name="commands_label">Opdrachten en eenheden omrekenen</string>
+    <string name="commands_description">Typ \u201ctimer 10\u201d, \u201cwekker 7:30\u201d, \u201cbel mama\u201d, \u201csms mama hallo\u201d, \u201cnavigeer naar vliegveld\u201d, \u201cverwijderen\u201d of \u201capp-info\u201d met een app, een modus of \u201c10 km in mi\u201d</string>
+    <string name="command_timer">Een timer starten: %1$s</string>
+    <string name="command_timers">Timers tonen</string>
+    <string name="command_timers_hint">Of typ een tijd, bijvoorbeeld \u201ctimer 10\u201d</string>
+    <string name="command_alarm">Een wekker zetten: %1$s</string>
+    <string name="command_alarms">Wekkers tonen</string>
+    <string name="command_alarms_hint">Of typ een tijd, bijvoorbeeld \u201cwekker 7:30\u201d</string>
+    <string name="command_call">%1$s bellen</string>
+    <string name="command_text">Bericht sturen naar %1$s</string>
+    <string name="command_contacts_permission">Toegang tot contacten toestaan</string>
+    <string name="command_contacts_permission_hint">Zet \u201cPersonen\u201d aan in de zoekinstellingen om hier namen te gebruiken</string>
+    <string name="command_navigate">Navigeren naar %1$s</string>
+    <string name="command_app_info">App-info: %1$s</string>
+    <string name="command_uninstall">%1$s deïnstalleren</string>
+    <string name="command_mode">Overschakelen naar \u201c%1$s\u201d</string>
+
+    <!-- App care -->
+    <string name="app_care_label">App-onderhoud</string>
+    <string name="app_care_summary">Een pauze vóór sommige apps, en apps die je niet gebruikt</string>
+    <string name="speed_bumps_label">Verkeersdrempels</string>
+    <string name="speed_bumps_description">Deze apps openen na een korte pauze die laat zien hoeveel je ze vandaag hebt gebruikt. Daarna openen ze 5 minuten lang meteen. Apps die je via een melding opent, hebben geen pauze.</string>
+    <string name="speed_bumps_apps">Apps met een pauze</string>
+    <string name="speed_bumps_none">Tik om apps te kiezen</string>
+    <plurals name="speed_bumps_count">
+        <item quantity="one">%1$d app</item>
+        <item quantity="other">%1$d apps</item>
+    </plurals>
+    <string name="speed_bumps_pause">Duur van de pauze</string>
+    <plurals name="speed_bumps_seconds">
+        <item quantity="one">%1$d seconde</item>
+        <item quantity="other">%1$d seconden</item>
+    </plurals>
+    <string name="speed_bump_title">%1$s openen?</string>
+    <string name="speed_bump_text">Haal eerst even adem.</string>
+    <string name="speed_bump_not_used">Je hebt de app vandaag nog niet geopend.</string>
+    <plurals name="speed_bump_usage">
+        <item quantity="one">Je hebt de app vandaag één keer geopend, %2$s lang.</item>
+        <item quantity="other">Je hebt de app vandaag %1$d keer geopend, %2$s lang.</item>
+    </plurals>
+    <string name="speed_bump_less_than_minute">minder dan een minuut</string>
+    <string name="speed_bump_minutes">%1$d min</string>
+    <string name="speed_bump_hours">%1$d u %2$d min</string>
+    <string name="speed_bump_open">Openen</string>
+    <string name="speed_bump_open_in">Openen over %1$d</string>
+    <string name="speed_bump_cancel">Niet nu</string>
+    <string name="app_janitor_label">App-schoonmaak</string>
+    <string name="app_janitor_open">Apps vinden om te verwijderen</string>
+    <string name="app_janitor_summary">Apps die je lang niet hebt gebruikt, en de grootste apps</string>
+    <string name="app_janitor_access">Gebruikstoegang toestaan</string>
+    <string name="app_janitor_access_description">Alleen dan vertelt Android wanneer je een app voor het laatst hebt gebruikt en hoe groot die is. Er verlaat niets je telefoon.</string>
+    <string name="app_janitor_none">Er zijn geen apps die je kunt deïnstalleren.</string>
+    <string name="app_janitor_all_used">Je hebt al deze apps in de laatste %1$d dagen gebruikt of geïnstalleerd.</string>
+    <plurals name="app_janitor_unused">
+        <item quantity="one">%1$d app is %2$d dagen niet gebruikt. Die neemt %3$s in.</item>
+        <item quantity="other">%1$d apps zijn %2$d dagen niet gebruikt. Ze nemen samen %3$s in.</item>
+    </plurals>
+    <string name="app_janitor_by_use">Langst niet gebruikt</string>
+    <string name="app_janitor_by_size">Grootste</string>
+    <string name="app_janitor_last_used">Laatst gebruikt: %1$s</string>
+    <string name="app_janitor_never_used">Nooit gebruikt, voor zover Android zich herinnert</string>
+
+    <!-- Add-ons -->
+    <!-- Internet -->
+    <string name="online_label">Internet</string>
+    <string name="online_summary">Weer, wisselkoersen, websuggesties en nieuwe versies</string>
+    <string name="online_switch">Internet gebruiken</string>
+    <string name="online_description">De launcher gaat alleen online voor wat je hier ziet. Als dit uitstaat, gaat de launcher nooit online.</string>
+    <string name="online_needed">Internettoegang staat uit in de instellingen van de launcher</string>
+    <string name="online_exchange_rates">Wisselkoersen</string>
+    <string name="online_exchange_rates_description">Typ \u201c45 usd\u201d of \u201c45 usd in eur\u201d in de zoekfunctie. Koersen van de Europese Centrale Bank via frankfurter.dev.</string>
+    <string name="online_suggestions_description">De zoekmachine krijgt wat je in de zoekfunctie typt</string>
+    <string name="online_search_engine">Zoekmachine</string>
+    <string name="online_loading">Laden\u2026</string>
+    <string name="online_no_connection">Geen verbinding</string>
+    <string name="updates_label">Nieuwe versies</string>
+    <string name="updates_description">Vraagt het één keer per dag aan GitHub en toont een melding als er een nieuwe versie is</string>
+    <!-- %1$s is a version like 1.0.2 -->
+    <string name="updates_ready">Ultimate Launcher %1$s staat klaar</string>
+    <string name="updates_ready_description">Tik om te zien wat er nieuw is en de versie te downloaden</string>
+    <string name="updates_check">Zoeken naar een nieuwe versie</string>
+    <string name="updates_checking">Controleren\u2026</string>
+    <string name="updates_none">Je hebt de nieuwste versie</string>
+    <string name="online_try_again">Tik om het opnieuw te proberen</string>
+    <string name="online_old_add_on">Ultimate Online is niet meer nodig</string>
+    <string name="online_old_add_on_description">De launcher doet dit nu zelf. Tik om de app te deïnstalleren.</string>
+    <string name="add_ons_label">Add-ons</string>
+    <string name="add_ons_description">Een add-on die aanstaat, krijgt alles wat je in de zoekfunctie typt. Zet alleen apps aan die je vertrouwt.</string>
+
+    <!-- Weather -->
+    <string name="weather_label">Weer</string>
+    <string name="weather_choose_place">Een plaats kiezen voor het weer</string>
+    <string name="weather_choose_place_description">Dan staat het ook op het startscherm</string>
+    <string name="weather_now">%1$s, %2$s</string>
+    <string name="weather_in_place">%1$s: %2$s</string>
+    <string name="weather_high_low">Max. %1$s, min. %2$s</string>
+    <string name="weather_feels_like">Voelt als %1$s</string>
+    <string name="weather_wind_humidity">Wind %1$s, luchtvochtigheid %2$d%%</string>
+    <string name="weather_sun">Zonsopkomst %1$s, zonsondergang %2$s</string>
+    <string name="weather_updated">Bijgewerkt om %1$s</string>
+    <string name="weather_kmh">%1$d km/u</string>
+    <string name="weather_mph">%1$d mph</string>
+    <string name="weather_percent">%1$d%%</string>
+    <string name="weather_today">Vandaag</string>
+    <string name="weather_next_hours">Komende uren</string>
+    <string name="weather_next_days">Komende dagen</string>
+    <string name="weather_place">Plaats</string>
+    <string name="weather_use_location">Mijn locatie gebruiken</string>
+    <string name="weather_use_location_description">Het weer reist met je mee. Alleen de geschatte locatie wordt gebruikt.</string>
+    <string name="weather_my_location">Mijn locatie</string>
+    <string name="weather_location_failed">Je locatie is niet gevonden. Controleer of Locatie aanstaat of typ hieronder je woonplaats.</string>
+    <string name="weather_location_denied">Zonder toegang tot je locatie kun je hieronder je woonplaats typen</string>
+    <string name="weather_town">Dorp of stad</string>
+    <string name="weather_search">Zoeken</string>
+    <string name="weather_no_places">Geen plaats met deze naam gevonden</string>
+    <string name="weather_show_at_home">Op het startscherm tonen</string>
+    <string name="weather_show_at_home_description">Onder de datum in In een oogopslag</string>
+    <string name="weather_remove_place">%1$s verwijderen</string>
+    <string name="weather_use_place">%1$s gebruiken voor het weer</string>
+    <string name="weather_use_place_description">Vervangt de plaats die je eerder hebt gekozen</string>
+    <string name="weather_source">Weer van %1$s. De dienst krijgt de coördinaten van de plaats, afgerond op ongeveer een kilometer.</string>
+    <string name="weather_service">Weerdienst</string>
+    <string name="weather_service_label">Het weer ophalen van</string>
+    <!-- For example: Open-Meteo (free, no key) -->
+    <string name="weather_service_free">%1$s (gratis, geen sleutel)</string>
+    <string name="weather_key">Je API-sleutel</string>
+    <string name="weather_key_of">Je sleutel voor %1$s</string>
+    <string name="weather_key_missing">Tik om die toe te voegen. Tot die tijd komt het weer van Open-Meteo.</string>
+    <string name="weather_key_hint">Kopieer de API-sleutel uit je account en plak die hier. Het kan een paar uur duren voordat een nieuwe sleutel werkt.</string>
+    <string name="weather_get_key">Een sleutel aanvragen</string>
+    <string name="weather_get_key_description">Opent de website van %1$s</string>
+    <string name="weather_key_private">Je sleutel blijft op deze telefoon en wordt alleen naar %1$s gestuurd. De sleutel zit niet in je back-ups.</string>
+    <string name="weather_wrong_key">%1$s accepteert je sleutel niet, of dit zit niet in je abonnement. Het kan een paar uur duren voordat een nieuwe sleutel werkt.</string>
+    <string name="weather_limit">Je hebt voor nu opgebruikt wat je abonnement bij %1$s toestaat</string>
+    <string name="weather_unknown_answer">%1$s heeft op dit moment geen weer voor deze plaats</string>
+    <string name="weather_clear">Helder</string>
+    <string name="weather_partly_cloudy">Half bewolkt</string>
+    <string name="weather_cloudy">Bewolkt</string>
+    <string name="weather_fog">Mist</string>
+    <string name="weather_haze">Nevel</string>
+    <string name="weather_drizzle">Motregen</string>
+    <string name="weather_rain">Regen</string>
+    <string name="weather_snow">Sneeuw</string>
+    <string name="weather_thunder">Onweer</string>
+
+    <!-- Crash reports -->
+    <string name="crash_channel">Crashes</string>
+    <string name="crash_title">De launcher is gestopt</string>
+    <string name="crash_text">Tik om het rapport te delen. Zonder jou wordt er niets verstuurd.</string>
+    <string name="crash_heading">Laatste crash</string>
+    <string name="crash_description">Het rapport bevat de versie, je telefoonmodel en de plek in de code. Het blijft op je telefoon tot je het deelt.</string>
+    <string name="crash_report_share">Crashrapport delen</string>
+    <string name="crash_report_delete">Crashrapport verwijderen</string>
+    <string name="trouble_title">De launcher reageerde niet</string>
+    <string name="trouble_heading">Als er iets misgaat</string>
+    <string name="trouble_share">Probleemrapport delen</string>
+    <string name="trouble_share_description">Nadat de launcher is vastgelopen, of als het startscherm niet terugkwam</string>
+    <string name="trouble_footer">Er staat in wanneer en waar de launcher is vastgelopen of gestopt, met de versie, je telefoonmodel en het uiterlijk dat je hebt gekozen. Je apps, mappen en berichten staan er niet in, en zonder jou wordt er niets verstuurd.</string>
+    <string name="currency_from">%1$s (koers van %2$s)</string>
+
+    <!-- First use -->
+    <string name="ultimate_onboarding_welcome">Welkom bij Ultimate Launcher</string>
+    <string name="ultimate_onboarding_swipe_up">Veeg vanaf de onderrand omhoog om te zoeken, of vanaf elke andere plek voor alle apps</string>
+    <string name="ultimate_onboarding_settings">Ultimate Launcher instellen</string>
+    <string name="ultimate_default_launcher_tip">Tik om van Ultimate Launcher je startscherm-app te maken</string>
+
+    <!-- Big icons and folders -->
+    <string name="item_size">Grootte</string>
+    <string name="item_size_normal">Normaal</string>
+    <string name="item_size_wide">Breed</string>
+    <string name="item_size_tall">Hoog</string>
+    <string name="item_size_large">Groot</string>
+    <string name="item_size_no_room">Hier is geen plek voor deze grootte. Maak eerst wat ruimte op deze pagina.</string>
+    <string name="item_size_shortcuts">Snelkoppelingen tonen</string>
+    <string name="item_size_shortcuts_description">Acties van de app waarop je op het icoon kunt tikken</string>
+
+    <string name="item_size_menu_description">Maakt het icoon groter</string>
+    <string name="item_size_sheet_description">Hoeveel ruimte het inneemt op het startscherm</string>
+
+    <!-- App pairs -->
+    <string name="app_pair_create">App-paar</string>
+    <string name="app_pair_menu_description">Zet twee apps in één icoon dat ze in gesplitst scherm opent</string>
+    <string name="app_pair_pick">De tweede app kiezen</string>
+    <string name="app_pair_same_app">Kies een andere app uit je persoonlijke profiel</string>
+    <string name="app_pair_no_split">Je telefoon heeft deze apps niet in gesplitst scherm geopend</string>
+
+    <!-- Folder styles -->
+    <string name="folder_style">Icoonstijl</string>
+    <string name="folder_style_grid">Raster van 4</string>
+    <string name="folder_style_grid_nine">Raster van 9</string>
+    <string name="folder_style_hero">Eén grote app</string>
+    <string name="folder_style_honeycomb">Honingraat</string>
+    <string name="folder_style_diamond">Ruit</string>
+    <string name="folder_style_stack">Stapel</string>
+    <string name="folder_style_fan">Waaier</string>
+
+    <string name="open_folder_style">Mappen openen als</string>
+    <string name="open_folder_grid">Raster</string>
+    <string name="open_folder_circle">Cirkel</string>
+    <string name="open_folder_arc">Boog voor de duim</string>
+    <string name="open_folder_edit">Map bewerken</string>
+
+    <!-- Video wallpaper -->
+    <string name="dim_wallpaper">Donkerdere achtergrondafbeelding in donkere modus</string>
+    <string name="dim_wallpaper_description">Als je telefoon dit al doet, zet dan een van de twee uit</string>
+    <string name="soft_wallpaper">Vervaagde achtergrondafbeelding</string>
+    <string name="soft_wallpaper_description">Maakt de achtergrondafbeelding van het startscherm zacht, zodat iconen en teksten opvallen</string>
+    <string name="soft_wallpaper_strength">Vervaging</string>
+    <string name="soft_wallpaper_strength_description">Hoe zacht de achtergrondafbeelding wordt</string>
+    <string name="soft_wallpaper_access">De launcher kan je achtergrondafbeelding nog niet zien</string>
+    <string name="soft_wallpaper_access_description">Daarom kan de launcher die niet vervagen. Android toont de achtergrondafbeelding alleen aan apps met toegang tot alle bestanden.</string>
+    <string name="soft_wallpaper_live">Android toont een live achtergrond niet aan andere apps, dus die van jou kan niet worden vervaagd. Met een afbeelding werkt het wel.</string>
+    <string name="video_wallpaper_label">Videoachtergrond</string>
+    <string name="video_wallpaper_modes">Een modus met een eigen afbeelding vervangt de video. Als de modus stopt, zie je het eerste beeld van de video. Tik op \u201cAls achtergrondafbeelding instellen\u201d om die weer af te spelen.</string>
+    <string name="video_wallpaper_choose">Een video kiezen</string>
+    <string name="video_wallpaper_choose_other">Een andere video kiezen</string>
+    <string name="video_wallpaper_copying">De video wordt gekopieerd\u2026</string>
+    <string name="video_wallpaper_set">Als achtergrondafbeelding instellen</string>
+    <string name="video_wallpaper_in_use">In gebruik. Kies een andere achtergrondafbeelding om dit uit te zetten.</string>
+    <string name="video_wallpaper_play">Afspelen</string>
+    <string name="video_wallpaper_loop">Steeds opnieuw</string>
+    <string name="video_wallpaper_once">Eén keer, elke keer dat het startscherm verschijnt</string>
+    <string name="video_wallpaper_save_power">Stoppen bij Batterijbesparing</string>
+    <string name="video_wallpaper_save_power_description">Toont een stilstaand beeld zolang Batterijbesparing aanstaat</string>
+    <string name="video_wallpaper_not_playable">Deze video kan niet worden afgespeeld</string>
+    <string name="video_wallpaper_no_space">Er is niet genoeg vrije ruimte voor deze video</string>
+    <string name="video_wallpaper_not_supported">Je telefoon ondersteunt geen live achtergronden</string>
+
+    <!-- Glass -->
+    <string name="glass_label">Glas</string>
+    <string name="glass_none">Geen glas</string>
+    <string name="glass_clear">Helder</string>
+    <string name="glass_frosted">Matglas</string>
+    <string name="glass_liquid">Vloeibaar glas</string>
+    <string name="glass_tone">Licht of donker</string>
+    <string name="glass_tone_auto">Zoals het thema</string>
+    <string name="glass_tone_light">Licht</string>
+    <string name="glass_tone_dark">Donker</string>
+    <string name="glass_transparency">Transparantie</string>
+    <string name="glass_replaces_background">De eigen achtergrond van widgets verwijderen</string>
+    <string name="glass_replaces_background_description">Anders zit het glas erachter</string>
+    <string name="glass_access">Het glas kan je achtergrondafbeelding nog niet zien</string>
+    <string name="glass_access_description">Daarom kan het glas die niet vervagen of buigen. Android toont de achtergrondafbeelding alleen aan apps met toegang tot alle bestanden.</string>
+    <string name="glass_access_allow">Toestaan</string>
+    <string name="glass_access_question">Mag het glas je achtergrondafbeelding zien?</string>
+    <string name="glass_access_steps">Android toont de achtergrondafbeelding alleen aan apps met toegang tot alle bestanden. Zonder die toegang kan dit glas je achtergrondafbeelding niet vervagen of buigen.\n\nZet op het volgende scherm de schakelaar voor %1$s aan en kom dan terug.</string>
+    <string name="glass_live_wallpaper">Android toont een live achtergrond niet aan andere apps, dus het glas kan die van jou niet vervagen of buigen. Met een afbeelding werkt het wel.</string>
+    <string name="glass_color">Kleur</string>
+    <string name="glass_color_description">De kleur die alles hier krijgt</string>
+    <string name="glass_more">Meer plekken</string>
+    <string name="glass_dock_description">Achter de iconen onderaan</string>
+    <string name="glass_search_description">In het dock</string>
+    <string name="glass_drawer_description">Achter de lijst met alle apps</string>
+    <string name="glass_menus_description">Als je een icoon of de achtergrondafbeelding vasthoudt</string>
+    <string name="glass_side_dock_description">Met de vorm \u201cZwevend\u201d</string>
+    <string name="same_look_title">Overal hetzelfde uiterlijk</string>
+    <string name="same_look">Overal één uiterlijk gebruiken</string>
+    <string name="same_look_description">Voor widgets, mappen, het dock, de app-lade en menu\u2019s tegelijk</string>
+    <string name="same_look_footer">Zet dit uit, en alles ziet er weer uit als daarvoor.</string>
+    <string name="same_look_is_on">Je hebt één uiterlijk voor alles gekozen. Tik om het te wijzigen.</string>
+    <string name="same_look_short">Overal hetzelfde</string>
+    <string name="everywhere_color">Kleur van alles</string>
+    <string name="widget_color">Kleur van widgets</string>
+    <string name="app_drawer_color_description">Achter de lijst met alle apps</string>
+    <string name="glass_widgets">Widgets met glas</string>
+    <string name="glass_widgets_description">Je kunt ook een widget op het startscherm vasthouden en op \u201cGlas uitzetten\u201d tikken. Sommige widgets worden als één afbeelding getekend, dus hun achtergrond kan niet worden verwijderd. Die zien er zonder glas beter uit.</string>
+    <string name="glass_widget_turn_on">Glas aanzetten</string>
+    <string name="glass_widget_turn_off">Glas uitzetten</string>
+
+    <string name="search_bar_like_dock">Zoals het dock</string>
+    <string name="search_bar_glass">Glas voor de zoekbalk</string>
+
+    <!-- Dock styles -->
+    <string name="dock_style">Uiterlijk</string>
+    <string name="dock_style_color">Eén kleur</string>
+    <string name="dock_style_glass">Glas</string>
+    <string name="dock_style_mint">Mint</string>
+    <string name="dock_style_blush">Blozend roze</string>
+    <string name="dock_style_sunset">Zonsondergang</string>
+    <string name="dock_style_night">Nacht</string>
+    <string name="dock_style_metal">Metaal</string>
+    <string name="dock_style_theme">Kleuren van het thema</string>
+    <string name="dock_style_shelf">Plank</string>
+    <string name="dock_style_picture">Eigen afbeelding</string>
+    <string name="dock_shadow">Schaduw</string>
+    <string name="side_dock_label">Dynamisch paneel</string>
+    <string name="side_dock_switch">Het dynamische paneel gebruiken</string>
+    <string name="side_dock_description">Veeg vanaf de zijkant van het scherm naar binnen om een paneel met apps naar keuze te openen</string>
+    <string name="side_dock_on">Aan</string>
+    <string name="side_dock_off">Uit</string>
+    <string name="side_dock_open">Het dynamische paneel openen</string>
+    <string name="side_dock_edit">Kiezen wat er in het dynamische paneel staat</string>
+    <string name="side_dock_removed">%1$s staat niet meer in het dynamische paneel</string>
+    <string name="side_dock_contents">In het paneel</string>
+    <string name="side_dock_contents_description">Houd in het geopende paneel een icoon vast om het te verplaatsen, of sleep het naar buiten om het te verwijderen.</string>
+    <string name="side_dock_choose_apps">Apps kiezen</string>
+    <string name="side_dock_add_action">Iets anders toevoegen</string>
+    <string name="side_dock_add_action_description">Bijvoorbeeld een website, een nieuwe chat in een app, een widget of de zaklamp</string>
+    <string name="side_dock_place">Plek</string>
+    <string name="side_dock_edge">Kant van het scherm</string>
+    <string name="side_dock_left">Links</string>
+    <string name="side_dock_right">Rechts</string>
+    <string name="side_dock_height">Afstand vanaf de bovenkant</string>
+    <string name="side_dock_handle">De strook aan de rand tonen</string>
+    <string name="side_dock_handle_description">Houd de strook vast om die te verplaatsen. Zonder strook veeg je nog steeds vanaf dezelfde plek naar binnen.</string>
+    <string name="side_dock_handle_length">Lengte van de strook</string>
+    <string name="side_dock_handle_transparency">Transparantie van de strook</string>
+    <string name="side_dock_shape">Vorm</string>
+    <string name="side_dock_shape_edge">Groeit uit de rand</string>
+    <string name="side_dock_shape_floating">Zwevend</string>
+    <string name="side_dock_everywhere">Ook in andere apps</string>
+    <string name="side_dock_everywhere_description">Opent het paneel vanuit elke app, niet alleen vanaf het startscherm</string>
+    <string name="side_dock_everywhere_purpose">het paneel te openen vanuit andere apps</string>
+    <string name="side_dock_color">Kleur van het dynamische paneel</string>
+    <string name="side_dock_icon_size">Icoongrootte</string>
+    <string name="side_dock_columns">Kolommen</string>
+    <string name="action_side_dock">Het dynamische paneel openen</string>
+    <string name="calendar_day">De datum van vandaag op agenda\u2019s</string>
+    <string name="calendar_day_description">Ook voor agenda\u2019s waarvan het icoon altijd dezelfde dag toont</string>
+    <string name="dock_suggestions">Voorgestelde apps in het dock</string>
+    <string name="suggestions_places">Waar ze staan</string>
+    <string name="suggestions_in_drawer">Een rij boven alle andere apps</string>
+    <string name="suggestions_in_search">Een rij onder de recente apps</string>
+    <string name="suggestions_clues">Waar ze op letten</string>
+    <string name="suggestions_private">Alles wat wordt geleerd, blijft op je telefoon. Het zit ook niet in back-ups.</string>
+    <string name="suggest_by_time">Tijd en dag</string>
+    <string name="suggest_by_time_description">Wat je op dit tijdstip opent, op deze weekdag of in het weekend</string>
+    <string name="suggest_by_sound">Koptelefoons en speakers</string>
+    <string name="suggest_by_sound_description">Wat je opent terwijl ze zijn verbonden</string>
+    <string name="suggest_by_power">Opladen</string>
+    <string name="suggest_by_power_description">Wat je opent terwijl de telefoon oplaadt</string>
+    <string name="suggest_by_order">De app ervoor</string>
+    <string name="suggest_by_order_description">Wat je meestal direct na de laatste app opent</string>
+    <string name="suggestions_usage_description">Telt ook de apps die je via meldingen, recente apps of andere apps opent</string>
+    <string name="suggestions_forget">Opnieuw beginnen</string>
+    <string name="suggestions_forget_description">Vergeet wanneer en hoe vaak je je apps hebt geopend</string>
+    <string name="suggestions_forget_question">Het duurt een paar dagen voordat de suggesties weer kloppen.</string>
+    <string name="suggestions_now">Op dit moment</string>
+    <string name="suggestions_never">%1$s nooit voorstellen</string>
+    <string name="suggestion_source_own">Ultimate Launcher</string>
+    <string name="suggestion_often">Je opent deze app vaak</string>
+    <string name="suggestion_time">Vaak op dit tijdstip</string>
+    <!-- The day is a weekday, like Monday -->
+    <string name="suggestion_day">Vaak op %1$s</string>
+    <string name="suggestion_weekend">Vaak in het weekend</string>
+    <string name="suggestion_power">Vaak tijdens het opladen</string>
+    <string name="suggestion_after">Vaak na %1$s</string>
+    <string name="suggestion_new">Nieuw op je telefoon</string>
+    <string name="suggestion_headphones">Met koptelefoon</string>
+    <!-- The name of headphones or speakers -->
+    <string name="suggestion_sound">Met %1$s</string>
+    <string name="suggested_apps_widget">Voorgestelde apps</string>
+    <string name="suggested_apps_widget_description">De apps die je hierna misschien nodig hebt, in één of meer rijen</string>
+    <string name="suggested_apps_off">Suggesties staan uit. Tik om ze aan te zetten.</string>
+    <string name="dock_suggestions_description">Vult lege plekken met apps die je vaak gebruikt</string>
+    <string name="dock_folders">Apps op elkaar slepen om mappen te maken</string>
+    <string name="dock_folders_description">Als dit uitstaat, maken de andere apps in het dock altijd ruimte</string>
+    <string name="dock_choose_picture">Afbeelding kiezen</string>
+    <string name="dock_picture_failed">Deze afbeelding kan niet worden gelezen</string>
+
+    <!-- Locked apps -->
+    <string name="app_lock_label">Vergrendelde apps</string>
+    <string name="app_lock_description">Deze apps vragen om je vingerafdruk, gezicht of pincode als je ze via de launcher opent. Via meldingen en het overzicht van recente apps openen ze nog steeds direct.</string>
+    <string name="app_lock_app">App vergrendelen</string>
+    <string name="app_lock_app_description">Om de vingerafdruk, het gezicht of de pincode vragen voordat de app opent</string>
+    <string name="app_lock_hidden">Verborgen apps ook vergrendelen</string>
+    <string name="app_lock_hidden_description">Vraagt er ook om voordat de lijst met verborgen apps wordt getoond</string>
+    <string name="app_lock_every_time">Elke keer vragen</string>
+    <string name="app_lock_every_time_description">Anders blijft een ontgrendelde app voor je open tot het scherm uitgaat</string>
+    <string name="app_lock_open">%1$s openen</string>
+    <string name="app_lock_settings">Vergrendelde en verborgen apps</string>
+    <string name="app_lock_unlock">Ontgrendelen</string>
+    <string name="app_lock_no_screen_lock">Je telefoon heeft geen schermvergrendeling</string>
+    <string name="app_lock_no_screen_lock_description">Stel eerst een pincode, patroon of wachtwoord in. Zonder dat openen vergrendelde apps net als alle andere.</string>
+
+    <!-- Gestures with three to five fingers -->
+    <string name="multi_finger_label">Gebaren met 3 tot 5 vingers</string>
+    <string name="multi_finger_switch">3 tot 5 vingers gebruiken</string>
+    <string name="multi_finger_description">Deze gebaren werken overal op het startscherm, ook boven op iconen en widgets.</string>
+    <string name="multi_finger_off">Uit</string>
+    <string name="multi_finger_on">Aan</string>
+    <string name="multi_finger_3">Drie vingers</string>
+    <string name="multi_finger_4">Vier vingers</string>
+    <string name="multi_finger_5">Vijf vingers</string>
+    <string name="gesture_bottom_edge_swipe">Vanaf de onderrand omhoog vegen</string>
+    <string name="multi_finger_swipe_up">Omhoog vegen</string>
+    <string name="multi_finger_swipe_down">Omlaag vegen</string>
+    <string name="multi_finger_swipe_left">Naar links vegen</string>
+    <string name="multi_finger_swipe_right">Naar rechts vegen</string>
+    <string name="multi_finger_tap">Tikken</string>
+    <string name="multi_finger_double_tap">Dubbeltikken</string>
+    <string name="multi_finger_touch">Aanraken</string>
+    <string name="gesture_sensitivity">Gevoeligheid</string>
+    <string name="gesture_sensitivity_low">Laag, lange bewegingen</string>
+    <string name="gesture_sensitivity_normal">Normaal</string>
+    <string name="gesture_sensitivity_high">Hoog, korte bewegingen</string>
+    <string name="gesture_vibration">Trillen</string>
+
+    <!-- Actions for gestures -->
+    <string name="action_group_apps">Apps</string>
+    <string name="action_group_phone">Telefoon</string>
+    <string name="action_group_sound">Geluid en muziek</string>
+    <string name="action_shortcut">Iets in een app openen</string>
+    <string name="action_shortcut_description">Bijvoorbeeld een nieuwe chat of een nieuwe notitie</string>
+    <string name="action_shortcut_named">%1$s: %2$s</string>
+    <string name="action_website">Een website openen</string>
+    <string name="action_left_page">De pagina links openen</string>
+    <string name="action_wallpaper">Alleen de achtergrondafbeelding tonen</string>
+    <string name="action_previous_app">De vorige app openen</string>
+    <string name="action_previous_app_none">Er is nog geen vorige app</string>
+    <string name="action_internet">Wifi en mobiele data tonen</string>
+    <string name="action_vibrate">Wisselen tussen bellen en trillen</string>
+    <string name="action_vibrate_on">De telefoon trilt nu</string>
+    <string name="action_vibrate_off">De telefoon gaat nu over</string>
+    <string name="action_vibrate_blocked">Dit kan niet terwijl \u201cNiet storen\u201d aanstaat</string>
+    <string name="action_previous_track">Vorige nummer</string>
+    <string name="gestures_one_finger">Eén vinger</string>
+    <string name="gestures_two_fingers">Twee vingers</string>
+    <string name="gestures_buttons">Knoppen</string>
+    <string name="gestures_touch">Aanraking</string>
+    <string name="swipe_sensitivity">Veeggevoeligheid</string>
+    <string name="icon_swipes">Veegbewegingen op dit icoon</string>
+    <string name="folder_swipe_opens">De map openen</string>
+    <string name="action_screenshot">Een screenshot maken</string>
+    <string name="action_screenshot_hint">een screenshot te maken</string>
+    <string name="action_volume">De volumeregelaar tonen</string>
+    <string name="action_brightness">Helderheid</string>
+    <string name="action_brightness_automatic">Automatische helderheid</string>
+    <string name="action_brightness_permission">Sta toe dat Ultimate Launcher systeeminstellingen wijzigt om de helderheid aan te passen. Tik op \u201cInstellingen openen\u201d en zet de schakelaar aan.</string>
+    <string name="action_flashlight">De zaklamp aan- of uitzetten</string>
+    <string name="action_flashlight_busy">De camera is in gebruik, dus de zaklamp kan niet worden aangezet</string>
+    <string name="action_play_pause">Muziek afspelen of pauzeren</string>
+    <string name="action_next_track">Volgende nummer</string>
+    <string name="action_power_menu">Het aan/uit-menu openen</string>
+    <string name="action_power_menu_hint">het aan/uit-menu te openen</string>
+    <string name="action_not_supported">Deze telefoon ondersteunt deze actie niet</string>
+
+    <!-- Page manager -->
+    <string name="pages_label">Pagina\u2019s</string>
+    <string name="pages_open">Paginabeheer</string>
+    <string name="page_strip_tip">Tik op een pagina om die te openen, of houd die vast en sleep die naar een andere plek. Het huisje geeft je hoofdpagina aan.</string>
+    <string name="pages_hint">Houd een pagina vast om die te verplaatsen</string>
+    <string name="pages_done">Klaar</string>
+    <string name="pages_add">Pagina toevoegen</string>
+    <string name="pages_number">Pagina %1$d</string>
+    <string name="pages_number_home">Pagina %1$d, hoofdpagina</string>
+    <string name="pages_is_home">Hoofdpagina</string>
+    <string name="pages_make_home">Hier de hoofdpagina van maken</string>
+    <string name="pages_hide">Pagina verbergen</string>
+    <string name="pages_show">Pagina weer tonen</string>
+    <string name="pages_delete">Pagina verwijderen</string>
+    <string name="pages_deleted">Pagina verwijderd</string>
+    <string name="pages_move_back">Naar voren verplaatsen</string>
+    <string name="pages_move_forward">Naar achteren verplaatsen</string>
+    <string name="pages_hidden">Verborgen pagina\u2019s</string>
+    <string name="pages_hidden_description">Tik op een pagina om die weer te tonen. De iconen en widgets erop worden bewaard.</string>
+    <string name="pages_at_a_glance">In een oogopslag staat op deze pagina. Zet dat eerst uit om de pagina te verbergen of te verwijderen.</string>
+    <string name="pages_last">Het startscherm heeft minstens één pagina nodig</string>
+
+    <!-- About -->
+    <string name="whats_new_label">Nieuw in deze versie</string>
+    <string name="whats_new_earlier">Eerdere wijzigingen tonen</string>
+    <!-- The first line is the title. -->
+    <string-array name="whats_new">
+        <item>De launcher spreekt veertien talen meer\nDuits, Italiaans, Frans, Portugees, Nederlands, Spaans, Russisch, Noors, Chinees, Japans, Koreaans, Indonesisch, Hindi en Bengaals. Hij gebruikt de taal van je telefoon. Vanaf Android 13 kun je in de instellingen onder \u201cTaal\u201d een andere kiezen, alleen voor de launcher. Klinkt een tekst vreemd, meld het dan op GitHub.</item>
+        <item>Typ opdrachten in je eigen taal\nDe zoekfunctie begrijpt \u201ctimer 10\u201d, \u201cwekker 7:30\u201d of \u201cbel mama\u201d, en ook tijden zoals \u201chalf 8\u201d of \u201c8 uur \u2019s avonds\u201d. De Engelse opdrachten werken nog steeds.</item>
+        <item>Mappen in mappen\nZet een map in een andere: sleep de map erheen en houd die daar even vast, of houd de map vast en tik op \u201cNaar een map verplaatsen\u201d. De map opent op dezelfde plek, en met terug ga je naar de map eromheen. Je zet dit aan onder \u201cMappen\u201d.</item>
+        <item>Donkere iconen\nJe iconen kunnen een zwarte achtergrond krijgen en er toch hetzelfde uitzien: symbolen houden hun kleuren, witte krijgen de kleur die erachter zat. Ze wisselen mee met de donkere modus of blijven altijd donker. Je vindt dit onder \u201cIconen\u201d.</item>
+        <item>De navigatiebalk verbergen\nHet streepje of de knoppen onderaan kunnen nu van het startscherm verdwijnen, en het dock gebruikt de ruimte. Als je vanaf de onderrand omhoog veegt, komen ze even terug. Je vindt dit onder \u201cStartscherm\u201d.</item>
+        <item>Meer ruimte voor je dock\nDe achtergrond ervan kan nu helemaal tot aan de randen van het scherm lopen, en de iconen hebben ernaast een eigen ruimte. De ruimte aan de zijkanten van het startscherm verandert de app-lade niet meer, want die heeft een eigen ruimte.</item>
+        <item>De achtergrond van het dock is makkelijker te vinden\nDe schakelaar staat nu altijd op de pagina \u201cDock\u201d, ook als alles hetzelfde uiterlijk heeft, en uitzetten werkt daar ook.</item>
+        <item>Icoonpakketten met kleine symbolen\nSommige icoonpakketten, zoals Monocons, laten veel ruimte rond hun symbolen, dus ze leken kleiner dan je andere iconen. De launcher merkt dit nu en maakt ze groter. Met een nieuwe schuifregelaar onder de icoonpakketten pas je de grootte verder aan.</item>
+        <item>Smartspacer past in elk raster\nOp startschermen met veel rijen werd de tekst aan het begin afgekapt.</item>
+        <item>Je hoort over nieuwe versies\nEén keer per dag vraagt de launcher aan GitHub of er een nieuwe versie is en toont een melding die de download opent. Je kunt ook zelf kijken onder \u201cOver\u201d, of dit uitzetten onder \u201cInternet\u201d.</item>
+        <item>Discover opent met je scrolleffect\nAls je naar Google Discover veegt, beweegt het startscherm nu met je vinger mee zoals elke andere pagina, met het scrolleffect dat je onder \u201cStartscherm\u201d hebt gekozen, en de volgende pagina komt op dezelfde manier binnen. Daarna opent Google eroverheen. De infopagina doet dit ook, en ook op de terugweg.</item>
+        <item>Versie 1.0\nDe eerste complete versie. Bedankt aan iedereen die de launcher onderweg heeft geprobeerd!</item>
+        <item>Een gids in de instellingen\nKorte stappen voor wat de launcher kan, van de eerste veeg tot de overstap naar een nieuwe telefoon, en wat helpt als Android een recht blokkeert. Elke stap heeft een knop naar de juiste instellingen, en ook de zoekfunctie van de instellingen vindt ze.</item>
+        <item>Back-ups tonen je hoofdpagina\nDe afbeelding van een back-up en van een eerder startscherm toont nu de pagina die de startknop opent, ook nadat je de volgorde van je pagina\u2019s hebt gewijzigd.</item>
+        <item>De namen van grote mappen zijn terug\nSinds versie 0.25.0 had een brede, hoge of grote map geen naam, en kreeg die ook niet terug op normale grootte. App-paren raakten hun naam kwijt nadat de telefoon liggend was gebruikt.</item>
+        <item>Ontbrekende apps zijn goed te zien\nNadat je een back-up had teruggezet, was de plek van een app die niet op je telefoon staat bijna onzichtbaar en zonder naam. Er staat nu een grijs icoon met de naam en een klein downloadteken, ook bij thema-iconen. Tik erop om de app te downloaden of het icoon te verwijderen. De herstelpagina noemt de namen van deze apps voordat je begint.</item>
+        <item>\u201cTerugzetten\u201d is nu veilig\nAls je er nog een keer op tikte terwijl het bezig was, kon de launcher sluiten en kon de achtergrondafbeelding van je vergrendelscherm verloren gaan. De knop laat nu zien dat het bezig is, en thema\u2019s wachten op elkaar. Het vergrendelscherm komt ook terug als je eerst een thema zonder achtergrondafbeelding hebt geprobeerd.</item>
+        <item>Veel thema\u2019s achter elkaar\nElk nieuw thema liet het oude startscherm in het geheugen achter, dus de launcher had er steeds meer van nodig en kon vastlopen. Oude zijn nu meteen weg. Een thema wacht ook nog maar een paar seconden tot Android de achtergrondafbeelding wijzigt, in plaats van tot een halve minuut, en het startscherm start één keer opnieuw in plaats van tot vijf keer. Mocht de launcher toch weer vastlopen, dan zegt \u201cProbleemrapport delen\u201d in de check-up waar.</item>
+        <item>Goed liggend te gebruiken\nDe namen van je apps, mappen en app-paren staan nu naast de iconen als je de telefoon liggend houdt, in plaats van te ontbreken. De app-lade toont meer apps per rij over de hele breedte, en bij het bewerken van pagina\u2019s heb je het hele scherm. Zet dit aan onder \u201cLiggend\u201d in de instellingen van het startscherm.</item>
+        <item>Instellingen met twee kanten\nOp een tablet, een uitgeklapte telefoon of een telefoon die je liggend houdt, blijven alle onderdelen links staan terwijl de geopende pagina rechts staat.</item>
+        <item>Werk-apps op jouw manier\nHoud ze in een eigen tabblad of zet ze tussen je andere apps. Een gebaar, het dynamische paneel of een modus kan ze pauzeren en terughalen, en ze hebben hun kleine aktetas in elke lijst van de instellingen.</item>
+        <item>Duidelijkere pagina voor gepauzeerde werk-apps\nDie heeft nu het uiterlijk van je app-lade, en de knop zit niet meer achter de zoekbalk.</item>
+        <item>Goed te zien en te gebruiken\nEen nieuwe pagina in de instellingen voor iedereen die het eenvoudiger wil: overal grotere iconen en namen in één keer, vetgedrukte namen, effen achtergronden in plaats van glas, en knoppen voor de zoekfunctie en de app-lade naast de paginastippen.</item>
+        <item>Minder beweging\nPagina\u2019s, mappen, menu\u2019s, de app-lade en apps vervagen in en uit in plaats van te vliegen, te springen en te zoomen. Je zet dit aan onder \u201cGoed te zien en te gebruiken\u201d.</item>
+        <item>Kleuren van het thema voor alles\nWidgets, mappen, menu\u2019s, de app-lade, het dynamische paneel en de zoekbalk kunnen nu de kleuren van je thema krijgen, zoals het dock al kon. Willekeurige thema\u2019s en thema\u2019s uit je achtergrondafbeelding gebruiken dit ook, met twee nieuwe startschermen: \u201cKleurrijke kaarten\u201d en \u201cOveral kleur\u201d.</item>
+        <item>Je snelheidstests\nDe check-up toont de laatste 10 tests met wat er tijdens elke test aanstond. Je kunt ze één voor één of allemaal verwijderen.</item>
+        <item>Beter met schermlezers en grote tekst\nDe zoekfunctie, de app-lade en het dynamische paneel openen zonder te vegen, voorbeelden lezen geen iconen meer voor waarop je niet kunt tikken, en menu\u2019s en instellingen maken ruimte voor heel grote tekst.</item>
+        <item>Check-up: hoe snel is je launcher?\nDe nieuwe pagina onderaan de instellingen laat zien hoelang de launcher nodig heeft om te starten, hoeveel geheugen die gebruikt en hoeveel die werkt. De snelheidstest beweegt vanzelf pagina\u2019s, de app-lade en een map en vertelt je hoe soepel dat ging, zodat je het met andere instellingen kunt vergelijken. Daaronder zie je wat het meeste kost van alles wat je hebt aangezet.</item>
+        <item>Snellere start\nAndroid bereidt nu de juiste onderdelen van de launcher voor bij de installatie, en je iconen komen vóór alles wat kan wachten.</item>
+        <item>Veel minder rechten\n30 rechten die Android nooit aan een gewone app geeft, zijn van de lijst verdwenen. Niets wat je gebruikt had ze nodig.</item>
+        <item>Zes complete indelingen om mee te beginnen\n\u201cSnelle configuratie\u201d bovenaan de instellingen wijzigt het raster, het dock, de app-lade, de gebaren en het uiterlijk in één keer: Klassiek, Naast elkaar, Vloeibaar glas, Minimaal, Alles bij de hand, of Groot en eenvoudig. Je kiest wat er mag veranderen, je apps, mappen en widgets blijven, en met één tik is je vorige startscherm terug.</item>
+        <item>Een starthulp voor nieuwe gebruikers\nWie de launcher installeert, krijgt nu hulp bij de eerste stappen: een back-up van deze of een andere launcher meenemen, een indeling kiezen, toestaan wat nodig is en de belangrijkste handelingen leren. Je kunt de starthulp opnieuw openen onder \u201cSnelle configuratie\u201d.</item>
+        <item>Een nieuw raster laat alles op zijn plek\nAls je het aantal rijen en kolommen wijzigt, blijft wat nog past waar het is, en widgets houden hun grootte als er ruimte is. Apps en widgets die niet meer in een kleiner dock passen, gaan naar het startscherm in plaats van te verdwijnen. Bij veel kolommen raken de iconen elkaar niet meer.</item>
+        <item>Je eigen menu voor iconen\nKies wat je ziet als je een icoon vasthoudt, en in welke volgorde. Er zijn ook nieuwe opties: het icoon wijzigen, de app verbergen, vergrendelen, aan het dynamische paneel toevoegen en delen. Je vindt dit in de instellingen onder \u201cPop-upmenu\u2019s\u201d.</item>
+        <item>Alles over een app op één blad\nHoud een icoon vast en tik op \u201cAanpassen\u201d: naam, icoon, vergrendeling, veegbewegingen, map, suggesties en de pauze vóór het openen staan allemaal op één plek. Een map heeft een eigen blad met het uiterlijk ervan, en wijzigingen zijn meteen te zien.</item>
+        <item>Thema\u2019s in het menu van het startscherm\nHoud een lege plek vast en tik op \u201cThema\u2019s\u201d om het hele uiterlijk te wijzigen. De instellingen laten nu zien wat elke optie van dit menu doet, en je kunt de opties op hun plek slepen.</item>
+        <item>Ongedaan maken als je een app verbergt\nAls je een app via het menu verbergt, kun je die meteen met een tik terughalen.</item>
+        <item>Verplaats je pagina\u2019s met kleine afbeeldingen\nZet \u201cStartscherm bewerken\u201d aan in de instellingen van het startschermmenu. Als je het gebruikt, zie je kleine afbeeldingen van je pagina\u2019s eronder. Tik op een afbeelding om de pagina te openen, of houd die vast en sleep die naar een andere plek. Het huisje geeft je hoofdpagina aan.</item>
+        <item>Hints in de kleuren van je thema\nDe kleine hints op het startscherm, bijvoorbeeld die over de grootte van widgets, passen nu bij je thema en zijn licht en donker goed te lezen.</item>
+        <item>Suggesties die weten wanneer je een app nodig hebt\nDe voorgestelde apps letten nu op de tijd en de dag, op je koptelefoon, op of je telefoon oplaadt en op de app die je ervoor open had. De instellingen onder \u201cSuggesties\u201d tonen de beste voor dit moment en waarom ze er staan, en elke aanwijzing kan worden uitgezet. Alles blijft op je telefoon.</item>
+        <item>Nieuwe widget: voorgestelde apps\nZet de apps die je hierna misschien nodig hebt op het startscherm, in één rij of in zoveel rijen als je wilt. Ze zien eruit als je andere iconen, en apps die al op die pagina of in het dock staan, worden weggelaten.</item>
+        <item>Suggesties in de zoekfunctie\nOnder de recente apps heeft de zoekfunctie nu een rij met de apps voor dit moment. Als je een koptelefoon verbindt, zie je wat je daarmee opent.</item>
+        <item>Vervaagde achtergrondafbeelding\nMaak je achtergrondafbeelding zacht achter de iconen, een beetje of veel. Dit gaat nu sneller en volgt de achtergrondafbeelding als je de pagina\u2019s omslaat. Je vindt het in de instellingen onder \u201cStartscherm\u201d.</item>
+        <item>In een oogopslag in vijf stijlen\nTwee regels, één regel, een grote klok, een grote dag of het weer in het groot. Kies er een in de instellingen onder \u201cIn een oogopslag\u201d. Willekeurige thema\u2019s kiezen er ook een, en sommige kant-en-klare thema\u2019s hebben hun eigen stijl.</item>
+        <item>Meer te zien in één blik\nRegen en sneeuw voordat ze beginnen, je volgende wekker, en je volgende afspraak als je \u201cAgenda-afspraken\u201d aanzet. Het nummer dat speelt, heeft nu knoppen om het te pauzeren en over te slaan. Wat binnen een uur gebeurt, staat vooraan, en met een veeg zie je de rest.</item>
+        <item>In een oogopslag houdt het omslaan van de pagina niet meer tegen\nAls er verder niets in te zien is, slaat een veeg daar de pagina van het startscherm om, net als overal elders. \u201cTik om in te stellen\u201d verdwijnt zodra je in de instellingen ervan bent geweest.</item>
+        <item>Minder batterijverbruik met gestapelde widgets\nGestapelde widgets tekenden zichzelf steeds opnieuw als je eigen hoeken voor widgets had gekozen. Nu doen ze dat alleen als er iets verandert.</item>
+        <item>Thema uit mijn achtergrondafbeelding\nDe launcher kijkt naar de kleuren in je achtergrondafbeelding en naar hoeveel erop te zien is, en toont je thema\u2019s die erbij passen. Tik op \u201cMeer ideeën\u201d voor andere, of kies een afbeelding die je mooi vindt en bekijk hoe je telefoon er daarmee uit kan zien. Je vindt dit in de instellingen onder \u201cThema\u2019s\u201d.</item>
+        <item>Ronde mappen met elk aantal apps\nDe cirkel en de boog werken nu met elk aantal apps in een map. Bij meer apps worden de iconen iets kleiner of komt er een tweede ring, en heel volle mappen hebben meer pagina\u2019s: veeg om naar de volgende te gaan. App-paren kunnen ook in ronde mappen staan.</item>
+        <item>Meldingsstippen volgen het thema\nStippen en getallen hebben nu de hoofdkleur van je thema, en als je thema\u2019s uitprobeert, worden de getallen niet meer uitgezet.</item>
+        <item>Willekeurige thema\u2019s met meer ideeën\nNog maar ongeveer de helft heeft een dock. De andere hebben zwevend glas, eenvoudige kaarten, dunne lijnen of alleen iconen. Het scrolleffect, de grootte van de iconen, de mappen, de menu\u2019s en de plek van In een oogopslag veranderen ook, en alles past bij de achtergrondafbeelding. Onder de afbeelding zie je wat er in een thema zit.</item>
+        <item>Een dock in de kleuren van het thema\nEen nieuw uiterlijk voor het dock dat altijd bij je kleuren past, licht en donker. Je vindt het in de instellingen van het dock.</item>
+        <item>Nieuwe kleuren voor Prisma\nBlauw, turquoise en violet met een vleugje koper, en dunne lijnen als geslepen glas die laten zien hoe vloeibaar glas ze buigt.</item>
+        <item>Statusbalk in donkere thema\u2019s\nDe klok en de symbolen bovenaan kijken nu naar het deel van de achtergrondafbeelding dat er direct achter zit. Zo zijn ze nooit zwart op iets donkers, met welk thema dan ook.</item>
+        <item>Drie thema\u2019s voor vloeibaar glas\nKoivijver, Prisma en Regen hebben achtergrondafbeeldingen vol lijnen en randen. Zo zie je hoe het dock, de mappen en de widgets ze buigen. Willekeurige thema\u2019s kunnen deze achtergrondafbeeldingen ook hebben.</item>
+        <item>Thema\u2019s voor het vergrendelscherm\nZet \u201cOok op het vergrendelscherm\u201d aan als je een thema opent, en de achtergrondafbeelding ervan staat op beide. Dit werkt ook met willekeurige thema\u2019s en het nieuwe thema van elke dag.</item>
+        <item>14 nieuwe thema\u2019s\nSaturnus, neon, goudkleurig marmer, een lotus, een skyline bij nacht en meer. Ze hebben allemaal een lichte en een donkere versie, en de launcher tekent de achtergrondafbeeldingen zelf.</item>
+        <item>Meer verrassingen in willekeurige thema\u2019s\nEr zijn 17 nieuwe soorten achtergrondafbeeldingen, en geen enkele komt terug voordat alle andere aan de beurt zijn geweest.</item>
+        <item>Elke dag een nieuw thema\nZet dit aan onder \u201cThema\u2019s\u201d, en je telefoon ziet er elke ochtend anders uit. Je kiest wat hetzelfde blijft, bijvoorbeeld je iconen.</item>
+        <item>Overal één tekstkleur\nDe namen onder alle iconen, In een oogopslag, de statusbalk en de teksten op glas hebben nu dezelfde kleur: donker op een lichte achtergrondafbeelding, licht op een donkere. Op plekken waar dat moeilijk te lezen is, zit er een zachte gloed of schaduw rond de tekst.</item>
+        <item>Transparantie van de pop-upmenu\u2019s\nMaak de menu\u2019s die openen als je een icoon of de achtergrondafbeelding vasthoudt meer of minder transparant. Je vindt dit in de instellingen onder \u201cPop-upmenu\u2019s\u201d.</item>
+        <item>Thema\u2019s volgen de donkere modus\nElk kant-en-klaar en willekeurig thema heeft nu een lichte en een donkere versie met een eigen achtergrondafbeelding, en wisselt mee met je telefoon. Als je een van de twee mooier vindt, tik je erop om die te houden.</item>
+        <item>Alle iconen in de kleuren van het thema\nEen thema met thema-iconen wijzigt nu alle iconen, ook van apps die geen thema-icoon hebben, en iconen die je zelf hebt gekozen.</item>
+        <item>Grootte en positie van In een oogopslag\nMaak de datum en het weer bovenaan de eerste pagina groter of kleiner, en zet ze links, in het midden of rechts. Je vindt dit in de instellingen onder \u201cIn een oogopslag\u201d.</item>
+        <item>Oplossingen\nDe launcher crasht niet meer als een scherm sluit terwijl je terugveegt. Een dock met één kleur is niet meer zwart terwijl al het andere licht is. Het dynamische paneel is wit in de lichte modus. Als je In een oogopslag aanzet, gaan de iconen van de eerste rij naar een vrije plek en worden ze niet meer verwijderd.</item>
+        <item>Nieuw instellingenmenu\nAlles is gesorteerd op het deel van de launcher dat het wijzigt. Tik op een deel van de kleine telefoon bovenaan om daar te komen, of gebruik de zoekfunctie. Bij elke instelling staat nu wat die doet.</item>
+        <item>Thema\u2019s\nWijzig het hele uiterlijk met één tik: tien kant-en-klare thema\u2019s, of een willekeurig thema. Sla je eigen uiterlijk op, deel het als bestand en open thema\u2019s van anderen. \u201cTerugzetten\u201d brengt het vorige uiterlijk terug.</item>
+        <item>Overal één uiterlijk\nEén schakelaar geeft widgets, mappen, het dock, de zoekbalk ervan, de app-lade en menu\u2019s hetzelfde glas of dezelfde kleur. Je vindt die in de instellingen onder \u201cGlas\u201d.</item>
+        <item>Glas voor de app-lade en menu\u2019s\nDe app-lade en de menu\u2019s van iconen, widgets en het startscherm kunnen ook van glas zijn, of een eigen kleur hebben.</item>
+        <item>Vier stijlen voor menu\u2019s\nDe menu\u2019s die openen als je een icoon of de achtergrondafbeelding vasthoudt, kunnen kaarten, één kaart, een compacte lijst of tegels zijn. Je vindt ze in de instellingen onder \u201cPop-upmenu\u2019s\u201d.</item>
+        <item>Widgets stapelen\nHoud een widget vast en tik op \u201cWidgets stapelen\u201d om er meer op dezelfde plek te zetten. Veeg daarna opzij om ertussen te wisselen.</item>
+        <item>Hoeken van widgets\nDe schakelaar \u201cAfgeronde hoeken\u201d doet nu wat er staat, en je kunt kiezen hoe rond de hoeken zijn. Je vindt beide in de instellingen onder \u201cWidgets\u201d.</item>
+        <item>Kopieer je startscherm van elke launcher\nStap je over van One UI Home of een andere launcher op deze telefoon? Ultimate Launcher kan nu de pagina\u2019s, mappen, widgets en het dock ervan van het scherm lezen en ze hier instellen. Je hebt geen back-up nodig. Je vindt dit in de instellingen onder \u201cBack-up en herstel\u201d, \u201cHerstellen vanuit een andere launcher\u201d.</item>
+        <item>Het dynamische paneel opent weer in andere apps\nDit is de nieuwe naam van het verborgen dock. Nadat de telefoon één keer was vergrendeld, opende het alleen nog op het startscherm. Nu blijft het ook beschikbaar in alle andere apps.</item>
+        <item>Zie waar een letter begint\nStop op een letter aan de rand van de app-lade, en de eerste app met die letter springt op.</item>
+        <item>App-lade in pagina\u2019s\nVeeg van links naar rechts door je apps in plaats van omhoog en omlaag. Zet \u201cPagina\u2019s naast elkaar\u201d aan in de instellingen onder \u201cApp-lade\u201d.</item>
+        <item>Een dynamisch paneel als een notch\nHet dynamische paneel groeit nu in diepzwart uit de rand van het scherm. Verplaats de strook naar elke hoogte en kies hoe lang en hoe transparant die is. Als je het glazen uiterlijk mooier vindt, kies je de vorm \u201cZwevend\u201d.</item>
+        <item>Geopende mappen zijn goed te lezen\nIconen en namen in een geopende glazen map worden nu licht als de achtergrondafbeelding erachter donker is, ook in de lichte modus. Het Google-logo in de zoekbalk van het dock doet hetzelfde.</item>
+        <item>De statusbalk is terug\nDe balk met de tijd en de batterij staat weer op het startscherm, en blijft staan nadat je de app-lade hebt geopend. Als je de balk wilt verbergen, zet je \u201cStatusbalk weergeven\u201d uit in de instellingen onder \u201cStartscherm\u201d.</item>
+        <item>Licht en donker zien er verschillend uit\nThema-iconen en glas volgen nu het thema: heldere symbolen en melkachtig glas in de lichte modus, diepere kleuren en rookglas in de donkere modus. In de donkere modus wordt de achtergrondafbeelding ook iets donkerder. Dat kun je uitzetten in de instellingen onder \u201cStartscherm\u201d.</item>
+        <item>Een dynamisch paneel\nVeeg vanaf de zijkant van het scherm naar binnen om een paneel te openen met de apps, snelkoppelingen en acties die jij kiest, ook terwijl je een andere app gebruikt. Zet het aan in de instellingen onder \u201cDock\u201d, \u201cDynamisch paneel\u201d.</item>
+        <item>Widgets blijven op hun plek\nWidgets verdwijnen niet meer een tijdje nadat sommige instellingen zijn gewijzigd.</item>
+        <item>Betere back-ups\nEen back-up bevat nu ook je eigen iconen, lettertypen en afbeeldingen, en een videoachtergrond. Voordat je er een terugzet, zie je wat erin zit. Widgets houden hun instellingen, en apps die niet op de telefoon staan, laten een icoon achter dat ze installeert. Je kunt een back-up ook delen.</item>
+        <item>Kom je van een andere launcher?\nNeem je startscherm mee met een back-up van Nova Launcher of een andere launcher. Je vindt dit in de instellingen onder \u201cBack-up en herstel\u201d.</item>
+        <item>Gebruik je eigen weerdienst\nBetaal je voor AccuWeather, OpenWeather of een andere dienst? Voeg je sleutel toe in de instellingen onder \u201cInternet\u201d, \u201cWeer\u201d.</item>
+        <item>Getallen op mappen\nAls het aantal meldingen wordt weergegeven, tonen mappen nu ook het getal, niet alleen een stip. Stippen en getallen kunnen bij het systeem of je achtergrondafbeelding passen: je vindt beide kleuren in de instellingen onder \u201cAlgemeen\u201d, \u201cMeldingsstippen\u201d.</item>
+        <item>Thema-iconen zonder achtergrond zijn goed te zien\nZe zijn nu licht op een donkere achtergrondafbeelding, dock, map of app-lade, en donker op een lichte, welk thema de launcher ook heeft.</item>
+        <item>Goed te lezen op glas\nTekst en iconen op glas, zoals in de zoekbalk en widgets, worden licht of donker zodat je ze op elke achtergrondafbeelding kunt lezen.</item>
+        <item>Gerepareerde instellingen\n\u201cGeavanceerde icooninstellingen\u201d openen weer, en de dekking van gesloten mappen werkt weer.</item>
+        <item>Mappen krijgen hun normale grootte terug\nEen hoge map die je terugzette naar de normale grootte, werd doormidden gesneden. Nu ziet die er weer goed uit.</item>
+        <item>Widgets hebben een menu\nHoud een widget vast om die te bewerken, van grootte te veranderen of te verwijderen, of om het glas ervan aan of uit te zetten. Je hoeft die niet meer naar boven te slepen. Houd de widget vast en beweeg om die ergens anders te zetten.</item>
+        <item>De zoekbalk past bij het dock\nAls je het glas van het dock wijzigt, verandert de zoekbalk ervan mee. Als je de zoekbalk zonder glas wilt houden, zet je \u201cGlas voor de zoekbalk\u201d uit in de instellingen onder \u201cDock\u201d.</item>
+        <item>Apps in het dock verplaatsen is makkelijk\nDe andere apps maken ruimte zodra je er een app overheen sleept. Als je op die manier weer mappen wilt maken, zet je \u201cApps op elkaar slepen om mappen te maken\u201d aan in de instellingen onder \u201cDock\u201d.</item>
+        <item>Alleen je eigen apps in het dock\nVoorgestelde apps vullen geen lege plekken meer. Je kunt ze weer aanzetten in de instellingen onder \u201cDock\u201d.</item>
+        <item>De agenda toont de datum van vandaag\nDit werkt nu ook voor agenda\u2019s zoals die van Samsung.</item>
+        <item>Zoeken opent meteen\nEen tik op de zoekbalk toont niet meer eerst de app-lade. Google opent zijn zoekveld met het toetsenbord, niet de browser of de homepage.</item>
+        <item>Meer acties voor gebaren\nGa terug naar de vorige app, start iets in een app zoals een nieuwe chat, open een website, wissel tussen bellen en trillen, toon wifi en mobiele data, of bekijk alleen de achtergrondafbeelding.</item>
+        <item>Vegen op mappen\nHoud een map vast en tik op \u201cAanpassen\u201d om te kiezen wat er gebeurt als je er omhoog, omlaag, naar links of naar rechts op veegt. App-iconen konden dit al, en nu werkt langzaam vegen ook.</item>
+        <item>Iconen voor acties\nZet elke actie als icoon op het startscherm: open de widgets, tik op \u201cUltimate Launcher\u201d en voeg \u201cActies\u201d toe.</item>
+        <item>Jij kiest hoe ver je veegt\n\u201cVeeggevoeligheid\u201d staat onderaan de pagina \u201cGebaren\u201d.</item>
+    </string-array>
+    <string name="open_source_licenses">Licenties</string>
+    <string name="license_libraries">Bibliotheken</string>
+    <string name="license_own">Onze eigen code</string>
+    <string name="license_base">Android en andere projecten</string>
+    <string name="license_base_notice">Apache License 2.0</string>
+
+    <!-- Settings -->
+    <string name="weather_from_google">Weer van Google</string>
+    <string name="settings_back">Terug</string>
+    <string name="settings_more">Meer</string>
+    <string name="settings_search">Alle instellingen doorzoeken</string>
+    <string name="settings_search_clear">Wissen</string>
+    <string name="settings_search_nothing">Geen instellingen gevonden</string>
+    <string name="search_settings_label">Zoeken</string>
+    <string name="search_settings_summary">Recente apps, wat de zoekfunctie vindt, de zoekbalken</string>
+    <string name="search_bars">Zoekbalken</string>
+    <string name="search_drawer_label">Zoekbalk in de app-lade</string>
+    <string name="search_dock_label">Zoekbalk in het dock</string>
+    <string name="search_bar_show">Zoekbalk tonen</string>
+    <string name="search_two_parts">Twee delen</string>
+    <string name="search_two_parts_description">Zet twee zoekfuncties, apps of widgets naast elkaar</string>
+    <string name="search_part_opens">Opent</string>
+    <string name="search_part_left">Linkerdeel</string>
+    <string name="search_part_right">Rechterdeel</string>
+    <string name="search_part_share">Breedte van het linkerdeel</string>
+    <string name="search_part_swap">Links en rechts omwisselen</string>
+    <string name="search_part_names">Namen tonen</string>
+    <string name="search_part_searches">Zoekfuncties</string>
+    <string name="search_part_apps">Apps</string>
+    <string name="search_part_websites">Websites</string>
+    <string name="search_part_website_description">Opent in je browser</string>
+    <string name="search_part_other_app">Een andere app kiezen</string>
+    <string name="search_part_widget">Een widget kiezen</string>
+    <string name="search_part_widget_description">Toont de widget van een app met zijn eigen knoppen</string>
+    <!-- The name of a widget -->
+    <string name="search_part_widget_name">Widget: %1$s</string>
+    <string name="search_part_open_app">De app openen</string>
+    <string name="google_search_allow_widget">Sta dit toe zodat Google zijn zoekveld opent</string>
+    <string name="search_target_launcher_description">Apps, contacten, bestanden en het web in de eigen zoekfunctie van de launcher</string>
+    <string name="settings_search_apps">Apps zoeken</string>
+    <string name="move_up">Omhoog verplaatsen</string>
+    <string name="move_down">Omlaag verplaatsen</string>
+    <string name="drag_to_move">Sleep om te verplaatsen</string>
+    <string name="choose_all">Alles kiezen</string>
+    <string name="choose_none">Niets kiezen</string>
+    <string name="choose_others">In plaats daarvan de andere kiezen</string>
+    <string name="folder_rename">Mapnaam wijzigen</string>
+    <string name="folder_delete">Map verwijderen</string>
+    <string name="folder_delete_question">De apps in \u201c%1$s\u201d blijven op je telefoon.</string>
+    <string name="folder_in_it">In deze map</string>
+    <string name="folder_show_used">Apps uit andere mappen tonen</string>
+    <string name="folder_hide_used">Apps uit andere mappen verbergen</string>
+    <string name="dark_icons">Donkere iconen</string>
+    <string name="dark_icons_description">Dezelfde symbolen en kleuren op een zwarte achtergrond. Niet voor thema-iconen en iconen die je zelf hebt gekozen.</string>
+    <string name="dark_icons_off">Uit</string>
+    <string name="dark_icons_in_dark_mode">In donkere modus</string>
+    <string name="dark_icons_always">Altijd</string>
+    <string name="themed_icons_group">Welke iconen</string>
+    <string name="show_component_names">Technische app-namen tonen</string>
+    <string name="show_component_names_description">Als je de naam of het icoon van een app wijzigt</string>
+
+
+    <!-- Page left of the home screen -->
+    <string name="left_page">Pagina links</string>
+    <string name="left_page_swipe">Naar rechts vegen op de eerste pagina</string>
+    <string name="left_page_shows">Toont</string>
+    <string name="left_page_google">Google (Discover)</string>
+    <string name="left_page_google_opens">Opent de Google-app met je Discover-artikelen. Google laat ze alleen direct naast het startscherm tonen door launchers die met de telefoon zijn meegeleverd</string>
+    <string name="left_page_info">Infopagina</string>
+    <string name="left_page_info_description">Opent de pagina van de launcher met de tijd, batterij en opslagruimte</string>
+    <string name="left_page_missing">Deze app is niet geïnstalleerd of staat uit. Kies hieronder iets anders</string>
+
+    <!-- What the search finds -->
+    <string name="search_mode">De zoekfunctie vindt</string>
+    <string name="search_mode_everything">Alles wat hierboven is gekozen</string>
+    <string name="search_mode_apps">Alleen apps</string>
+    <string name="search_typos">Typefouten negeren</string>
+    <string name="search_typos_description">Vindt \u201cAgenda\u201d als je \u201cagneda\u201d typt</string>
+    <string name="search_settings_found">Instellingen van telefoon en launcher</string>
+    <string name="recent_searches">Recente zoekopdrachten</string>
+    <string name="recent_searches_remove">Uit de recente zoekopdrachten verwijderen</string>
+    <string name="search_start_title">Begin met zoeken</string>
+    <string name="search_start_text">Vind apps, personen, instellingen en meer</string>
+    <string name="search_nothing_found">Niets gevonden voor \u201c%1$s\u201d</string>
+    <string name="search_show_all">Alles tonen (nog %1$d)</string>
+    <string name="search_action">Launcheractie</string>
+    <string name="search_chat">Chatten met %1$s</string>
+    <string name="search_fill">\u201c%1$s\u201d in het zoekvak zetten</string>
+    <string name="search_open_website">%1$s openen</string>
+    <string name="search_settings_title">Instellingen</string>
+    <string name="search_phone_setting">Telefooninstellingen</string>
+    <string name="search_launcher_setting">Launcherinstellingen \u203a %1$s</string>
+
+    <!-- Settings of the phone, and other words for them -->
+    <string name="phone_setting_wifi">Wifi</string>
+    <string name="phone_setting_wifi_words">internet, draadloos, netwerk, wlan, wi-fi</string>
+    <string name="phone_setting_bluetooth">Bluetooth</string>
+    <string name="phone_setting_bluetooth_words">koptelefoon, koppelen, verbonden apparaten</string>
+    <string name="phone_setting_mobile_network">Mobiel netwerk</string>
+    <string name="phone_setting_mobile_network_words">sim, roaming, mobiele data, mobiel, 4g, 5g</string>
+    <string name="phone_setting_data_usage">Datagebruik</string>
+    <string name="phone_setting_data_usage_words">mobiele data, datalimiet, databesparing</string>
+    <string name="phone_setting_hotspot">Hotspot en tethering</string>
+    <string name="phone_setting_hotspot_words">internet delen, wifi-hotspot</string>
+    <string name="phone_setting_airplane_mode">Vliegtuigmodus</string>
+    <string name="phone_setting_airplane_mode_words">vliegmodus, offline</string>
+    <string name="phone_setting_nfc">NFC</string>
+    <string name="phone_setting_nfc_words">contactloos, contactloos betalen</string>
+    <string name="phone_setting_vpn">VPN</string>
+    <string name="phone_setting_vpn_words">virtueel particulier netwerk</string>
+    <string name="phone_setting_cast">Casten</string>
+    <string name="phone_setting_cast_words">scherm spiegelen, smart view, tv</string>
+    <string name="phone_setting_display">Scherm</string>
+    <string name="phone_setting_display_words">display, helderheid, resolutie, vernieuwingsfrequentie, time-out scherm, lettergrootte</string>
+    <string name="phone_setting_dark_theme">Donker thema</string>
+    <string name="phone_setting_dark_theme_words">donkere modus, nachtmodus, zwart</string>
+    <string name="phone_setting_night_light">Nachtverlichting</string>
+    <string name="phone_setting_night_light_words">oogcomfort, blauw licht</string>
+    <string name="phone_setting_sound">Geluid</string>
+    <string name="phone_setting_sound_words">volume, ringtone, beltoon, trillen, stil</string>
+    <string name="phone_setting_do_not_disturb">Niet storen</string>
+    <string name="phone_setting_do_not_disturb_words">stil, rustig, dnd</string>
+    <string name="phone_setting_notifications">Meldingen</string>
+    <string name="phone_setting_notifications_words">badges, meldingsgeluiden</string>
+    <string name="phone_setting_battery">Batterij</string>
+    <string name="phone_setting_battery_words">stroom, accu, opladen, batterijgebruik</string>
+    <string name="phone_setting_battery_saver">Batterijbesparing</string>
+    <string name="phone_setting_battery_saver_words">energiebesparing, laag energieverbruik</string>
+    <string name="phone_setting_storage">Opslagruimte</string>
+    <string name="phone_setting_storage_words">ruimte, geheugen, ruimte vrijmaken</string>
+    <string name="phone_setting_apps">Apps beheren</string>
+    <string name="phone_setting_apps_words">applicaties, app-rechten, apps deïnstalleren, cache wissen</string>
+    <string name="phone_setting_default_apps">Standaard-apps</string>
+    <string name="phone_setting_default_apps_words">browser-app, telefoon-app, links openen</string>
+    <string name="phone_setting_home_app">Standaard startscherm-app</string>
+    <string name="phone_setting_home_app_words">launcher</string>
+    <string name="phone_setting_location">Locatie</string>
+    <string name="phone_setting_location_words">gps, positie</string>
+    <string name="phone_setting_security">Beveiliging</string>
+    <string name="phone_setting_security_words">vingerafdruk, ontgrendelen via gezichtsherkenning, pincode, wachtwoord, schermvergrendeling</string>
+    <string name="phone_setting_privacy">Privacy</string>
+    <string name="phone_setting_privacy_words">rechten, cameratoegang, microfoontoegang</string>
+    <string name="phone_setting_accounts">Accounts</string>
+    <string name="phone_setting_accounts_words">google-account, samsung-account, synchroniseren</string>
+    <string name="phone_setting_accessibility">Toegankelijkheid</string>
+    <string name="phone_setting_accessibility_words">talkback, vergroting, gehoor, zicht</string>
+    <string name="phone_setting_language">Taal</string>
+    <string name="phone_setting_language_words">regio, vertalen</string>
+    <string name="phone_setting_keyboard">Toetsenbord</string>
+    <string name="phone_setting_keyboard_words">invoer, typen, autocorrectie</string>
+    <string name="phone_setting_date">Datum en tijd</string>
+    <string name="phone_setting_date_words">klok, tijdzone, 24-uurs</string>
+    <string name="phone_setting_print">Afdrukken</string>
+    <string name="phone_setting_print_words">printer</string>
+    <string name="phone_setting_update">Software-update</string>
+    <string name="phone_setting_update_words">systeemupdate, android-update, beveiligingsupdate</string>
+    <string name="phone_setting_about">Over de telefoon</string>
+    <string name="phone_setting_about_words">telefoonmodel, android-versie, serienummer, imei, buildnummer</string>
+    <string name="phone_setting_developer">Ontwikkelaarsopties</string>
+    <string name="phone_setting_developer_words">usb-foutopsporing, animatieschaal</string>
+
+    <!-- Donations -->
+    <string name="support_label">Steun mij op Ko-fi</string>
+    <string name="support_paypal">Steun mij met PayPal</string>
+    <string name="support_description">Als Ultimate Launcher je telefoon fijner in gebruik heeft gemaakt, helpt een kleine donatie via Ko-fi of PayPal mij om eraan te blijven werken. Als je niet kunt doneren, is het net zoveel waard als je de app met vrienden deelt. Bedankt voor je steun!</string>
+
+    <!-- Icons -->
+    <string name="icon_pack_frame_label">Dezelfde stijl voor alle iconen</string>
+    <string name="icon_pack_symbol_size">Grootte van de symbolen</string>
+    <string name="icon_pack_symbol_size_description">Alleen voor iconen van het pakket die een symbool op een achtergrond hebben. Bij 100% zijn ze net zo groot als die van andere apps.</string>
+    <string name="icon_pack_frame_description">Apps die niet in het icoonpakket zitten, krijgen de achtergrond ervan</string>
+    <string name="suggested_icons">Suggesties</string>
+    <string name="own_icon">Mijn eigen afbeelding</string>
+    <string name="own_icon_description">Kies een afbeelding van je telefoon</string>
+    <string name="own_icon_error">Deze afbeelding kan niet worden geopend</string>
+    <string name="icons_of_other_apps">Iconen van andere apps</string>
+    <string name="icon_search">Iconen zoeken</string>
+    <string name="icon_search_nothing">Geen iconen gevonden</string>
+    <string name="use_icon_pack">Dit icoonpakket gebruiken?</string>
+    <string name="own_shape">Mijn eigen vorm</string>
+    <string name="own_shape_create">Mijn eigen vorm maken</string>
+    <string name="own_shape_edit">Mijn eigen vorm wijzigen</string>
+    <string name="own_shape_same_corners">Alle hoeken zijn hetzelfde</string>
+    <string name="own_shape_corner_size">Grootte</string>
+    <string name="own_shape_copy">De vorm kopiëren</string>
+    <string name="own_shape_paste">Een vorm plakken</string>
+    <string name="own_shape_paste_error">Er is geen vorm om te plakken</string>
+
+    <!-- Status bar -->
+    <string name="navigation_bar">Navigatiebalk</string>
+    <string name="show_navigation_bar">Navigatiebalk tonen</string>
+    <string name="show_navigation_bar_description">Het streepje of de knoppen onderaan het startscherm. Als de balk verborgen is, kan het dock de ruimte gebruiken, en als je vanaf de onderrand omhoog veegt, komt de balk even terug.</string>
+    <string name="show_status_bar_description">De tijd, meldingen en batterij bovenaan het startscherm</string>
+
+    <!-- Colors -->
+    <string name="automatic">Automatisch</string>
+    <string name="pure_black_label">Puur zwart</string>
+    <string name="pure_black_description">Met het donkere thema zijn achtergronden zwart in plaats van donkergrijs. Dit bespaart energie op de meeste telefoons.</string>
+    <string name="colors_following">Volgt</string>
+    <string name="color_of_phone">Systeem</string>
+    <string name="colors_following_description">\u201cSysteem\u201d gebruikt de Material You-kleuren van je telefoon. \u201cAchtergrondafbeelding\u201d haalt de kleur uit de afbeelding. Beide veranderen mee met je achtergrondafbeelding.</string>
+    <string name="color_of_wallpaper">Achtergrondafbeelding %1$d</string>
+    <string name="colors_ready_made">Kant-en-klare kleuren</string>
+    <string name="colors_own">Je eigen kleur</string>
+    <string name="color_code">Kleurcode</string>
+    <string name="color_style_balanced">Gebalanceerd</string>
+    <string name="color_style_calm">Rustig</string>
+    <string name="color_style_true_to_color">Kleurgetrouw</string>
+    <string name="color_style_black_and_white">Zwart-wit</string>
+
+    <!-- Fonts -->
+    <string name="fonts_label">Lettertypen</string>
+    <string name="font_main">Lettertype</string>
+    <string name="fonts_several_label">Verschillende lettertypen</string>
+    <string name="fonts_several_description">Kies een lettertype voor elk soort tekst</string>
+    <string name="font_for_names">Namen van apps</string>
+    <string name="font_for_headings">Koppen</string>
+    <string name="font_for_buttons">Knoppen en tabbladen</string>
+    <string name="font_for_text">Tekst</string>
+    <string name="font_for_important_text">Belangrijke tekst</string>
+    <string name="font_search">Lettertypen zoeken</string>
+    <string name="font_thickness">Dikte</string>
+    <string name="font_width">Breedte</string>
+    <string name="font_roundness">Ronding</string>
+    <string name="fonts_own">Je lettertypen</string>
+    <string name="font_files">TTF- en OTF-bestanden</string>
+    <string name="font_invalid">Dit bestand is geen lettertype</string>
+    <string name="fonts_phone">Op je telefoon</string>
+    <string name="font_of_phone">Lettertype van je telefoon</string>
+    <string name="font_condensed">Smal</string>
+    <string name="font_serif">Met schreef</string>
+    <string name="font_monospace">Vaste breedte</string>
+    <string name="font_casual">Informeel</string>
+    <string name="font_cursive">Schuinschrift</string>
+    <string name="fonts_popular">Populaire Google-lettertypen</string>
+    <string name="fonts_google">Alle Google-lettertypen</string>
+    <string name="font_preview_text">Goedemorgen! Het wordt een zonnige dag met 24 graden.</string>
+    <string name="font_preview_camera">Camera</string>
+    <string name="font_preview_music">Muziek</string>
+    <string name="font_preview_photos">Foto\u2019s</string>
+    <string name="font_preview_mail">Mail</string>
+
+    <!-- Settings: areas -->
+    <string name="settings_map">Tik op een deel van het scherm om het te wijzigen</string>
+    <string name="settings_step_less">Minder</string>
+    <string name="settings_step_more">Meer</string>
+    <string name="settings_reset_one">Terug naar de standaardwaarde: %1$s</string>
+    <string name="sections_look">Uiterlijk en stijl</string>
+    <string name="sections_places">Op je scherm</string>
+    <string name="sections_use">Hoe je het gebruikt</string>
+    <string name="sections_launcher">De launcher zelf</string>
+    <string name="support_title">Steun het project</string>
+    <string name="themes_label">Thema\u2019s</string>
+    <string name="themes_now">Je uiterlijk nu</string>
+    <string name="themes_now_description">Iconen, kleuren, lettertypen, glas en de achtergrondafbeelding. Je apps en widgets blijven zoals ze zijn, wat je hier ook kiest.</string>
+    <string name="themes_wallpaper">Thema uit mijn achtergrondafbeelding</string>
+    <string name="themes_wallpaper_description">Vindt kleuren, iconen en glas die passen bij de afbeelding die je hebt of mooi vindt</string>
+    <string name="themes_wallpaper_in_current">In je achtergrondafbeelding</string>
+    <string name="themes_wallpaper_in_picture">In je afbeelding</string>
+    <string name="themes_wallpaper_more">Meer ideeën</string>
+    <string name="themes_wallpaper_pick">Een andere afbeelding kiezen</string>
+    <string name="themes_wallpaper_current">Terug naar mijn achtergrondafbeelding</string>
+    <string name="themes_wallpaper_error">De launcher kan deze afbeelding niet lezen</string>
+    <string name="themes_wallpaper_hidden">De launcher kan je achtergrondafbeelding niet zien</string>
+    <string name="themes_wallpaper_hidden_description">De launcher kent alleen de hoofdkleuren. Als die ook de afbeelding kan zien, passen de ideeën beter en zijn de voorbeelden echt. Android toont de afbeelding alleen aan apps met toegang tot alle bestanden.</string>
+    <string name="themes_wallpaper_live">Je hebt een live achtergrond, dus de launcher kent alleen de hoofdkleuren ervan.</string>
+    <string name="wallpaper_gray">Zwart-wit</string>
+    <string name="wallpaper_detail_little">Rustig, met veel vrije ruimte</string>
+    <string name="wallpaper_detail_some">Enkele details</string>
+    <string name="wallpaper_detail_much">Vol details</string>
+    <string name="themes_ready">Kant-en-klare thema\u2019s</string>
+    <string name="themes_ready_description">Complete, bij elkaar passende stijlen, met een achtergrondafbeelding</string>
+    <string name="themes_random">Willekeurig thema</string>
+    <string name="themes_random_description">Mengt kleuren, iconen, glas en lettertypen op goed geluk</string>
+    <string name="daily_theme">Elke dag een nieuw thema</string>
+    <string name="daily_theme_description">Wisselt vanzelf \u2019s morgens vroeg, terwijl het scherm uit is</string>
+    <string name="daily_theme_source">Thema\u2019s uit</string>
+    <string name="daily_theme_source_description">Geen thema of achtergrondafbeelding komt terug voordat alle andere aan de beurt zijn geweest</string>
+    <string name="daily_theme_random">Willekeurig</string>
+    <string name="daily_theme_keep">Deze blijven zoals ze nu zijn</string>
+    <string name="daily_theme_no_own">Je hebt nog geen thema\u2019s opgeslagen.</string>
+    <string name="daily_theme_now">Nu wisselen</string>
+    <string name="daily_theme_now_description">Toont het volgende thema zonder op morgen te wachten</string>
+    <string name="daily_theme_before">Mijn uiterlijk, %1$s</string>
+    <string name="daily_theme_look_saved">Je huidige uiterlijk is opgeslagen onder \u201cMijn thema\u2019s\u201d</string>
+    <string name="themes_own">Mijn thema\u2019s</string>
+    <string name="themes_own_description">Stijlen die je hebt opgeslagen of van anderen hebt gekregen</string>
+    <string name="themes_own_empty">Sla hierboven je uiterlijk op, dan verschijnt het hier.</string>
+    <string name="themes_colors">Snelle kleuren</string>
+    <string name="themes_colors_footer">Iconen, stippen, mappen en al het andere volgen deze kleur. Die vervangt de kleuren die je voor losse onderdelen hebt gekozen.</string>
+    <string name="themes_colors_from">Kleuren uit</string>
+    <string name="themes_colors_own_description">Hetzelfde overal waar je de kleur van de launcher gebruikt</string>
+    <string name="theme_save">Opslaan</string>
+    <string name="theme_share">Delen</string>
+    <string name="theme_undo">Terugzetten</string>
+    <string name="theme_undone">Je vorige uiterlijk is terug</string>
+    <string name="theme_apply">Dit thema gebruiken</string>
+    <string name="theme_applied">Klaar. \u201cTerugzetten\u201d brengt je vorige uiterlijk terug.</string>
+    <string name="theme_name">Naam van het thema</string>
+    <string name="theme_default_name">Mijn thema %1$d</string>
+    <string name="theme_saved">Opgeslagen onder \u201cMijn thema\u2019s\u201d</string>
+    <string name="theme_save_file">Bestand opslaan</string>
+    <string name="theme_saved_to_file">Het thema is opgeslagen</string>
+    <string name="theme_file_error">Het thema kan niet worden opgeslagen</string>
+    <string name="theme_rename">Naam wijzigen</string>
+    <string name="theme_delete_question">\u201c%1$s\u201d verwijderen?</string>
+    <string name="theme_delete_description">Het uiterlijk van je startscherm blijft zoals het is.</string>
+    <string name="theme_open">Een themabestand openen</string>
+    <string name="theme_open_description">Van iemand anders of van een andere telefoon. De naam eindigt op \u201claunchertheme\u201d.</string>
+    <string name="theme_open_error">Dit is geen thema, of het bestand is beschadigd</string>
+    <string name="theme_follows_phone">Meewisselen met je telefoon</string>
+    <string name="theme_follows_phone_description">Licht als je telefoon licht is, en donker als die donker is</string>
+    <string name="theme_with_wallpaper">Ook de achtergrondafbeelding ervan gebruiken</string>
+    <string name="theme_with_wallpaper_description">Anders blijft die van jou staan</string>
+    <string name="theme_lock_screen">Ook op het vergrendelscherm</string>
+    <string name="theme_lock_screen_description">Anders houdt het vergrendelscherm zijn achtergrondafbeelding</string>
+    <string name="daily_theme_lock_screen_description">Elk nieuw thema wijzigt ook de achtergrondafbeelding van het vergrendelscherm</string>
+    <string name="theme_lock_screen_lost">Heb je de achtergrondafbeelding van je vergrendelscherm nog nodig?</string>
+    <string name="theme_wallpaper_lost">Heb je je achtergrondafbeelding nog nodig?</string>
+    <string name="theme_wallpaper_blocked">De launcher kan die niet zien, dus \u201cTerugzetten\u201d kan die niet terugbrengen. Android toont die alleen aan apps met toegang tot alle bestanden.</string>
+    <string name="theme_wallpaper_live">Je hebt een live achtergrond of een video. \u201cTerugzetten\u201d kan die niet terugbrengen, dus je zou die opnieuw moeten kiezen.</string>
+    <string name="theme_wallpaper_error">Het uiterlijk is gewijzigd, maar je telefoon stond geen andere achtergrondafbeelding toe</string>
+    <string name="theme_not_applied">Er is niets gewijzigd. Misschien heeft je telefoon geen opslagruimte meer.</string>
+    <string name="theme_needs_icon_pack">Dit thema gebruikt het icoonpakket \u201c%1$s\u201d, dat niet op je telefoon staat. Je krijgt in plaats daarvan de normale iconen.</string>
+    <string name="theme_shuffle">Husselen</string>
+    <string name="setup_label">Rondom het dock</string>
+    <string name="setup_glass_pieces">Zwevend glas</string>
+    <string name="setup_plain_pieces">Eenvoudige kaarten</string>
+    <string name="setup_outlines">Dunne lijnen</string>
+    <string name="setup_bare">Alleen iconen</string>
+    <string name="setup_panel">Glazen dock</string>
+    <string name="setup_tray">Dienblad</string>
+    <string name="setup_gradient">Kleurrijk dock</string>
+    <string name="setup_colorful_pieces">Kleurrijke kaarten</string>
+    <string name="setup_colorful">Overal kleur</string>
+    <string name="theme_keep">Deze behouden als je husselt</string>
+    <string name="theme_part_colors">Kleuren</string>
+    <string name="theme_part_icons">Iconen</string>
+    <string name="theme_part_glass">Dock en glas</string>
+    <string name="theme_part_font">Lettertype</string>
+    <string name="theme_aurora">Poollicht</string>
+    <string name="theme_dunes">Duinen</string>
+    <string name="theme_midnight">Middernacht</string>
+    <string name="theme_paper">Papier</string>
+    <string name="theme_candy">Snoep</string>
+    <string name="theme_peaks">Bergtoppen</string>
+    <string name="theme_mosaic">Mozaïek</string>
+    <string name="theme_orbit">Omloopbaan</string>
+    <string name="theme_ocean">Oceaan</string>
+    <string name="theme_koi">Koivijver</string>
+    <string name="theme_prism">Prisma</string>
+    <string name="theme_rain">Regen</string>
+    <string name="theme_saturn">Saturnus</string>
+    <string name="theme_neon">Neon</string>
+    <string name="theme_marble">Goudkleurig marmer</string>
+    <string name="theme_lotus">Lotus</string>
+    <string name="theme_galaxy">Sterrenstelsel</string>
+    <string name="theme_sunset">Zonsondergang</string>
+    <string name="theme_forest">Mistig bos</string>
+    <string name="theme_skyline">Skyline</string>
+    <string name="theme_silk">Zijde</string>
+    <string name="theme_jungle">Jungle</string>
+    <string name="theme_lake">Bergmeer</string>
+    <string name="theme_balloons">Ballonnen</string>
+    <string name="theme_window">Glas-in-lood</string>
+    <string name="theme_crystal">Kristal</string>
+    <string name="theme_standard">Standaard</string>
+    <string name="themes_description">Wijzig het hele uiterlijk met één tik, of bewaar en deel je eigen uiterlijk</string>
+    <string name="language_label">Taal</string>
+    <string name="language_summary">De taal van de launcher, als je een andere wilt dan op je telefoon</string>
+    <string name="language_phone">Zoals op de telefoon</string>
+    <string name="look_label">Kleuren en lettertypen</string>
+    <string name="look_description">Licht of donker, de hoofdkleur, lettertypen en animaties</string>
+    <string name="icons_description">Icoonpakketten, vormen en thema-iconen</string>
+    <string name="glass_description">Eén uiterlijk voor het dock, mappen, widgets en meer</string>
+    <string name="menus_label">Pop-upmenu\u2019s</string>
+    <string name="menus_description">De menu\u2019s die openen als je een icoon of de achtergrondafbeelding vasthoudt</string>
+    <string name="home_screen_summary">Raster, icoongrootte, achtergrondafbeelding, statusbalk en pagina\u2019s</string>
+    <string name="widgets_summary">Achtergrond, hoeken en grootte van widgets</string>
+    <string name="dock_summary">De balk onderaan met de iconen en zoekbalk</string>
+    <string name="side_dock_summary">Een paneel met je apps dat vanaf de zijkant opent</string>
+    <string name="app_drawer_summary">De lijst met al je apps</string>
+    <string name="folders_summary">Vorm, achtergrond en grootte van mappen</string>
+    <string name="smartspace_summary">Datum, weer en meer bovenaan de eerste pagina</string>
+    <string name="gestures_summary">Wat tikken, vegen en knijpen doen</string>
+    <string name="notification_dots_summary">Stippen of getallen op apps met iets nieuws</string>
+    <string name="quickstep_summary">Het scherm met je recente apps</string>
+    <string name="backup_and_restore_summary">Sla je configuratie op of kopieer die van een andere launcher</string>
+    <string name="about_summary">Versie, nieuws en licenties</string>
+
+    <!-- Settings: groups -->
+    <string name="icons_look">Uiterlijk van de iconen</string>
+    <string name="icons_calendar">Agenda</string>
+    <string name="icons_more">Meer</string>
+    <string name="home_pages">Pagina\u2019s</string>
+    <string name="home_movement">Kantelen</string>
+    <string name="sideways">Liggend</string>
+    <string name="sideways_description">Het startscherm draait mee met de telefoon</string>
+    <string name="names_beside_icons">Namen naast de iconen</string>
+    <string name="names_beside_icons_description">Onder de iconen is er geen ruimte voor als de telefoon liggend wordt gehouden. Zonder dit zie je alleen de iconen.</string>
+    <string name="drawer_columns_sideways">Kolommen in liggende stand</string>
+    <string name="drawer_columns_sideways_description">Hoeveel apps er naast elkaar staan als je de telefoon liggend houdt</string>
+    <string name="widgets_background">Achtergrond</string>
+    <string name="widgets_shape">Vorm en grootte</string>
+    <string name="folder_background">Achtergrond</string>
+    <string name="folders_in_folders">Mappen in mappen</string>
+    <string name="folders_in_folders_allow">Mappen in mappen toestaan</string>
+    <string name="folders_in_folders_description">Sleep een map op een andere en houd die daar even vast, of houd een map vast en tik op \u201cNaar een map verplaatsen\u201d. Als je dit uitzet, blijven de mappen die je al hebt.</string>
+    <string name="move_into_folder">Naar een map verplaatsen</string>
+    <string name="dock_margins">Ruimte rond de achtergrond</string>
+    <string name="dock_margins_description">Hoe ver de achtergrond van de randen van het scherm en van de iconen blijft</string>
+    <string name="dock_margin_left_description">Ruimte tot de linkerrand van het scherm. 0 is de gebruikelijke ruimte, en helemaal omlaag raakt de achtergrond de rand.</string>
+    <string name="dock_margin_right_description">Ruimte tot de rechterrand van het scherm. 0 is de gebruikelijke ruimte, en helemaal omlaag raakt de achtergrond de rand.</string>
+    <string name="dock_side_space">Ruimte naast de iconen</string>
+    <string name="dock_side_space_description">Alleen voor de iconen in het dock. Minder brengt ze dichter bij de randen van het scherm, meer brengt ze bij elkaar.</string>
+    <string name="dock_margin_top_description">Ruimte boven de achtergrond</string>
+    <string name="dock_margin_bottom_description">Ruimte tot de onderrand van het scherm</string>
+    <string name="drawer_apps">Apps</string>
+    <string name="drawer_scrolling">Scrollen</string>
+    <string name="gestures_more_fingers">Drie tot vijf vingers</string>
+    <string name="search_how">Hoe de zoekfunctie werkt</string>
+    <string name="menus_arrangement">Indeling</string>
+    <string name="menus_arrangement_description">Houd een icoon of een lege plek op het startscherm vast om die te zien</string>
+    <string name="menu_of_icons">Menu van iconen, mappen en widgets</string>
+    <string name="menu_of_home">Menu van het startscherm</string>
+    <string name="menu_style_cards">Kaarten</string>
+    <string name="menu_style_one">Eén kaart</string>
+    <string name="menu_style_compact">Compacte lijst</string>
+    <string name="menu_style_tiles">Tegels</string>
+    <string name="menu_color">Kleur van de menu\u2019s</string>
+    <string name="menu_color_description">Achter de rijen van de menu\u2019s</string>
+    <string name="menu_own_transparency">De transparantie aanpassen</string>
+    <string name="menu_own_transparency_description">Geeft de pop-upmenu\u2019s een eigen transparantie, ook met \u201cOveral één uiterlijk gebruiken\u201d</string>
+    <string name="menu_transparency_description">Hoeveel van het startscherm je door de menu\u2019s heen ziet</string>
+    <string name="menus_contents">Wat er in de menu\u2019s staat</string>
+    <string name="menu_entries">Zet aan wat je nodig hebt en sleep het op zijn plek</string>
+    <string name="menu_of_apps">Menu van iconen</string>
+    <string name="menu_of_apps_description">Kies wat je ziet als je een icoon vasthoudt, en in welke volgorde</string>
+    <string name="menu_of_apps_footer">Een icoon toont alleen wat er zinvol voor is. Een app die met je telefoon is meegeleverd, kan bijvoorbeeld niet worden gedeïnstalleerd.</string>
+    <string name="icon_menu_info_description">Opent de pagina over de app in de instellingen van je telefoon</string>
+    <string name="icon_menu_edit_description">Naam, icoon, vergrendeling, veegbewegingen en meer op één blad</string>
+    <string name="icon_menu_widgets_description">De widgets van de app</string>
+    <string name="icon_menu_group">Map of categorie</string>
+    <string name="icon_menu_group_description">Waar de app in de app-lade staat</string>
+    <string name="icon_menu_remove_description">Haalt het icoon van het startscherm. De app blijft op je telefoon.</string>
+    <string name="icon_menu_uninstall_description">Verwijdert de app van je telefoon</string>
+    <string name="icon_menu_store_description">Opent de pagina over de app in de store waar die vandaan komt</string>
+    <string name="icon_menu_never_suggest_description">De app verschijnt niet meer in suggesties</string>
+    <string name="icon_menu_change_icon">Icoon wijzigen</string>
+    <string name="icon_menu_change_icon_description">Gaat direct naar de keuze van iconen</string>
+    <string name="icon_menu_hide">App verbergen</string>
+    <string name="icon_menu_hide_description">De app staat niet meer in de app-lade</string>
+    <string name="icon_menu_hidden">%1$s is verborgen</string>
+    <string name="icon_menu_locked">%1$s is vergrendeld</string>
+    <string name="icon_menu_unlock">Vergrendeling verwijderen</string>
+    <string name="icon_menu_panel">Toevoegen aan paneel</string>
+    <string name="icon_menu_panel_description">Zet de app in het dynamische paneel, als dat aanstaat</string>
+    <string name="icon_menu_in_panel">%1$s staat in het paneel</string>
+    <string name="icon_menu_share">App delen</string>
+    <string name="icon_menu_share_description">Stuurt een link naar de pagina van de app in de store</string>
+    <string name="home_menu_carousel_description">Je laatste achtergrondafbeeldingen, om er met één tik naar een terug te gaan</string>
+    <string name="home_menu_lock_description">Er kan niets worden verplaatst of verwijderd tot je het ontgrendelt</string>
+    <string name="home_menu_arrange_description">Toont alle pagina\u2019s kleiner, om ze te ordenen</string>
+    <string name="home_menu_wallpaper_description">Opent de achtergrondafbeeldingen van je telefoon</string>
+    <string name="home_menu_themes_description">Wijzig het hele uiterlijk met één tik</string>
+    <string name="home_menu_widgets_description">De lijst met alle widgets</string>
+    <string name="home_menu_apps_description">Opent de app-lade</string>
+    <string name="home_menu_settings_description">De instellingen van de launcher. Dit blijft altijd in het menu staan.</string>
+    <string name="home_menu_modes_description">Alleen als je meer dan één modus hebt</string>
+    <string name="home_menu_pages_description">Pagina\u2019s toevoegen, verplaatsen, verbergen en verwijderen</string>
+    <string name="home_menu_phone_settings_description">De instellingen van je telefoon</string>
+    <string name="home_menu_main_page_description">De pagina waar de startknop je naartoe brengt</string>
+    <string name="app_sheet_name">Naam</string>
+    <string name="app_sheet_folder_description">De mappen ervan in de app-lade</string>
+    <string name="app_sheet_category_description">De categorie ervan in de app-lade</string>
+    <string name="app_sheet_opening">De app openen</string>
+    <string name="app_sheet_pause">Pauze vóór het openen</string>
+    <string name="app_sheet_pause_description">Een korte wachttijd die laat zien hoeveel je de app vandaag hebt gebruikt</string>
+    <string name="app_sheet_never_suggest">Nooit voorstellen</string>
+    <string name="app_sheet_panel">In het dynamische paneel</string>
+    <string name="app_sheet_panel_description">Opent ook vanaf de zijkant van het scherm</string>
+    <string name="folder_cover">De eerste app met één tik openen</string>
+    <string name="folder_cover_description">De map ziet eruit als de eerste app erin. Veeg er omhoog op om de map te openen.</string>
+
+    <!-- Settings: what each of them does -->
+    <string name="theme_description">Maakt de launcher licht, donker of hetzelfde als je telefoon</string>
+    <string name="accent_color_description">Kleurt knoppen, menu\u2019s en thema-iconen</string>
+    <string name="font_main_description">De letters in de hele launcher</string>
+    <string name="animation_speed_description">Hoe snel apps en mappen openen en sluiten</string>
+    <string name="app_closing_animation_description">Wat je ziet als een app teruggaat naar het startscherm</string>
+    <string name="icon_pack_description">Vervangt de iconen van je apps door die van een pakket</string>
+    <string name="icon_shape_description">Snijdt alle iconen in dezelfde vorm</string>
+    <string name="themed_icon_description">Tekent iconen in de kleuren van de launcher</string>
+    <string name="shadow_bg_icons_description">Zet een zachte schaduw onder elk icoon</string>
+    <string name="background_lightness_description">Hoe licht de achtergrond is die deze iconen krijgen</string>
+    <string name="reset_custom_icons_description">Geeft alle apps het icoon terug dat ze hadden voordat je een ander koos</string>
+    <string name="show_notification_count_description">Toont hoeveel meldingen een app heeft, in plaats van een stip</string>
+    <string name="notification_dots_color_description">Voor de stippen en getallen op iconen en mappen</string>
+    <string name="notification_dots_text_color_description">Voor het getal zelf</string>
+    <string name="home_screen_grid_description">Hoeveel iconen er naast en onder elkaar passen</string>
+    <string name="horizontal_padding_description">Ruimte links en rechts van de iconen</string>
+    <string name="vertical_padding_description">Ruimte boven en onder de iconen</string>
+    <string name="auto_add_shortcuts_description">Zet een icoon op het startscherm als je een app installeert</string>
+    <string name="home_icon_size_description">Voor iconen en mappen op het startscherm en in het dock</string>
+    <string name="home_labels_description">Toont de naam onder elk icoon op het startscherm</string>
+    <string name="label_size_description">Hoe groot de namen onder de iconen zijn</string>
+    <string name="home_screen_text_color_description">Maakt alle teksten op het startscherm licht of donker. \u201cAutomatisch\u201d kiest wat op het grootste deel van de achtergrondafbeelding goed te lezen is.</string>
+    <string name="video_wallpaper_hint">De video speelt zonder geluid, en alleen terwijl je het startscherm ziet. Het kost meer batterij dan een afbeelding.</string>
+    <string name="categories_hint">Verplaats apps die op de verkeerde plek staan. Je kunt ook een app in de app-lade vasthouden.</string>
+    <string name="video_wallpaper_description">Speelt een van je video\u2019s af als achtergrond</string>
+    <string name="wallpaper_scrolling_description">Verschuift de achtergrondafbeelding een beetje als je naar een andere pagina gaat</string>
+    <string name="show_sys_ui_scrim_description">Maakt de bovenkant van de achtergrondafbeelding donkerder, zodat de statusbalk beter te lezen is</string>
+    <string name="dark_status_bar_description">Toont de klok en de symbolen bovenaan in zwart, waar de achtergrondafbeelding daar licht genoeg voor is</string>
+    <string name="page_effect_description">Hoe de pagina\u2019s bewegen als je opzij veegt, en hoe Discover of de infopagina opent</string>
+    <string name="page_indicator_height_description">Ruimte voor de stippen die laten zien op welke pagina je bent</string>
+    <string name="left_page_description">Toont een andere pagina als je op de eerste naar rechts veegt</string>
+    <string name="left_page_shows_description">Wat je op die pagina ziet</string>
+    <string name="pan_to_move_sensitivity_description">Hoe ver je de telefoon moet kantelen</string>
+    <string name="remove_all_views_description">Maakt alle pagina\u2019s leeg. De apps blijven op je telefoon.</string>
+    <string name="force_rounded_widgets_description">Geeft alle widgets dezelfde hoeken. Zet dit uit om de vorm te houden die hun app ze heeft gegeven.</string>
+    <string name="readable_widget_texts">Leesbare tekst</string>
+    <string name="readable_widget_texts_description">Wijzigt de kleur van teksten en symbolen in widgets die je op hun achtergrond nauwelijks zou zien</string>
+    <string name="widget_corners_description">Van vierkant tot heel rond. Sommige widgets tekenen hun hoeken in een afbeelding, en die kunnen alleen ronder worden.</string>
+    <string name="widget_padding_description">Ruimte rond elke widget</string>
+    <string name="allow_widget_overlap_description">Laat je een widget over iconen en andere widgets zetten</string>
+    <string name="show_hotseat_description">De rij iconen die onderaan elke pagina blijft staan</string>
+    <string name="hotseat_background_description">Zet een balk achter de iconen in het dock</string>
+    <string name="hotseat_bg_color_description">De kleur van die balk</string>
+    <string name="dock_shadow_description">Laat de balk een beetje boven de achtergrondafbeelding zweven</string>
+    <string name="hotseat_bg_corner_radius_description">Hoe rond de hoeken van de balk zijn</string>
+    <string name="background_opacity_description">Een lage waarde laat de achtergrondafbeelding doorschijnen</string>
+    <string name="dock_search_bar_description">Wat de balk opent en hoe die eruitziet</string>
+    <string name="dock_icons_description">Hoeveel iconen er naast elkaar in het dock passen</string>
+    <string name="dock_rows_description">Een tweede rij geeft je ruimte voor meer iconen</string>
+    <string name="dock_pages_description">Veeg het dock opzij om de andere pagina\u2019s ervan te zien</string>
+    <string name="hotseat_bottom_space_description">Ruimte tussen het dock en de onderkant van het scherm</string>
+    <string name="dock_labels_description">Toont de naam onder elk icoon in het dock</string>
+    <string name="drawer_layout_description">Eén lijst met alle apps, of een tegel voor elke categorie</string>
+    <string name="app_drawer_folder_description">Zet apps in de app-lade bij elkaar in mappen</string>
+    <string name="categories_description">Kies welke apps in welke categorie staan</string>
+    <string name="categories_per_row_description">Hoeveel tegels er naast elkaar passen</string>
+    <string name="drawer_search_place_description">Waar de zoekbalk in de app-lade staat</string>
+    <string name="auto_show_keyboard_description">Laat je meteen typen nadat je de app-lade hebt geopend</string>
+    <string name="drawer_search_background_description">Zet een ronde balk achter de zoektekst</string>
+    <string name="drawer_sort_description">Op naam, op gebruik of op wanneer je ze hebt geïnstalleerd</string>
+    <string name="hidden_apps_description">Apps die niet in de app-lade staan</string>
+    <string name="app_lock_short_description">Apps die alleen met je vingerafdruk of pincode openen</string>
+    <string name="suggestions_description">Biedt de apps aan die je hierna misschien nodig hebt</string>
+    <string name="work_apps">Werk-apps</string>
+    <string name="work_tab">Eigen tabblad voor werk-apps</string>
+    <string name="work_tab_description">Zonder dit staan ze tussen je eigen apps, met een kleine aktetas erop</string>
+    <string name="work_apps_none">Deze telefoon heeft geen werk-apps</string>
+    <string name="action_work_apps">Werk-apps pauzeren of hervatten</string>
+    <string name="mode_pauses_work">Werk-apps pauzeren</string>
+    <string name="mode_pauses_work_description">Ze sturen geen meldingen zolang deze modus in gebruik is, en komen terug als een andere begint</string>
+    <string name="work_profile_tab_background_description">Voor de schakelaar tussen je eigen apps en die voor het werk</string>
+    <string name="work_profile_tab_container_description">Zet een balk achter de twee tabbladen</string>
+    <string name="app_drawer_columns_description">Hoeveel apps er naast elkaar passen</string>
+    <string name="row_height_description">Ruimte tussen de rijen met apps</string>
+    <string name="app_drawer_indent_description">Ruimte links en rechts van de apps</string>
+    <string name="top_padding_description">Ruimte boven de eerste rij</string>
+    <string name="drawer_icon_size_description">Voor iconen in de app-lade</string>
+    <string name="drawer_labels_description">Toont de naam onder elke app in de app-lade</string>
+    <string name="twoline_description">Toont lange namen op twee regels, zodat ze niet worden afgekapt</string>
+    <string name="show_scrollbar_description">Toont waar je in de lijst bent</string>
+    <string name="app_drawer_haptic_feedback_description">Trilt een beetje bij elke letter terwijl je scrolt</string>
+    <string name="folder_shape_description">De omtrek van gesloten mappen</string>
+    <string name="folder_color_description">Wat er achter de kleine iconen zit</string>
+    <string name="folder_preview_opacity_description">Voor gesloten mappen. Een lage waarde laat de achtergrondafbeelding doorschijnen.</string>
+    <string name="folder_opacity_description">Voor geopende mappen. Een lage waarde laat de achtergrondafbeelding doorschijnen.</string>
+    <string name="max_folder_columns_description">Hoeveel apps er naast elkaar passen in een geopende map</string>
+    <string name="max_folder_rows_description">Hoeveel rijen een geopende map heeft voordat die een tweede pagina krijgt</string>
+    <string name="folder_labels_description">Toont de namen onder de apps in een geopende map</string>
+    <string name="gesture_bottom_edge_swipe_description">Begin helemaal onderaan het scherm</string>
+    <string name="gesture_swipe_up_description">Begin ergens anders op het startscherm</string>
+    <string name="gesture_swipe_down_description">Met één vinger, overal op het startscherm</string>
+    <string name="gesture_double_tap_description">Op een lege plek op het startscherm</string>
+    <string name="gesture_two_finger_swipe_up_description">Met beide vingers tegelijk</string>
+    <string name="gesture_two_finger_swipe_down_description">Met beide vingers tegelijk</string>
+    <string name="gesture_pinch_in_description">Beweeg twee vingers naar elkaar toe</string>
+    <string name="gesture_pinch_out_description">Beweeg twee vingers uit elkaar</string>
+    <string name="gesture_home_tap_description">Terwijl je al op het startscherm bent</string>
+    <string name="gesture_back_tap_description">Terwijl er niets anders openstaat op het startscherm</string>
+    <string name="multi_finger_short_description">Tikken, vegen en knijpen met meer vingers</string>
+    <string name="swipe_sensitivity_description">Hoe ver je vingers moeten bewegen</string>
+    <string name="sleep_mode_description">Hoe de launcher het scherm uitzet</string>
+    <string name="gesture_vibration_description">Trilt als een gebaar is herkend</string>
+    <string name="side_dock_edge_description">Waar het paneel vandaan komt</string>
+    <string name="side_dock_height_description">Waar aan deze kant je veegt om het te openen</string>
+    <string name="side_dock_handle_length_description">Een langere strook is makkelijker te raken</string>
+    <string name="side_dock_handle_transparency_description">Een hoge waarde maakt de strook bijna onzichtbaar</string>
+    <string name="side_dock_shape_description">Die aan de rand is wit in de lichte modus en zwart in de donkere modus</string>
+    <string name="side_dock_color_description">Wat er achter de iconen zit</string>
+    <string name="side_dock_icon_size_description">Voor de apps in het paneel</string>
+    <string name="side_dock_columns_description">Hoeveel apps er naast elkaar staan</string>
+    <string name="side_dock_names_description">Toont de naam onder elke app in het paneel</string>
+    <string name="what_to_apply_first_description">Welke wordt gebruikt als een app in beide een thema-icoon heeft</string>
+    <string name="transparent_background_icons_description">Toont alleen het symbool, zonder gekleurde vorm erachter</string>
+    <string name="smartspace_size">Grootte</string>
+    <string name="smartspace_size_description">Maakt de tekst en de symbolen groter of kleiner. Het kan de hoogte van één rij op je startscherm vullen, of die van de widget.</string>
+    <string name="position_center">Midden</string>
+    <string name="smartspace_position_description">Aan welke kant van de rij de datum en het weer staan</string>
+    <string name="smartspace_mode_description">Welke app deze plek vult</string>
+    <string name="smartspace_date_description">Toont de dag en de maand</string>
+    <string name="smartspace_time_description">Toont de tijd naast de datum</string>
+    <string name="smartspace_time_format_description">12 of 24 uur</string>
+    <string name="maximum_number_of_targets_description">Meer kaarten betekent meer om doorheen te vegen</string>
+    <string name="smartspace_weather_description">De temperatuur op de plaats die je hebt gekozen</string>
+    <string name="weather_from_google_description">Wat de eigen widget van Google toont</string>
+    <string name="smartspace_torch_description">Herinnert je eraan zolang de zaklamp aan is</string>
+    <string name="smartspace_battery_description">Toont wanneer de telefoon oplaadt of de batterij bijna leeg is</string>
+    <string name="smartspace_onboarding_description">Toont wat deze launcher kan tot je het hebt gezien</string>
+    <string name="smartspace_now_playing_description">Het nummer dat speelt, met knoppen om het te pauzeren en over te slaan</string>
+    <string name="speed_bumps_apps_description">De apps die je minder vaak wilt openen</string>
+    <string name="speed_bumps_pause_description">Hoelang je wacht voordat de app opent</string>
+    <string name="recents_background_description">Laat je kiezen hoeveel van de achtergrondafbeelding je achter je recente apps ziet</string>
+    <string name="override_window_corner_radius_description">Voor telefoons waarbij de hoeken van geopende apps niet bij het scherm passen</string>
+    <string name="enable_taskbar_description">Toont een balk met apps terwijl een andere app is geopend</string>
+    <string name="recents_screenshot_description">Maakt een afbeelding van de app</string>
+    <string name="recents_share_description">Stuurt een afbeelding van de app naar iemand</string>
+    <string name="recents_lens_description">Zoekt met Google Lens op wat er op het scherm staat</string>
+    <string name="recents_clear_all_description">Sluit alle recente apps</string>
+    <string name="prediction_mode_description">Wie de voorgestelde apps kiest</string>
+    <string name="dismissed_prediction_apps_description">Apps die je daar niet wilt zien</string>
+    <string name="folder_animation_speed_description">Hoe snel mappen openen</string>
+    <string name="vibration_feedback_level_description">Hoe sterk de launcher trilt als je tikt en sleept</string>
+    <string name="recent_apps_description">Toont de apps die je het laatst hebt gebruikt als de zoekfunctie opent</string>
+    <string name="recent_apps_rows_description">Een rij heeft zoveel apps als er naast elkaar passen</string>
+    <string name="search_apps_description">Vindt je apps en de snelkoppelingen erin</string>
+    <string name="search_phone_settings_description">Vindt instellingen van je telefoon, bijvoorbeeld wifi</string>
+    <string name="search_history_description">Biedt aan waar je eerder naar hebt gezocht</string>
+    <string name="search_calculator_description">Rekent uit wat je typt, bijvoorbeeld 12*7</string>
+    <string name="search_mode_description">Alles op je telefoon, of alleen apps</string>
+    <string name="hidden_apps_in_search_description">Of de zoekfunctie apps vindt die je hebt verborgen</string>
+    <string name="search_drawer_description">De plek ervan, of verberg die</string>
+    <string name="max_results_description">Het meeste dat je ziet voordat je verder scrolt</string>
+    <string name="max_web_suggestion_delay_description">Na deze tijd komen de andere resultaten zonder websuggesties</string>
+    <string name="web_engine_description">Waar suggesties vandaan komen en zoekopdrachten naartoe gaan</string>
+    <string name="search_all_files_description">Vindt alles wat op je telefoon is opgeslagen</string>
+    <string name="search_photos_description">Vindt foto\u2019s en video\u2019s op naam</string>
+    <string name="search_music_description">Vindt nummers en opnamen op naam</string>
+    <string name="search_in_all_files">Zit al in alle bestanden</string>
+    <string name="search_bar_show_description">Zet een zoekbalk in het dock</string>
+    <string name="search_part_opens_description">Wat een tik op de zoekbalk start</string>
+    <string name="search_part_left_description">Wat een tik op het linkerdeel start</string>
+    <string name="search_part_right_description">Wat een tik op het rechterdeel start</string>
+    <string name="search_part_share_description">Hoeveel van de breedte het linkerdeel krijgt</string>
+    <string name="search_part_swap_description">Het linkerdeel gaat naar rechts, en andersom</string>
+    <string name="dock_search_style_description">Waar de zoekbalk van is gemaakt</string>
+    <string name="search_part_names_description">Toont de naam naast het symbool</string>
+    <string name="apply_accent_color_description">Kleurt de symbolen zoals de rest van de launcher</string>
+    <string name="corner_radius_description">Van vierkant tot helemaal rond</string>
+    <string name="qsb_hotseat_stroke_width_description">Een dunne lijn rond de zoekbalk</string>
+    <string name="search_outline_color_description">De kleur van die lijn</string>
+    <string name="max_people_description">Hoeveel contacten een zoekopdracht maximaal toont</string>
+    <string name="glass_tone_description">Welke kleur het glas heeft</string>
+    <string name="glass_transparency_description">Hoeveel van de achtergrondafbeelding je erdoorheen ziet</string>
+    <string name="weather_description">Voor het startscherm, widgets en de zoekfunctie</string>
+    <string name="own_shape_same_corners_description">Zet dit uit om elke hoek een eigen grootte te geven</string>
+    <string name="font_italic_description">Letters die naar rechts hellen</string>
+    <string name="font_thickness_description">Van dun tot vet</string>
+    <string name="font_width_description">Van smalle tot brede letters</string>
+    <string name="font_roundness_description">Hoe rond de uiteinden van de letters zijn</string>
+    <string name="restore_part_home_description">Pagina\u2019s, iconen, mappen en widgets</string>
+    <string name="edit_menu_items_description">Kies wat je ziet als je een lege plek vasthoudt, en in welke volgorde</string>
+
+    <!-- At a Glance -->
+    <string name="glance_on_home_description">In de eerste rij. Je kunt het ook overal als widget toevoegen.</string>
+    <string name="glance_weather_place">Plaats voor het weer</string>
+    <string name="glance_weather_place_description">De temperatuur en de regen gelden voor deze plaats</string>
+    <string name="glance_widget_description">De datum, het weer en wat er nu gebeurt</string>
+    <string name="glance_style">Stijl</string>
+    <string name="glance_style_description">Hoe de datum, het weer en al het andere zijn ingedeeld</string>
+    <string name="glance_style_two_lines">Twee regels</string>
+    <string name="glance_style_one_line">Eén regel</string>
+    <string name="glance_style_clock">Grote klok</string>
+    <string name="glance_style_day">Grote dag</string>
+    <string name="glance_style_weather">Groot weer</string>
+    <string name="glance_rain">Regen en sneeuw</string>
+    <string name="glance_rain_description">Vertelt je wanneer het in de komende uren begint, en wanneer het stopt</string>
+    <!-- For example "Rain until 3:00 PM" -->
+    <string name="glance_rain_until">%1$s tot %2$s</string>
+    <!-- For example "Light rain at 3:00 PM" -->
+    <string name="glance_rain_from">%1$s om %2$s</string>
+    <string name="glance_rain_dry">Daarna droog</string>
+    <string name="glance_rain_chance">%1$d%% kans</string>
+    <string name="glance_events">Agenda-afspraken</string>
+    <string name="glance_events_description">De volgende afspraak, vanaf drie uur voordat die begint</string>
+    <string name="glance_event_now">Nu</string>
+    <string name="glance_event_untitled">Afspraak</string>
+    <string name="glance_alarm">Volgende wekker</string>
+    <string name="glance_alarm_description">Veeg om die te zien als er in de komende 14 uur een afgaat</string>
+    <string name="glance_alarm_at">Wekker om %1$s</string>
+    <string name="glance_music_previous">Vorige nummer</string>
+    <string name="glance_music_pause">Pauzeren</string>
+    <string name="glance_music_play">Afspelen</string>
+    <string name="glance_music_next">Volgende nummer</string>
+    <string name="glance_tips">Tips</string>
+    <string name="glance_tip_setup">Iets wat je hebt aangezet, heeft je toestemming nodig</string>
+    <string name="glance_google_settings">Google-instellingen</string>
+    <string name="glance_access_title">Je telefoon staat dit nog niet toe</string>
+    <string name="glance_access_calendar">De launcher moet je agenda kunnen lezen. Niets daaruit verlaat je telefoon.</string>
+    <string name="glance_access_music">De launcher moet meldingen kunnen zien om te weten wat er speelt.</string>
+    <string name="glance_access_google">De widget van Google moet één keer worden toegestaan. Die wordt niet aan je startscherm toegevoegd.</string>
+
+    <!-- Quick setup: ready-made launchers to start with -->
+    <string name="quick_setup_label">Snelle configuratie</string>
+    <string name="quick_setup_summary">Raster, dock, app-lade, gebaren en uiterlijk in één keer</string>
+    <string name="preset_classic">Klassiek</string>
+    <string name="preset_classic_description">De Android-launcher die je kent, overzichtelijk en snel in gebruik.</string>
+    <string name="preset_sides">Naast elkaar</string>
+    <string name="preset_sides_description">Sla overal pagina\u2019s om, op het startscherm en in de app-lade.</string>
+    <string name="preset_liquid">Vloeibaar glas</string>
+    <string name="preset_liquid_description">Helder glas dat de achtergrondafbeelding buigt, en apps gesorteerd op waar ze voor zijn.</string>
+    <string name="preset_minimal">Minimaal</string>
+    <string name="preset_minimal_description">Alleen een klok en een paar symbolen. Al het andere is één veeg verwijderd.</string>
+    <string name="preset_everything">Alles bij de hand</string>
+    <string name="preset_everything_description">Kleine iconen, meer plek voor apps en meer gebaren, voor mensen die veel tegelijk gebruiken.</string>
+    <string name="preset_large">Groot en eenvoudig</string>
+    <string name="preset_large_description">Makkelijk te lezen en makkelijk te raken, voor ouders, grootouders of vermoeide ogen.</string>
+    <string name="preset_grid">%1$d \u00d7 %2$d iconen, en %3$d in het dock</string>
+    <string name="preset_drawer_list">Eén lange lijst met alle apps, met letters aan de zijkant</string>
+    <string name="preset_dock_search">Een zoekbalk in het dock</string>
+    <string name="preset_own_icons">Iconen in hun eigen kleuren, met namen</string>
+    <string name="preset_drawer_pages">Een app-lade met pagina\u2019s die je omslaat</string>
+    <string name="preset_drawer_pill">Een kleine zoekbalk onderaan de app-lade</string>
+    <string name="preset_free_dock">Dockiconen direct op de achtergrondafbeelding</string>
+    <string name="preset_drawer_categories">Een app-lade met groepen, bijvoorbeeld voor games en foto\u2019s</string>
+    <string name="preset_swipe_search">Overal omlaag vegen om te zoeken</string>
+    <string name="preset_glass_dock">Dock, mappen, widgets en menu\u2019s van hetzelfde glas</string>
+    <string name="preset_no_names">Symbolen zonder namen of achtergronden</string>
+    <string name="preset_clock">De tijd in het midden, in dunne letters</string>
+    <string name="preset_double_tap">Dubbeltikken om het scherm uit te zetten</string>
+    <string name="preset_two_search">Een tweede pagina in het dock, en twee zoekbalken naast elkaar</string>
+    <string name="preset_panel">Het dynamische paneel aan de zijkant van het scherm</string>
+    <string name="preset_multi_finger">Gebaren met drie tot vijf vingers</string>
+    <string name="preset_big_icons">Grote iconen, namen en mappen</string>
+    <string name="preset_big_clock">De tijd in grote cijfers</string>
+    <string name="preset_locked">Een vergrendeld startscherm, zodat er niets per ongeluk verschuift</string>
+    <string name="preset_use">Deze indeling gebruiken</string>
+    <string name="preset_done">Alles staat klaar. Bekijk je startscherm</string>
+    <string name="preset_undo">Terug naar vóór de laatste indeling</string>
+    <string name="preset_undo_description">Hoe alles was op %1$s</string>
+    <string name="preset_undo_question">Het startscherm en alle instellingen gaan terug naar hoe ze toen waren. Wat je daarna hebt gewijzigd, gaat verloren. De launcher start opnieuw.</string>
+    <string name="preset_parts">Wat er moet veranderen</string>
+    <string name="preset_parts_footer">Het dock, de zoekbalk en de app-lade veranderen altijd. Je apps, mappen en widgets blijven, en je kunt later op dit scherm teruggaan.</string>
+    <string name="preset_part_look">Uiterlijk</string>
+    <string name="preset_part_look_description">Kleuren, glas, icoonvorm, menu\u2019s en lettertype</string>
+    <string name="preset_part_wallpaper">Achtergrondafbeelding</string>
+    <string name="preset_part_wallpaper_description">Die in de afbeelding, die met het donkere thema meewisselt</string>
+    <string name="preset_part_grid">Raster</string>
+    <string name="preset_part_grid_description">Het aantal kolommen en rijen. Sommige iconen kunnen naar een andere plek gaan.</string>
+    <string name="preset_part_gestures">Gebaren</string>
+    <string name="preset_part_gestures_description">Vegen, dubbeltikken en knijpen. Zet dit uit om je eigen gebaren te houden.</string>
+    <string name="layout_history_before_preset">Vóór een snelle configuratie</string>
+
+    <!-- The setup guide for new users -->
+    <string name="welcome_again">De starthulp openen</string>
+    <string name="welcome_again_description">De eerste stappen vanaf het begin, één voor één</string>
+    <string name="welcome_position">Stap %1$d van %2$d</string>
+    <string name="welcome_skip">Overslaan</string>
+    <string name="welcome_hello">Welkom bij %1$s</string>
+    <string name="welcome_hello_description">Laten we deze telefoon van jou maken. Het zijn maar een paar stappen, en je kunt later alles wijzigen.</string>
+    <string name="welcome_start">Aan de slag</string>
+    <string name="welcome_home">Je startscherm</string>
+    <string name="welcome_home_description">Neem je iconen, mappen en widgets mee, of begin met een nieuw startscherm.</string>
+    <string name="welcome_backup">Ik heb een back-up</string>
+    <string name="welcome_backup_description">Van deze launcher of van een andere, bijvoorbeeld Nova Launcher</string>
+    <string name="welcome_fresh">Opnieuw beginnen</string>
+    <string name="welcome_preset">Kies een indeling</string>
+    <string name="welcome_preset_description">Veeg om ze allemaal te zien. Dit is nog maar het begin: elk onderdeel heeft eigen instellingen.</string>
+    <string name="welcome_keep">Laten zoals het is</string>
+    <string name="welcome_access">Wat Android moet toestaan</string>
+    <string name="welcome_access_description">Dit is allemaal optioneel. Je kunt het ook later doen in de instellingen.</string>
+    <string name="welcome_access_footer">Wat de launcher ziet, blijft op je telefoon.</string>
+    <string name="welcome_default">Standaard startscherm-app</string>
+    <string name="welcome_default_description">Opent als je op de startknop drukt of vanuit een app omhoog veegt</string>
+    <string name="welcome_dots_description">Laat op de iconen zien welke apps iets nieuws hebben</string>
+    <string name="welcome_usage_description">Voor betere app-suggesties, en om apps te vinden die je niet gebruikt</string>
+    <string name="welcome_reports">Nieuwe versies en crashrapporten</string>
+    <string name="welcome_reports_description">Een melding als er een nieuwe versie is, en een met een rapport dat je kunt delen als de launcher ooit crasht</string>
+    <string name="welcome_allow">Toestaan</string>
+    <string name="welcome_allowed">Toegestaan</string>
+    <string name="welcome_next">Volgende</string>
+    <string name="welcome_moves">Je bent klaar</string>
+    <string name="welcome_moves_description">Meer dan deze handelingen hoef je niet te kennen.</string>
+    <string name="welcome_moves_footer">Je kunt voor elke veegbeweging een andere actie kiezen onder \u201cGebaren\u201d in de instellingen. De gids daar heeft meer tips.</string>
+    <string name="welcome_move_up">Ergens anders omhoog vegen</string>
+    <string name="welcome_move_hold">Een lege plek vasthouden</string>
+    <string name="welcome_move_hold_description">Widgets, achtergrondafbeeldingen, thema\u2019s en alle instellingen</string>
+    <string name="welcome_move_icon">Een icoon vasthouden</string>
+    <string name="welcome_move_icon_description">De snelkoppelingen ervan, en de app verplaatsen, hernoemen, verbergen of vergrendelen</string>
+    <string name="welcome_finish">Naar het startscherm</string>
+
+    <!-- Check-up -->
+    <string name="checkup_label">Check-up</string>
+    <string name="checkup_summary">Snelheidstest, geheugen en wat het meeste kost</string>
+    <string name="figure_unknown">Nog niet gemeten</string>
+    <string name="figure_none">\u2013</string>
+    <string name="figure_seconds">%1$s s</string>
+    <string name="figure_start">Start</string>
+    <string name="figure_start_description">Tot je startscherm er staat met alle iconen, nadat Android de launcher had gesloten</string>
+    <string name="figure_smoothness">Soepelheid</string>
+    <string name="figure_smoothness_description">Beelden die op tijd kwamen in de laatste snelheidstest</string>
+    <string name="figure_memory">Geheugen</string>
+    <string name="figure_memory_description">Wat de launcher nu gebruikt, van %1$s in deze telefoon</string>
+    <string name="figure_work">Werk</string>
+    <string name="figure_work_description">Hoeveel van de tijd de launcher de processor bezighield. Gestart: %1$s</string>
+    <string name="figure_work_early">Hoeveel van de tijd de launcher de processor bezighield. Dit heeft 10 minuten na een start nodig</string>
+    <string name="speed_test_label">Snelheidstest</string>
+    <string name="speed_test_start">De snelheidstest starten</string>
+    <string name="speed_test_description">Slaat ongeveer 15 seconden lang vanzelf pagina\u2019s om en opent de app-lade en een map</string>
+    <string name="speed_test_footer">Raak het scherm niet aan terwijl de test loopt, anders stopt die. Probeer de test bijvoorbeeld met en zonder vloeibaar glas, om te zien wat je telefoon het beste aankan.</string>
+    <string name="speed_test_running">Snelheidstest\u2026 raak het scherm aan om te stoppen</string>
+    <string name="speed_tests_label">Je tests</string>
+    <string name="speed_tests_footer">De laatste %1$d tests worden bewaard. Bij een nieuwe test verdwijnt de oudste.</string>
+    <string name="speed_test_time">%1$s (%2$s)</string>
+    <string name="speed_test_with">Met: %1$s</string>
+    <string name="speed_test_without">Er stond niets bijzonders aan</string>
+    <string name="speed_test_delete">De test verwijderen: %1$s</string>
+    <string name="speed_tests_delete">Alle tests verwijderen</string>
+    <string name="speed_tests_delete_question">De cijfers van alle tests gaan verloren. Je instellingen blijven zoals ze zijn.</string>
+    <string name="speed_test_pages">Pagina\u2019s</string>
+    <string name="speed_test_drawer">App-lade</string>
+    <string name="speed_test_folders">Mappen</string>
+    <string name="costs_label">Wat het meeste kost</string>
+    <string name="costs_footer">Dit is allemaal prima op een snelle telefoon. Als die van jou traag of warm wordt, of de batterij snel leegloopt, begin dan hier.</string>
+    <string name="costs_none">Niets bijzonders</string>
+    <string name="costs_none_description">Er staat niets aan dat veel energie of geheugen nodig heeft</string>
+    <string name="cost_video">Videoachtergrond</string>
+    <string name="cost_video_description">Heeft de hele tijd energie nodig terwijl je het startscherm ziet</string>
+    <string name="cost_live_wallpaper">Live achtergrond</string>
+    <string name="cost_live_wallpaper_description">Die hoort bij een andere app, en heeft misschien de hele tijd energie nodig terwijl je het startscherm ziet</string>
+    <string name="cost_liquid_glass">Vloeibaar glas</string>
+    <string name="cost_liquid_glass_description">Het meeste werk voor elk beeld als er iets beweegt. Matglas heeft minder nodig</string>
+    <string name="cost_widgets">Veel widgets</string>
+    <string name="cost_widgets_description">Ze hebben geheugen nodig, en het starten duurt iets langer</string>
+    <string name="cost_panel">Dynamisch paneel in andere apps</string>
+    <string name="cost_panel_description">De launcher blijft in het geheugen terwijl je andere apps gebruikt</string>
+    <string name="cost_slow_animations">Langzame animaties</string>
+    <string name="cost_slow_animations_description">Je hebt ze zelf gekozen, maar ze laten de launcher langzamer lijken dan die is</string>
+    <string name="code_label">Voorbereid door Android</string>
+    <string name="code_title">Code van de launcher</string>
+    <string name="code_ready">Klaar. Android heeft de delen vertaald die het meest nodig zijn, dus de launcher start sneller</string>
+    <string name="code_planned">Nog niet klaar. Android doet dit vanzelf terwijl de telefoon oplaadt en je die niet gebruikt, en daarna start de launcher sneller</string>
+    <string name="code_unknown">Android zegt er niets over</string>
+    <string name="checkup_share">De cijfers delen</string>
+    <string name="checkup_share_description">Als een korte tekst met de cijfers, de versie en het model van je telefoon. Niets over jou of je apps</string>
+
+    <!-- Easy to see and use -->
+    <string name="ease_label">Goed te zien en te gebruiken</string>
+    <string name="ease_summary">Grotere iconen, effen achtergronden, minder beweging en schermlezers</string>
+    <string name="ease_see">Zien</string>
+    <string name="ease_size">Grootte van iconen en namen</string>
+    <string name="ease_size_description">Op het startscherm, in het dock, in mappen en in de app-lade, voor zover er ruimte is. De groottes die je voor elke plek hebt gekozen, blijven</string>
+    <string name="ease_grid_description">Met minder kolommen is er meer ruimte voor grote iconen en namen</string>
+    <string name="ease_size_normal">Normaal</string>
+    <string name="ease_size_large">Groot</string>
+    <string name="ease_size_very_large">Heel groot</string>
+    <string name="ease_bold">Vetgedrukte namen</string>
+    <string name="ease_bold_description">Dikkere namen van apps en mappen, met elk lettertype</string>
+    <string name="ease_solid">Effen achtergronden</string>
+    <string name="ease_solid_description">Eén kleur achter alles in plaats van glas. Je glasinstellingen blijven, en komen terug als je dit uitzet</string>
+    <string name="ease_solid_is_on">Deze staan aan, dus je ziet nu geen glas of transparantie</string>
+    <string name="ease_move">Bewegen</string>
+    <string name="ease_motion">Minder beweging</string>
+    <string name="ease_motion_description">Pagina\u2019s, mappen, menu\u2019s, de app-lade en apps vervagen in en uit in plaats van te vliegen, te springen en te zoomen. De achtergrondafbeelding staat stil</string>
+    <string name="ease_touch">Aanraken</string>
+    <string name="ease_buttons">Knoppen in plaats van vegen</string>
+    <string name="ease_buttons_description">Ronde knoppen naast de paginastippen openen de zoekfunctie en de app-lade, en het dynamische paneel als je dat gebruikt</string>
+    <string name="ease_gestures_description">Tikken kan hetzelfde doen als vegen, bijvoorbeeld dubbeltikken op het startscherm</string>
+    <string name="ease_reader">Schermlezers</string>
+    <string name="ease_reader_footer">De acties staan in het menu dat je schermlezer daarvoor heeft. Tik in TalkBack met drie vingers om het te openen, en kies \u201cActies\u201d.</string>
+    <string name="ease_reader_state">Schermlezer</string>
+    <string name="ease_reader_on">Er staat er nu een aan</string>
+    <string name="ease_reader_off">Er staat er nu geen aan</string>
+    <string name="ease_reader_home">Op een vrije plek van het startscherm</string>
+    <string name="ease_reader_home_description">Acties voor de zoekfunctie, de app-lade, het dynamische paneel, widgets, de achtergrondafbeelding en de instellingen, zodat je nooit hoeft te vegen</string>
+    <string name="ease_reader_icons">Op iconen, mappen en widgets</string>
+    <string name="ease_reader_icons_description">Acties om ze te verplaatsen, mappen te maken, hun grootte te wijzigen, ze te verwijderen en hun menu te openen</string>
+    <string name="ease_android">Instellingen van Android</string>
+    <string name="ease_android_description">Schermlezers, tekstgrootte, contrast en vergroting voor de hele telefoon</string>
+
+    <!-- The guide in the settings. Each line of the steps gets a number -->
+    <string name="guide_label">Gids</string>
+    <string name="guide_summary">Wat de launcher kan, en hoe</string>
+    <string name="guide_moves">De belangrijkste handelingen</string>
+    <string name="guide_moves_change">Andere acties kiezen</string>
+    <string name="guide_open">Openen: %1$s</string>
+    <string name="guide_home_app">Startscherm-app</string>
+    <string name="guide_look">Maak het van jezelf</string>
+    <string name="guide_themes">Een nieuw uiterlijk met één tik</string>
+    <string name="guide_themes_summary">Kant-en-klare thema\u2019s, willekeurige thema\u2019s en een thema uit je eigen achtergrondafbeelding</string>
+    <string name="guide_themes_steps">Tik op een thema om het te zien en tik dan op \u201cDit thema gebruiken\u201d. Je apps en widgets blijven waar ze zijn.\n\u201cWillekeurig thema\u201d mengt een nieuw thema elke keer dat je op \u201cHusselen\u201d tikt.\n\u201cThema uit mijn achtergrondafbeelding\u201d vindt kleuren die bij je eigen afbeelding passen.\nTik op \u201cTerugzetten\u201d als je je vorige uiterlijk mooier vond.</string>
+    <string name="guide_pages">Pagina\u2019s toevoegen, verplaatsen en verbergen</string>
+    <string name="guide_pages_summary">Paginabeheer toont alle pagina\u2019s tegelijk</string>
+    <string name="guide_pages_steps">Houd een lege plek op het startscherm vast en tik op \u201cPaginabeheer\u201d.\nHoud een pagina vast om die te verplaatsen. Eronder kun je de pagina verbergen, verwijderen of instellen als de pagina die de startknop opent.\nAls je meer plek voor iconen nodig hebt, kies je meer kolommen en rijen.</string>
+    <string name="guide_folders">Mappen en grote iconen</string>
+    <string name="guide_folders_summary">Apps in een grote map openen met één tik</string>
+    <string name="guide_folders_steps">Sleep een app op een andere om een map te maken.\nHoud de map vast en tik op \u201cGrootte\u201d om die groot, breed of hoog te maken. Dit werkt ook voor apps.\n\u201cAanpassen\u201d in hetzelfde menu bevat de naam ervan, en een widget om bij de geopende map te tonen.</string>
+    <string name="guide_icons">Iconen wijzigen</string>
+    <string name="guide_icons_summary">Voor één app, of voor alle apps</string>
+    <string name="guide_icons_steps">Houd een app vast en tik op \u201cAanpassen\u201d en dan op \u201cIcoon wijzigen\u201d.\nVoor alle apps tegelijk kies je een icoonpakket, een vorm of iconen in de kleuren van je thema.</string>
+    <string name="guide_widgets">Widgets en stapels</string>
+    <string name="guide_widgets_summary">Meerdere widgets kunnen één plek delen</string>
+    <string name="guide_widgets_steps">Houd een lege plek op het startscherm vast en tik op \u201cWidgets\u201d.\nHoud een widget vast om die te bewerken, van grootte te veranderen of te verwijderen.\nTik op \u201cWidgets stapelen\u201d in hetzelfde menu om er meer op die plek te zetten. Veeg opzij om ertussen te wisselen.</string>
+    <string name="guide_glass">Glas</string>
+    <string name="guide_glass_summary">Helder, mat of vloeibaar, voor het dock, mappen, widgets en menu\u2019s</string>
+    <string name="guide_glass_steps">Zet \u201cOveral één uiterlijk gebruiken\u201d aan om alles hetzelfde glas te geven.\nAls je één widget wilt overslaan, houd je die vast en tik je op \u201cGlas uitzetten\u201d.</string>
+    <string name="guide_quick">Elke dag sneller</string>
+    <string name="guide_search">Alles vinden</string>
+    <string name="guide_search_summary">Apps, contacten, bestanden, instellingen, sommen en opdrachten</string>
+    <string name="guide_search_steps">Open de zoekfunctie en begin te typen. Je recente apps staan er al voordat je typt.\nDe Enter-toets op het toetsenbord opent het beste resultaat.\nProbeer \u201ctimer 10\u201d, \u201cbel mama\u201d of \u201c12*7\u201d.</string>
+    <string name="guide_panel">Het dynamische paneel</string>
+    <string name="guide_panel_summary">Je favoriete apps aan de zijkant van het scherm</string>
+    <string name="guide_panel_steps">Zet het aan en kies wat erin staat.\nVeeg vanaf de strook aan de zijkant van het scherm naar binnen om het te openen.\nMet \u201cOok in andere apps\u201d kun je het overal openen.</string>
+    <string name="guide_icon_menu">Meer uit één icoon</string>
+    <string name="guide_icon_menu_summary">Veegbewegingen, app-paren en vergrendelingen</string>
+    <string name="guide_icon_menu_steps">Houd een app vast en tik op \u201cAanpassen\u201d. Daar kun je kiezen wat vegen op het icoon doet, de app vergrendelen of de app verbergen.\n\u201cApp-paar\u201d in hetzelfde menu maakt één icoon dat twee apps naast elkaar opent.\nJe kunt zelf kiezen wat er in dit menu staat.</string>
+    <string name="guide_modes">Modi</string>
+    <string name="guide_modes_summary">Een ander startscherm voor het werk, voor de auto of voor de avond</string>
+    <string name="guide_modes_steps">Tik op \u201cEen modus toevoegen\u201d en deel het startscherm ervan in zoals je wilt. Je andere blijft zoals het is.\nKies wanneer de modus vanzelf begint: op een vast tijdstip, met een Bluetooth-apparaat of op een wifi-netwerk.</string>
+    <string name="guide_glance">Datum en weer</string>
+    <string name="guide_glance_summary">Bovenaan de eerste pagina</string>
+    <string name="guide_glance_steps">Zet aan wat je wilt zien, bijvoorbeeld het weer, afspraken, wekkers of muziek.\nTik op \u201cPlaats voor het weer\u201d en kies je woonplaats.\nStijl, grootte en positie bepaal je zelf.</string>
+    <string name="guide_safe">Houd het veilig</string>
+    <string name="guide_backup">Alles opslaan</string>
+    <string name="guide_backup_summary">In één bestand, met de hand of automatisch</string>
+    <string name="guide_backup_steps">\u201cBack-up aanmaken\u201d slaat je startscherm, je instellingen en de achtergrondafbeelding op.\n\u201cBack-up maken in een map\u201d doet dit vanzelf en bewaart de nieuwste 5.</string>
+    <string name="guide_new_phone">Overstappen op een nieuwe telefoon</string>
+    <string name="guide_new_phone_summary">Je startscherm gaat mee</string>
+    <string name="guide_new_phone_steps">Maak een back-up op de oude telefoon en stuur het bestand naar de nieuwe.\nInstalleer de launcher daar. Tik bij de eerste stappen op \u201cIk heb een back-up\u201d en kies het bestand.\nApps die nog ontbreken, krijgen een grijs icoon. Tik erop om de app te installeren.</string>
+    <string name="guide_earlier">Een fout ongedaan maken</string>
+    <string name="guide_earlier_summary">De laatste 20 startschermen worden bewaard</string>
+    <string name="guide_earlier_steps">Is er een icoon, een widget of een hele pagina verdwenen? Kies het startscherm van daarvoor.</string>
+    <string name="guide_help">Als iets niet werkt</string>
+    <string name="guide_restricted">Android blokkeert een recht</string>
+    <string name="guide_restricted_summary">\u201cBeperkte instelling\u201d, of een schakelaar die grijs blijft</string>
+    <string name="guide_restricted_steps">Probeer de schakelaar één keer aan te zetten, zodat het bericht verschijnt.\nOpen de app-info met de knop hieronder. Tik op de drie puntjes bovenaan en dan op \u201cBeperkte instellingen toestaan\u201d.\nGa terug en zet de schakelaar aan.</string>
+    <string name="guide_no_glass">Het glas ziet er saai uit</string>
+    <string name="guide_no_glass_summary">Het kan je achtergrondafbeelding niet zien</string>
+    <string name="guide_no_glass_steps">De pagina over glas vertelt je of er een recht ontbreekt. Tik erop om het toe te staan.\nAndroid toont een live achtergrond nooit aan andere apps. Gebruik in plaats daarvan een afbeelding.</string>
+    <string name="guide_no_dots">Geen stippen op de iconen</string>
+    <string name="guide_no_dots_summary">Ze hebben toegang tot meldingen nodig</string>
+    <string name="guide_no_dots_steps">Zet toegang tot meldingen aan voor de launcher.\nAls maar één app geen stippen heeft, controleer dan in de app-info ervan of die meldingen mag sturen.</string>
+    <string name="guide_no_feed">Geen nieuws op de linkerpagina</string>
+    <string name="guide_no_feed_summary">Google bepaalt wie het mag tonen</string>
+    <string name="guide_no_feed_steps">Google laat Discover alleen direct naast het startscherm tonen door launchers die met de telefoon zijn meegeleverd. Daarom opent in plaats daarvan de Google-app.\nJe kunt voor deze pagina ook de infopagina of een andere app kiezen.</string>
+    <string name="guide_other_home">Het oude startscherm is terug</string>
+    <string name="guide_other_home_summary">Een andere launcher is de startscherm-app</string>
+    <string name="guide_other_home_steps">Kies Ultimate Launcher als startscherm-app in de instellingen van je telefoon.</string>
+    <string name="guide_slow">De launcher is traag of is vastgelopen</string>
+    <string name="guide_slow_summary">Bekijk wat het meeste kost</string>
+    <string name="guide_slow_steps">De check-up meet hoe soepel alles gaat, en zegt wat je kunt uitzetten.\nTik daar na het vastlopen op \u201cProbleemrapport delen\u201d. Je apps, mappen en berichten staan er niet in.</string>
+</resources>
