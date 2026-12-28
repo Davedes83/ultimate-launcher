@@ -15,6 +15,7 @@ and you can bring your home screen along from the launcher that you use now.
 [![Kotlin](docs/images/badges/kotlin.svg)](ultimate/README.md)
 [![License](docs/images/badges/license.svg)](LICENSE.md)
 
+[![Join us on Reddit](docs/images/badges/reddit.svg)](https://www.reddit.com/r/UltimateLauncher)
 [![Support me on Ko-fi](docs/images/badges/ko-fi.svg)](https://ko-fi.com/O3N726LJT4)
 [![Donate with PayPal](docs/images/badges/paypal.svg)](https://paypal.me/DavidDesousa13)
 
