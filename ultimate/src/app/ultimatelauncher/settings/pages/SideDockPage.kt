@@ -20,6 +20,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
+import app.ultimatelauncher.Edition
 import app.ultimatelauncher.gestures.AccessibilityActions
 import app.ultimatelauncher.gestures.OpenApp
 import app.ultimatelauncher.gestures.SimpleAction
@@ -59,8 +60,8 @@ internal fun sideDockPage(s: UltimateSettings) = page(R.string.side_dock_label) 
         switch(s.sideDockHandle, R.string.side_dock_handle, R.string.side_dock_handle_description)
         slider(s.sideDockHandleLength, R.string.side_dock_handle_length, 24..160, 4, SliderUnit.DP, R.string.side_dock_handle_length_description) { s.sideDockHandle.asState().value }
         slider(s.sideDockHandleTransparency, R.string.side_dock_handle_transparency, 0..95, 5, SliderUnit.PERCENT, R.string.side_dock_handle_transparency_description) { s.sideDockHandle.asState().value }
-        switch(s.sideDockEverywhere, R.string.side_dock_everywhere, R.string.side_dock_everywhere_description)
-        custom(isVisible = { s.sideDockEverywhere.asState().value && !rememberAccessibility() }) {
+        if (!Edition.isPlay) switch(s.sideDockEverywhere, R.string.side_dock_everywhere, R.string.side_dock_everywhere_description)
+        custom(isVisible = { !Edition.isPlay && s.sideDockEverywhere.asState().value && !rememberAccessibility() }) {
             val context = LocalContext.current
             NoticeRow(
                 title = text(R.string.d2ts_recents_a11y_hint_title),

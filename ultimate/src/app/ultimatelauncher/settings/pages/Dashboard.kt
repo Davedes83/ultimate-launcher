@@ -42,6 +42,7 @@ import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.LifecycleResumeEffect
+import app.ultimatelauncher.Edition
 import app.ultimatelauncher.home.HomeActivity
 import app.ultimatelauncher.online.Updates
 import app.ultimatelauncher.settings.Route
@@ -91,7 +92,7 @@ fun Dashboard(current: Route?, onOpen: (Route) -> Unit) {
             CardGroup(title = text(Sections.launcher.title)) {
                 Sections.launcher.sections.forEach { section -> SectionRow(section, section.route == current, onOpen) }
             }
-            CardGroup(title = text(R.string.support_title), footer = text(R.string.support_description)) {
+            if (!Edition.isPlay) CardGroup(title = text(R.string.support_title), footer = text(R.string.support_description)) {
                 SupportRow(R.string.support_label, Icons.Rounded.Favorite, KO_FI)
                 SupportRow(R.string.support_paypal, Icons.Rounded.Payments, PAYPAL)
             }

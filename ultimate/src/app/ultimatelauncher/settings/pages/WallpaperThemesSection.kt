@@ -141,7 +141,7 @@ internal fun WallpaperThemesSection(s: UltimateSettings) {
             }
         }
         if (picture == null && access == WallpaperAccess.BLOCKED) {
-            NoticeRow(text(R.string.themes_wallpaper_hidden), text(R.string.themes_wallpaper_hidden_description), text(R.string.glass_access_allow)) { askForAccess(context) }
+            WallpaperNotice(text(R.string.themes_wallpaper_hidden), text(R.string.themes_wallpaper_hidden_description))
         } else if (picture == null && access == WallpaperAccess.IMPOSSIBLE) {
             WarningRow(text(R.string.themes_wallpaper_live))
         }

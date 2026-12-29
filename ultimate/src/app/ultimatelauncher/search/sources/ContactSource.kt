@@ -10,6 +10,7 @@ import android.provider.ContactsContract.CommonDataKinds.Phone
 import android.provider.ContactsContract.Contacts
 import android.provider.ContactsContract.Data
 import androidx.core.net.toUri
+import app.ultimatelauncher.Edition
 import app.ultimatelauncher.search.Place
 import app.ultimatelauncher.search.ResultAction
 import app.ultimatelauncher.search.ResultIcon
@@ -32,7 +33,7 @@ class ContactSource : SearchSource {
         var chat: Long? = null
     }
 
-    override fun isOn(settings: UltimateSettings) = settings.searchResultPeople.value
+    override fun isOn(settings: UltimateSettings) = settings.searchResultPeople.value && !Edition.isPlay
 
     override suspend fun find(request: SearchRequest): List<Section> {
         val context = request.launcher

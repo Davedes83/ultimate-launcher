@@ -575,6 +575,7 @@
     <string name="glass_access_allow">允许</string>
     <string name="glass_access_question">要让玻璃查看您的壁纸吗？</string>
     <string name="glass_access_steps">Android 只向拥有所有文件访问权限的应用显示壁纸。没有此权限，这种玻璃就无法模糊或弯曲您的壁纸。\n\n请在下一个屏幕上开启 %1$s 的开关，然后返回。</string>
+    <string name="wallpaper_pick_description">Android 只允许启动器看到在这里设置的壁纸。请重新选择你的图片，它会成为主屏幕的壁纸。</string>
     <string name="glass_live_wallpaper">Android 不会向其他应用显示动态壁纸，因此玻璃无法模糊或弯曲您的壁纸。使用图片则可以。</string>
     <string name="glass_color">颜色</string>
     <string name="glass_color_description">此处所有内容使用的颜色</string>

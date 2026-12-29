@@ -4,6 +4,7 @@ import android.annotation.SuppressLint
 import android.content.Context
 import android.content.SharedPreferences
 import androidx.core.content.edit
+import app.ultimatelauncher.Edition
 import app.ultimatelauncher.backup.BackupFrequency
 import app.ultimatelauncher.checkup.SpeedResult
 import app.ultimatelauncher.checkup.StartTime
@@ -464,7 +465,8 @@ class UltimateSettings private constructor(private val context: Context) {
 
     /** The keys of the user by the name of the [WeatherSource]. They never leave the phone with a backup. */
     val weatherKeys = device.json("weather_keys", emptyMap<String, String>())
-    val searchResultStartPageSuggestion = shared.flag("pref_searchResultStartPageSuggestion", true, LAUNCHER)
+    // Google Play wants people to agree before anything that they type leaves the phone
+    val searchResultStartPageSuggestion = shared.flag("pref_searchResultStartPageSuggestion", !Edition.isPlay, LAUNCHER)
     val webSuggestionProvider = own.parsed("web_suggestion_provider", { WebEngine.GOOGLE }, WebEngine::fromId, { it.id }, LAUNCHER)
     val webSuggestionProviderUrl = own.text("web_suggestion_provider_url", "")
     val webSuggestionProviderSuggestionsUrl = own.text("web_suggestions_provider_suggestions_url", "")

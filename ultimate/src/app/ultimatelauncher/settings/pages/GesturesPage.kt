@@ -5,6 +5,7 @@ import androidx.compose.ui.platform.LocalContext
 import app.ultimatelauncher.gestures.GestureSensitivity
 import app.ultimatelauncher.gestures.MultiFingerMove
 import app.ultimatelauncher.gestures.SimpleAction
+import app.ultimatelauncher.gestures.Sleep
 import app.ultimatelauncher.gestures.SleepMode
 import app.ultimatelauncher.settings.Route
 import app.ultimatelauncher.settings.UltimateSettings
@@ -41,7 +42,7 @@ internal fun gesturesPage(s: UltimateSettings) = page(R.string.gestures_label) {
     }
     group(R.string.gestures_touch) {
         choice(s.swipeSensitivity, R.string.swipe_sensitivity, GestureSensitivity.entries.map { Option(it) { text(it.label) } }, R.string.swipe_sensitivity_description)
-        choice(s.sleepMode, R.string.sleep_mode_label, SleepMode.entries.map { Option(it) { text(it.label) } }, R.string.sleep_mode_description)
+        choice(s.sleepMode, R.string.sleep_mode_label, Sleep.modes.map { Option(it) { text(it.label) } }, R.string.sleep_mode_description)
     }
 }
 

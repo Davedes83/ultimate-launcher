@@ -599,6 +599,7 @@
     <string name="glass_access_allow">Permitir</string>
     <string name="glass_access_question">¿Dejar que el vidrio vea tu fondo de pantalla?</string>
     <string name="glass_access_steps">Android solo muestra el fondo de pantalla a las aplicaciones con acceso a todos los archivos. Sin él, este vidrio no puede desenfocar ni curvar tu fondo de pantalla.\n\nActiva el interruptor de %1$s en la siguiente pantalla y luego vuelve.</string>
+    <string name="wallpaper_pick_description">Android solo le muestra al launcher un fondo de pantalla que se haya puesto aquí. Vuelve a elegir tu imagen y será el fondo de tu pantalla de inicio.</string>
     <string name="glass_live_wallpaper">Android no muestra los fondos animados a otras aplicaciones, así que el vidrio no puede desenfocar ni curvar el tuyo. Con una imagen sí funciona.</string>
     <string name="glass_color">Color</string>
     <string name="glass_color_description">El color que recibe todo lo que ves aquí</string>

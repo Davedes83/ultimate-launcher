@@ -587,6 +587,7 @@
     <string name="glass_access_allow">Allow it</string>
     <string name="glass_access_question">Let the glass see your wallpaper?</string>
     <string name="glass_access_steps">Android only shows the wallpaper to apps with access to all files. Without it, this glass can\u2019t blur or bend your wallpaper.\n\nTurn on the switch for %1$s on the next screen, and then come back.</string>
+    <string name="wallpaper_pick_description">Android only shows the launcher a wallpaper that was set here. Choose your picture again, and it becomes the wallpaper of your home screen.</string>
     <string name="glass_live_wallpaper">Android doesn\u2019t show a live wallpaper to other apps, so the glass can\u2019t blur or bend yours. It works with a picture.</string>
     <string name="glass_color">Color</string>
     <string name="glass_color_description">The color that everything here gets</string>

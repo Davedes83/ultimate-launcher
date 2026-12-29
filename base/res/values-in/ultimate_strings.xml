@@ -575,6 +575,7 @@
     <string name="glass_access_allow">Izinkan</string>
     <string name="glass_access_question">Izinkan kaca melihat wallpaper Anda?</string>
     <string name="glass_access_steps">Android hanya menampilkan wallpaper ke aplikasi yang memiliki akses ke semua file. Tanpa akses itu, kaca ini tidak dapat memburamkan atau membengkokkan wallpaper Anda.\n\nAktifkan tombol untuk %1$s di layar berikutnya, lalu kembali.</string>
+    <string name="wallpaper_pick_description">Android hanya memperlihatkan wallpaper yang dipasang di sini kepada launcher. Pilih lagi gambarmu, dan gambar itu menjadi wallpaper layar utamamu.</string>
     <string name="glass_live_wallpaper">Android tidak menampilkan wallpaper animasi ke aplikasi lain, jadi kaca tidak dapat memburamkan atau membengkokkannya. Dengan gambar, ini berfungsi.</string>
     <string name="glass_color">Warna</string>
     <string name="glass_color_description">Warna yang dipakai semua yang ada di sini</string>

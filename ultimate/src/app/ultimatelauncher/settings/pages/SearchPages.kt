@@ -6,6 +6,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import app.ultimatelauncher.Edition
 import app.ultimatelauncher.search.FileAccess
 import app.ultimatelauncher.search.RecentSearches
 import app.ultimatelauncher.search.SearchMode
@@ -54,10 +55,10 @@ internal fun searchPage(s: UltimateSettings, context: Context) = page(R.string.s
                 else -> text(R.string.search_pref_result_web_provider_description, text(provider.label))
             }
         }
-        linkSwitch(s, SearchProviderId.CONTACTS, { rememberPermission(Manifest.permission.READ_CONTACTS).isGranted }, isFullSearch) {
+        if (!Edition.isPlay) linkSwitch(s, SearchProviderId.CONTACTS, { rememberPermission(Manifest.permission.READ_CONTACTS).isGranted }, isFullSearch) {
             text(R.string.search_pref_result_contacts_description)
         }
-        linkSwitch(s, SearchProviderId.FILES, { FileAccess.of(context).collectAsStateWithLifecycle().value.isAny }, isFullSearch) {
+        if (!Edition.isPlay) linkSwitch(s, SearchProviderId.FILES, { FileAccess.of(context).collectAsStateWithLifecycle().value.isAny }, isFullSearch) {
             text(R.string.search_pref_result_files_description)
         }
         linkSwitch(s, SearchProviderId.SETTINGS, isVisible = isFullSearch) { text(R.string.search_phone_settings_description) }

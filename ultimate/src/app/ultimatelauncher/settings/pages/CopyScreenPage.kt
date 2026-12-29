@@ -19,6 +19,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import androidx.core.graphics.drawable.toBitmap
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import app.ultimatelauncher.Edition
 import app.ultimatelauncher.copying.InstalledLauncher
 import app.ultimatelauncher.copying.ScreenCopy
 import app.ultimatelauncher.settings.LocalNavigation
@@ -36,6 +37,7 @@ import kotlinx.coroutines.withContext
 /** The other launchers on this phone. */
 @Composable
 internal fun InstalledLaunchers() {
+    if (Edition.isPlay) return
     val context = LocalContext.current
     val navigation = LocalNavigation.current
     val launchers by produceState(emptyList<InstalledLauncher>()) { value = withContext(Dispatchers.IO) { ScreenCopy.findLaunchers(context) } }

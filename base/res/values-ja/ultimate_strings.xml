@@ -575,6 +575,7 @@
     <string name="glass_access_allow">許可</string>
     <string name="glass_access_question">ガラスに壁紙の参照を許可しますか？</string>
     <string name="glass_access_steps">Android は、すべてのファイルへのアクセスがあるアプリにだけ壁紙を表示します。許可がないと、このガラスは壁紙をぼかしたりゆがめたりできません。\n\n次の画面で %1$s のスイッチをオンにしてから戻ってください。</string>
+    <string name="wallpaper_pick_description">Android がランチャーに見せるのは、ここで設定した壁紙だけです。画像をもう一度選ぶと、ホーム画面の壁紙になります。</string>
     <string name="glass_live_wallpaper">Android はライブ壁紙を他のアプリに表示しないため、ガラスは現在の壁紙をぼかしたりゆがめたりできません。画像なら使えます。</string>
     <string name="glass_color">色</string>
     <string name="glass_color_description">ここにあるものすべての色</string>

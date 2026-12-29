@@ -587,6 +587,7 @@
     <string name="glass_access_allow">অনুমতি দিন</string>
     <string name="glass_access_question">গ্লাসকে আপনার ওয়ালপেপার দেখতে দেবেন?</string>
     <string name="glass_access_steps">যেসব অ্যাপের সব ফাইলে অ্যাক্সেস আছে, Android শুধু সেগুলোকেই ওয়ালপেপার দেখায়। এটি ছাড়া এই গ্লাস আপনার ওয়ালপেপার ঝাপসা করতে বা বাঁকাতে পারে না।\n\nপরের স্ক্রিনে %1$s-এর সুইচ চালু করুন, তারপর ফিরে আসুন।</string>
+    <string name="wallpaper_pick_description">Android লঞ্চারকে শুধু এখানে সেট করা ওয়ালপেপারই দেখায়। আপনার ছবিটি আবার বেছে নিন, তাহলে সেটি আপনার হোম স্ক্রিনের ওয়ালপেপার হয়ে যাবে।</string>
     <string name="glass_live_wallpaper">Android অন্য অ্যাপকে লাইভ ওয়ালপেপার দেখায় না, তাই গ্লাস আপনারটি ঝাপসা করতে বা বাঁকাতে পারে না। ছবি হলে কাজ করে।</string>
     <string name="glass_color">রং</string>
     <string name="glass_color_description">এখানে সব কিছু যে রং পাবে</string>

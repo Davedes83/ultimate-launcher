@@ -141,7 +141,7 @@ fun CreateBackupPage() {
                 isEnabled = access == WallpaperAccess.ALLOWED,
             )
             if (access == WallpaperAccess.BLOCKED) {
-                NoticeRow(text(R.string.backup_wallpaper_access), text(R.string.backup_wallpaper_access_description), text(R.string.glass_access_allow)) { askForAccess(context) }
+                WallpaperNotice(text(R.string.backup_wallpaper_access), text(R.string.backup_wallpaper_access_description))
             }
         }
     }

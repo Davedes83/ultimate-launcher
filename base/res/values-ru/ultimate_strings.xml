@@ -611,6 +611,7 @@
     <string name="glass_access_allow">Разрешить</string>
     <string name="glass_access_question">Показать стеклу ваши обои?</string>
     <string name="glass_access_steps">Android показывает обои только приложениям с доступом ко всем файлам. Без него это стекло не может размыть или исказить ваши обои.\n\nВключите переключатель для %1$s на следующем экране и вернитесь.</string>
+    <string name="wallpaper_pick_description">Android показывает лаунчеру только те обои, которые установлены здесь. Выбери картинку ещё раз, и она станет обоями главного экрана.</string>
     <string name="glass_live_wallpaper">Android не показывает живые обои другим приложениям, поэтому стекло не может размыть или исказить ваши. С изображением это работает.</string>
     <string name="glass_color">Цвет</string>
     <string name="glass_color_description">Цвет, который получит всё, что есть здесь</string>

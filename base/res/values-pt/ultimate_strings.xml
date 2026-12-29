@@ -599,6 +599,7 @@
     <string name="glass_access_allow">Permitir</string>
     <string name="glass_access_question">Deixar o vidro ver seu papel de parede?</string>
     <string name="glass_access_steps">O Android só mostra o papel de parede a apps com acesso a todos os arquivos. Sem isso, este vidro não pode desfocar nem curvar seu papel de parede.\n\nAtive a chave do %1$s na próxima tela e depois volte.</string>
+    <string name="wallpaper_pick_description">O Android só mostra ao launcher um papel de parede definido aqui. Escolha sua imagem de novo, e ela vira o papel de parede da tela inicial.</string>
     <string name="glass_live_wallpaper">O Android não mostra um papel de parede animado a outros apps, então o vidro não pode desfocar nem curvar o seu. Funciona com uma imagem.</string>
     <string name="glass_color">Cor</string>
     <string name="glass_color_description">A cor que tudo aqui recebe</string>

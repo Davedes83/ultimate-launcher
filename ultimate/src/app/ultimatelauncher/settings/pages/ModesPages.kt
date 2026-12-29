@@ -43,6 +43,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.unit.dp
+import app.ultimatelauncher.Edition
 import app.ultimatelauncher.apps.WorkApps
 import app.ultimatelauncher.modes.BluetoothTrigger
 import app.ultimatelauncher.modes.LayoutMode
@@ -150,7 +151,7 @@ fun ModePage(modeId: Int) {
         ) {
             TimePreferences(mode.time) { new -> edit { it.copy(time = new) } }
             BluetoothPreference(mode.bluetooth) { new -> edit { it.copy(bluetooth = new) } }
-            WifiPreference(mode.wifiName) { new -> edit { it.copy(wifiName = new) } }
+            if (!Edition.isPlay) WifiPreference(mode.wifiName) { new -> edit { it.copy(wifiName = new) } }
         }
         if (remember { WorkApps.getInstance(context).exist }) {
             CardGroup {

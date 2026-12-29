@@ -9,6 +9,7 @@ import android.provider.MediaStore
 import android.provider.MediaStore.Files.FileColumns
 import android.text.format.DateUtils
 import android.text.format.Formatter
+import app.ultimatelauncher.Edition
 import app.ultimatelauncher.search.FileAccess
 import app.ultimatelauncher.search.Place
 import app.ultimatelauncher.search.ResultAction
@@ -30,7 +31,7 @@ class FileSource : SearchSource {
         val isFolder = type == null && File(path).isDirectory
     }
 
-    override fun isOn(settings: UltimateSettings) = settings.searchResultFilesToggle.value
+    override fun isOn(settings: UltimateSettings) = settings.searchResultFilesToggle.value && !Edition.isPlay
 
     override suspend fun find(request: SearchRequest): List<Section> {
         if (request.query.length < 2) return emptyList()

@@ -213,6 +213,13 @@ android {
         coreLibraryDesugaringEnabled true
     }
 
+    bundle {
+        language {
+            // The user can choose any language in the settings, so all of them have to be there
+            enableSplit = false
+        }
+    }
+
     dependenciesInfo {
         includeInApk = false
         includeInBundle = false
@@ -236,6 +243,18 @@ android {
             dimension "channel"
             isDefault true
             versionCode 45
+            versionName "1.1.1"
+            buildConfigField "String", "VERSION_DISPLAY_NAME", "\"1.1.1 (${buildCommit})\""
+            buildConfigField "String", "MAJOR_VERSION", "\"1.1\""
+            // Keeps the launcher itself out of the list of apps
+            resValue("string", "launcher_component", "${applicationId}/app.lawnchair.LawnchairLauncher")
+        }
+
+        // For Google Play. Its number has to be higher than the one of the same version on GitHub, so that people can switch
+        play {
+            applicationId "app.ultimatelauncher"
+            dimension "channel"
+            versionCode 46
             versionName "1.1.1"
             buildConfigField "String", "VERSION_DISPLAY_NAME", "\"1.1.1 (${buildCommit})\""
             buildConfigField "String", "MAJOR_VERSION", "\"1.1\""
@@ -271,9 +290,18 @@ android {
             manifest.srcFile "quickstep/AndroidManifest-launcher.xml"
         }
 
+        play {
+            manifest.srcFile "quickstep/AndroidManifest-launcher.xml"
+        }
+
         // The combined flavor outranks the single ones, so this can override their manifest and resources.
         baseWithQuickstepUltimate {
             manifest.srcFile "ultimate/AndroidManifest.xml"
+            res.srcDirs = ["ultimate/res"]
+        }
+
+        baseWithQuickstepPlay {
+            manifest.srcFile "ultimate/play/AndroidManifest.xml"
             res.srcDirs = ["ultimate/res"]
         }
 
@@ -294,7 +322,7 @@ android {
 androidComponents {
     onVariants(selector().all()) { variant ->
         variant.outputs.forEach { output ->
-            output.outputFileName.set("UltimateLauncher.${output.versionName.get()}.ultimate.${variant.buildType}.apk")
+            output.outputFileName.set("UltimateLauncher.${output.versionName.get()}.${variant.productFlavors.find { it.first == 'channel' }.second}.${variant.buildType}.apk")
         }
         // Without this, an IDE doesn't find the generated classes
         def capitalizedVariantName = variant.name.substring(0, 1).toUpperCase(java.util.Locale.ROOT) + variant.name.substring(1)

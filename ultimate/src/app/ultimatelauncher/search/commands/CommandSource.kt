@@ -15,6 +15,7 @@ import android.provider.Settings
 import android.telephony.PhoneNumberUtils
 import android.text.format.DateFormat
 import android.util.Log
+import app.ultimatelauncher.Edition
 import app.ultimatelauncher.modes.LayoutModes
 import app.ultimatelauncher.modes.ModesScope
 import app.ultimatelauncher.search.AppFinder
@@ -193,6 +194,7 @@ class CommandSource : SearchSource {
         if (target.all { it.isDigit() || it in "+*# -()" }) {
             return listOf(create(target, PhoneNumberUtils.stripSeparators(target)))
         }
+        if (Edition.isPlay) return emptyList()
         if (!ContactSource.mayRead(request.launcher)) {
             return listOf(
                 createRow(

@@ -5,6 +5,7 @@ import androidx.annotation.StringRes
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.staticCompositionLocalOf
+import app.ultimatelauncher.Edition
 import app.ultimatelauncher.home.RecentsProvider
 import app.ultimatelauncher.online.onlinePage
 import app.ultimatelauncher.search.SearchProviderId
@@ -39,7 +40,7 @@ class Pages(context: Context) {
         put(Route.Suggestions, suggestionsPage(settings, app))
         put(Route.Search(), searchPage(settings, app))
         put(Route.Search(SearchRoute.DOCK_SEARCH), dockSearchPage(settings))
-        SearchProviderId.entries.forEach { put(Route.SearchResult(it), searchResultPage(settings, it, app)) }
+        SearchProviderId.entries.filterNot { Edition.isPlay && (it == SearchProviderId.CONTACTS || it == SearchProviderId.FILES) }.forEach { put(Route.SearchResult(it), searchResultPage(settings, it, app)) }
         put(Route.Folders, foldersPage(settings))
         put(Route.Gestures, gesturesPage(settings))
         put(Route.Dots, dotsPage(settings))

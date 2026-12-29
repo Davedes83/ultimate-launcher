@@ -587,6 +587,7 @@
     <string name="glass_access_allow">अनुमति दें</string>
     <string name="glass_access_question">क्या ग्लास को आपका वॉलपेपर देखने दें?</string>
     <string name="glass_access_steps">Android वॉलपेपर सिर्फ़ उन ऐप को दिखाता है जिनके पास सभी फ़ाइलों का ऐक्सेस है। इसके बिना यह ग्लास आपके वॉलपेपर को धुंधला या मोड़ नहीं सकता।\n\nअगली स्क्रीन पर %1$s का स्विच चालू करें, फिर वापस आएं।</string>
+    <string name="wallpaper_pick_description">Android लॉन्चर को सिर्फ़ वही वॉलपेपर दिखाता है जो यहाँ सेट किया गया हो। अपनी तस्वीर फिर से चुनें, और वह आपकी होम स्क्रीन का वॉलपेपर बन जाएगी।</string>
     <string name="glass_live_wallpaper">Android लाइव वॉलपेपर दूसरे ऐप को नहीं दिखाता, इसलिए ग्लास आपके वॉलपेपर को धुंधला या मोड़ नहीं सकता। तस्वीर के साथ यह काम करता है।</string>
     <string name="glass_color">रंग</string>
     <string name="glass_color_description">यहां की हर चीज़ को मिलने वाला रंग</string>

@@ -46,6 +46,7 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import app.ultimatelauncher.Edition
 import app.ultimatelauncher.glass.GlassTone
 import app.ultimatelauncher.settings.ThemeChoice
 import app.ultimatelauncher.settings.UltimateSettings
@@ -104,12 +105,16 @@ internal fun ThemeSheet(chosen: Theme, isOwn: Boolean, onDismiss: () -> Unit) = 
                 val access = rememberWallpaperAccess()
                 if (hasWallpaper && withWallpaper && before?.wallpaper == null && (access != WallpaperAccess.ALLOWED || !saved.canKeepWallpaper())) {
                     if (access == WallpaperAccess.BLOCKED) {
-                        NoticeRow(text(R.string.theme_wallpaper_lost), text(R.string.theme_wallpaper_blocked), text(R.string.glass_access_allow)) { askForAccess(context) }
+                        WallpaperNotice(text(R.string.theme_wallpaper_lost), text(R.string.theme_wallpaper_blocked))
                     } else {
                         WarningRow(text(R.string.theme_wallpaper_live))
                     }
                 } else if (hasWallpaper && withWallpaper && withLockScreen && !rememberCanKeepLockScreen() && before?.lockPicture == null) {
-                    NoticeRow(text(R.string.theme_lock_screen_lost), text(R.string.theme_wallpaper_blocked), text(R.string.glass_access_allow)) { askForAccess(context) }
+                    if (Edition.isPlay) {
+                        WarningRow(text(R.string.theme_lock_screen_lost))
+                    } else {
+                        NoticeRow(text(R.string.theme_lock_screen_lost), text(R.string.theme_wallpaper_blocked), text(R.string.glass_access_allow)) { askForAccess(context) }
+                    }
                 }
             }
         }

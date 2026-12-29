@@ -7,6 +7,7 @@ import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import androidx.annotation.StringRes
+import app.ultimatelauncher.Edition
 import app.ultimatelauncher.home.HomeActivity
 import app.ultimatelauncher.settings.UltimateSettings
 import com.android.launcher3.R
@@ -23,9 +24,13 @@ enum class SleepMode(@param:StringRes val label: Int) {
 }
 
 object Sleep {
+    private val canUseAccessibility = Utilities.ATLEAST_P && !Edition.isPlay
+
+    val modes = SleepMode.entries.filter { it != SleepMode.ACCESSIBILITY || !Edition.isPlay }
+
     suspend fun start(launcher: HomeActivity) {
         when (UltimateSettings.get(launcher).sleepMode.value) {
-            SleepMode.ACCESSIBILITY -> if (Utilities.ATLEAST_P) withAccessibility(launcher) else withAdmin(launcher)
+            SleepMode.ACCESSIBILITY -> if (canUseAccessibility) withAccessibility(launcher) else withAdmin(launcher)
             SleepMode.DEVICE_ADMIN -> withAdmin(launcher)
             SleepMode.ROOT -> if (hasRoot()) withRoot() else withAnything(launcher)
             SleepMode.AUTO -> withAnything(launcher)
@@ -34,10 +39,10 @@ object Sleep {
 
     /** Takes what the user has already allowed, and otherwise asks for the best way. */
     private suspend fun withAnything(launcher: HomeActivity) = when {
-        Utilities.ATLEAST_P && AccessibilityActions.isAllowed -> withAccessibility(launcher)
+        canUseAccessibility && AccessibilityActions.isAllowed -> withAccessibility(launcher)
         isAdmin(launcher) -> withAdmin(launcher)
         hasRoot() -> withRoot()
-        Utilities.ATLEAST_P -> withAccessibility(launcher)
+        canUseAccessibility -> withAccessibility(launcher)
         else -> withAdmin(launcher)
     }
 

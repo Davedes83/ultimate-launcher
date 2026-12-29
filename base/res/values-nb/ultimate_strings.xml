@@ -587,6 +587,7 @@
     <string name="glass_access_allow">Tillat</string>
     <string name="glass_access_question">Vil du la glasset se bakgrunnen din?</string>
     <string name="glass_access_steps">Android viser bare bakgrunnen til apper med tilgang til alle filer. Uten den kan ikke dette glasset gjøre bakgrunnen uskarp eller bøye den.\n\nSlå på bryteren for %1$s på neste skjerm, og kom deretter tilbake.</string>
+    <string name="wallpaper_pick_description">Android viser bare launcheren en bakgrunn som er valgt her. Velg bildet ditt på nytt, så blir det bakgrunnen på startskjermen.</string>
     <string name="glass_live_wallpaper">Android viser ikke en levende bakgrunn til andre apper, så glasset kan ikke gjøre din uskarp eller bøye den. Det virker med et bilde.</string>
     <string name="glass_color">Farge</string>
     <string name="glass_color_description">Fargen som alt her får</string>

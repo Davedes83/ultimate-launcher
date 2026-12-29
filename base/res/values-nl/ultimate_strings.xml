@@ -587,6 +587,7 @@
     <string name="glass_access_allow">Toestaan</string>
     <string name="glass_access_question">Mag het glas je achtergrondafbeelding zien?</string>
     <string name="glass_access_steps">Android toont de achtergrondafbeelding alleen aan apps met toegang tot alle bestanden. Zonder die toegang kan dit glas je achtergrondafbeelding niet vervagen of buigen.\n\nZet op het volgende scherm de schakelaar voor %1$s aan en kom dan terug.</string>
+    <string name="wallpaper_pick_description">Android laat de launcher alleen een achtergrond zien die hier is ingesteld. Kies je afbeelding opnieuw, dan wordt het de achtergrond van je startscherm.</string>
     <string name="glass_live_wallpaper">Android toont een live achtergrond niet aan andere apps, dus het glas kan die van jou niet vervagen of buigen. Met een afbeelding werkt het wel.</string>
     <string name="glass_color">Kleur</string>
     <string name="glass_color_description">De kleur die alles hier krijgt</string>

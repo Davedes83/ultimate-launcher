@@ -599,6 +599,7 @@
     <string name="glass_access_allow">Consenti</string>
     <string name="glass_access_question">Vuoi che il vetro veda il tuo sfondo?</string>
     <string name="glass_access_steps">Android mostra lo sfondo solo alle app con accesso a tutti i file. Senza questo accesso, il vetro non può sfocare né deformare il tuo sfondo.\n\nAttiva l\u2019interruttore per %1$s nella schermata successiva, poi torna qui.</string>
+    <string name="wallpaper_pick_description">Android mostra al launcher solo uno sfondo impostato qui. Scegli di nuovo la tua immagine e diventerà lo sfondo della schermata Home.</string>
     <string name="glass_live_wallpaper">Android non mostra uno sfondo animato alle altre app, quindi il vetro non può sfocare né deformare il tuo. Con un\u2019immagine funziona.</string>
     <string name="glass_color">Colore</string>
     <string name="glass_color_description">Il colore che prende tutto ciò che è qui</string>

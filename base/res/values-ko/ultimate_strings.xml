@@ -575,6 +575,7 @@
     <string name="glass_access_allow">허용</string>
     <string name="glass_access_question">유리가 배경화면을 볼 수 있도록 할까요?</string>
     <string name="glass_access_steps">Android는 모든 파일에 액세스할 수 있는 앱에만 배경화면을 보여 줍니다. 액세스 권한이 없으면 이 유리는 배경화면을 흐리게 하거나 휘게 할 수 없습니다.\n\n다음 화면에서 %1$s의 스위치를 켠 다음 돌아오세요.</string>
+    <string name="wallpaper_pick_description">Android는 여기에서 설정한 배경화면만 런처에 보여 줍니다. 사진을 다시 선택하면 홈 화면의 배경화면이 됩니다.</string>
     <string name="glass_live_wallpaper">Android는 라이브 배경화면을 다른 앱에 보여 주지 않으므로 유리가 현재 배경화면을 흐리게 하거나 휘게 할 수 없습니다. 사진을 사용하면 가능합니다.</string>
     <string name="glass_color">색상</string>
     <string name="glass_color_description">여기에 있는 모든 항목에 적용되는 색상</string>

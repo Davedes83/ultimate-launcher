@@ -6,6 +6,7 @@ import android.content.Intent
 import android.view.View
 import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
+import app.ultimatelauncher.Edition
 import app.ultimatelauncher.apps.WorkApps
 import app.ultimatelauncher.dock.search.open
 import app.ultimatelauncher.home.HomeActivity
@@ -70,8 +71,12 @@ enum class SimpleAction(
     /** Whether it can't be done while another app is in front. */
     val needsHomeScreen get() = group == ActionGroup.LAUNCHER && this != SETTINGS || this == BRIGHTNESS
 
-    /** Most phones have no work apps. */
-    fun isUseful(context: Context) = this != WORK_APPS || WorkApps.getInstance(context).exist
+    fun isUseful(context: Context) = when (this) {
+        // Most phones have none
+        WORK_APPS -> WorkApps.getInstance(context).exist
+        RECENT_APPS, SCREENSHOT, POWER_MENU -> !Edition.isPlay
+        else -> true
+    }
 
     override fun getLabel(context: Context) = context.getString(label)
     override suspend fun run(launcher: HomeActivity, source: View?) = block(launcher)

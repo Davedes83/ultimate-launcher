@@ -599,6 +599,7 @@
     <string name="glass_access_allow">Autoriser</string>
     <string name="glass_access_question">Laisser le verre voir votre fond d\u2019écran\u00a0?</string>
     <string name="glass_access_steps">Android ne montre le fond d\u2019écran qu\u2019aux applis qui ont accès à tous les fichiers. Sans cet accès, ce verre ne peut ni flouter ni déformer votre fond d\u2019écran.\n\nActivez l\u2019interrupteur de %1$s sur l\u2019écran suivant, puis revenez.</string>
+    <string name="wallpaper_pick_description">Android ne montre au launcher qu’un fond d’écran défini ici. Choisis à nouveau ton image, et elle devient le fond de ton écran d’accueil.</string>
     <string name="glass_live_wallpaper">Android ne montre pas un fond d\u2019écran animé aux autres applis, le verre ne peut donc ni flouter ni déformer le vôtre. Cela fonctionne avec une image.</string>
     <string name="glass_color">Couleur</string>
     <string name="glass_color_description">La couleur que prend tout ce qui se trouve ici</string>

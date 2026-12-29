@@ -24,6 +24,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringArrayResource
 import androidx.compose.ui.unit.dp
+import app.ultimatelauncher.Edition
 import app.ultimatelauncher.crash.CrashReports
 import app.ultimatelauncher.online.Updates
 import app.ultimatelauncher.settings.Route
@@ -52,9 +53,15 @@ fun AboutPage() = PageFrame(text(R.string.about_label)) {
         Text(BuildConfig.VERSION_DISPLAY_NAME, style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
     }
     CheckForUpdates()
-    News()
+    // Most of the older news is about things that aren't in the version for Google Play
+    if (!Edition.isPlay) News()
     LastCrash()
-    CardGroup { LinkRow(text(R.string.open_source_licenses), Route.Licenses) }
+    CardGroup {
+        val context = LocalContext.current
+        // Google Play wants a link in the app
+        if (Edition.isPlay) ActionRow(text(R.string.privacy_policy), { context.openWebsite(PRIVACY_POLICY) })
+        LinkRow(text(R.string.open_source_licenses), Route.Licenses)
+    }
 }
 
 /** The launcher also does this itself once a day. */
@@ -99,6 +106,7 @@ private fun News() = CardGroup(title = text(R.string.whats_new_label)) {
 }
 
 private const val RECENT_NEWS = 12
+private const val PRIVACY_POLICY = "https://github.com/Davedes83/ultimate-launcher/blob/main/docs/PRIVACY-PLAY.md"
 
 /** Only there after a crash, so that the user can pass the report on. */
 @Composable

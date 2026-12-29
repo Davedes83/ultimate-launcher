@@ -14,6 +14,7 @@ import android.provider.Settings
 import android.util.Log
 import android.widget.Toast
 import androidx.annotation.StringRes
+import app.ultimatelauncher.Edition
 import app.ultimatelauncher.home.HomeActivity
 import com.android.launcher3.R
 import com.android.launcher3.Utilities
@@ -32,6 +33,8 @@ object AccessibilityActions {
             service.performGlobalAction(action)
             return
         }
+        // A backup from the other version can still have such an action
+        if (Edition.isPlay) return Toast.makeText(launcher, R.string.action_not_supported, Toast.LENGTH_SHORT).show()
         PermissionSheet.show(
             launcher,
             title = launcher.getString(R.string.d2ts_recents_a11y_hint_title),

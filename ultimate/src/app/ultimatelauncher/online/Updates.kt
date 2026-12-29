@@ -14,6 +14,7 @@ import android.content.Intent
 import android.os.Build
 import androidx.annotation.WorkerThread
 import androidx.core.net.toUri
+import app.ultimatelauncher.Edition
 import app.ultimatelauncher.settings.UltimateSettings
 import com.android.launcher3.BuildConfig
 import com.android.launcher3.R
@@ -40,6 +41,7 @@ object Updates {
     private val installed = BuildConfig.VERSION_DISPLAY_NAME.substringBefore(' ')
 
     fun isPossible(context: Context): Boolean {
+        if (Edition.isPlay) return false
         val packages = context.packageManager
         val source = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
             packages.getInstallSourceInfo(context.packageName).installingPackageName

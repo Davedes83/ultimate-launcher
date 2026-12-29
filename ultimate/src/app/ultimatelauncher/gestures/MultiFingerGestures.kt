@@ -1,6 +1,7 @@
 package app.ultimatelauncher.gestures
 
 import androidx.annotation.StringRes
+import app.ultimatelauncher.Edition
 import com.android.launcher3.R
 
 /** What three, four or five fingers can do on the home screen. */
@@ -23,7 +24,7 @@ object MultiFingerGestures {
     val FINGERS = 3..5
 
     val DEFAULT_ACTIONS: Map<String, Action> = mapOf(
-        MultiFingerMove.SWIPE_DOWN.key(3) to SimpleAction.SCREENSHOT,
+        MultiFingerMove.SWIPE_DOWN.key(3) to if (Edition.isPlay) SimpleAction.NOTHING else SimpleAction.SCREENSHOT,
         MultiFingerMove.SWIPE_UP.key(3) to SimpleAction.VOLUME,
         MultiFingerMove.TAP.key(3) to SimpleAction.PLAY_PAUSE,
         MultiFingerMove.PINCH_IN.key(4) to SimpleAction.PAGE_MANAGER,

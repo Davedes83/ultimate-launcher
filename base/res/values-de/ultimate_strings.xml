@@ -587,6 +587,7 @@
     <string name="glass_access_allow">Zulassen</string>
     <string name="glass_access_question">Darf das Glas dein Hintergrundbild sehen?</string>
     <string name="glass_access_steps">Android zeigt das Hintergrundbild nur Apps mit Zugriff auf alle Dateien. Ohne diesen Zugriff kann das Glas dein Hintergrundbild nicht unscharf machen oder verzerren.\n\nAktiviere auf dem nächsten Bildschirm den Schalter für %1$s und komm dann zurück.</string>
+    <string name="wallpaper_pick_description">Android zeigt dem Launcher nur ein Hintergrundbild, das hier festgelegt wurde. Wähle dein Bild noch einmal aus, dann wird es das Hintergrundbild deines Startbildschirms.</string>
     <string name="glass_live_wallpaper">Android zeigt anderen Apps keinen Live-Hintergrund, deshalb kann das Glas deinen nicht unscharf machen oder verzerren. Mit einem Bild funktioniert es.</string>
     <string name="glass_color">Farbe</string>
     <string name="glass_color_description">Die Farbe, die alles hier bekommt</string>
