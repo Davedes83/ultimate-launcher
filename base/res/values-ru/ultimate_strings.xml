@@ -461,6 +461,7 @@
     <string name="weather_now">%1$s, %2$s</string>
     <string name="weather_in_place">%1$s: %2$s</string>
     <string name="weather_high_low">Макс. %1$s, мин. %2$s</string>
+    <string name="weather_temperature">Температура</string>
     <string name="weather_feels_like">Ощущается как %1$s</string>
     <string name="weather_wind_humidity">Ветер %1$s, влажность %2$d%%</string>
     <string name="weather_sun">Восход %1$s, закат %2$s</string>

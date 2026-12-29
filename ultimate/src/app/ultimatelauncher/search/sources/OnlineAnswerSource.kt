@@ -66,11 +66,11 @@ class OnlineAnswerSource : SearchSource {
 
     private fun createWeather(context: Context, forecast: Forecast, isOwnPlace: Boolean): RowResult {
         val today = forecast.today
-        val now = context.getString(R.string.weather_now, formatTemperature(forecast.temperature), context.getString(forecast.sky.label))
+        val now = context.getString(R.string.weather_now, formatTemperature(context, forecast.temperature), context.getString(forecast.sky.label))
         return RowResult(
             key = "weather",
             title = context.getString(R.string.weather_in_place, forecast.place.name, now),
-            subtitle = if (today == null) null else context.getString(R.string.weather_high_low, formatTemperature(today.high), formatTemperature(today.low)),
+            subtitle = if (today == null) null else context.getString(R.string.weather_high_low, formatTemperature(context, today.high), formatTemperature(context, today.low)),
             icon = ResultIcon.Drawing(forecast.sky.icon),
             action = ResultAction.Open(SettingsActivity.createIntent(context, if (isOwnPlace) Route.Weather() else Route.Weather(Json.encodeToString(forecast.place)))),
         )

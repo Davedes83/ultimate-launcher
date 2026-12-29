@@ -66,16 +66,16 @@ private fun openWeather(context: Context) = GlanceTap.open(SettingsActivity.crea
 private fun Sky.toSymbol(context: Context) = GlanceSymbol(Icon.createWithResource(context, icon), isColored = true)
 
 /** The weather next to the date. */
-class WeatherNews(private val context: Context, settings: UltimateSettings, private val forecasts: Forecasts) : GlanceSource(settings.smartspaceWeather, R.string.weather_label, R.string.smartspace_weather_description) {
+class WeatherNews(private val context: Context, private val settings: UltimateSettings, private val forecasts: Forecasts) : GlanceSource(settings.smartspaceWeather, R.string.weather_label, R.string.smartspace_weather_description) {
 
-    override fun getNews(): Flow<GlanceNews> = forecasts.flow.map { GlanceNews(weather = it?.let(::describe)) }
+    override fun getNews(): Flow<GlanceNews> = combine(forecasts.flow, settings.temperatureUnit.flow) { forecast, _ -> GlanceNews(weather = forecast?.let(::describe)) }
 
     private fun describe(forecast: Forecast): GlanceWeather {
         val sky = context.getString(forecast.sky.label)
         val today = forecast.today
         return GlanceWeather(
-            text = formatTemperature(forecast.temperature) + if (usesFahrenheit()) "F" else "C",
-            details = if (today == null) sky else context.getString(R.string.glance_weather_details, sky, formatTemperature(today.high), formatTemperature(today.low)),
+            text = formatTemperature(context, forecast.temperature) + if (usesFahrenheit(context)) "F" else "C",
+            details = if (today == null) sky else context.getString(R.string.glance_weather_details, sky, formatTemperature(context, today.high), formatTemperature(context, today.low)),
             label = sky,
             symbol = forecast.sky.toSymbol(context),
             tap = openWeather(context),

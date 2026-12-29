@@ -29,6 +29,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -128,11 +129,12 @@ fun WeatherPage(otherPlace: Place?) {
                     )
                 }
 
-                is WeatherState.Loaded -> ForecastView(current.forecast)
+                is WeatherState.Loaded -> key(prefs.temperatureUnit.asState().value) { ForecastView(current.forecast) }
             }
         }
         if (otherPlace == null) {
             PlaceSettings()
+            UnitSettings(prefs)
             ServiceSettings(prefs)
         } else if (otherPlace != ownPlace) {
             CardGroup {
@@ -158,6 +160,25 @@ private fun describe(error: Throwable, source: WeatherSource): String = when ((e
     401, 403 -> stringResource(R.string.weather_wrong_key, source.label)
     402, 429 -> stringResource(R.string.weather_limit, source.label)
     else -> stringResource(R.string.weather_unknown_answer, source.label)
+}
+
+@Composable
+private fun UnitSettings(prefs: UltimateSettings) {
+    CardGroup {
+        ChoiceRow(
+            title = stringResource(R.string.weather_temperature),
+            value = prefs.temperatureUnit.asState().value,
+            options = remember { TemperatureUnit.entries.map { Option(it) { it.describe() } } },
+            onChoose = prefs.temperatureUnit::set,
+        )
+    }
+}
+
+@Composable
+private fun TemperatureUnit.describe() = when (this) {
+    TemperatureUnit.AUTOMATIC -> stringResource(R.string.automatic)
+    TemperatureUnit.CELSIUS -> "°C"
+    TemperatureUnit.FAHRENHEIT -> "°F"
 }
 
 /** Where the weather comes from. People who pay for a service can use it with their own key. */
@@ -228,14 +249,14 @@ private fun Now(forecast: Forecast) {
             Image(painterResource(forecast.sky.icon), contentDescription = null, modifier = Modifier.size(72.dp))
             Spacer(Modifier.width(16.dp))
             Column {
-                Text(formatTemperature(forecast.temperature), style = MaterialTheme.typography.displayMedium)
+                Text(formatTemperature(context, forecast.temperature), style = MaterialTheme.typography.displayMedium)
                 Text(stringResource(forecast.sky.label), style = MaterialTheme.typography.titleMedium)
             }
         }
         Spacer(Modifier.height(12.dp))
         val lines = listOfNotNull(
-            stringResource(R.string.weather_feels_like, formatTemperature(forecast.feelsLike)),
-            today?.let { stringResource(R.string.weather_high_low, formatTemperature(it.high), formatTemperature(it.low)) },
+            stringResource(R.string.weather_feels_like, formatTemperature(context, forecast.feelsLike)),
+            today?.let { stringResource(R.string.weather_high_low, formatTemperature(context, it.high), formatTemperature(context, it.low)) },
             stringResource(R.string.weather_wind_humidity, formatWind(context, forecast.wind), forecast.humidity),
             today?.let { day -> if (day.sunrise == null || day.sunset == null) null else stringResource(R.string.weather_sun, formatTime(context, day.sunrise), formatTime(context, day.sunset)) },
             stringResource(R.string.weather_updated, formatTime(context, LocalDateTime.ofInstant(Instant.ofEpochMilli(forecast.loadedAt), ZoneId.systemDefault()))),
@@ -253,7 +274,7 @@ private fun Hours(forecast: Forecast) {
         contentPadding = PaddingValues(horizontal = 12.dp),
     ) {
         items(forecast.hours) { hour ->
-            val label = "${formatHour(context, hour.time)}, ${formatTemperature(hour.temperature)}, ${stringResource(hour.sky.label)}"
+            val label = "${formatHour(context, hour.time)}, ${formatTemperature(context, hour.temperature)}, ${stringResource(hour.sky.label)}"
             Column(
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.spacedBy(6.dp),
@@ -261,7 +282,7 @@ private fun Hours(forecast: Forecast) {
             ) {
                 Text(formatHour(context, hour.time), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, maxLines = 1)
                 Image(painterResource(hour.sky.icon), contentDescription = null, modifier = Modifier.size(28.dp))
-                Text(formatTemperature(hour.temperature), style = MaterialTheme.typography.titleSmall)
+                Text(formatTemperature(context, hour.temperature), style = MaterialTheme.typography.titleSmall)
                 RainChance(hour.rainChance)
             }
         }
@@ -282,8 +303,9 @@ private fun RainChance(percent: Int, modifier: Modifier = Modifier) = Text(
 /** The bar shows how the temperatures of this day compare with the other days. */
 @Composable
 private fun DayRow(day: Forecast.Day, isToday: Boolean, lowest: Double, highest: Double) {
+    val context = LocalContext.current
     val name = if (isToday) stringResource(R.string.weather_today) else day.date.dayOfWeek.getDisplayName(TextStyle.SHORT_STANDALONE, Locale.getDefault())
-    val label = "$name, ${stringResource(day.sky.label)}, ${stringResource(R.string.weather_high_low, formatTemperature(day.high), formatTemperature(day.low))}"
+    val label = "$name, ${stringResource(day.sky.label)}, ${stringResource(R.string.weather_high_low, formatTemperature(context, day.high), formatTemperature(context, day.low))}"
     Row(
         verticalAlignment = Alignment.CenterVertically,
         modifier = Modifier
@@ -297,14 +319,14 @@ private fun DayRow(day: Forecast.Day, isToday: Boolean, lowest: Double, highest:
             Text(name, style = MaterialTheme.typography.titleMedium, maxLines = 1, modifier = Modifier.weight(1f))
             RainChance(day.rainChance)
             Image(painterResource(day.sky.icon), contentDescription = null, modifier = Modifier.padding(horizontal = 12.dp).size(28.dp))
-            Text(formatTemperature(day.low), style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(end = 12.dp))
-            Text(formatTemperature(day.high), style = MaterialTheme.typography.bodyLarge)
+            Text(formatTemperature(context, day.low), style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(end = 12.dp))
+            Text(formatTemperature(context, day.high), style = MaterialTheme.typography.bodyLarge)
             return@Row
         }
         Text(name, style = MaterialTheme.typography.titleMedium, maxLines = 1, modifier = Modifier.width(64.dp))
         Image(painterResource(day.sky.icon), contentDescription = null, modifier = Modifier.size(28.dp))
         RainChance(day.rainChance, Modifier.width(48.dp))
-        Text(formatTemperature(day.low), style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant, textAlign = TextAlign.End, modifier = Modifier.width(40.dp))
+        Text(formatTemperature(context, day.low), style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant, textAlign = TextAlign.End, modifier = Modifier.width(40.dp))
         val background = MaterialTheme.colorScheme.surfaceContainerHighest
         val color = MaterialTheme.colorScheme.primary
         Canvas(Modifier.weight(1f).padding(horizontal = 10.dp).height(6.dp)) {
@@ -316,7 +338,7 @@ private fun DayRow(day: Forecast.Day, isToday: Boolean, lowest: Double, highest:
             drawRoundRect(background, cornerRadius = round)
             drawRoundRect(color, Offset(x, 0f), Size(length, size.height), round)
         }
-        Text(formatTemperature(day.high), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.width(36.dp))
+        Text(formatTemperature(context, day.high), style = MaterialTheme.typography.bodyLarge, modifier = Modifier.width(36.dp))
     }
 }
 

@@ -52,6 +52,7 @@ import app.ultimatelauncher.icons.Corners
 import app.ultimatelauncher.icons.DarkIcons
 import app.ultimatelauncher.icons.IconShape
 import app.ultimatelauncher.online.Place
+import app.ultimatelauncher.online.TemperatureUnit
 import app.ultimatelauncher.online.weather.WeatherSource
 import app.ultimatelauncher.pageeffects.PageEffect
 import app.ultimatelauncher.popup.HomeMenu
@@ -462,6 +463,7 @@ class UltimateSettings private constructor(private val context: Context) {
     /** Where to show the weather for, or null if the user didn't choose a place. */
     val weatherPlace = own.json<Place?>("weather_place", null)
     val weatherSource = own.choice("weather_source", WeatherSource.OPEN_METEO)
+    val temperatureUnit = own.choice("temperature_unit", TemperatureUnit.AUTOMATIC)
 
     /** The keys of the user by the name of the [WeatherSource]. They never leave the phone with a backup. */
     val weatherKeys = device.json("weather_keys", emptyMap<String, String>())

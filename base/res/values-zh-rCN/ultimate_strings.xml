@@ -425,6 +425,7 @@
     <string name="weather_now">%1$s，%2$s</string>
     <string name="weather_in_place">%1$s：%2$s</string>
     <string name="weather_high_low">最高 %1$s，最低 %2$s</string>
+    <string name="weather_temperature">气温</string>
     <string name="weather_feels_like">体感温度 %1$s</string>
     <string name="weather_wind_humidity">风速 %1$s，湿度 %2$d%%</string>
     <string name="weather_sun">日出 %1$s，日落 %2$s</string>

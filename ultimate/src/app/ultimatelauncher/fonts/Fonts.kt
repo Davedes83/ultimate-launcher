@@ -16,6 +16,7 @@ import app.ultimatelauncher.findApp
 import app.ultimatelauncher.settings.UltimateSettings
 import com.android.launcher3.R
 import com.android.launcher3.util.Executors.MAIN_EXECUTOR
+import java.util.Collections
 import java.util.WeakHashMap
 import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.Executors
@@ -35,8 +36,11 @@ class Fonts private constructor(context: Context) {
     /** What waits for each font that is being loaded. Only for the main thread. */
     private val waiting = mutableMapOf<LauncherFont, MutableList<(Typeface?) -> Unit>>()
 
-    /** The font that a text should get, because it can be reused for something else in the meantime. */
-    private val wanted = WeakHashMap<TextView, LauncherFont>()
+    /**
+     * The font that a text should get, because it can be reused for something else in the meantime. The app drawer makes
+     * its views on another thread, and without the lock two threads at once can end up in an endless loop.
+     */
+    private val wanted: MutableMap<TextView, LauncherFont> = Collections.synchronizedMap(WeakHashMap())
 
     init {
         (TextRole.entries.map { it.getOwnSetting(settings) } + settings.mainFont + settings.hasSeveralFonts + settings.boldNames).toSet().forEach { it.onChange(::keepChosen) }
@@ -110,7 +114,14 @@ class Fonts private constructor(context: Context) {
 
     private fun setFont(view: TextView, font: LauncherFont) {
         wanted[view] = font
-        load(font) { typeface -> if (typeface != null && wanted[view] == font) view.typeface = typeface }
+        val now = getNow(font)
+        if (now != null) {
+            view.typeface = now
+            return
+        }
+        MAIN_EXECUTOR.execute {
+            load(font) { typeface -> if (typeface != null && wanted[view] == font) view.typeface = typeface }
+        }
     }
 
     /** Finds out with its layout which font a text should have. */

@@ -437,6 +437,7 @@
     <string name="weather_now">%1$s, %2$s</string>
     <string name="weather_in_place">%1$s: %2$s</string>
     <string name="weather_high_low">সর্বোচ্চ %1$s, সর্বনিম্ন %2$s</string>
+    <string name="weather_temperature">তাপমাত্রা</string>
     <string name="weather_feels_like">অনুভূত হচ্ছে %1$s</string>
     <string name="weather_wind_humidity">বাতাস %1$s, আর্দ্রতা %2$d%%</string>
     <string name="weather_sun">সূর্যোদয় %1$s, সূর্যাস্ত %2$s</string>

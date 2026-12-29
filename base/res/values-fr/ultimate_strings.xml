@@ -449,6 +449,7 @@
     <string name="weather_now">%1$s, %2$s</string>
     <string name="weather_in_place">%1$s\u00a0: %2$s</string>
     <string name="weather_high_low">Max. %1$s, min. %2$s</string>
+    <string name="weather_temperature">Température</string>
     <string name="weather_feels_like">Ressenti %1$s</string>
     <string name="weather_wind_humidity">Vent %1$s, humidité %2$d\u00a0%%</string>
     <string name="weather_sun">Lever du soleil %1$s, coucher %2$s</string>

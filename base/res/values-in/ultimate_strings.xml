@@ -425,6 +425,7 @@
     <string name="weather_now">%1$s, %2$s</string>
     <string name="weather_in_place">%1$s: %2$s</string>
     <string name="weather_high_low">Tertinggi %1$s, terendah %2$s</string>
+    <string name="weather_temperature">Suhu</string>
     <string name="weather_feels_like">Terasa seperti %1$s</string>
     <string name="weather_wind_humidity">Angin %1$s, kelembapan %2$d%%</string>
     <string name="weather_sun">Matahari terbit %1$s, terbenam %2$s</string>
