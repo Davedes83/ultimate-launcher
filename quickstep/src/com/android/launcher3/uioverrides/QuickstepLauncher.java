@@ -1386,7 +1386,7 @@ public class QuickstepLauncher extends Launcher implements RecentsViewContainer,
                 ? super.getActivityLaunchOptions(v, item)
                 : mAppTransitionManager.getActivityLaunchOptions(
                         v, item != null ? item : (ItemInfo) v.getTag());
-        if (mLastTouchUpTime > 0) {
+        if (ATLEAST_S && mLastTouchUpTime > 0) {
             activityOptions.options.setSourceInfo(ActivityOptions.SourceInfo.TYPE_LAUNCHER,
                     mLastTouchUpTime);
         }

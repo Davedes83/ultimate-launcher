@@ -398,7 +398,7 @@ public class IconCache extends BaseIconCache {
             if (sis.isEmpty()) {
                 return;
             }
-            ShortcutInfo si = sis.getFirst();
+            ShortcutInfo si = sis.get(0);
             CacheEntry entry = cacheLocked(sk.componentName, sk.user,
                     () -> new CacheableShortcutInfo(si, context),
                     CacheableShortcutCachingLogic.INSTANCE,
