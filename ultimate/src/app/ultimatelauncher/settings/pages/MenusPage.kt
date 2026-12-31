@@ -25,6 +25,7 @@ internal fun menusPage(s: UltimateSettings) = page(R.string.menus_label) {
     group(R.string.menus_arrangement, R.string.menus_arrangement_description) {
         style(s.iconMenuStyle, R.string.menu_of_icons)
         style(s.homeMenuStyle, R.string.menu_of_home)
+        switch(s.iconMenuSymbols, R.string.icon_menu_symbols, R.string.icon_menu_symbols_description)
     }
     group(R.string.widgets_background) {
         glass(s, s.menuGlass, hasTransparency = false)

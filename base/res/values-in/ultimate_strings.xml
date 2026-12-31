@@ -1204,7 +1204,7 @@
     <string name="theme_delete_question">Hapus \u201c%1$s\u201d?</string>
     <string name="theme_delete_description">Tampilan layar utama Anda tidak berubah.</string>
     <string name="theme_open">Buka file tema</string>
-    <string name="theme_open_description">Dari teman atau ponsel lain. Nama filenya berakhiran \u201claunchertheme\u201d.</string>
+    <string name="theme_open_description">Dari teman atau ponsel lain. Nama filenya berakhiran \u201claunchertheme\u201d. Anda juga dapat mengetuk filenya di pengelola file, atau membagikannya ke peluncur.</string>
     <string name="theme_open_error">Ini bukan tema, atau filenya rusak</string>
     <string name="theme_follows_phone">Berubah bersama ponsel</string>
     <string name="theme_follows_phone_description">Terang saat ponsel Anda terang, gelap saat ponsel Anda gelap</string>
@@ -1789,7 +1789,7 @@
     <string name="guide_look">Jadikan milik Anda</string>
     <string name="guide_themes">Tampilan baru dengan satu ketukan</string>
     <string name="guide_themes_summary">Tema siap pakai, tema acak, dan tema dari wallpaper Anda sendiri</string>
-    <string name="guide_themes_steps">Ketuk tema untuk melihatnya, lalu ketuk \u201cGunakan tema ini\u201d. Aplikasi dan widget Anda tetap di tempatnya.\n\u201cTema acak\u201d membuat campuran baru setiap kali Anda mengetuk \u201cAcak\u201d.\n\u201cTema dari wallpaper saya\u201d menemukan warna yang cocok dengan gambar Anda sendiri.\nKetuk \u201cKembalikan\u201d jika Anda lebih suka tampilan sebelumnya.</string>
+    <string name="guide_themes_steps">Ketuk tema untuk melihatnya, lalu ketuk \u201cGunakan tema ini\u201d. Aplikasi dan widget Anda tetap di tempatnya.\n\u201cTema acak\u201d membuat campuran baru setiap kali Anda mengetuk \u201cAcak\u201d.\n\u201cTema dari wallpaper saya\u201d menemukan warna yang cocok dengan gambar Anda sendiri.\nKetuk \u201cKembalikan\u201d jika Anda lebih suka tampilan sebelumnya.\nUntuk membuka file tema dari teman, ketuk filenya di pengelola file atau bagikan ke peluncur. Tema itu masuk ke \u201cTema saya\u201d.</string>
     <string name="guide_pages">Tambahkan, pindahkan, dan sembunyikan halaman</string>
     <string name="guide_pages_summary">Pengelola halaman menampilkan semua halaman sekaligus</string>
     <string name="guide_pages_steps">Tekan lama tempat kosong di layar utama lalu ketuk \u201cPengelola halaman\u201d.\nTekan lama halaman untuk memindahkannya. Di bawahnya Anda dapat menyembunyikan, menghapus, atau menjadikannya halaman yang dibuka tombol layar utama.\nJika Anda memerlukan lebih banyak tempat untuk ikon, pilih lebih banyak kolom dan baris.</string>
@@ -1850,4 +1850,22 @@
     <string name="guide_slow">Peluncur lambat atau macet</string>
     <string name="guide_slow_summary">Lihat yang paling membebani</string>
     <string name="guide_slow_steps">Pemeriksaan mengukur seberapa lancar semuanya, dan memberi tahu yang dapat Anda nonaktifkan.\nSetelah macet, ketuk \u201cBagikan laporan masalah\u201d di sana. Aplikasi, folder, dan pesan Anda tidak ada di dalamnya.</string>
+    <string name="pick_folder">Pilih folder</string>
+    <string name="pick_folder_empty">Belum ada folder. Tarik satu aplikasi ke aplikasi lain di layar utama untuk membuatnya.</string>
+    <string name="pick_widget_from_folder">Dari folder ini</string>
+    <string name="pick_widget_search">Cari aplikasi dan widget</string>
+    <string name="drawer_hide_all_tab">Sembunyikan tab \u201cSemua\u201d</string>
+    <string name="drawer_hide_all_tab_description">Aplikasi yang tidak ada di folder mana pun masuk ke tab \u201cLainnya\u201d di bagian akhir</string>
+    <string name="action_folder">Buka folder</string>
+    <string name="action_folder_gone">Folder ini tidak ada di layar utama ini</string>
+    <string name="action_folder_gone_drawer">Folder ini tidak ada di laci aplikasi</string>
+    <string name="search_part_google_bar">Bilah pencarian milik Google</string>
+    <string name="search_part_google_bar_description">Tampak seperti widget Google, dengan tombol untuk suara dan kamera</string>
+    <string name="folder_order">Urutan aplikasi</string>
+    <string name="folder_order_mine">Urutan saya</string>
+    <string name="folder_order_like_all">Seperti semua folder</string>
+    <string name="folder_order_description">Untuk semua folder tanpa urutan sendiri. Aplikasi baru masuk ke tempatnya secara otomatis, dan urutan Anda sendiri tetap tersimpan.</string>
+    <string name="folder_order_drawer_description">Anda tetap dapat mengubah urutan Anda sendiri di bawah. Urutan ini digunakan dengan \u201cUrutan saya\u201d.</string>
+    <string name="icon_menu_symbols">Hanya simbol di menu ikon</string>
+    <string name="icon_menu_symbols_description">Membuatnya lebih kecil. Tekan lama simbol untuk melihat namanya. Pintasan aplikasi tetap menampilkan teksnya.</string>
 </resources>

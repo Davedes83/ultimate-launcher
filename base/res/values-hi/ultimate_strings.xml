@@ -1216,7 +1216,7 @@
     <string name="theme_delete_question">\u201c%1$s\u201d को मिटाएं?</string>
     <string name="theme_delete_description">आपकी होम स्क्रीन का लुक वैसा ही रहता है।</string>
     <string name="theme_open">थीम की फ़ाइल खोलें</string>
-    <string name="theme_open_description">किसी दोस्त या दूसरे फ़ोन से। फ़ाइल का नाम \u201claunchertheme\u201d पर खत्म होता है।</string>
+    <string name="theme_open_description">किसी दोस्त या दूसरे फ़ोन से। फ़ाइल का नाम \u201claunchertheme\u201d पर खत्म होता है। आप फ़ाइल मैनेजर में फ़ाइल पर टैप भी कर सकते हैं या उसे लॉन्चर के साथ शेयर कर सकते हैं।</string>
     <string name="theme_open_error">यह थीम नहीं है या फ़ाइल खराब है</string>
     <string name="theme_follows_phone">फ़ोन के साथ बदलें</string>
     <string name="theme_follows_phone_description">फ़ोन लाइट होने पर लाइट, डार्क होने पर डार्क</string>
@@ -1801,7 +1801,7 @@
     <string name="guide_look">इसे अपना बनाएं</string>
     <string name="guide_themes">एक टैप से नया लुक</string>
     <string name="guide_themes_summary">तैयार थीम, रैंडम थीम और आपके अपने वॉलपेपर से बनी थीम</string>
-    <string name="guide_themes_steps">किसी थीम को देखने के लिए उस पर टैप करें, फिर \u201cयह थीम इस्तेमाल करें\u201d पर टैप करें। आपके ऐप और विजेट अपनी जगह रहते हैं।\n\u201cरैंडम थीम\u201d हर बार \u201cशफ़ल करें\u201d पर टैप करने पर एक नई थीम बनाती है।\n\u201cमेरे वॉलपेपर से थीम\u201d आपकी अपनी तस्वीर से मेल खाते रंग ढूंढती है।\nअगर आपको अपना पहले वाला लुक ज़्यादा पसंद था, तो \u201cपहले जैसा करें\u201d पर टैप करें।</string>
+    <string name="guide_themes_steps">किसी थीम को देखने के लिए उस पर टैप करें, फिर \u201cयह थीम इस्तेमाल करें\u201d पर टैप करें। आपके ऐप और विजेट अपनी जगह रहते हैं।\n\u201cरैंडम थीम\u201d हर बार \u201cशफ़ल करें\u201d पर टैप करने पर एक नई थीम बनाती है।\n\u201cमेरे वॉलपेपर से थीम\u201d आपकी अपनी तस्वीर से मेल खाते रंग ढूंढती है।\nअगर आपको अपना पहले वाला लुक ज़्यादा पसंद था, तो \u201cपहले जैसा करें\u201d पर टैप करें।\nकिसी दोस्त की थीम फ़ाइल खोलने के लिए, फ़ाइल मैनेजर में उस पर टैप करें या उसे लॉन्चर के साथ शेयर करें। वह \u201cमेरी थीम\u201d में आ जाती है।</string>
     <string name="guide_pages">पेज जोड़ें, खिसकाएं और छिपाएं</string>
     <string name="guide_pages_summary">पेज मैनेजर सभी पेज एक साथ दिखाता है</string>
     <string name="guide_pages_steps">होम स्क्रीन पर खाली जगह को दबाकर रखें और \u201cपेज मैनेजर\u201d पर टैप करें।\nकिसी पेज की जगह बदलने के लिए उसे दबाकर रखें। उसके नीचे आप उसे छिपा सकते हैं, मिटा सकते हैं या वह पेज बना सकते हैं जिसे होम बटन खोलता है।\nअगर आपको आइकॉन के लिए ज़्यादा जगहें चाहिए, तो ज़्यादा कॉलम और लाइनें चुनें।</string>
@@ -1862,4 +1862,22 @@
     <string name="guide_slow">लॉन्चर धीमा है या अटक गया</string>
     <string name="guide_slow_summary">देखें कि सबसे भारी क्या है</string>
     <string name="guide_slow_steps">चेक-अप मापता है कि सब कुछ कितना स्मूद चल रहा है और बताता है कि आप क्या बंद कर सकते हैं।\nहैंग होने के बाद, वहां \u201cसमस्या की रिपोर्ट शेयर करें\u201d पर टैप करें। आपके ऐप, फ़ोल्डर और मैसेज इसमें नहीं होते।</string>
+    <string name="pick_folder">फ़ोल्डर चुनें</string>
+    <string name="pick_folder_empty">अभी कोई फ़ोल्डर नहीं है। फ़ोल्डर बनाने के लिए होम स्क्रीन पर एक ऐप को दूसरे पर खींचें।</string>
+    <string name="pick_widget_from_folder">इस फ़ोल्डर से</string>
+    <string name="pick_widget_search">ऐप और विजेट सर्च करें</string>
+    <string name="drawer_hide_all_tab">\u201cसभी\u201d टैब छिपाएं</string>
+    <string name="drawer_hide_all_tab_description">जो ऐप किसी फ़ोल्डर में नहीं हैं, वे आखिर में \u201cअन्य\u201d टैब में दिखते हैं</string>
+    <string name="action_folder">फ़ोल्डर खोलें</string>
+    <string name="action_folder_gone">यह फ़ोल्डर इस होम स्क्रीन पर नहीं है</string>
+    <string name="action_folder_gone_drawer">यह फ़ोल्डर ऐप ड्रॉअर में नहीं है</string>
+    <string name="search_part_google_bar">Google का अपना सर्च बार</string>
+    <string name="search_part_google_bar_description">Google के विजेट जैसा दिखता है, जिसमें आवाज़ और कैमरे के बटन भी हैं</string>
+    <string name="folder_order">ऐप का क्रम</string>
+    <string name="folder_order_mine">मेरा क्रम</string>
+    <string name="folder_order_like_all">सभी फ़ोल्डर जैसा</string>
+    <string name="folder_order_description">उन सभी फ़ोल्डर के लिए जिनका अपना क्रम नहीं है। नए ऐप अपनी जगह खुद ले लेते हैं और आपका अपना क्रम सेव रहता है।</string>
+    <string name="folder_order_drawer_description">आप अब भी नीचे अपना क्रम बदल सकते हैं। यह \u201cमेरा क्रम\u201d के साथ इस्तेमाल होता है।</string>
+    <string name="icon_menu_symbols">आइकॉन के मेन्यू में सिर्फ़ निशान</string>
+    <string name="icon_menu_symbols_description">मेन्यू को छोटा करता है। किसी निशान का नाम देखने के लिए उसे दबाकर रखें। ऐप के शॉर्टकट का टेक्स्ट बना रहता है।</string>
 </resources>

@@ -2,7 +2,6 @@ package app.ultimatelauncher.dock.search
 
 import android.annotation.SuppressLint
 import android.content.Context
-import android.content.Intent
 import android.graphics.drawable.Drawable
 import android.text.TextUtils
 import android.util.TypedValue
@@ -12,12 +11,14 @@ import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
 import androidx.core.view.isVisible
+import androidx.lifecycle.lifecycleScope
 import app.ultimatelauncher.fonts.Fonts
 import app.ultimatelauncher.fonts.TextRole
 import app.ultimatelauncher.home.launcherNullable
 import com.android.launcher3.R
 import com.android.launcher3.util.Executors.MAIN_EXECUTOR
 import com.android.launcher3.util.Executors.MODEL_EXECUTOR
+import kotlinx.coroutines.launch
 
 /** A part of the search bar with the logo of what it opens. */
 @SuppressLint("ViewConstructor")
@@ -54,8 +55,8 @@ class SearchAppPart(
 
         val app = (target as? SearchTarget.Known)?.app
         buttons = listOfNotNull(
-            app?.findVoiceIntent(context)?.let { createButton(look.loadVoiceIcon(app), R.string.label_voice_search, it) },
-            app?.findLensIntent(context)?.let { createButton(look.loadLensIcon(), R.string.label_lens, it) },
+            app?.findVoiceIntent(context)?.let { createButton(look.loadVoiceIcon(app), R.string.label_voice_search) { view -> context.launcherNullable?.startActivitySafely(view, it, null) } },
+            app?.takeIf { it.hasLens(context) }?.let { createButton(look.loadLensIcon(), R.string.label_lens) { button -> openLens(it, button) } },
         )
         buttons.forEach { addView(it, LayoutParams(dp(BUTTON), dp(BUTTON))) }
         if (buttons.isNotEmpty()) (buttons.last().layoutParams as LayoutParams).marginEnd = dp(6)
@@ -82,7 +83,7 @@ class SearchAppPart(
         }
     }
 
-    private fun createButton(icon: Drawable, label: Int, intent: Intent) = ImageView(context).apply {
+    private fun createButton(icon: Drawable, label: Int, onClick: (View) -> Unit) = ImageView(context).apply {
         setImageDrawable(icon)
         contentDescription = context.getString(label)
         scaleType = ImageView.ScaleType.FIT_CENTER
@@ -91,7 +92,12 @@ class SearchAppPart(
         val value = TypedValue()
         context.theme.resolveAttribute(android.R.attr.selectableItemBackgroundBorderless, value, true)
         setBackgroundResource(value.resourceId)
-        setOnClickListener { context.launcherNullable?.startActivitySafely(it, intent, null) }
+        setOnClickListener(onClick)
+    }
+
+    private fun openLens(app: SearchApp, button: View) {
+        val launcher = context.launcherNullable ?: return
+        launcher.lifecycleScope.launch { app.openLens(launcher, button) }
     }
 
     override fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) {

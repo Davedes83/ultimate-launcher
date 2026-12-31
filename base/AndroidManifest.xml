@@ -128,6 +128,44 @@
             </intent-filter>
         </activity>
 
+        <!--
+            Android has no type for theme files. It calls them unknown files, and often their name isn't in the address.
+            With any other type, the address has to end with their name. A pattern stops at the first dot, so there's one
+            for each number of dots.
+        -->
+        <activity
+            android:name="app.ultimatelauncher.themes.OpenThemeActivity"
+            android:configChanges="assetsPaths|keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:taskAffinity=""
+            android:theme="@style/Theme.Transparent"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+
+                <data android:scheme="content" android:mimeType="application/octet-stream" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+
+                <data android:scheme="content" android:host="*" android:mimeType="*/*" />
+                <data android:pathPattern=".*\\.launchertheme" />
+                <data android:pathPattern=".*\\..*\\.launchertheme" />
+                <data android:pathPattern=".*\\..*\\..*\\.launchertheme" />
+                <data android:pathPattern=".*\\..*\\..*\\..*\\.launchertheme" />
+                <data android:pathPattern=".*\\..*\\..*\\..*\\..*\\.launchertheme" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+
+                <data android:mimeType="application/octet-stream" />
+            </intent-filter>
+        </activity>
+
         <activity
             android:name="app.ultimatelauncher.util.ResultActivity"
             android:exported="false"

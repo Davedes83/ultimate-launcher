@@ -1204,7 +1204,7 @@
     <string name="theme_delete_question">要删除\u201c%1$s\u201d吗？</string>
     <string name="theme_delete_description">您主屏幕的外观保持不变。</string>
     <string name="theme_open">打开主题文件</string>
-    <string name="theme_open_description">来自朋友或其他手机。文件名以\u201claunchertheme\u201d结尾。</string>
+    <string name="theme_open_description">来自朋友或其他手机。文件名以\u201claunchertheme\u201d结尾。您也可以在文件管理器中点按该文件，或将其分享给启动器。</string>
     <string name="theme_open_error">这不是主题，或者文件已损坏</string>
     <string name="theme_follows_phone">随手机变化</string>
     <string name="theme_follows_phone_description">手机为浅色时使用浅色，手机为深色时使用深色</string>
@@ -1789,7 +1789,7 @@
     <string name="guide_look">打造您的风格</string>
     <string name="guide_themes">点按一下即可焕然一新</string>
     <string name="guide_themes_summary">现成主题、随机主题，以及根据您的壁纸生成的主题</string>
-    <string name="guide_themes_steps">点按主题即可查看，然后点按\u201c使用此主题\u201d。您的应用和微件会留在原处。\n每次点按\u201c随机混搭\u201d时，\u201c随机主题\u201d都会生成一款新主题。\n\u201c根据我的壁纸生成主题\u201d会查找与您的图片搭配的颜色。\n如果您更喜欢之前的外观，请点按\u201c恢复原样\u201d。</string>
+    <string name="guide_themes_steps">点按主题即可查看，然后点按\u201c使用此主题\u201d。您的应用和微件会留在原处。\n每次点按\u201c随机混搭\u201d时，\u201c随机主题\u201d都会生成一款新主题。\n\u201c根据我的壁纸生成主题\u201d会查找与您的图片搭配的颜色。\n如果您更喜欢之前的外观，请点按\u201c恢复原样\u201d。\n要打开朋友发来的主题文件，请在文件管理器中点按该文件，或将其分享给启动器。它会出现在\u201c我的主题\u201d中。</string>
     <string name="guide_pages">添加、移动和隐藏页面</string>
     <string name="guide_pages_summary">页面管理会同时显示所有页面</string>
     <string name="guide_pages_steps">按住主屏幕的空白处，然后点按\u201c页面管理\u201d。\n按住页面即可移动。在页面下方，您可以将其隐藏、删除，或设为主屏幕按钮打开的页面。\n如果需要更多图标位置，请增加列数和行数。</string>
@@ -1850,4 +1850,22 @@
     <string name="guide_slow">启动器运行缓慢或卡住了</string>
     <string name="guide_slow_summary">查看消耗最多的功能</string>
     <string name="guide_slow_steps">体检会测量一切运行的流畅程度，并告诉您可以关闭哪些功能。\n卡住之后，请点按那里的\u201c分享问题报告\u201d。其中不含您的应用、文件夹和消息。</string>
+    <string name="pick_folder">选择文件夹</string>
+    <string name="pick_folder_empty">还没有文件夹。在主屏幕上将一个应用拖到另一个应用上即可创建。</string>
+    <string name="pick_widget_from_folder">来自此文件夹</string>
+    <string name="pick_widget_search">搜索应用和微件</string>
+    <string name="drawer_hide_all_tab">隐藏\u201c全部\u201d标签页</string>
+    <string name="drawer_hide_all_tab_description">不在任何文件夹中的应用会显示在末尾的\u201c其他\u201d标签页中</string>
+    <string name="action_folder">打开文件夹</string>
+    <string name="action_folder_gone">此文件夹不在当前主屏幕上</string>
+    <string name="action_folder_gone_drawer">此文件夹不在应用抽屉中</string>
+    <string name="search_part_google_bar">Google 自带的搜索栏</string>
+    <string name="search_part_google_bar_description">外观与 Google 的微件相同，带有语音和相机按钮</string>
+    <string name="folder_order">应用顺序</string>
+    <string name="folder_order_mine">我的顺序</string>
+    <string name="folder_order_like_all">与所有文件夹相同</string>
+    <string name="folder_order_description">适用于所有没有单独设置顺序的文件夹。新应用会自动排到相应位置，您自己的顺序仍会保留。</string>
+    <string name="folder_order_drawer_description">您仍可在下方更改自己的顺序。选择\u201c我的顺序\u201d时会使用该顺序。</string>
+    <string name="icon_menu_symbols">图标菜单仅显示符号</string>
+    <string name="icon_menu_symbols_description">让菜单更小。按住符号即可查看其名称。应用的快捷方式仍会显示文字。</string>
 </resources>

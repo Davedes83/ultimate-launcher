@@ -17,12 +17,12 @@ import org.junit.Test
 class DarkIconTest {
     private fun createIcon(background: Int, symbol: Int) = AdaptiveIconDrawable(ColorDrawable(background), InsetDrawable(ColorDrawable(symbol), 0.35f))
 
-    /** The colors in the middle and near the edge. */
-    private fun Drawable.draw(): Pair<Int, Int> {
+    /** The colors in the middle and near the edge, or [at] another height. */
+    private fun Drawable.draw(at: Int = 8): Pair<Int, Int> {
         val bitmap = Bitmap.createBitmap(100, 100, Bitmap.Config.ARGB_8888)
         setBounds(0, 0, 100, 100)
         draw(Canvas(bitmap))
-        return bitmap.getPixel(50, 50) to bitmap.getPixel(50, 8)
+        return bitmap.getPixel(50, 50) to bitmap.getPixel(50, at)
     }
 
     private fun makeDark(icon: Drawable): Pair<Int, Int> = DarkIcon.of(icon).also { assertNotSame(icon, it) }.draw()
@@ -69,6 +69,20 @@ class DarkIconTest {
             assertColor(0xFFEA4335.toInt(), symbol)
             assertDark(background)
         }
+    }
+
+    /** Google Maps on some phones: the picture in front has its own white square around the pin. */
+    @Test
+    fun aFrameLikeTheBackgroundIsCutOut() {
+        fun createPicture(frame: Int) = InsetDrawable(LayerDrawable(arrayOf(ColorDrawable(frame), InsetDrawable(ColorDrawable(0xFFEA4335.toInt()), 0.35f))), 0.25f)
+        val (symbol, background) = makeDark(AdaptiveIconDrawable(ColorDrawable(Color.WHITE), createPicture(Color.WHITE)))
+        assertColor(0xFFEA4335.toInt(), symbol)
+        assertDark(background)
+        val (_, frame) = DarkIcon.of(AdaptiveIconDrawable(ColorDrawable(Color.WHITE), createPicture(Color.WHITE))).draw(at = 20)
+        assertDark(frame)
+        // A card in another color belongs to the symbol
+        val (_, card) = DarkIcon.of(AdaptiveIconDrawable(ColorDrawable(Color.WHITE), createPicture(0xFF1A73E8.toInt()))).draw(at = 20)
+        assertColor(0xFF1A73E8.toInt(), card)
     }
 
     /** Google's clock has its blue dial in the background, with a light edge around it. */

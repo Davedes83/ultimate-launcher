@@ -1216,7 +1216,7 @@
     <string name="theme_delete_question">\u201e%1$s\u201c löschen?</string>
     <string name="theme_delete_description">Der Look deines Startbildschirms bleibt, wie er ist.</string>
     <string name="theme_open">Designdatei öffnen</string>
-    <string name="theme_open_description">Von Freunden oder einem anderen Smartphone. Der Name endet auf \u201elaunchertheme\u201c.</string>
+    <string name="theme_open_description">Von Freunden oder einem anderen Smartphone. Der Name endet auf \u201elaunchertheme\u201c. Du kannst die Datei auch in einem Dateimanager antippen oder mit dem Launcher teilen.</string>
     <string name="theme_open_error">Das ist kein Design, oder die Datei ist beschädigt</string>
     <string name="theme_follows_phone">Mit dem Smartphone wechseln</string>
     <string name="theme_follows_phone_description">Hell, solange dein Smartphone hell ist, und dunkel, solange es dunkel ist</string>
@@ -1801,7 +1801,7 @@
     <string name="guide_look">Mach ihn zu deinem</string>
     <string name="guide_themes">Ein neuer Look mit einmal Tippen</string>
     <string name="guide_themes_summary">Fertige Designs, zufällige und eins aus deinem eigenen Hintergrundbild</string>
-    <string name="guide_themes_steps">Tippe auf ein Design, um es zu sehen, und dann auf \u201eDieses Design verwenden\u201c. Deine Apps und Widgets bleiben, wo sie sind.\n\u201eZufälliges Design\u201c mischt bei jedem Tippen auf \u201eMischen\u201c ein neues.\n\u201eDesign aus meinem Hintergrundbild\u201c findet Farben, die zu deinem eigenen Bild passen.\nTippe auf \u201eRückgängig\u201c, wenn dir dein vorheriger Look besser gefallen hat.</string>
+    <string name="guide_themes_steps">Tippe auf ein Design, um es zu sehen, und dann auf \u201eDieses Design verwenden\u201c. Deine Apps und Widgets bleiben, wo sie sind.\n\u201eZufälliges Design\u201c mischt bei jedem Tippen auf \u201eMischen\u201c ein neues.\n\u201eDesign aus meinem Hintergrundbild\u201c findet Farben, die zu deinem eigenen Bild passen.\nTippe auf \u201eRückgängig\u201c, wenn dir dein vorheriger Look besser gefallen hat.\nUm eine Designdatei von Freunden zu öffnen, tippe sie in einem Dateimanager an oder teile sie mit dem Launcher. Du findest sie dann unter \u201eMeine Designs\u201c.</string>
     <string name="guide_pages">Seiten hinzufügen, verschieben und ausblenden</string>
     <string name="guide_pages_summary">Die Seitenverwaltung zeigt alle Seiten auf einmal</string>
     <string name="guide_pages_steps">Halte eine leere Stelle auf dem Startbildschirm gedrückt und tippe auf \u201eSeitenverwaltung\u201c.\nHalte eine Seite gedrückt, um sie zu verschieben. Darunter kannst du sie ausblenden, löschen oder zu der Seite machen, die die Home-Taste öffnet.\nWenn du mehr Platz für Symbole brauchst, wähle mehr Spalten und Zeilen.</string>
@@ -1862,4 +1862,22 @@
     <string name="guide_slow">Der Launcher ist langsam oder hängt</string>
     <string name="guide_slow_summary">Sieh nach, was am meisten kostet</string>
     <string name="guide_slow_steps">Der Check-up misst, wie flüssig alles läuft, und sagt dir, was du deaktivieren kannst.\nTippe nach einem Einfrieren dort auf \u201eProblembericht teilen\u201c. Deine Apps, Ordner und Nachrichten sind nicht enthalten.</string>
+    <string name="pick_folder">Ordner auswählen</string>
+    <string name="pick_folder_empty">Es gibt noch keine Ordner. Ziehe auf dem Startbildschirm eine App auf eine andere, um einen zu erstellen.</string>
+    <string name="pick_widget_from_folder">Aus diesem Ordner</string>
+    <string name="pick_widget_search">Apps und Widgets suchen</string>
+    <string name="drawer_hide_all_tab">Tab \u201eAlle\u201c ausblenden</string>
+    <string name="drawer_hide_all_tab_description">Apps, die in keinem Ordner sind, bekommen am Ende den Tab \u201eSonstiges\u201c</string>
+    <string name="action_folder">Ordner öffnen</string>
+    <string name="action_folder_gone">Dieser Ordner ist nicht auf diesem Startbildschirm</string>
+    <string name="action_folder_gone_drawer">Dieser Ordner ist nicht in der App-Übersicht</string>
+    <string name="search_part_google_bar">Googles eigene Suchleiste</string>
+    <string name="search_part_google_bar_description">Sieht aus wie das Widget von Google, mit seinen Tasten für die Spracheingabe und die Kamera</string>
+    <string name="folder_order">Reihenfolge der Apps</string>
+    <string name="folder_order_mine">Meine Reihenfolge</string>
+    <string name="folder_order_like_all">Wie alle Ordner</string>
+    <string name="folder_order_description">Für alle Ordner ohne eigene Reihenfolge. Neue Apps kommen von selbst an ihren Platz, und deine eigene Reihenfolge bleibt gespeichert.</string>
+    <string name="folder_order_drawer_description">Deine eigene Reihenfolge kannst du unten weiterhin ändern. Sie wird mit \u201eMeine Reihenfolge\u201c verwendet.</string>
+    <string name="icon_menu_symbols">Menü der Symbole ohne Text</string>
+    <string name="icon_menu_symbols_description">Macht es kleiner. Halte ein Symbol im Menü gedrückt, um seinen Namen zu sehen. Die Verknüpfungen der App behalten ihren Text.</string>
 </resources>

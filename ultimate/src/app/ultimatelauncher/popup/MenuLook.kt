@@ -83,6 +83,12 @@ class MenuLook private constructor(private val context: Context, val style: Menu
     fun style(row: View, container: ViewGroup) {
         if (row is DeepShortcutView) row.background = if (container is TilesLayout) createTile() else null
         row.elevation = 0f
+        if (row is SymbolsLayout) row.isTiles = style == MenuStyle.TILES
+        if (container is SymbolsLayout && container.isTiles) {
+            row.foreground = row.background
+            row.background = createTile()
+            row.clipToOutline = true
+        }
         when {
             row is DeepShortcutView && container is TilesLayout -> styleTile(row)
             row is DeepShortcutView -> styleRow(row)
@@ -195,7 +201,8 @@ class MenuLook private constructor(private val context: Context, val style: Menu
         GlassDrawable(view, if (isOnHomeScreen) glass else glass.copy(transparency = glass.transparency.coerceAtMost(MAX_TRANSPARENCY)), radius, isOnHomeScreen)
     } else {
         GradientDrawable().apply {
-            setColor(color)
+            // Only "color" would be the one that the drawable has already, which is none
+            setColor(this@MenuLook.color)
             cornerRadius = radius
         }
     }

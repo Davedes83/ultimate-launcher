@@ -24,6 +24,7 @@ import app.ultimatelauncher.drawer.DrawerSortOrder
 import app.ultimatelauncher.ease.EaseSize
 import app.ultimatelauncher.findApp
 import app.ultimatelauncher.folder.FolderIconStyle
+import app.ultimatelauncher.folder.FolderOrder
 import app.ultimatelauncher.folder.FolderSpeed
 import app.ultimatelauncher.folder.OpenFolderStyle
 import app.ultimatelauncher.fonts.FlexFont
@@ -159,6 +160,9 @@ class UltimateSettings private constructor(private val context: Context) {
 
     val iconMenuStyle = own.choice("icon_menu_style", MenuStyle.CARDS)
     val homeMenuStyle = own.choice("home_menu_style", MenuStyle.CARDS)
+
+    /** The menu of an icon has no texts, except for the shortcuts of the app. Themes don't change this. */
+    val iconMenuSymbols = own.flag("icon_menu_symbols", false)
     val menuGlass = own.glass("menu_glass")
     val menuColor = own.color("menu_color", ColorSource.Automatic)
 
@@ -299,6 +303,9 @@ class UltimateSettings private constructor(private val context: Context) {
 
     /** Whether folders can be moved into others. The ones that are in one already stay there. */
     val foldersInFolders = own.flag("folders_in_folders", false)
+
+    /** For all folders on the home screen that have no order of their own, see [FolderOrder.of]. */
+    val folderOrder = own.choice("folder_order", FolderOrder.MY_ORDER, GRID)
     val folderAnimationSpeed = own.choice("folder_animation_speed", FolderSpeed.NORMAL)
     val folderColor = own.color("folder_color", ColorSource.Automatic, GRID)
     val folderPreviewBackgroundOpacity = own.decimal("folder_preview_background_opacity", 1f, GRID)
@@ -379,9 +386,16 @@ class UltimateSettings private constructor(private val context: Context) {
     /** Hides apps in the list that are in a folder. */
     val folderApps = shared.flag("pref_hideFolderApps", true)
     val hideSingleAppFolders = shared.flag("pref_hideSingleAppFolders", false)
+    val drawerFolderOrder = own.choice("drawer_folder_order", FolderOrder.MY_ORDER)
+
+    /** The folders in the app drawer that have an order of their own, by their id. */
+    val drawerFolderOrders = own.map("drawer_folder_orders", { it.toInt() }, FolderOrder::parse)
 
     /** Shows folders or categories as tabs. */
     val drawerTabs = shared.flag("pref_drawerTabs", false)
+
+    /** Then the apps that are in no folder have a tab of their own. */
+    val hideAllTab = own.flag("drawer_hide_all_tab", false)
 
     /** The categories that the user chose for apps, in place of the automatic ones. */
     val appCategories = own.map("app_categories", ComponentKey::fromString, AppCategory::fromName)

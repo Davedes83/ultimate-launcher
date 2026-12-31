@@ -29,6 +29,7 @@ import android.util.Log
 import android.util.LongSparseArray
 import android.util.SparseArray
 import app.ultimatelauncher.bigitems.BigItems
+import app.ultimatelauncher.folder.FolderSorting
 import com.android.launcher3.Flags
 import com.android.launcher3.InvariantDeviceProfile
 import com.android.launcher3.LauncherSettings.Favorites
@@ -702,11 +703,14 @@ class WorkspaceItemProcessor(
             // ignored for now. Database will be updated once user manually modifies folder.
             itemInfo.getContents().forEachIndexed { rank, info ->
                 info.rank = rank
+            }
+            // The preview has the first ones in the order that the user has chosen for the folder
+            FolderSorting.sortNow(context, itemInfo).forEachIndexed { place, info ->
                 if (
                     info is WorkspaceItemInfo &&
                         info.matchingLookupFlag.isVisuallyLessThan(Favorites.DESKTOP_ICON_FLAG) &&
                         info.itemType == Favorites.ITEM_TYPE_APPLICATION &&
-                        verifiers.any { it.isItemInPreview(info.rank) }
+                        verifiers.any { it.isItemInPreview(place) }
                 ) {
                     iconCache.getTitleAndIcon(info, Favorites.DESKTOP_ICON_FLAG)
                 }

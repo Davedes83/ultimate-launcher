@@ -72,6 +72,7 @@ import app.ultimatelauncher.settings.ui.TextRow
 import app.ultimatelauncher.settings.ui.text
 import app.ultimatelauncher.settings.ultimateSettings
 import app.ultimatelauncher.theme.isThemeDark
+import app.ultimatelauncher.theme.rememberPalette
 import app.ultimatelauncher.theme.toColorScheme
 import app.ultimatelauncher.wallpaper.WallpaperLook
 import com.android.launcher3.R
@@ -96,7 +97,7 @@ private fun getTitles(s: UltimateSettings) = mapOf(
 /** The row that opens the [ColorPage]. */
 internal fun GroupBuilder.color(setting: Setting<ColorSource>, @StringRes title: Int, @StringRes summary: Int? = null, isVisible: Condition? = null) = custom(title, summary, isVisible) {
     val source by setting.asState()
-    LinkRow(text(title), Route.Color(setting.key), summary = summary?.let { text(it) }, value = source.label, end = { ColorDot(source) })
+    LinkRow(text(title), Route.Color(setting.key), summary = summary?.let { text(it) }, value = source.label, end = { ColorDot(source, isLikeMain = setting.defaultValue != ColorSource.Automatic) })
 }
 
 internal val ColorSource.label
@@ -109,9 +110,12 @@ internal val ColorSource.label
 
 private fun hexCode(color: Int) = "#%06X".format(color and 0xFFFFFF)
 
+/** @param isLikeMain is true for something that has the main color until the user chooses another one. */
 @Composable
-private fun ColorDot(source: ColorSource) {
-    val color = source.getColor(LocalContext.current, isThemeDark())
+private fun ColorDot(source: ColorSource, isLikeMain: Boolean) {
+    val isDark = isThemeDark()
+    val palette = rememberPalette()
+    val color = (if (isLikeMain) palette.blackOrWhiteFor(source, isDark) else null) ?: source.getColor(LocalContext.current, isDark)
     val modifier = Modifier.size(32.dp).clip(CircleShape).border(1.dp, MaterialTheme.colorScheme.outlineVariant, CircleShape)
     if (color == 0) {
         Icon(Icons.Rounded.AutoAwesome, null, modifier.padding(6.dp), MaterialTheme.colorScheme.onSurfaceVariant)
@@ -195,7 +199,7 @@ private fun DrawScope.drawPalette(palette: Palette) {
     drawArc(Color(palette[Family.PRIMARY, 300]), 180f, 180f, useCenter = true)
     drawArc(Color(palette[Family.SECONDARY, 200]), 90f, 90f, useCenter = true)
     drawArc(Color(palette[Family.TERTIARY, 300]), 0f, 90f, useCenter = true)
-    drawCircle(Color(palette[Family.PRIMARY, 600]), size.minDimension * 0.2f)
+    drawCircle(Color(palette.blackOrWhite(isWhite = false) ?: palette[Family.PRIMARY, 600]), size.minDimension * 0.2f)
 }
 
 // Ready-made colors

@@ -1240,7 +1240,7 @@
     <string name="theme_delete_question">Удалить \u00ab%1$s\u00bb?</string>
     <string name="theme_delete_description">Оформление главного экрана останется как есть.</string>
     <string name="theme_open">Открыть файл темы</string>
-    <string name="theme_open_description">От друга или с другого телефона. Имя заканчивается на \u00ablaunchertheme\u00bb.</string>
+    <string name="theme_open_description">От друга или с другого телефона. Имя заканчивается на \u00ablaunchertheme\u00bb. Можно также нажать на файл в файловом менеджере или поделиться им с лаунчером.</string>
     <string name="theme_open_error">Это не тема, или файл повреждён</string>
     <string name="theme_follows_phone">Менять вместе с телефоном</string>
     <string name="theme_follows_phone_description">Светлая, пока телефон в светлом режиме, и тёмная, пока он в тёмном</string>
@@ -1825,7 +1825,7 @@
     <string name="guide_look">Сделайте его своим</string>
     <string name="guide_themes">Новое оформление одним нажатием</string>
     <string name="guide_themes_summary">Готовые темы, случайные и тема из ваших обоев</string>
-    <string name="guide_themes_steps">Нажмите на тему, чтобы посмотреть её, затем \u00abИспользовать эту тему\u00bb. Приложения и виджеты останутся на своих местах.\n\u00abСлучайная тема\u00bb создаёт новую каждый раз, когда вы нажимаете \u00abПеремешать\u00bb.\n\u00abТема из моих обоев\u00bb подбирает цвета к вашему изображению.\nНажмите \u00abВернуть как было\u00bb, если прежнее оформление нравилось вам больше.</string>
+    <string name="guide_themes_steps">Нажмите на тему, чтобы посмотреть её, затем \u00abИспользовать эту тему\u00bb. Приложения и виджеты останутся на своих местах.\n\u00abСлучайная тема\u00bb создаёт новую каждый раз, когда вы нажимаете \u00abПеремешать\u00bb.\n\u00abТема из моих обоев\u00bb подбирает цвета к вашему изображению.\nНажмите \u00abВернуть как было\u00bb, если прежнее оформление нравилось вам больше.\nЧтобы открыть файл темы от друга, нажмите на него в файловом менеджере или поделитесь им с лаунчером. Тема появится в разделе \u00abМои темы\u00bb.</string>
     <string name="guide_pages">Добавляйте, перемещайте и скрывайте страницы</string>
     <string name="guide_pages_summary">Менеджер страниц показывает все страницы сразу</string>
     <string name="guide_pages_steps">Удерживайте пустое место на главном экране и нажмите \u00abМенеджер страниц\u00bb.\nУдерживайте страницу, чтобы переместить её. Под ней можно скрыть её, удалить или сделать страницей, которую открывает кнопка \u00abДомой\u00bb.\nЕсли нужно больше мест для иконок, выберите больше столбцов и рядов.</string>
@@ -1886,4 +1886,22 @@
     <string name="guide_slow">Лаунчер работает медленно или завис</string>
     <string name="guide_slow_summary">Узнайте, что требует больше всего ресурсов</string>
     <string name="guide_slow_steps">Проверка измеряет, насколько плавно всё работает, и подсказывает, что можно отключить.\nПосле зависания нажмите там \u00abПоделиться отчётом о проблеме\u00bb. Ваших приложений, папок и сообщений в нём нет.</string>
+    <string name="pick_folder">Выбрать папку</string>
+    <string name="pick_folder_empty">Папок пока нет. Перетащите одно приложение на другое на главном экране, чтобы создать папку.</string>
+    <string name="pick_widget_from_folder">Из этой папки</string>
+    <string name="pick_widget_search">Поиск приложений и виджетов</string>
+    <string name="drawer_hide_all_tab">Скрыть вкладку \u00abВсе\u00bb</string>
+    <string name="drawer_hide_all_tab_description">Приложения, которых нет ни в одной папке, попадут во вкладку \u00abДругое\u00bb в конце</string>
+    <string name="action_folder">Открыть папку</string>
+    <string name="action_folder_gone">Этой папки нет на этом главном экране</string>
+    <string name="action_folder_gone_drawer">Этой папки нет в меню приложений</string>
+    <string name="search_part_google_bar">Собственная панель поиска Google</string>
+    <string name="search_part_google_bar_description">Выглядит как виджет Google, с его кнопками для голоса и камеры</string>
+    <string name="folder_order">Порядок приложений</string>
+    <string name="folder_order_mine">Мой порядок</string>
+    <string name="folder_order_like_all">Как у всех папок</string>
+    <string name="folder_order_description">Для всех папок без собственного порядка. Новые приложения сами встают на своё место, а ваш порядок остаётся сохранённым.</string>
+    <string name="folder_order_drawer_description">Ваш порядок по-прежнему можно изменить ниже. Он используется с настройкой \u00abМой порядок\u00bb.</string>
+    <string name="icon_menu_symbols">Только символы в меню иконок</string>
+    <string name="icon_menu_symbols_description">Делает его меньше. Удерживайте символ, чтобы увидеть его название. У ярлыков приложения текст остаётся.</string>
 </resources>

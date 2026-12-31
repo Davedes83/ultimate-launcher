@@ -33,6 +33,7 @@ internal fun drawerPage(s: UltimateSettings, context: Context) = page(R.string.a
         slider(s.categoriesPerRow, R.string.categories_per_row, 2..4, summary = R.string.categories_per_row_description, isVisible = hasTiles)
         switch(s.newAppsTile, R.string.category_new_label, R.string.category_new_description, isVisible = hasTiles)
         switch(s.drawerTabs, R.string.drawer_tabs_label, R.string.drawer_tabs_description)
+        switch(s.hideAllTab, R.string.drawer_hide_all_tab, R.string.drawer_hide_all_tab_description) { s.drawerTabs.asState().value }
         switch(s.drawerAlphabetStrip, R.string.drawer_letters_label, R.string.drawer_letters_description)
     }
     group(R.string.search_bar_label) {

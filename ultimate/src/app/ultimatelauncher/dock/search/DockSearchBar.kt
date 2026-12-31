@@ -23,6 +23,7 @@ import com.android.launcher3.logging.StatsLogManager.LauncherEvent
 import com.android.launcher3.views.ActivityContext
 import com.android.launcher3.views.OptionsPopupView
 import kotlin.math.max
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
 
 /**
@@ -40,6 +41,10 @@ class DockSearchBar(context: Context, attrs: AttributeSet? = null) : ViewGroup(c
     private val gap = (GAP * resources.displayMetrics.density).toInt()
     private val build = Runnable { build() }
 
+    /** The button for Google Lens comes as soon as it's known that the phone has it. */
+    private var hadLens = false
+    private var watching: Job? = null
+
     init {
         build()
         listOf(
@@ -56,7 +61,19 @@ class DockSearchBar(context: Context, attrs: AttributeSet? = null) : ViewGroup(c
         s.firstSearchShare.onChange(this) { requestLayout() }
     }
 
+    override fun onAttachedToWindow() {
+        super.onAttachedToWindow()
+        val hasLens = GoogleSearch.getInstance(context).hasLens
+        watching = launcher?.lifecycleScope?.launch { hasLens.collect { if (it != hadLens) post(build) } }
+    }
+
+    override fun onDetachedFromWindow() {
+        super.onDetachedFromWindow()
+        watching?.cancel()
+    }
+
     private fun build() {
+        hadLens = GoogleSearch.getInstance(context).hasLens.value
         children.forEach { (it as? SearchAppPart)?.release() }
         removeAllViews()
         val look = SearchBarLook(context)
@@ -71,7 +88,7 @@ class DockSearchBar(context: Context, attrs: AttributeSet? = null) : ViewGroup(c
         val part = widget ?: SearchAppPart(context, target, look, hasName = isSplit && s.showSearchNames.value, open = { openFrom(it, target, isSplit) })
         part.setOnLongClickListener { showMenu(it) }
         addView(part)
-        if (launcher != null && target == SearchTarget.Known(SearchApp.GOOGLE)) postDelayed({ GoogleSearch.getInstance(context).prepare() }, PREPARE_DELAY)
+        if ((target as? SearchTarget.Known)?.app?.usesLens == true) launcher?.lifecycleScope?.launch { GoogleSearch.getInstance(context).prepare() }
     }
 
     private fun openFrom(view: View, target: SearchTarget, isSplit: Boolean) {
@@ -130,9 +147,6 @@ class DockSearchBar(context: Context, attrs: AttributeSet? = null) : ViewGroup(c
     private companion object {
         /** Between the two parts, in dp. */
         const val GAP = 12
-
-        /** The launcher has more important things to do when it starts. */
-        const val PREPARE_DELAY = 3000L
 
         /** Icons have an empty edge. */
         const val VISIBLE_ICON = 0.92f

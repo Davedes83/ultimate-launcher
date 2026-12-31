@@ -19,7 +19,7 @@ object FolderCover {
 
     /** The app that the folder looks like, or null if it looks like a folder. */
     @JvmStatic
-    fun findApp(icon: FolderIcon): WorkspaceItemInfo? = if (isOn(icon.mInfo) && icon.card == null && icon.outerFolder == null) icon.mInfo.getContents().firstOrNull() as? WorkspaceItemInfo else null
+    fun findApp(icon: FolderIcon): WorkspaceItemInfo? = if (isOn(icon.mInfo) && icon.card == null && icon.outerFolder == null) FolderSorting.sort(icon.context, icon.mInfo).firstOrNull() as? WorkspaceItemInfo else null
 
     /** Returns false if the folder has to open instead. */
     @JvmStatic

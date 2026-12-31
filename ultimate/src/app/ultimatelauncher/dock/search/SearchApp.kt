@@ -4,6 +4,7 @@ import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.net.Uri
+import android.view.View
 import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
 import app.ultimatelauncher.gestures.openSearch
@@ -98,9 +99,24 @@ enum class SearchApp(
         return intent.addFlags(FLAGS).takeIf { context.packageManager.resolveActivity(it, 0) != null }
     }
 
+    /** Their search bars have a button for Google Lens. */
+    val usesLens get() = this == GOOGLE || this == PIXEL_SEARCH
+
+    /** Whether the phone has Google Lens, as an app or as a part of the Google app. */
+    fun hasLens(context: Context) = usesLens && (findLensIntent(context) != null || GoogleSearch.getInstance(context).hasLens.value)
+
     /** Opens the camera of Google Lens. */
-    fun findLensIntent(context: Context): Intent? {
-        if (this != GOOGLE && this != PIXEL_SEARCH) return null
+    suspend fun openLens(launcher: HomeActivity, button: View) {
+        val intent = findLensIntent(launcher)
+        if (intent != null) {
+            launcher.startActivitySafely(button, intent, null)
+        } else if (!GoogleSearch.getInstance(launcher).openLens(launcher)) {
+            open(launcher, onWebsite = false)
+        }
+    }
+
+    /** For the separate app. Not all phones have it. */
+    private fun findLensIntent(context: Context): Intent? {
         val intent = Intent(Intent.ACTION_MAIN)
             .addCategory(Intent.CATEGORY_LAUNCHER)
             .setClassName("com.google.ar.lens", "com.google.vr.apps.ornament.app.lens.LensLauncherActivity")

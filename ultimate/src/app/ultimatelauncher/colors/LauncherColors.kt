@@ -53,14 +53,14 @@ object LauncherColors {
     // On the wallpaper
 
     @JvmStatic
-    fun onWallpaper(context: Context) = context.pick { palette[PRIMARY, if (hasDarkText) 900 else 100] }
+    fun onWallpaper(context: Context) = context.pick { palette.blackOrWhite(!hasDarkText) ?: palette[PRIMARY, if (hasDarkText) 900 else 100] }
 
     /** For text on something that has the color [onWallpaper]. */
     @JvmStatic
-    fun onWallpaperInverse(context: Context) = context.pick { palette[PRIMARY, if (hasDarkText) 100 else 900] }
+    fun onWallpaperInverse(context: Context) = context.pick { palette.blackOrWhite(hasDarkText) ?: palette[PRIMARY, if (hasDarkText) 100 else 900] }
 
     @JvmStatic
-    fun pageDots(context: Context) = context.pick { palette[PRIMARY, if (isDark) 500 else 600] }
+    fun pageDots(context: Context) = context.pick { palette.blackOrWhite(isDark) ?: palette[PRIMARY, if (isDark) 500 else 600] }
 
     /** Behind the icons of suggested apps. */
     @JvmStatic
@@ -69,7 +69,8 @@ object LauncherColors {
     /** The background and the symbol of an icon in the colors of the launcher. */
     @JvmStatic
     fun themedIcon(context: Context, isDark: Boolean): IntArray = Palettes.get(context).current.let {
-        if (isDark) intArrayOf(it[SECONDARY, 800], it[PRIMARY, 200]) else intArrayOf(it[PRIMARY, 100], it[PRIMARY, 700])
+        val symbol = it.blackOrWhite(isDark) ?: it[PRIMARY, if (isDark) 200 else 700]
+        intArrayOf(if (isDark) it[SECONDARY, 800] else it[PRIMARY, 100], symbol)
     }
 
     /**
@@ -79,16 +80,16 @@ object LauncherColors {
      */
     fun symbol(context: Context, isDark: Boolean): Int {
         val tone = if (Utilities.isDarkTheme(context.applicationContext)) (if (isDark) 900 else 300) else (if (isDark) 600 else 50)
-        return Palettes.get(context).current[PRIMARY, tone]
+        return Palettes.get(context).current.let { it.blackOrWhite(!isDark) ?: it[PRIMARY, tone] }
     }
 
     /** The same for a background of medium brightness, where the usual color can't be seen well. */
-    fun strongSymbol(context: Context, isDark: Boolean) = Palettes.get(context).current[PRIMARY, if (isDark) 900 else 50]
+    fun strongSymbol(context: Context, isDark: Boolean) = Palettes.get(context).current.let { it.blackOrWhite(!isDark) ?: it[PRIMARY, if (isDark) 900 else 50] }
 
     /** Sets the colors of a notification dot and of the number on it. The user can choose both. */
     @JvmStatic
     fun setDotColors(context: Context, dot: DotRenderer.DrawParams) = with(UltimateSettings.get(context)) {
-        dot.dotColor = notificationDotColor.value.getColor(context).takeIf { it != 0 } ?: context.pick { palette[PRIMARY, if (isDark) 200 else 600] }
+        dot.dotColor = notificationDotColor.value.getColor(context).takeIf { it != 0 } ?: button(context)
         dot.counterColor = notificationDotTextColor.value.getColor(context).takeIf { it != 0 } ?: readableOn(dot.dotColor)
     }
 
@@ -103,11 +104,11 @@ object LauncherColors {
     @JvmStatic
     fun accent(context: Context) = accent(ColorLook.of(context))
 
-    fun accent(look: ColorLook) = look.pick { palette[PRIMARY, if (isDark) 100 else 600] }
+    fun accent(look: ColorLook) = look.pick { palette.blackOrWhite(isDark) ?: palette[PRIMARY, if (isDark) 100 else 600] }
 
     /** Buttons and everything that's selected. */
     @JvmStatic
-    fun button(context: Context) = context.pick { palette[PRIMARY, if (isDark) 200 else 600] }
+    fun button(context: Context) = context.pick { palette.blackOrWhite(isDark) ?: palette[PRIMARY, if (isDark) 200 else 600] }
 
     @JvmStatic
     fun text(context: Context) = context.pick { palette[NEUTRAL, if (isDark) 50 else 900] }
@@ -187,7 +188,8 @@ object LauncherColors {
     /** The selected tab. The user can choose its color. */
     @JvmStatic
     fun selectedTab(context: Context) = context.pick {
-        UltimateSettings.get(context).workProfileTabBackgroundColor.value.getColor(context, isDark).takeIf { it != 0 } ?: palette[PRIMARY, if (isDark) 200 else 600]
+        val source = UltimateSettings.get(context).workProfileTabBackgroundColor.value
+        palette.blackOrWhiteFor(source, isDark) ?: source.getColor(context, isDark).takeIf { it != 0 } ?: button(context)
     }
 
     /** The other tab has the color [unselected]. */
@@ -225,6 +227,7 @@ object LauncherColors {
      * @param isOnDark whether the search bar is dark. Glass can be, no matter which theme the launcher has.
      */
     fun searchSymbols(context: Context, isOnDark: Boolean): List<Int> = with(Palettes.get(context).current) {
+        blackOrWhite(isOnDark)?.let { color -> return List(4) { color } }
         if (isOnDark) {
             listOf(this[TERTIARY, 100], this[PRIMARY, 300], this[SECONDARY, 10], this[PRIMARY, 200])
         } else {

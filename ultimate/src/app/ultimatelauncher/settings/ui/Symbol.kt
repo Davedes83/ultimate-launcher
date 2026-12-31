@@ -18,9 +18,10 @@ class Symbol(val icon: ImageVector, val hue: Float) {
         val palette = rememberPalette()
         val isDark = isThemeDark()
         return remember(palette, isDark, hue) {
+            palette.blackOrWhite(isDark)?.let { return@remember Color(it) to Color(it) }
             val isGray = Cam.fromInt(palette[Family.PRIMARY, 500]).chroma < GRAY
             val chroma = if (isGray) 0f else CHROMA
-            // White is readable on both
+            // White is readable on both. Only a badge that is white itself needs black, see Badge
             Color(Cam.getInt(hue, chroma, if (isDark) 52f else 56f)) to Color(Cam.getInt((hue + 22) % 360, chroma, if (isDark) 38f else 42f))
         }
     }

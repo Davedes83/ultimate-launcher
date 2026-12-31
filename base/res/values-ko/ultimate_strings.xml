@@ -1204,7 +1204,7 @@
     <string name="theme_delete_question">\u201c%1$s\u201d을(를) 삭제할까요?</string>
     <string name="theme_delete_description">홈 화면의 디자인은 그대로 유지됩니다.</string>
     <string name="theme_open">테마 파일 열기</string>
-    <string name="theme_open_description">친구나 다른 휴대전화에서 받은 파일입니다. 파일 이름이 \u201claunchertheme\u201d로 끝납니다.</string>
+    <string name="theme_open_description">친구나 다른 휴대전화에서 받은 파일입니다. 파일 이름이 \u201claunchertheme\u201d로 끝납니다. 파일 관리자에서 파일을 탭하거나 런처에 공유할 수도 있습니다.</string>
     <string name="theme_open_error">테마가 아니거나 파일이 손상되었습니다</string>
     <string name="theme_follows_phone">휴대전화에 맞춰 변경</string>
     <string name="theme_follows_phone_description">휴대전화가 라이트이면 라이트로, 다크이면 다크로 바뀝니다</string>
@@ -1789,7 +1789,7 @@
     <string name="guide_look">나만의 스타일로</string>
     <string name="guide_themes">한 번 탭하여 새로운 디자인으로</string>
     <string name="guide_themes_summary">기본 제공 테마, 랜덤 테마, 내 배경화면으로 만든 테마</string>
-    <string name="guide_themes_steps">테마를 탭하여 살펴본 다음 \u201c이 테마 사용\u201d을 탭하세요. 앱과 위젯은 제자리에 있습니다.\n\u201c랜덤 테마\u201d는 \u201c섞기\u201d를 탭할 때마다 새로운 테마를 만듭니다.\n\u201c내 배경화면으로 만드는 테마\u201d는 내 사진과 어울리는 색상을 찾습니다.\n이전 디자인이 더 좋았다면 \u201c되돌리기\u201d를 탭하세요.</string>
+    <string name="guide_themes_steps">테마를 탭하여 살펴본 다음 \u201c이 테마 사용\u201d을 탭하세요. 앱과 위젯은 제자리에 있습니다.\n\u201c랜덤 테마\u201d는 \u201c섞기\u201d를 탭할 때마다 새로운 테마를 만듭니다.\n\u201c내 배경화면으로 만드는 테마\u201d는 내 사진과 어울리는 색상을 찾습니다.\n이전 디자인이 더 좋았다면 \u201c되돌리기\u201d를 탭하세요.\n친구에게 받은 테마 파일을 열려면 파일 관리자에서 탭하거나 런처에 공유하세요. \u201c내 테마\u201d에 추가됩니다.</string>
     <string name="guide_pages">페이지 추가, 이동, 숨기기</string>
     <string name="guide_pages_summary">페이지 관리에 모든 페이지가 한 번에 표시됩니다</string>
     <string name="guide_pages_steps">홈 화면의 빈 곳을 길게 누르고 \u201c페이지 관리\u201d를 탭하세요.\n페이지를 길게 눌러 옮기세요. 페이지 아래에서 숨기거나, 삭제하거나, 홈 버튼으로 여는 페이지로 설정할 수 있습니다.\n아이콘 자리가 더 필요하면 열과 행의 수를 늘리세요.</string>
@@ -1850,4 +1850,22 @@
     <string name="guide_slow">런처가 느리거나 멈춘 경우</string>
     <string name="guide_slow_summary">부담이 가장 큰 기능을 확인하세요</string>
     <string name="guide_slow_steps">진단에서 얼마나 부드럽게 작동하는지 측정하고 끌 수 있는 기능을 알려 줍니다.\n런처가 멈춘 후에는 진단에서 \u201c문제 보고서 공유\u201d를 탭하세요. 앱, 폴더, 메시지는 포함되지 않습니다.</string>
+    <string name="pick_folder">폴더 선택</string>
+    <string name="pick_folder_empty">아직 폴더가 없습니다. 홈 화면에서 앱을 다른 앱 위로 드래그하여 폴더를 만드세요.</string>
+    <string name="pick_widget_from_folder">이 폴더의 위젯</string>
+    <string name="pick_widget_search">앱 및 위젯 검색</string>
+    <string name="drawer_hide_all_tab">\u201c전체\u201d 탭 숨기기</string>
+    <string name="drawer_hide_all_tab_description">폴더에 없는 앱은 맨 끝의 \u201c기타\u201d 탭에 표시됩니다</string>
+    <string name="action_folder">폴더 열기</string>
+    <string name="action_folder_gone">이 폴더는 현재 홈 화면에 없습니다</string>
+    <string name="action_folder_gone_drawer">이 폴더는 앱 서랍에 없습니다</string>
+    <string name="search_part_google_bar">Google 자체 검색 표시줄</string>
+    <string name="search_part_google_bar_description">Google 위젯과 같은 모양이며 음성 및 카메라 버튼이 있습니다</string>
+    <string name="folder_order">앱 순서</string>
+    <string name="folder_order_mine">내 순서</string>
+    <string name="folder_order_like_all">모든 폴더와 동일</string>
+    <string name="folder_order_description">별도의 순서가 없는 모든 폴더에 적용됩니다. 새 앱은 자동으로 제자리에 들어가며, 직접 정한 순서는 그대로 저장되어 있습니다.</string>
+    <string name="folder_order_drawer_description">직접 정한 순서는 아래에서 계속 변경할 수 있습니다. 이 순서는 \u201c내 순서\u201d에서 사용됩니다.</string>
+    <string name="icon_menu_symbols">아이콘 메뉴에 기호만 표시</string>
+    <string name="icon_menu_symbols_description">메뉴가 더 작아집니다. 기호를 길게 누르면 이름이 표시됩니다. 앱의 바로가기에는 글자가 그대로 표시됩니다.</string>
 </resources>

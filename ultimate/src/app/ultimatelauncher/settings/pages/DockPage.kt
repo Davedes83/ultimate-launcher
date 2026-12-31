@@ -1,6 +1,8 @@
 package app.ultimatelauncher.settings.pages
 
+import android.content.res.Configuration
 import androidx.compose.runtime.getValue
+import androidx.compose.ui.platform.LocalConfiguration
 import app.ultimatelauncher.dock.DockStyle
 import app.ultimatelauncher.dock.DockStylePreference
 import app.ultimatelauncher.search.SearchRoute
@@ -15,7 +17,7 @@ import com.android.launcher3.R
 
 internal fun dockPage(s: UltimateSettings) = page(R.string.dock_label) {
     mainSwitch(s.isHotseatEnabled, R.string.show_hotseat_title, R.string.show_hotseat_description)
-    content { DockPreview() }
+    preview(isVisible = { LocalConfiguration.current.orientation == Configuration.ORIENTATION_PORTRAIT }) { DockPreview() }
     group(R.string.style) {
         val isSame: Condition = { s.sameLook.asState().value }
         val hasBackground: Condition = { s.hotseatBG.asState().value }

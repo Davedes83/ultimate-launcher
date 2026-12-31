@@ -161,7 +161,9 @@ private fun SmallPhone(modifier: Modifier = Modifier) {
     val hasPanel = s.sideDock.asState().value
     val icons = listOf(colors.primaryContainer, colors.tertiaryContainer, colors.secondaryContainer)
     Box(modifier.border(3.dp, colors.onSurface.copy(alpha = 0.75f), shape).padding(3.dp).clip(RoundedCornerShape(15.dp))) {
-        Box(Modifier.fillMaxSize().background(Brush.linearGradient(listOf(colors.primary, colors.tertiary))))
+        // What's on it is white, so the wallpaper can't be white too. It would be with black and white in dark mode
+        val wallpaper = listOf(colors.primary, colors.tertiary).map { if (it == Color.White) colors.outline else it }
+        Box(Modifier.fillMaxSize().background(Brush.linearGradient(wallpaper)))
         Image(rememberDrawablePainter(rememberWallpaper()), null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
         Canvas(Modifier.fillMaxSize()) {
             // At a glance

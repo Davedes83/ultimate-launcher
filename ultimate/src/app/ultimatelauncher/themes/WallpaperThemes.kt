@@ -3,6 +3,7 @@ package app.ultimatelauncher.themes
 import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
+import android.graphics.Color
 import android.net.Uri
 import android.util.Log
 import androidx.annotation.WorkerThread
@@ -51,8 +52,10 @@ object WallpaperThemes {
             val color = colors[number % colors.size]
             val hue = Cam.fromInt(color).hue
             val recipe = RandomTheme.mix(setup, traits.mood, findGlass(traits.detail), traits.canHaveSymbols, color, hue, s.weatherPlace.value != null)
+            val isBlackAndWhite = isGray && number % 2 == 0
             recipe.copy(
-                style = if (isGray && number % 2 == 0) PaletteStyle.BLACK_AND_WHITE else STYLES.random(),
+                style = if (isBlackAndWhite) PaletteStyle.BLACK_AND_WHITE else STYLES.random(),
+                setup = if (isBlackAndWhite) recipe.setup?.copy(lineColor = Color.BLACK, lineColorAtNight = Color.WHITE) else recipe.setup,
                 art = s.themeWallpapers.value,
                 // Most of them show the colors of the wallpaper in the icons too
                 icons = if (recipe.icons == IconColors.OWN && number % 3 != 2) IconColors.THEMED else recipe.icons,

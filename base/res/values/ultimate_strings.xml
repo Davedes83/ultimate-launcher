@@ -62,7 +62,11 @@
     <!-- Widget popups -->
     <string name="action_widget">Show a widget</string>
     <string name="action_widget_named">Show widget: %1$s</string>
+    <string name="pick_folder">Choose a folder</string>
+    <string name="pick_folder_empty">There are no folders yet. Drag one app onto another on the home screen to make one.</string>
     <string name="pick_widget">Choose a widget</string>
+    <string name="pick_widget_from_folder">From this folder</string>
+    <string name="pick_widget_search">Search apps and widgets</string>
     <string name="widget_size_in_cells">%1$d \u00d7 %2$d</string>
     <string name="show_widget_not_found">This widget isn\u2019t available any more</string>
 
@@ -133,6 +137,8 @@
     <string name="drawer_tabs_label">Show folders as tabs</string>
     <string name="drawer_tabs_description">Drawer folders or categories become tabs at the bottom. Swipe sideways to change tabs.</string>
     <string name="drawer_tab_all">All</string>
+    <string name="drawer_hide_all_tab">Hide the tab \u201cAll\u201d</string>
+    <string name="drawer_hide_all_tab_description">Apps that are in no folder get the tab \u201cOther\u201d at the end</string>
     <string name="drawer_letters_label">Letters at the edge</string>
     <string name="drawer_letters_description">Slide your thumb over the letters to jump through the apps. Works when apps are sorted by name.</string>
     <string name="drawer_folders_by_category">Sort apps into folders</string>
@@ -745,6 +751,9 @@
     <string name="action_group_apps">Apps</string>
     <string name="action_group_phone">Phone</string>
     <string name="action_group_sound">Sound and music</string>
+    <string name="action_folder">Open a folder</string>
+    <string name="action_folder_gone">This folder isn\u2019t on this home screen</string>
+    <string name="action_folder_gone_drawer">This folder isn\u2019t in the app drawer</string>
     <string name="action_shortcut">Open something in an app</string>
     <string name="action_shortcut_description">For example a new chat or a new note</string>
     <string name="action_shortcut_named">%1$s: %2$s</string>
@@ -939,6 +948,8 @@
     <string name="search_part_swap">Swap left and right</string>
     <string name="search_part_names">Show names</string>
     <string name="search_part_searches">Searches</string>
+    <string name="search_part_google_bar">Google\u2019s own search bar</string>
+    <string name="search_part_google_bar_description">Looks like Google\u2019s widget, with its buttons for your voice and the camera</string>
     <string name="search_part_apps">Apps</string>
     <string name="search_part_websites">Websites</string>
     <string name="search_part_website_description">Opens in your browser</string>
@@ -1220,7 +1231,7 @@
     <string name="theme_delete_question">Delete \u201c%1$s\u201d?</string>
     <string name="theme_delete_description">The look of your home screen stays as it is.</string>
     <string name="theme_open">Open a theme file</string>
-    <string name="theme_open_description">From a friend or another phone. The name ends with \u201claunchertheme\u201d.</string>
+    <string name="theme_open_description">From a friend or another phone. The name ends with \u201claunchertheme\u201d. You can also tap the file in a file manager, or share it to the launcher.</string>
     <string name="theme_open_error">This isn\u2019t a theme, or the file is broken</string>
     <string name="theme_follows_phone">Change with your phone</string>
     <string name="theme_follows_phone_description">Light while your phone is light, and dark while it\u2019s dark</string>
@@ -1317,6 +1328,11 @@
     <string name="widgets_background">Background</string>
     <string name="widgets_shape">Shape and size</string>
     <string name="folder_background">Background</string>
+    <string name="folder_order">Order of the apps</string>
+    <string name="folder_order_mine">My order</string>
+    <string name="folder_order_like_all">Like all folders</string>
+    <string name="folder_order_description">For all folders without an order of their own. New apps go to their place by themselves, and your own order stays saved.</string>
+    <string name="folder_order_drawer_description">You can still change your own order below. It\u2019s used with \u201cMy order\u201d.</string>
     <string name="folders_in_folders">Folders inside folders</string>
     <string name="folders_in_folders_allow">Allow folders inside folders</string>
     <string name="folders_in_folders_description">Drag a folder onto another one and hold it there for a moment, or hold a folder and tap \u201cMove into a folder\u201d. If you turn this off, the ones you have stay.</string>
@@ -1341,6 +1357,8 @@
     <string name="menu_style_one">One card</string>
     <string name="menu_style_compact">Compact list</string>
     <string name="menu_style_tiles">Tiles</string>
+    <string name="icon_menu_symbols">Only symbols in the menu of icons</string>
+    <string name="icon_menu_symbols_description">Makes it smaller. Hold a symbol to see its name. The shortcuts of the app keep their text.</string>
     <string name="menu_color">Color of the menus</string>
     <string name="menu_color_description">Behind the rows of the menus</string>
     <string name="menu_own_transparency">Adjust the transparency</string>
@@ -1812,7 +1830,7 @@
     <string name="guide_look">Make it yours</string>
     <string name="guide_themes">A new look with one tap</string>
     <string name="guide_themes_summary">Ready-made themes, random ones, and one from your own wallpaper</string>
-    <string name="guide_themes_steps">Tap a theme to see it, then tap \u201cUse this theme\u201d. Your apps and widgets stay where they are.\n\u201cRandom theme\u201d mixes a new one each time you tap \u201cShuffle\u201d.\n\u201cTheme from my wallpaper\u201d finds colors that go with your own picture.\nTap \u201cGo back\u201d if you liked your look from before better.</string>
+    <string name="guide_themes_steps">Tap a theme to see it, then tap \u201cUse this theme\u201d. Your apps and widgets stay where they are.\n\u201cRandom theme\u201d mixes a new one each time you tap \u201cShuffle\u201d.\n\u201cTheme from my wallpaper\u201d finds colors that go with your own picture.\nTap \u201cGo back\u201d if you liked your look from before better.\nTo open a theme file from a friend, tap it in a file manager or share it to the launcher. It goes to \u201cMy themes\u201d.</string>
     <string name="guide_pages">Add, move and hide pages</string>
     <string name="guide_pages_summary">The page manager shows all pages at once</string>
     <string name="guide_pages_steps">Hold an empty place on the home screen and tap \u201cPage manager\u201d.\nHold a page to move it. Below it you can hide it, delete it or make it the page that the home button opens.\nIf you need more places for icons, choose more columns and rows.</string>

@@ -81,6 +81,7 @@ import app.ultimatelauncher.settings.pages.PackIconsPage
 import app.ultimatelauncher.settings.pages.PageScreen
 import app.ultimatelauncher.settings.pages.Pages
 import app.ultimatelauncher.settings.pages.PickAppScreen
+import app.ultimatelauncher.settings.pages.PickFolderPage
 import app.ultimatelauncher.settings.pages.PickShortcutPage
 import app.ultimatelauncher.settings.pages.PickWidgetPage
 import app.ultimatelauncher.settings.pages.QuickSetupPage
@@ -134,7 +135,7 @@ fun SettingsScreens(start: Route, @StringRes setting: Int? = null) {
 private val Route.isAlone
     get() = when (this) {
         Route.Welcome -> true
-        is Route.PickApp, is Route.PickAppForPair, is Route.PickShortcut, is Route.PickWidget, is Route.ChooseIcon, is Route.PackIcons -> true
+        is Route.PickApp, is Route.PickAppForPair, is Route.PickShortcut, is Route.PickFolder, is Route.PickWidget, is Route.ChooseIcon, is Route.PackIcons -> true
         else -> false
     }
 
@@ -301,7 +302,8 @@ private fun NavGraphBuilder.choiceScreens() {
     screen<Route.PickApp> { PickAppScreen(R.string.pick_app) }
     screen<Route.PickAppForPair> { PickAppScreen(R.string.app_pair_pick) }
     screen<Route.PickShortcut> { PickShortcutPage() }
-    screen<Route.PickWidget> { PickWidgetPage(it.first) }
+    screen<Route.PickFolder> { PickFolderPage() }
+    screen<Route.PickWidget> { PickWidgetPage(it.first?.split(',').orEmpty().toSet(), it.isFolder) }
     screen<Route.ChooseIcon> { ChooseIconPage(ComponentKey.fromString(it.app)!!) }
     screen<Route.PackIcons> { PackIconsPage(ComponentKey.fromString(it.app)!!, it.pack) }
 }

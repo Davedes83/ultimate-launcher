@@ -236,9 +236,12 @@ sealed interface Route {
     @Serializable
     data object PickShortcut : Route
 
-    /** The widgets of the app [first] come first. */
     @Serializable
-    data class PickWidget(val first: String? = null) : Route
+    data object PickFolder : Route
+
+    /** The widgets of the packages in [first], with commas between them, come first. They can be the ones of a folder. */
+    @Serializable
+    data class PickWidget(val first: String? = null, val isFolder: Boolean = false) : Route
 
     /** The [app] is a [com.android.launcher3.util.ComponentKey]. */
     @Serializable

@@ -5,6 +5,7 @@ import android.content.pm.LauncherApps
 import android.os.Process
 import android.util.Log
 import app.ultimatelauncher.data.LauncherDatabase
+import app.ultimatelauncher.settings.UltimateSettings
 import com.android.launcher3.dagger.ApplicationContext
 import com.android.launcher3.dagger.LauncherAppComponent
 import com.android.launcher3.dagger.LauncherAppSingleton
@@ -65,7 +66,10 @@ class DrawerFolders @Inject constructor(@ApplicationContext private val context:
         if (folder.id != ItemInfo.NO_ID && title != null && all.value?.any { it.id == folder.id && it.title != title } == true) rename(folder.id, title)
     }
 
-    fun delete(id: Int) = change { dao.delete(id) }
+    fun delete(id: Int) {
+        UltimateSettings.get(context).drawerFolderOrders[id] = null
+        change { dao.delete(id) }
+    }
 
     fun setApps(id: Int, apps: List<String>) = change { dao.setApps(mapOf(id to apps)) }
 

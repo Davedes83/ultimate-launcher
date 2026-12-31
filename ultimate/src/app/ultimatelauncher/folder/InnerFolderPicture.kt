@@ -16,7 +16,7 @@ import com.android.launcher3.model.data.FolderInfo
 
 /** A tiny folder on the icon of the folder around it. */
 class InnerFolderPicture(icon: FolderIcon, folder: FolderInfo) : Drawable() {
-    private val apps = folder.getContents().take(4).mapNotNull { app ->
+    private val apps = FolderSorting.sort(icon.context, folder).take(4).mapNotNull { app ->
         PreviewItemDrawingParams(0f, 0f, 0f).also { icon.previewItemManager.setDrawable(it, app) }.drawable
     }
     private val isRtl = Utilities.isRtl(icon.resources)

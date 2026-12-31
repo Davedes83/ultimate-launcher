@@ -60,7 +60,7 @@ class FolderArt(private val icon: FolderIcon) {
     private fun createEntries(): List<Entry> {
         others = emptyList()
         othersSlot = null
-        val items = icon.mInfo.getContents()
+        val items = FolderSorting.sort(icon.context, icon.mInfo)
         if (items.isEmpty()) return emptyList()
         if (!isBig) {
             return style.getSlots(items.size).zip(items) { slot, item -> Entry(item, load(item), slot, true) }

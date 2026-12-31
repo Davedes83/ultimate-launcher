@@ -1216,7 +1216,7 @@
     <string name="theme_delete_question">Vil du slette \u00ab%1$s\u00bb?</string>
     <string name="theme_delete_description">Utseendet på startskjermen din blir som det er.</string>
     <string name="theme_open">Åpne temafil</string>
-    <string name="theme_open_description">Fra en venn eller en annen telefon. Navnet på filen slutter på \u00ablaunchertheme\u00bb.</string>
+    <string name="theme_open_description">Fra en venn eller en annen telefon. Navnet på filen slutter på \u00ablaunchertheme\u00bb. Du kan også trykke på filen i en filbehandler eller dele den med launcheren.</string>
     <string name="theme_open_error">Dette er ikke et tema, eller filen er ødelagt</string>
     <string name="theme_follows_phone">Endre sammen med telefonen</string>
     <string name="theme_follows_phone_description">Lyst når telefonen er lys, mørkt når den er mørk</string>
@@ -1801,7 +1801,7 @@
     <string name="guide_look">Gjør den til din</string>
     <string name="guide_themes">Et nytt utseende med ett trykk</string>
     <string name="guide_themes_summary">Ferdige temaer, tilfeldige temaer og ett fra din egen bakgrunn</string>
-    <string name="guide_themes_steps">Trykk på et tema for å se det, og trykk deretter på \u00abBruk dette temaet\u00bb. Appene og modulene dine blir der de er.\n\u00abTilfeldig tema\u00bb blander et nytt hver gang du trykker på \u00abBland\u00bb.\n\u00abTema fra bakgrunnen min\u00bb finner farger som passer til ditt eget bilde.\nTrykk på \u00abGå tilbake\u00bb hvis du likte utseendet fra før bedre.</string>
+    <string name="guide_themes_steps">Trykk på et tema for å se det, og trykk deretter på \u00abBruk dette temaet\u00bb. Appene og modulene dine blir der de er.\n\u00abTilfeldig tema\u00bb blander et nytt hver gang du trykker på \u00abBland\u00bb.\n\u00abTema fra bakgrunnen min\u00bb finner farger som passer til ditt eget bilde.\nTrykk på \u00abGå tilbake\u00bb hvis du likte utseendet fra før bedre.\nFor å åpne en temafil fra en venn trykker du på den i en filbehandler eller deler den med launcheren. Den havner under \u00abMine temaer\u00bb.</string>
     <string name="guide_pages">Legg til, flytt og skjul sider</string>
     <string name="guide_pages_summary">Sidebehandling viser alle sidene på én gang</string>
     <string name="guide_pages_steps">Hold inne et tomt sted på startskjermen og trykk på \u00abSidebehandling\u00bb.\nHold inne en side for å flytte den. Under den kan du skjule den, slette den eller gjøre den til siden som hjemknappen åpner.\nHvis du trenger flere plasser til ikoner, kan du velge flere kolonner og rader.</string>
@@ -1862,4 +1862,22 @@
     <string name="guide_slow">Launcheren er treg eller har hengt seg</string>
     <string name="guide_slow_summary">Se hva som koster mest</string>
     <string name="guide_slow_steps">Statussjekken måler hvor jevnt alt går, og viser hva du kan slå av.\nEtter at noe har hengt seg, trykker du på \u00abDel problemrapport\u00bb der. Appene, mappene og meldingene dine er ikke med.</string>
+    <string name="pick_folder">Velg en mappe</string>
+    <string name="pick_folder_empty">Det er ingen mapper ennå. Dra en app over på en annen på startskjermen for å lage en.</string>
+    <string name="pick_widget_from_folder">Fra denne mappen</string>
+    <string name="pick_widget_search">Søk i apper og moduler</string>
+    <string name="drawer_hide_all_tab">Skjul fanen \u00abAlle\u00bb</string>
+    <string name="drawer_hide_all_tab_description">Apper som ikke er i noen mappe, får fanen \u00abAnnet\u00bb til slutt</string>
+    <string name="action_folder">Åpne en mappe</string>
+    <string name="action_folder_gone">Denne mappen er ikke på denne startskjermen</string>
+    <string name="action_folder_gone_drawer">Denne mappen er ikke i appskuffen</string>
+    <string name="search_part_google_bar">Googles eget søkefelt</string>
+    <string name="search_part_google_bar_description">Ser ut som modulen fra Google, med knappene for stemmen din og kameraet</string>
+    <string name="folder_order">Rekkefølgen på appene</string>
+    <string name="folder_order_mine">Min rekkefølge</string>
+    <string name="folder_order_like_all">Som alle mapper</string>
+    <string name="folder_order_description">For alle mapper uten egen rekkefølge. Nye apper finner plassen sin selv, og din egen rekkefølge forblir lagret.</string>
+    <string name="folder_order_drawer_description">Du kan fortsatt endre din egen rekkefølge nedenfor. Den brukes med \u00abMin rekkefølge\u00bb.</string>
+    <string name="icon_menu_symbols">Bare symboler i menyen for ikoner</string>
+    <string name="icon_menu_symbols_description">Gjør den mindre. Hold inne et symbol for å se navnet. Snarveiene til appen beholder teksten.</string>
 </resources>

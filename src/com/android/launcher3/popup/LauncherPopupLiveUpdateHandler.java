@@ -62,7 +62,9 @@ public class LauncherPopupLiveUpdateHandler extends PopupLiveUpdateHandler<Launc
                 if (mPopupContainerWithArrow.getWidgetContainer() == null) {
                     mPopupContainerWithArrow.setWidgetContainer(
                             mPopupContainerWithArrow.inflateAndAdd(
-                                    R.layout.widget_shortcut_container,
+                                    IconMenu.hasOnlySymbols(mContext)
+                                            ? R.layout.menu_symbols
+                                            : R.layout.widget_shortcut_container,
                                     mPopupContainerWithArrow));
                 }
                 mPopupContainerWithArrow.initializeWidgetShortcut(

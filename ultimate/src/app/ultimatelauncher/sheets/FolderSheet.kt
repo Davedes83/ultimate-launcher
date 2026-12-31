@@ -20,10 +20,13 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.unit.dp
 import app.ultimatelauncher.bigitems.BigItemSheet
 import app.ultimatelauncher.folder.FolderCover
+import app.ultimatelauncher.folder.FolderOrder
+import app.ultimatelauncher.folder.FolderSorting
 import app.ultimatelauncher.gestures.IconSwipe
 import app.ultimatelauncher.settings.pages.IconSwipeRows
 import app.ultimatelauncher.settings.pages.pickWidget
 import app.ultimatelauncher.settings.ui.CardGroup
+import app.ultimatelauncher.settings.ui.ChoiceRow
 import app.ultimatelauncher.settings.ui.SettingRow
 import app.ultimatelauncher.settings.ui.SwitchRow
 import app.ultimatelauncher.settings.ui.text
@@ -45,6 +48,7 @@ object FolderSheet {
         val oldName = folder.title?.toString().orEmpty()
         var name by remember { mutableStateOf(oldName) }
         var hasCover by remember { mutableStateOf(FolderCover.isOn(folder) && icon.outerFolder == null) }
+        var order by remember { mutableStateOf(FolderOrder.of(folder)) }
         val lastName by rememberUpdatedState(name)
         DisposableEffect(Unit) {
             onDispose {
@@ -54,7 +58,7 @@ object FolderSheet {
                 icon.folder?.reapplyItemInfo()
             }
         }
-        val picture = remember(hasCover) { loadPicture(launcher, folder, hasCover) }
+        val picture = remember(hasCover, order) { loadPicture(launcher, folder, hasCover) }
         SheetBody(name.ifBlank { text(R.string.unnamed_folder) }, picture = { SheetPicture(picture) }) {
             Column(verticalArrangement = Arrangement.spacedBy(16.dp)) {
                 if (BigItemSheet.isAvailableFor(folder, icon)) {
@@ -73,7 +77,17 @@ object FolderSheet {
                         },
                         summary = text(R.string.folder_cover_description),
                     )
-                    WidgetRow(launcher, folder.id)
+                    ChoiceRow(
+                        title = text(R.string.folder_order),
+                        value = order,
+                        options = FolderOrder.optionsForOne,
+                        onChoose = {
+                            order = it
+                            FolderOrder.set(folder, it, launcher.modelWriter)
+                            FolderSorting.update(icon)
+                        },
+                    )
+                    WidgetRow(launcher, folder)
                 }
                 if (icon.outerFolder == null) IconSwipeRows(IconSwipe.getFolderItem(folder.id), opensFolder = hasCover)
             }
@@ -81,7 +95,7 @@ object FolderSheet {
     }
 
     private fun loadPicture(launcher: Launcher, folder: FolderInfo, hasCover: Boolean): Drawable? {
-        if (hasCover) return (folder.getContents().firstOrNull() as? WorkspaceItemInfo)?.newIcon(launcher)
+        if (hasCover) return (FolderSorting.sort(launcher, folder).firstOrNull() as? WorkspaceItemInfo)?.newIcon(launcher)
         val size = launcher.deviceProfile.folderIconSizePx
         val picture = Utilities.loadFullDrawableWithoutTheme(launcher, folder, size, size, arrayOfNulls(1))
         // It would be cut to the shape of icons
@@ -91,7 +105,8 @@ object FolderSheet {
 
 /** The widget that is shown with the open folder. */
 @Composable
-private fun WidgetRow(launcher: Launcher, folder: Int) {
+private fun WidgetRow(launcher: Launcher, info: FolderInfo) {
+    val folder = info.id
     val scope = rememberCoroutineScope()
     val widgets = remember { PopupWidgets.getInstance(launcher) }
     var widget by remember { mutableStateOf(FolderWidgetView.getWidget(launcher, folder)) }
@@ -99,7 +114,7 @@ private fun WidgetRow(launcher: Launcher, folder: Int) {
 
     fun choose() {
         scope.launch {
-            val chosen = pickWidget(launcher)?.widget ?: return@launch
+            val chosen = pickWidget(launcher, info.getAppContents().mapNotNull { it.targetPackage }.distinct(), isFolder = true)?.widget ?: return@launch
             if (widgets.getWidgetId(chosen) == null) {
                 val info = widgets.host.findProvider(chosen) ?: return@launch
                 widgets.addWidget(launcher, chosen, info) ?: return@launch

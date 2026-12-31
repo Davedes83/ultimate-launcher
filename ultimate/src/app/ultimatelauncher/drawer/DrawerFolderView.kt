@@ -4,6 +4,7 @@ import android.annotation.SuppressLint
 import android.content.Context
 import android.graphics.Rect
 import android.widget.FrameLayout
+import app.ultimatelauncher.folder.open
 import com.android.launcher3.folder.FolderIcon
 import com.android.launcher3.views.ActivityContext
 import kotlin.math.roundToInt
@@ -31,6 +32,10 @@ class DrawerFolderView<T>(private val activity: T, private val onHold: OnLongCli
             it.setOnLongClickListener(onHold)
             addView(it)
         }
+    }
+
+    fun open() {
+        icon?.open()
     }
 
     fun updateDots() {

@@ -251,7 +251,10 @@ class ThemePainter private constructor(private val context: Context, theme: Them
     }
 
     /** The color of the theme that one can see next to texts in this [color]. */
-    private fun accentNextTo(@ColorInt color: Int) = palette[Family.PRIMARY, if (GlassLook.getBrightness(color) > 0.5f) 200 else 600]
+    private fun accentNextTo(@ColorInt color: Int): Int {
+        val isBright = GlassLook.getBrightness(color) > 0.5f
+        return palette.blackOrWhite(isBright) ?: palette[Family.PRIMARY, if (isBright) 200 else 600]
+    }
 
     private fun drawMusic() {
         val color = drawWidget(20f, WIDTH - 20f)
@@ -394,7 +397,7 @@ class ThemePainter private constructor(private val context: Context, theme: Them
             paint.style = Paint.Style.STROKE
             paint.strokeWidth = line
             area.inset(line / 2, line / 2)
-            roundRect(area, radius, look[s.strokeColorStyle].let { it.pick(keepAlpha = true) ?: color })
+            roundRect(area, radius, look[s.strokeColorStyle].let { palette.blackOrWhiteFor(it, GlassLook.getBrightness(color) > 0.5f) ?: it.pick(keepAlpha = true) ?: color })
             paint.style = Paint.Style.FILL
         }
         symbol(Icons.Rounded.Search, left + 22f, 682f, 22f, color)
@@ -413,14 +416,14 @@ class ThemePainter private constructor(private val context: Context, theme: Them
     private val hasOnlySymbols = look[s.themedIcons] && look[s.transparentIconBackground]
 
     /** For symbols without a background, next to texts in the color [text]. */
-    private fun symbolColorNextTo(@ColorInt text: Int) = palette[Family.PRIMARY, if (text == Color.WHITE) (if (isDark) 300 else 50) else (if (isDark) 900 else 600)]
+    private fun symbolColorNextTo(@ColorInt text: Int) = palette.blackOrWhite(text == Color.WHITE) ?: palette[Family.PRIMARY, if (text == Color.WHITE) (if (isDark) 300 else 50) else (if (isDark) 900 else 600)]
 
     private fun symbolColorOn(@ColorInt background: Int) = symbolColorNextTo(readableOn(background))
 
     private fun iconColors(app: App): Pair<Int, Int> = when {
         !look[s.themedIcons] -> app.color to Color.WHITE
-        isDark -> palette[Family.SECONDARY, 800] to palette[Family.PRIMARY, 200]
-        else -> palette[Family.PRIMARY, 100] to palette[Family.PRIMARY, 700]
+        isDark -> palette[Family.SECONDARY, 800] to (palette.blackOrWhite(true) ?: palette[Family.PRIMARY, 200])
+        else -> palette[Family.PRIMARY, 100] to (palette.blackOrWhite(false) ?: palette[Family.PRIMARY, 700])
     }
 
     /** More columns leave less room for each icon. */

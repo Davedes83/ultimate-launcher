@@ -108,6 +108,7 @@ import app.ultimatelauncher.folder.FolderArt;
 
 import app.ultimatelauncher.folder.FolderCover;
 import app.ultimatelauncher.folder.FolderMenu;
+import app.ultimatelauncher.folder.FolderSorting;
 import app.ultimatelauncher.folder.InnerFolders;
 import app.ultimatelauncher.gestures.IconSwipe;
 import app.ultimatelauncher.grid.NamePlace;
@@ -502,6 +503,11 @@ public class FolderIcon extends FrameLayout implements FloatingIconViewCompanion
 
             if (!itemAdded) {
                 getFolder().addFolderContent(item, index, true);
+            }
+            if (FolderSorting.isSorted(getContext(), mInfo)) {
+                // It goes to its own place, which can also be outside of the preview.
+                int place = mCurrentPreviewItems.indexOf(item);
+                index = place >= 0 ? place : Math.max(index, MAX_NUM_ITEMS_IN_PREVIEW);
             }
 
             int[] center = new int[2];
@@ -970,7 +976,8 @@ public class FolderIcon extends FrameLayout implements FloatingIconViewCompanion
      * Returns the list of items which should be visible in the preview
      */
     public List<ItemInfo> getPreviewItemsOnPage(int page) {
-        return mPreviewVerifier.setFolderInfo(mInfo).previewItemsForPage(page, mInfo.getContents());
+        return mPreviewVerifier.setFolderInfo(mInfo).previewItemsForPage(page,
+                FolderSorting.sort(getContext(), mInfo));
     }
 
     @Override
@@ -992,6 +999,11 @@ public class FolderIcon extends FrameLayout implements FloatingIconViewCompanion
      */
     public void updatePreviewItems(Predicate<ItemInfo> itemCheck) {
         mPreviewItemManager.updatePreviewItems(itemCheck);
+        // An app with another name can have another place.
+        if (FolderSorting.isSorted(getContext(), mInfo)
+                && !mCurrentPreviewItems.equals(getPreviewItemsOnPage(0))) {
+            updatePreviewItems(false);
+        }
         if (mArt.isActive()) {
             mArt.update();
             invalidate();

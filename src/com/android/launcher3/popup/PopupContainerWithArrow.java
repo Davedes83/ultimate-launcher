@@ -78,6 +78,7 @@ import java.util.stream.Collectors;
 
 import app.ultimatelauncher.popup.IconMenu;
 import app.ultimatelauncher.popup.MenuLook;
+import app.ultimatelauncher.popup.SymbolsLayout;
 
 /**
  * A container for shortcuts to deep links associated with an app.
@@ -288,7 +289,10 @@ public class PopupContainerWithArrow<T extends Context & ActivityContext>
         mContainerWidth = mLook != null ? mLook.getWidth()
                 : MenuLook.getUsualWidth(getContext());
 
-        if (deepShortcutCount > 0) {
+        if (IconMenu.hasOnlySymbols(getContext()) && !systemShortcuts.isEmpty()) {
+            addOnlySymbols(systemShortcuts);
+            if (deepShortcutCount > 0) addDeepShortcuts(deepShortcutCount, mCurrentHeight);
+        } else if (deepShortcutCount > 0) {
             addAllShortcuts(deepShortcutCount, systemShortcuts);
         } else if (!systemShortcuts.isEmpty()) {
             addSystemShortcuts(systemShortcuts,
@@ -464,6 +468,16 @@ public class PopupContainerWithArrow<T extends Context & ActivityContext>
         }
     }
 
+    /** All of them, also the widgets. */
+    private void addOnlySymbols(List<SystemShortcut> systemShortcuts) {
+        SymbolsLayout symbols = inflateAndAdd(R.layout.menu_symbols, this);
+        mSystemShortcutContainer = symbols;
+        mWidgetContainer = symbols;
+        systemShortcuts.forEach(shortcut -> initializeSystemShortcut(
+                R.layout.system_shortcut_icon_only, symbols, shortcut, false));
+        mCurrentHeight = symbols.getRowCount() * mShortcutHeight + mChildContainerMargin;
+    }
+
     /** More icons than fit next to each other get several rows. */
     private void addSystemShortcutsIconsOnly(List<SystemShortcut> systemShortcuts) {
         List<List<SystemShortcut>> rows = splitIntoRows(systemShortcuts);
@@ -559,6 +573,10 @@ public class PopupContainerWithArrow<T extends Context & ActivityContext>
     }
 
     protected void initializeWidgetShortcut(ViewGroup container, SystemShortcut info) {
+        if (container instanceof SymbolsLayout) {
+            initializeSystemShortcut(R.layout.system_shortcut_icon_only, container, info, false);
+            return;
+        }
         View view = initializeSystemShortcut(R.layout.system_shortcut, container, info, false);
         view.getLayoutParams().width = mContainerWidth;
     }

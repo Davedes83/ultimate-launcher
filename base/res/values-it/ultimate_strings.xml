@@ -1228,7 +1228,7 @@
     <string name="theme_delete_question">Eliminare \u201c%1$s\u201d?</string>
     <string name="theme_delete_description">L\u2019aspetto della tua schermata Home resta com\u2019è.</string>
     <string name="theme_open">Apri un file di tema</string>
-    <string name="theme_open_description">Da un amico o da un altro telefono. Il nome finisce con \u201claunchertheme\u201d.</string>
+    <string name="theme_open_description">Da un amico o da un altro telefono. Il nome finisce con \u201claunchertheme\u201d. Puoi anche toccare il file in un gestore di file o condividerlo con il launcher.</string>
     <string name="theme_open_error">Questo non è un tema, oppure il file è danneggiato</string>
     <string name="theme_follows_phone">Cambia insieme al telefono</string>
     <string name="theme_follows_phone_description">Chiaro quando il telefono è chiaro, scuro quando è scuro</string>
@@ -1813,7 +1813,7 @@
     <string name="guide_look">Rendilo tuo</string>
     <string name="guide_themes">Un nuovo aspetto con un tocco</string>
     <string name="guide_themes_summary">Temi pronti, casuali e uno dal tuo sfondo</string>
-    <string name="guide_themes_steps">Tocca un tema per vederlo, poi tocca \u201cUsa questo tema\u201d. Le tue app e i widget restano dove sono.\n\u201cTema casuale\u201d ne mescola uno nuovo ogni volta che tocchi \u201cMescola\u201d.\n\u201cTema dal mio sfondo\u201d trova colori che si abbinano alla tua immagine.\nTocca \u201cTorna indietro\u201d se preferivi il tuo aspetto di prima.</string>
+    <string name="guide_themes_steps">Tocca un tema per vederlo, poi tocca \u201cUsa questo tema\u201d. Le tue app e i widget restano dove sono.\n\u201cTema casuale\u201d ne mescola uno nuovo ogni volta che tocchi \u201cMescola\u201d.\n\u201cTema dal mio sfondo\u201d trova colori che si abbinano alla tua immagine.\nTocca \u201cTorna indietro\u201d se preferivi il tuo aspetto di prima.\nPer aprire un file di tema ricevuto da un amico, toccalo in un gestore di file o condividilo con il launcher. Lo trovi poi in \u201cI miei temi\u201d.</string>
     <string name="guide_pages">Aggiungi, sposta e nascondi le pagine</string>
     <string name="guide_pages_summary">La gestione pagine mostra tutte le pagine insieme</string>
     <string name="guide_pages_steps">Tieni premuto un punto vuoto della schermata Home e tocca \u201cGestione pagine\u201d.\nTieni premuta una pagina per spostarla. Sotto puoi nasconderla, eliminarla o renderla la pagina che si apre con il tasto Home.\nSe ti servono più posti per le icone, scegli più colonne e righe.</string>
@@ -1874,4 +1874,22 @@
     <string name="guide_slow">Il launcher è lento o si è bloccato</string>
     <string name="guide_slow_summary">Guarda cosa costa di più</string>
     <string name="guide_slow_steps">Il check-up misura quanto è fluido tutto e dice cosa puoi disattivare.\nDopo un blocco, tocca lì \u201cCondividi il report sul problema\u201d. Non contiene le tue app, le cartelle o i messaggi.</string>
+    <string name="pick_folder">Scegli una cartella</string>
+    <string name="pick_folder_empty">Non ci sono ancora cartelle. Trascina un\u2019app su un\u2019altra nella schermata Home per crearne una.</string>
+    <string name="pick_widget_from_folder">Da questa cartella</string>
+    <string name="pick_widget_search">Cerca app e widget</string>
+    <string name="drawer_hide_all_tab">Nascondi la scheda \u201cTutte\u201d</string>
+    <string name="drawer_hide_all_tab_description">Le app che non sono in nessuna cartella vanno nella scheda \u201cAltro\u201d alla fine</string>
+    <string name="action_folder">Apri una cartella</string>
+    <string name="action_folder_gone">Questa cartella non è in questa schermata Home</string>
+    <string name="action_folder_gone_drawer">Questa cartella non è nel menu delle app</string>
+    <string name="search_part_google_bar">Barra di ricerca di Google</string>
+    <string name="search_part_google_bar_description">Ha l\u2019aspetto del widget di Google, con i suoi pulsanti per la voce e la fotocamera</string>
+    <string name="folder_order">Ordine delle app</string>
+    <string name="folder_order_mine">Il mio ordine</string>
+    <string name="folder_order_like_all">Come tutte le cartelle</string>
+    <string name="folder_order_description">Per tutte le cartelle senza un ordine proprio. Le nuove app vanno al loro posto da sole e il tuo ordine resta salvato.</string>
+    <string name="folder_order_drawer_description">Puoi ancora cambiare il tuo ordine qui sotto. Viene usato con \u201cIl mio ordine\u201d.</string>
+    <string name="icon_menu_symbols">Solo simboli nel menu delle icone</string>
+    <string name="icon_menu_symbols_description">Lo rende più piccolo. Tieni premuto un simbolo per vederne il nome. Le scorciatoie dell\u2019app mantengono il testo.</string>
 </resources>

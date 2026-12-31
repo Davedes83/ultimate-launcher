@@ -1,5 +1,6 @@
 package app.ultimatelauncher.popup
 
+import android.content.Context
 import android.content.Intent
 import android.os.Process
 import android.view.View
@@ -9,6 +10,7 @@ import app.ultimatelauncher.apps.AppStore
 import app.ultimatelauncher.bigitems.BigItemSheet
 import app.ultimatelauncher.drawer.DrawerGroupSheet
 import app.ultimatelauncher.gestures.OpenApp
+import app.ultimatelauncher.home.launcherNullable
 import app.ultimatelauncher.lock.AppLock
 import app.ultimatelauncher.pairs.AppPairs
 import app.ultimatelauncher.settings.Route
@@ -193,6 +195,10 @@ object IconMenu {
         val isOn = UltimateSettings.get(launcher).iconMenu.value.any { it.entry == IconMenuEntry.WIDGETS && it.isOn }
         return if (isOn) IconMenuEntry.WIDGETS.createRow(launcher, item, icon) else null
     }
+
+    /** Whether all entries are symbols without names, not only when there are too many of them. The taskbar has its own menus. */
+    @JvmStatic
+    fun hasOnlySymbols(context: Context) = context.launcherNullable != null && UltimateSettings.get(context).iconMenuSymbols.value
 
     /** Symbols without names, so many next to each other that the menu isn't wider than the screen. */
     @JvmStatic

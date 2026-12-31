@@ -80,7 +80,7 @@ class IconThemeManager @Inject constructor(
         val colors = if (themeController != null) ThemedIconDrawable.getColors(context).joinToString() else ""
         return IconState(
             // Saved icons are only used as long as this stays the same
-            iconMask = (style.map { it.value } + icons.outline + folders.outline + colors + IconStyle.isDark).joinToString(":"),
+            iconMask = (style.map { it.value } + icons.outline + folders.outline + colors + if (IconStyle.isDark) DarkIcon.VERSION else false).joinToString(":"),
             folderRadius = 1f,
             themeController = themeController,
             iconShape = icons.getDelegate(),

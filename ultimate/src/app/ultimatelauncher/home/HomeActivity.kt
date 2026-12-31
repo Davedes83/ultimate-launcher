@@ -21,6 +21,7 @@ import app.ultimatelauncher.drawer.DrawerMenus
 import app.ultimatelauncher.drawer.KeyboardSlide
 import app.ultimatelauncher.ease.HomeButtons
 import app.ultimatelauncher.feed.LeftPage
+import app.ultimatelauncher.folder.FolderSorting
 import app.ultimatelauncher.fonts.FontLayouts
 import app.ultimatelauncher.gestures.ActionIcons
 import app.ultimatelauncher.gestures.BottomEdgeSwipe
@@ -141,6 +142,7 @@ class HomeActivity : QuickstepLauncher() {
         settings.windowCornerRadius.observe(this) { QuickStepContract.sCustomCornerRadius = it.toFloat() }
         HomeTexts(this).start()
         HomeButtons.start(this)
+        FolderSorting.start(this)
         ThemeWallpapers.get(this)
         lifecycleScope.launch { ThemeUpdate.run(applicationContext) }
         Welcome.openIfNeeded(this)
@@ -163,6 +165,7 @@ class HomeActivity : QuickstepLauncher() {
         SpeedTest.runWaiting(this)
         AnimationSpeed.apply(this, settings.animationDuration.value)
         Suggestions.get(this).onReturn()
+        FolderSorting.onReturn(this)
         // An app that opened out of the drawer can leave its icons blurred
         afterNextFrame(depthController::clearStuckBlurOnResumeIfHome)
     }

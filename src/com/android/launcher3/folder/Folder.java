@@ -146,6 +146,7 @@ import app.ultimatelauncher.drawer.DrawerFolders;
 import app.ultimatelauncher.ease.LessMotion;
 import app.ultimatelauncher.ease.SolidBackgrounds;
 import app.ultimatelauncher.folder.FolderPopAnimation;
+import app.ultimatelauncher.folder.FolderSorting;
 import app.ultimatelauncher.glass.FolderGlass;
 
 import app.ultimatelauncher.colors.LauncherColors;
@@ -488,7 +489,7 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
     public boolean startDrag(View v, DragOptions options) {
         Object tag = v.getTag();
         if (tag instanceof ItemInfo item) {
-            mEmptyCellRank = item.rank;
+            mEmptyCellRank = isSorted() ? getIconsInReadingOrder().indexOf(v) : item.rank;
             mCurrentDragView = v;
 
             addDragListener(options);
@@ -846,7 +847,7 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
         // onDropComplete. Perform cleanup once drag-n-drop ends.
         mActivityContext.getDragController().addDragListener(this);
 
-        ArrayList<ItemInfo> items = new ArrayList<>(mInfo.getContents());
+        ArrayList<ItemInfo> items = new ArrayList<>(getShownContents());
         mEmptyCellRank = items.size();
         items.add(null);    // Add an empty spot at the end
 
@@ -859,7 +860,7 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
      * is played.
      */
     public void animateOpen() {
-        animateOpen(mInfo.getContents(), 0);
+        animateOpen(getShownContents(), 0);
     }
 
     /**
@@ -1287,7 +1288,8 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
             return;
         }
 
-        if (mTargetRank != mPrevTargetRank) {
+        // In a sorted folder, the others have no reason to make room.
+        if (mTargetRank != mPrevTargetRank && !isSorted()) {
             mReorderAlarm.cancelAlarm();
             mReorderAlarm.setOnAlarmListener(mReorderAlarmListener);
             // There has to be enough time to get to the middle of a folder
@@ -1428,7 +1430,7 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
             if (!views.contains(icon)) {
                 info.rank = Utilities.boundToRange(info.rank, 0, views.size());
                 views.add(info.rank, icon);
-                mContent.arrangeChildren(views);
+                mContent.arrangeChildren(FolderSorting.sortViews(getContext(), mInfo, views));
                 mItemsInvalidated = true;
 
                 executeWithContentUpdateSuppressed(
@@ -1618,8 +1620,18 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
         if (!mContent.areViewsBound()) {
             return;
         }
-        mContent.arrangeChildren(getIconsInReadingOrder());
+        mContent.arrangeChildren(
+                FolderSorting.sortViews(getContext(), mInfo, getIconsInReadingOrder()));
         mItemsInvalidated = true;
+    }
+
+    /** Whether the apps have an order of their own, so that they can only be dragged out. */
+    private boolean isSorted() {
+        return FolderSorting.isSorted(getContext(), mInfo);
+    }
+
+    private List<ItemInfo> getShownContents() {
+        return FolderSorting.sort(getContext(), mInfo);
     }
 
     public int getItemCount() {
@@ -1714,6 +1726,19 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
         if (icon != null) icon.onDragEnter(item);
     }
 
+    /** Like {@link #rearrangeChildren()}, but with free places at the end to keep the size. */
+    private void closeGaps() {
+        ArrayList<View> views = new ArrayList<>(
+                FolderSorting.sortViews(getContext(), mInfo, getIconsInReadingOrder()));
+        int before = mContent.getAllocatedContentSize();
+        // A page with nothing on it isn't needed
+        while (views.size() < before && views.size() % mContent.itemsPerPage() != 0) {
+            views.add(null);
+        }
+        mContent.arrangeChildren(views);
+        mItemsInvalidated = true;
+    }
+
     private void dropIntoInnerFolder(DragObject d) {
         FolderIcon target = mInnerTarget;
         setInnerTarget(null, null);
@@ -1722,7 +1747,7 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
         mIsExternalDrag = false;
         mIsDragInProgress = false;
         mItemsInvalidated = true;
-        rearrangeChildren();
+        closeGaps();
         Launcher launcher = mLauncherDelegate.getLauncher();
         if (launcher != null && !launcher.isInState(EDIT_MODE)) {
             launcher.getStateManager().goToState(NORMAL, SPRING_LOADED_EXIT_DELAY);
@@ -1793,7 +1818,8 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
         }
         // If the icon was dropped while the page was being scrolled, we need to compute
         // the target location again such that the icon is placed of the final page.
-        if (!mContent.rankOnCurrentPage(mEmptyCellRank)) {
+        final boolean isSorted = isSorted();
+        if (!isSorted && !mContent.rankOnCurrentPage(mEmptyCellRank)) {
             // Reorder again.
             mTargetRank = getTargetRank(d, null);
 
@@ -1835,6 +1861,9 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
             }
 
             View currentDragView;
+            // What was in a sorted folder before keeps its place in the order of the user.
+            final int savedRank = !isSorted ? mEmptyCellRank
+                    : mIsExternalDrag ? mInfo.getContents().size() : si.rank;
             if (mIsExternalDrag) {
                 currentDragView = mContent.createAndAddViewForRank(si, mEmptyCellRank);
 
@@ -1846,6 +1875,14 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
             } else {
                 currentDragView = mCurrentDragView;
                 mContent.addViewForRank(currentDragView, si, mEmptyCellRank);
+            }
+
+            if (isSorted) {
+                // It has to be in its place before it flies there.
+                mItemsInvalidated = true;
+                rearrangeChildren();
+                mContent.setCurrentPage(getIconsInReadingOrder().indexOf(currentDragView)
+                        / mContent.itemsPerPage());
             }
 
             if (d.dragView.hasDrawn()) {
@@ -1867,7 +1904,7 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
             rearrangeChildren();
 
             // Temporarily suppress the listener, as we did all the work already here.
-            executeWithContentUpdateSuppressed(() -> addFolderContent(si, mEmptyCellRank, false));
+            executeWithContentUpdateSuppressed(() -> addFolderContent(si, savedRank, false));
 
             // We only need to update the locations if it doesn't get handled in
             // #onDropCompleted.
@@ -1940,6 +1977,10 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
 
             if (mContent.areViewsBound()) {
                 mContent.createAndAddViewForRank(item, rank);
+                if (isSorted()) {
+                    mItemsInvalidated = true;
+                    rearrangeChildren();
+                }
             }
             mItemsInvalidated = true;
             updateTextViewFocus();

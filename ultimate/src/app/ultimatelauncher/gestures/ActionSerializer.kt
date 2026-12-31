@@ -48,6 +48,12 @@ object ActionSerializer : KSerializer<Action> {
 
         is OpenWebsite -> json(WEBSITE) { put("address", action.address) }
 
+        is OpenFolder -> json(FOLDER) {
+            put("folder", action.id)
+            put("name", action.name)
+            put("isInDrawer", action.isInDrawer)
+        }
+
         is ShowWidget -> json(WIDGET) {
             put("widgetName", action.name)
             put("widget", action.widget.toString())
@@ -68,6 +74,8 @@ object ActionSerializer : KSerializer<Action> {
 
         WEBSITE -> json.text("address")?.let(::OpenWebsite)
 
+        FOLDER -> json.text("folder")?.toIntOrNull()?.let { OpenFolder(it, json.text("name").orEmpty(), json.text("isInDrawer").toBoolean()) }
+
         WIDGET -> json.key("widget")?.let { ShowWidget(it, json.text("widgetName").orEmpty()) }
 
         else -> SimpleAction.entries.firstOrNull { it.id == type }
@@ -81,5 +89,6 @@ object ActionSerializer : KSerializer<Action> {
     private const val APP = "openApp"
     private const val SHORTCUT = "openShortcut"
     private const val WEBSITE = "openWebsite"
+    private const val FOLDER = "openFolder"
     private const val WIDGET = "showWidget"
 }

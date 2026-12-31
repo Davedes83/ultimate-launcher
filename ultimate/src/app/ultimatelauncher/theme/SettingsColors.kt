@@ -17,7 +17,7 @@ internal fun Palette.toColorScheme(isDark: Boolean, isBlack: Boolean): ColorSche
     !isDark -> toLightScheme()
     isBlack -> toDarkScheme().toBlack(this)
     else -> toDarkScheme()
-}
+}.withBlackAndWhite(this, isDark)
 
 private fun Palette.toLightScheme() = lightColorScheme(
     primary = color(PRIMARY, 600),
@@ -99,6 +99,24 @@ private fun ColorScheme.toBlack(palette: Palette) = copy(
     surfaceContainerHigh = palette.tone(14f),
     surfaceContainerHighest = palette.tone(19f),
 )
+
+/** Only changes something if the [palette] is black and white. */
+private fun ColorScheme.withBlackAndWhite(palette: Palette, isDark: Boolean): ColorScheme {
+    val main = Color(palette.blackOrWhite(isDark) ?: return this)
+    val onMain = Color(palette.blackOrWhite(!isDark) ?: return this)
+    return copy(
+        primary = main,
+        onPrimary = onMain,
+        onPrimaryContainer = main,
+        inversePrimary = onMain,
+        secondary = main,
+        onSecondary = onMain,
+        onSecondaryContainer = main,
+        tertiary = main,
+        onTertiary = onMain,
+        onTertiaryContainer = main,
+    )
+}
 
 private fun Palette.color(family: Family, shade: Int) = Color(this[family, shade])
 

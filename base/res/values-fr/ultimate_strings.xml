@@ -1228,7 +1228,7 @@
     <string name="theme_delete_question">Supprimer \u00ab\u00a0%1$s\u00a0\u00bb\u00a0?</string>
     <string name="theme_delete_description">L\u2019apparence de votre écran d\u2019accueil reste telle quelle.</string>
     <string name="theme_open">Ouvrir un fichier de thème</string>
-    <string name="theme_open_description">Provenant d\u2019un proche ou d\u2019un autre téléphone. Le nom se termine par \u00ab\u00a0launchertheme\u00a0\u00bb.</string>
+    <string name="theme_open_description">Provenant d\u2019un proche ou d\u2019un autre téléphone. Le nom se termine par \u00ab\u00a0launchertheme\u00a0\u00bb. Vous pouvez aussi appuyer sur le fichier dans un gestionnaire de fichiers ou le partager avec le lanceur.</string>
     <string name="theme_open_error">Ce n\u2019est pas un thème, ou le fichier est endommagé</string>
     <string name="theme_follows_phone">Changer avec votre téléphone</string>
     <string name="theme_follows_phone_description">Clair quand votre téléphone est clair, et sombre quand il est sombre</string>
@@ -1813,7 +1813,7 @@
     <string name="guide_look">À votre image</string>
     <string name="guide_themes">Une nouvelle apparence d\u2019un seul appui</string>
     <string name="guide_themes_summary">Des thèmes prêts à l\u2019emploi, aléatoires, et un autre tiré de votre propre fond d\u2019écran</string>
-    <string name="guide_themes_steps">Appuyez sur un thème pour le voir, puis sur \u00ab\u00a0Utiliser ce thème\u00a0\u00bb. Vos applis et vos widgets restent où ils sont.\n\u00ab\u00a0Thème aléatoire\u00a0\u00bb en mélange un nouveau chaque fois que vous appuyez sur \u00ab\u00a0Mélanger\u00a0\u00bb.\n\u00ab\u00a0Thème à partir de mon fond d\u2019écran\u00a0\u00bb trouve des couleurs assorties à votre image.\nAppuyez sur \u00ab\u00a0Revenir en arrière\u00a0\u00bb si vous préfériez votre apparence d\u2019avant.</string>
+    <string name="guide_themes_steps">Appuyez sur un thème pour le voir, puis sur \u00ab\u00a0Utiliser ce thème\u00a0\u00bb. Vos applis et vos widgets restent où ils sont.\n\u00ab\u00a0Thème aléatoire\u00a0\u00bb en mélange un nouveau chaque fois que vous appuyez sur \u00ab\u00a0Mélanger\u00a0\u00bb.\n\u00ab\u00a0Thème à partir de mon fond d\u2019écran\u00a0\u00bb trouve des couleurs assorties à votre image.\nAppuyez sur \u00ab\u00a0Revenir en arrière\u00a0\u00bb si vous préfériez votre apparence d\u2019avant.\nPour ouvrir un fichier de thème envoyé par un proche, appuyez dessus dans un gestionnaire de fichiers ou partagez-le avec le lanceur. Il est alors ajouté à \u00ab\u00a0Mes thèmes\u00a0\u00bb.</string>
     <string name="guide_pages">Ajouter, déplacer et masquer des pages</string>
     <string name="guide_pages_summary">Le gestionnaire de pages montre toutes les pages à la fois</string>
     <string name="guide_pages_steps">Appuyez longuement sur un endroit vide de l\u2019écran d\u2019accueil, puis sur \u00ab\u00a0Gestionnaire de pages\u00a0\u00bb.\nAppuyez longuement sur une page pour la déplacer. En dessous, vous pouvez la masquer, la supprimer ou en faire la page qu\u2019ouvre le bouton d\u2019accueil.\nS\u2019il vous faut plus de places pour les icônes, choisissez plus de colonnes et de lignes.</string>
@@ -1874,4 +1874,22 @@
     <string name="guide_slow">Le lanceur est lent ou s\u2019est bloqué</string>
     <string name="guide_slow_summary">Voyez ce qui coûte le plus</string>
     <string name="guide_slow_steps">Le bilan mesure la fluidité de l\u2019ensemble, et indique ce que vous pouvez désactiver.\nAprès un blocage, appuyez-y sur \u00ab\u00a0Partager le rapport de problème\u00a0\u00bb. Vos applis, dossiers et messages n\u2019y figurent pas.</string>
+    <string name="pick_folder">Choisir un dossier</string>
+    <string name="pick_folder_empty">Il n\u2019y a pas encore de dossier. Faites glisser une appli sur une autre sur l\u2019écran d\u2019accueil pour en créer un.</string>
+    <string name="pick_widget_from_folder">De ce dossier</string>
+    <string name="pick_widget_search">Rechercher des applis et des widgets</string>
+    <string name="drawer_hide_all_tab">Masquer l\u2019onglet \u00ab\u00a0Toutes\u00a0\u00bb</string>
+    <string name="drawer_hide_all_tab_description">Les applis qui ne sont dans aucun dossier vont dans l\u2019onglet \u00ab\u00a0Autres\u00a0\u00bb à la fin</string>
+    <string name="action_folder">Ouvrir un dossier</string>
+    <string name="action_folder_gone">Ce dossier n\u2019est pas sur cet écran d\u2019accueil</string>
+    <string name="action_folder_gone_drawer">Ce dossier n\u2019est pas dans le tiroir des applis</string>
+    <string name="search_part_google_bar">Barre de recherche de Google</string>
+    <string name="search_part_google_bar_description">Ressemble au widget de Google, avec ses boutons pour la voix et l\u2019appareil photo</string>
+    <string name="folder_order">Ordre des applis</string>
+    <string name="folder_order_mine">Mon ordre</string>
+    <string name="folder_order_like_all">Comme tous les dossiers</string>
+    <string name="folder_order_description">Pour tous les dossiers sans ordre propre. Les nouvelles applis se placent toutes seules, et votre ordre personnel reste enregistré.</string>
+    <string name="folder_order_drawer_description">Vous pouvez toujours modifier votre ordre ci-dessous. Il est utilisé avec \u00ab\u00a0Mon ordre\u00a0\u00bb.</string>
+    <string name="icon_menu_symbols">Seulement des symboles dans le menu des icônes</string>
+    <string name="icon_menu_symbols_description">Le rend plus petit. Appuyez longuement sur un symbole pour voir son nom. Les raccourcis de l\u2019appli gardent leur texte.</string>
 </resources>

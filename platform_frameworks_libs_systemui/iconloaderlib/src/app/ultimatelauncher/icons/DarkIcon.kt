@@ -17,6 +17,8 @@ import kotlin.math.roundToInt
  * the color of the background that it was on, and a black one gets light, so that everything can be seen.
  */
 object DarkIcon {
+    /** Has to be another one whenever the icons look different, so that saved ones are made again. */
+    const val VERSION = 2
 
     /** Returns the same [icon] if there's nothing to change: it's dark already, it's a photo, or the user chose it. */
     @JvmStatic
@@ -70,8 +72,9 @@ object DarkIcon {
     }
 
     /** The colors of the new symbol, or null if the icon has to stay the way it is. */
-    private fun findSymbol(back: IntArray, front: IntArray): IntArray? {
-        val coverage = VISIBLE.count { front[it].alpha > 200 } / VISIBLE.size.toFloat()
+    private fun findSymbol(back: IntArray, layer: IntArray): IntArray? {
+        val front = cutOutFrame(back, layer) ?: layer
+        val coverage = front.getCoverage()
         // Some icons have everything in one layer. The symbol is what doesn't look like the edge then.
         if (coverage < 0.02f || coverage > 0.9f) cutOut(back, front) ?: return null
         val color = back.average()
@@ -81,13 +84,28 @@ object DarkIcon {
         return front.also { recolor(it, back) }
     }
 
+    /** What's in front can be a picture with a background of its own, in the same color as the one behind it. Returns null if not. */
+    private fun cutOutFrame(back: IntArray, front: IntArray): IntArray? {
+        val edge = VISIBLE.filter { front[it].alpha > 200 && isNextToGap(front, it) }
+        if (edge.size < LEAST_EDGE) return null
+        val color = edge.map { front[it] }.median()
+        if (edge.count { front[it].distanceTo(color) < SAME && back[it].distanceTo(color) < SAME } < edge.size * 0.85f) return null
+        val symbol = front.copyOf()
+        cutOut(IntArray(front.size) { color }, symbol) ?: return null
+        // Shadows around it stay black and see-through
+        for (i in front.indices) if (front[i].alpha < symbol[i].alpha) symbol[i] = front[i]
+        // Something white on white can only be seen because of its shadow
+        return symbol.takeIf { it.getCoverage() > 0.02f }
+    }
+
+    private fun isNextToGap(front: IntArray, i: Int) = front[i - GAP].alpha <= 200 || front[i + GAP].alpha <= 200 || front[i - GAP * SIZE].alpha <= 200 || front[i + GAP * SIZE].alpha <= 200
+
     /** Separates a picture into its symbol and the background, if that has only one color. Returns null if not. */
     private fun cutOut(back: IntArray, front: IntArray): Unit? {
         for (i in front.indices) front[i] = front[i].over(back[i])
         val edge = EDGE.map { front[it] }
-        fun median(channel: (Int) -> Int) = edge.map(channel).sorted()[edge.size / 2]
-        val color = argb(255, median { it.red }, median { it.green }, median { it.blue })
-        if (edge.count { it.distanceTo(color) < 24 } < edge.size * 0.85f) return null
+        val color = edge.median()
+        if (edge.count { it.distanceTo(color) < SAME } < edge.size * 0.85f) return null
         for (i in front.indices) {
             val pixel = front[i]
             val opacity = ((pixel.distanceTo(color) - 8) / 56f).coerceIn(0f, 1f)
@@ -172,6 +190,14 @@ object DarkIcon {
         return argb(255, mix(red, behind.red), mix(green, behind.green), mix(blue, behind.blue))
     }
 
+    /** How much of what one sees is solid. */
+    private fun IntArray.getCoverage() = VISIBLE.count { this[it].alpha > 200 } / VISIBLE.size.toFloat()
+
+    private fun List<Int>.median(): Int {
+        fun middle(channel: (Int) -> Int) = map(channel).sorted()[size / 2]
+        return argb(255, middle { it.red }, middle { it.green }, middle { it.blue })
+    }
+
     private fun IntArray.average(): Int {
         fun mean(channel: (Int) -> Int) = VISIBLE.sumOf { channel(this[it]) } / VISIBLE.size
         return argb(255, mean { it.red }, mean { it.green }, mean { it.blue })
@@ -186,6 +212,13 @@ object DarkIcon {
 
     /** Backgrounds below this brightness are dark already. */
     private const val DARK = 50
+
+    /** Colors that are closer than this look the same. */
+    private const val SAME = 24
+
+    /** The edge of a shape is this wide, and needs so many of the pixels in [VISIBLE]. */
+    private const val GAP = 4
+    private const val LEAST_EDGE = 50
 
     /** Colors with less than this look gray. */
     private const val GRAY = 48

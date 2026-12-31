@@ -9,6 +9,7 @@ import android.appwidget.AppWidgetManager
 import android.appwidget.AppWidgetProviderInfo
 import android.content.ComponentName
 import android.content.Context
+import android.content.pm.PackageManager
 import android.content.res.Resources
 import android.os.Bundle
 import android.view.View
@@ -23,9 +24,11 @@ import com.android.launcher3.LauncherPrefs
 import com.android.launcher3.R
 import com.android.launcher3.Utilities
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
 
 /**
- * Opens the search field of the Google app, together with the keyboard.
+ * Opens the search field of the Google app, together with the keyboard, or the camera of Google Lens in it.
  *
  * The Google app answers other requests with its home page. So this does what a tap on Google's own search widget
  * does. That widget isn't shown anywhere, and it doesn't get any news.
@@ -37,6 +40,11 @@ class GoogleSearch private constructor(private val context: Context) {
 
     /** Google can change its widgets, so that none of them has a button for the search any more. */
     private var hasNoButton = false
+    private var isPreparing = false
+    private val lens = MutableStateFlow(prefs.getBoolean(HAS_LENS, false))
+
+    /** Whether the widget has a button for Google Lens. Most phones have Lens only in the Google app, and it can't be opened in another way. */
+    val hasLens: StateFlow<Boolean> get() = lens
 
     init {
         // Until version 0.15.1, this could also be another widget of Google
@@ -47,9 +55,47 @@ class GoogleSearch private constructor(private val context: Context) {
         }
     }
 
-    /** Adds the widget if Android allows it, so that it's ready for the first tap. */
-    fun prepare() {
-        if (findAdded() == null) findWidgets(context).firstOrNull()?.let(::add)
+    /** Adds the widget if Android allows it, so that it's ready for the first tap. Waits a moment, because the launcher has more important things to do when it starts. */
+    suspend fun prepare() {
+        if (isPreparing) return
+        isPreparing = true
+        try {
+            delay(PREPARE_DELAY)
+            if (findAdded() == null) findWidgets(context).firstOrNull()?.let(::add)
+            checkLens()
+        } finally {
+            isPreparing = false
+        }
+    }
+
+    /** The widget has to be drawn for this, so it's done only once for each version of the Google app. */
+    private suspend fun checkLens() {
+        val info = findAdded() ?: return saveLens(false, NEVER)
+        if (prefs.getLong(LENS_CHECKED, NEVER) == getUpdateTime()) return
+        saveLens(findLens(loadWidget(info, tries = 5, wait = 1000) ?: return) != null)
+    }
+
+    private fun saveLens(isThere: Boolean, checked: Long = getUpdateTime()) {
+        if (lens.value == isThere && prefs.getLong(LENS_CHECKED, NEVER) == checked) return
+        prefs.edit {
+            putBoolean(HAS_LENS, isThere)
+            putLong(LENS_CHECKED, checked)
+        }
+        lens.value = isThere
+    }
+
+    private fun getUpdateTime() = try {
+        context.packageManager.getPackageInfo(PACKAGE, 0).lastUpdateTime
+    } catch (_: PackageManager.NameNotFoundException) {
+        NEVER
+    }
+
+    /** Returns false if it can't be opened this way. */
+    suspend fun openLens(activity: Activity): Boolean {
+        val widget = findAdded()?.let { loadWidget(it) } ?: return false
+        val button = findLens(widget)
+        if (button == null) saveLens(false) else press(button, activity)
+        return button != null
     }
 
     /** Returns false if it can't be opened this way. */
@@ -60,11 +106,13 @@ class GoogleSearch private constructor(private val context: Context) {
         if (findAdded() == null && add(widgets.first()) == null && !askToAdd(activity, widgets.first())) return false
         val added = findAdded()
         // The one that worked before comes first
-        val button = widgets.sortedBy { it.provider != added?.provider }.firstNotNullOfOrNull { findButton(it) }
-        if (button == null) {
+        val widget = widgets.sortedBy { it.provider != added?.provider }.firstNotNullOfOrNull { loadWidget(it) }
+        val button = widget?.let(::findField)
+        if (widget == null || button == null) {
             hasNoButton = true
             return false
         }
+        saveLens(findLens(widget) != null)
         press(button, activity)
         return true
     }
@@ -91,29 +139,36 @@ class GoogleSearch private constructor(private val context: Context) {
         return true
     }
 
-    private suspend fun findButton(info: AppWidgetProviderInfo): PendingIntent? {
+    /** Returns null if it has no search field. */
+    private suspend fun loadWidget(info: AppWidgetProviderInfo, tries: Int = NEW_WIDGET_TRIES, wait: Long = 100): AppWidgetHostView? {
         val widgetId = if (findAdded()?.provider == info.provider) prefs.getInt(WIDGET, -1) else add(info) ?: return null
         // A new widget is still empty
-        repeat(NEW_WIDGET_TRIES) {
-            findButton(host.createView(context, widgetId, info))?.let { return it }
-            delay(100)
+        repeat(tries) {
+            val widget = host.createView(context, widgetId, info)
+            arrange(widget)
+            if (findField(widget) != null) return widget
+            delay(wait)
         }
         return null
     }
 
-    /** The search field is the largest button of the widget. The others open the home page, the voice search and the camera. */
-    private fun findButton(widget: AppWidgetHostView): PendingIntent? {
+    private fun arrange(widget: AppWidgetHostView) {
         val density = context.resources.displayMetrics.density
         val width = (WIDTH * density).toInt()
         val height = (HEIGHT * density).toInt()
         widget.measure(MeasureSpec.makeMeasureSpec(width, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(height, MeasureSpec.EXACTLY))
         widget.layout(0, 0, width, height)
-        return widget.descendants
-            .filter { it.isVisible && it.tapIntent?.creatorPackage == PACKAGE }
-            .filterNot { button -> OTHER_BUTTONS.any { it in getIdName(button) } }
-            .maxByOrNull { it.width * it.height }
-            ?.tapIntent
     }
+
+    private fun findButtons(widget: AppWidgetHostView) = widget.descendants.filter { it.isVisible && it.tapIntent?.creatorPackage == PACKAGE }
+
+    /** The search field is the largest button of the widget. The others open the home page, the voice search and the camera. */
+    private fun findField(widget: AppWidgetHostView): PendingIntent? = findButtons(widget)
+        .filterNot { button -> OTHER_BUTTONS.any { it in getIdName(button) } }
+        .maxByOrNull { it.width * it.height }
+        ?.tapIntent
+
+    private fun findLens(widget: AppWidgetHostView): PendingIntent? = findButtons(widget).firstOrNull { LENS_BUTTON in getIdName(it) }?.tapIntent
 
     private fun getIdName(view: View) = try {
         view.resources.getResourceEntryName(view.id)
@@ -139,9 +194,16 @@ class GoogleSearch private constructor(private val context: Context) {
         private const val OLD_HOST_ID = 1028
         private const val OLD_WIDGET = "hotseatWidgetId"
         private const val NEW_WIDGET_TRIES = 25
+        private const val PREPARE_DELAY = 3000L
+        private const val HAS_LENS = "google_search_has_lens"
+
+        /** When the Google app was updated last, before the button for Lens was searched. */
+        private const val LENS_CHECKED = "google_search_lens_checked"
+        private const val NEVER = -1L
 
         /** Parts of the names of buttons. */
-        private val OTHER_BUTTONS = listOf("logo", "voice", "lens", "shortcut")
+        private const val LENS_BUTTON = "lens"
+        private val OTHER_BUTTONS = listOf("logo", "voice", LENS_BUTTON, "shortcut")
 
         /** The size of a search bar in dp. */
         private const val WIDTH = 360

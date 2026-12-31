@@ -22,6 +22,7 @@ import androidx.core.content.res.ResourcesCompat
 import androidx.core.graphics.ColorUtils
 import app.ultimatelauncher.colors.ColorLook
 import app.ultimatelauncher.colors.LauncherColors
+import app.ultimatelauncher.colors.Palettes
 import app.ultimatelauncher.ease.SolidBackgrounds
 import app.ultimatelauncher.glass.GlassKind
 import app.ultimatelauncher.glass.GlassLayer
@@ -86,7 +87,7 @@ class SearchBarLook(private val context: Context) {
                 },
             )
             val outline = s.hotseatQsbStrokeWidth.value.toInt()
-            if (outline > 0) setStroke(outline, s.strokeColorStyle.value.getColor(context))
+            if (outline > 0) setStroke(outline, s.strokeColorStyle.value.let { Palettes.get(context).current.blackOrWhiteFor(it, isOnDark) ?: it.getColor(context) })
         }
         val content = if (glass != null) LayerDrawable(arrayOf(Glass(view, glass, radius), shape)) else shape
         val mask = GradientDrawable().apply {
@@ -169,7 +170,10 @@ class SearchBarLook(private val context: Context) {
             val key = target.key
             return try {
                 val activities = context.getSystemService(LauncherApps::class.java).getActivityList(packageName, key?.user ?: Process.myUserHandle())
-                val activity = activities.firstOrNull { it.componentName == key?.componentName } ?: activities.firstOrNull()
+                val activity = activities.firstOrNull { it.componentName == key?.componentName }
+                    // For a widget. The Google app also has an icon for its voice search
+                    ?: activities.firstOrNull { "${it.label}" == "${it.applicationInfo.loadLabel(context.packageManager)}" }
+                    ?: activities.firstOrNull()
                 if (activity == null) {
                     context.packageManager.getApplicationIcon(packageName)
                 } else {

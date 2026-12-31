@@ -1228,7 +1228,7 @@
     <string name="theme_delete_question">Excluir \u201c%1$s\u201d?</string>
     <string name="theme_delete_description">O visual da sua tela inicial fica como está.</string>
     <string name="theme_open">Abrir um arquivo de tema</string>
-    <string name="theme_open_description">De outra pessoa ou de outro celular. O nome termina com \u201claunchertheme\u201d.</string>
+    <string name="theme_open_description">De outra pessoa ou de outro celular. O nome termina com \u201claunchertheme\u201d. Você também pode tocar no arquivo em um gerenciador de arquivos ou compartilhá-lo com o launcher.</string>
     <string name="theme_open_error">Isto não é um tema, ou o arquivo está corrompido</string>
     <string name="theme_follows_phone">Mudar junto com o celular</string>
     <string name="theme_follows_phone_description">Claro enquanto seu celular está claro, e escuro enquanto ele está escuro</string>
@@ -1813,7 +1813,7 @@
     <string name="guide_look">Deixe do seu jeito</string>
     <string name="guide_themes">Um novo visual com um toque</string>
     <string name="guide_themes_summary">Temas prontos, aleatórios e um do seu próprio papel de parede</string>
-    <string name="guide_themes_steps">Toque em um tema para vê-lo e depois em \u201cUsar este tema\u201d. Seus apps e widgets ficam onde estão.\n\u201cTema aleatório\u201d mistura um novo a cada toque em \u201cMisturar\u201d.\n\u201cTema do meu papel de parede\u201d encontra cores que combinam com sua própria imagem.\nToque em \u201cVoltar ao anterior\u201d se você gostava mais do visual de antes.</string>
+    <string name="guide_themes_steps">Toque em um tema para vê-lo e depois em \u201cUsar este tema\u201d. Seus apps e widgets ficam onde estão.\n\u201cTema aleatório\u201d mistura um novo a cada toque em \u201cMisturar\u201d.\n\u201cTema do meu papel de parede\u201d encontra cores que combinam com sua própria imagem.\nToque em \u201cVoltar ao anterior\u201d se você gostava mais do visual de antes.\nPara abrir um arquivo de tema de outra pessoa, toque nele em um gerenciador de arquivos ou compartilhe-o com o launcher. Ele vai para \u201cMeus temas\u201d.</string>
     <string name="guide_pages">Adicionar, mover e ocultar páginas</string>
     <string name="guide_pages_summary">O gerenciador de páginas mostra todas as páginas de uma vez</string>
     <string name="guide_pages_steps">Mantenha um lugar vazio da tela inicial pressionado e toque em \u201cGerenciador de páginas\u201d.\nMantenha uma página pressionada para movê-la. Abaixo dela, você pode ocultá-la, excluí-la ou torná-la a página que o botão home abre.\nSe precisar de mais lugares para ícones, escolha mais colunas e linhas.</string>
@@ -1874,4 +1874,22 @@
     <string name="guide_slow">O launcher está lento ou travou</string>
     <string name="guide_slow_summary">Veja o que mais pesa</string>
     <string name="guide_slow_steps">O check-up mede o quanto tudo está fluido e diz o que você pode desativar.\nDepois de um travamento, toque em \u201cCompartilhar relatório de problema\u201d ali. Seus apps, pastas e mensagens não estão nele.</string>
+    <string name="pick_folder">Escolher uma pasta</string>
+    <string name="pick_folder_empty">Ainda não há pastas. Arraste um app sobre outro na tela inicial para criar uma.</string>
+    <string name="pick_widget_from_folder">Desta pasta</string>
+    <string name="pick_widget_search">Pesquisar apps e widgets</string>
+    <string name="drawer_hide_all_tab">Ocultar a aba \u201cTodos\u201d</string>
+    <string name="drawer_hide_all_tab_description">Os apps que não estão em nenhuma pasta ficam na aba \u201cOutros\u201d, no final</string>
+    <string name="action_folder">Abrir uma pasta</string>
+    <string name="action_folder_gone">Esta pasta não está nesta tela inicial</string>
+    <string name="action_folder_gone_drawer">Esta pasta não está na gaveta de aplicativos</string>
+    <string name="search_part_google_bar">Barra de pesquisa do próprio Google</string>
+    <string name="search_part_google_bar_description">Tem a aparência do widget do Google, com os botões dele para voz e câmera</string>
+    <string name="folder_order">Ordem dos apps</string>
+    <string name="folder_order_mine">Minha ordem</string>
+    <string name="folder_order_like_all">Como todas as pastas</string>
+    <string name="folder_order_description">Para todas as pastas sem uma ordem própria. Os novos apps vão para o lugar certo sozinhos, e sua própria ordem continua salva.</string>
+    <string name="folder_order_drawer_description">Você ainda pode mudar sua própria ordem abaixo. Ela é usada com \u201cMinha ordem\u201d.</string>
+    <string name="icon_menu_symbols">Só símbolos no menu de ícones</string>
+    <string name="icon_menu_symbols_description">Deixa o menu menor. Mantenha um símbolo pressionado para ver o nome dele. Os atalhos do app continuam com texto.</string>
 </resources>

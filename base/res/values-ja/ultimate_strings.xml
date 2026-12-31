@@ -1204,7 +1204,7 @@
     <string name="theme_delete_question">「%1$s」を削除しますか？</string>
     <string name="theme_delete_description">ホーム画面の外観は変わりません。</string>
     <string name="theme_open">テーマのファイルを開く</string>
-    <string name="theme_open_description">友だちや別のスマートフォンからのファイル。ファイル名の末尾は「launchertheme」です。</string>
+    <string name="theme_open_description">友だちや別のスマートフォンからのファイル。ファイル名の末尾は「launchertheme」です。ファイル管理アプリでファイルをタップするか、ランチャーに共有して開くこともできます。</string>
     <string name="theme_open_error">これはテーマではないか、ファイルが壊れています</string>
     <string name="theme_follows_phone">スマートフォンに合わせて切り替える</string>
     <string name="theme_follows_phone_description">スマートフォンがライトのときはライト、ダークのときはダークになります</string>
@@ -1789,7 +1789,7 @@
     <string name="guide_look">自分好みにする</string>
     <string name="guide_themes">1 回のタップで新しい外観に</string>
     <string name="guide_themes_summary">既製テーマ、ランダムテーマ、そして自分の壁紙から作るテーマ</string>
-    <string name="guide_themes_steps">テーマをタップして確認し、「このテーマを使う」をタップします。アプリとウィジェットの場所は変わりません。\n「ランダムテーマ」では、「シャッフル」をタップするたびに新しいテーマができます。\n「壁紙から作るテーマ」は、自分の画像に合う色を見つけます。\n以前の外観の方がよければ、「元に戻す」をタップします。</string>
+    <string name="guide_themes_steps">テーマをタップして確認し、「このテーマを使う」をタップします。アプリとウィジェットの場所は変わりません。\n「ランダムテーマ」では、「シャッフル」をタップするたびに新しいテーマができます。\n「壁紙から作るテーマ」は、自分の画像に合う色を見つけます。\n以前の外観の方がよければ、「元に戻す」をタップします。\n友だちからのテーマのファイルを開くには、ファイル管理アプリでタップするか、ランチャーに共有します。「マイテーマ」に追加されます。</string>
     <string name="guide_pages">ページを追加、移動、隠す</string>
     <string name="guide_pages_summary">ページ管理にすべてのページが一度に表示されます</string>
     <string name="guide_pages_steps">ホーム画面の何もない場所を長押しして「ページ管理」をタップします。\nページを長押しすると移動できます。ページの下で、隠す、削除する、ホームボタンで開くページにする、を選べます。\nアイコンの場所を増やすには、列数と行数を増やします。</string>
@@ -1850,4 +1850,22 @@
     <string name="guide_slow">ランチャーが遅い、または動かなくなった</string>
     <string name="guide_slow_summary">負荷の大きい機能を確認してください</string>
     <string name="guide_slow_steps">診断では、動作の滑らかさを測定し、オフにできる機能をお知らせします。\nフリーズした後は、診断の「問題レポートを共有」をタップしてください。アプリ、フォルダ、メッセージは含まれません。</string>
+    <string name="pick_folder">フォルダを選択</string>
+    <string name="pick_folder_empty">フォルダはまだありません。ホーム画面でアプリを別のアプリの上にドラッグすると、フォルダができます。</string>
+    <string name="pick_widget_from_folder">このフォルダから</string>
+    <string name="pick_widget_search">アプリとウィジェットを検索</string>
+    <string name="drawer_hide_all_tab">「すべて」タブを隠す</string>
+    <string name="drawer_hide_all_tab_description">どのフォルダにも入っていないアプリは、最後の「その他」タブに表示されます</string>
+    <string name="action_folder">フォルダを開く</string>
+    <string name="action_folder_gone">このフォルダは、このホーム画面にはありません</string>
+    <string name="action_folder_gone_drawer">このフォルダは、アプリドロワーにはありません</string>
+    <string name="search_part_google_bar">Google独自の検索バー</string>
+    <string name="search_part_google_bar_description">Googleのウィジェットと同じ外観で、音声とカメラのボタンがあります</string>
+    <string name="folder_order">アプリの順序</string>
+    <string name="folder_order_mine">自分の順序</string>
+    <string name="folder_order_like_all">すべてのフォルダと同じ</string>
+    <string name="folder_order_description">個別の順序を設定していないすべてのフォルダに適用されます。新しいアプリは自動的に適切な場所に入り、自分で決めた順序も保存されたままです。</string>
+    <string name="folder_order_drawer_description">自分で決めた順序は、引き続き下で変更できます。この順序は「自分の順序」で使われます。</string>
+    <string name="icon_menu_symbols">アイコンのメニューを記号だけにする</string>
+    <string name="icon_menu_symbols_description">メニューが小さくなります。記号を長押しすると名前が表示されます。アプリのショートカットの文字はそのまま残ります。</string>
 </resources>

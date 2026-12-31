@@ -36,6 +36,7 @@ import app.ultimatelauncher.gestures.Action
 import app.ultimatelauncher.gestures.ActionGroup
 import app.ultimatelauncher.gestures.ActionPictures
 import app.ultimatelauncher.gestures.OpenApp
+import app.ultimatelauncher.gestures.OpenFolder
 import app.ultimatelauncher.gestures.OpenShortcut
 import app.ultimatelauncher.gestures.OpenWebsite
 import app.ultimatelauncher.gestures.ShowWidget
@@ -75,6 +76,10 @@ private sealed class Choice(@param:StringRes val label: Int, @param:DrawableRes 
         override fun fits(action: Action) = action is OpenShortcut
     }
 
+    data object Folder : Choice(R.string.action_folder, R.drawable.ic_folder, ActionGroup.APPS) {
+        override fun fits(action: Action) = action is OpenFolder
+    }
+
     data object Widget : Choice(R.string.action_widget, R.drawable.ic_widget, ActionGroup.APPS) {
         override fun fits(action: Action) = action is ShowWidget
     }
@@ -84,7 +89,7 @@ private sealed class Choice(@param:StringRes val label: Int, @param:DrawableRes 
     }
 
     companion object {
-        val ALL = listOf(App, Shortcut, Widget, Website) + SimpleAction.entries.map(::Simple)
+        val ALL = listOf(App, Shortcut, Folder, Widget, Website) + SimpleAction.entries.map(::Simple)
     }
 }
 
@@ -124,7 +129,8 @@ private fun rememberPicker(firstPackage: String?, onPick: (Action) -> Unit): (Ch
             is Choice.Simple -> onPick(choice.action)
             Choice.App -> scope.launch { pickApp(activity)?.let { onPick(it) } }
             Choice.Shortcut -> scope.launch { pickShortcut(activity)?.let { onPick(it) } }
-            Choice.Widget -> scope.launch { pickWidget(activity, firstPackage)?.let { onPick(it) } }
+            Choice.Folder -> scope.launch { pickFolder(activity)?.let { onPick(it) } }
+            Choice.Widget -> scope.launch { pickWidget(activity, listOfNotNull(firstPackage))?.let { onPick(it) } }
             Choice.Website -> asksForWebsite = true
         }
     }

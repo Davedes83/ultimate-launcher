@@ -8,6 +8,7 @@ import androidx.annotation.ColorInt
 import androidx.annotation.DrawableRes
 import androidx.core.view.isVisible
 import androidx.lifecycle.lifecycleScope
+import app.ultimatelauncher.dock.search.GoogleSearch
 import app.ultimatelauncher.dock.search.SearchApp
 import app.ultimatelauncher.dock.search.SearchBarLook
 import app.ultimatelauncher.dock.search.SearchTarget
@@ -67,7 +68,10 @@ internal class SearchButtons(root: View, private val launcher: HomeActivity, @pa
         if (app == null) return
         voice.show(if (app.isGoogle) R.drawable.ic_mic_color else R.drawable.ic_mic_flat, isTinted = isThemed || !app.isGoogle)
         lens.show(R.drawable.ic_lens_color, isTinted = isThemed)
-        extras = listOfNotNull(app.findVoiceIntent(launcher)?.let { voice.opens(it) }, app.findLensIntent(launcher)?.let { lens.opens(it) })
+        extras = listOfNotNull(app.findVoiceIntent(launcher)?.let { voice.opens(it) }, lens.takeIf { app.hasLens(launcher) })
+        lens.setOnClickListener { launcher.lifecycleScope.launch { app.openLens(launcher, it) } }
+        // The dock can be without a search bar
+        if (app.usesLens) launcher.lifecycleScope.launch { GoogleSearch.getInstance(launcher).prepare() }
     }
 
     private fun ImageButton.show(@DrawableRes icon: Int, isTinted: Boolean) {

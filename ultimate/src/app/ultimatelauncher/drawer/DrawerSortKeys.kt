@@ -7,7 +7,7 @@ import android.util.Log
 import androidx.annotation.WorkerThread
 import app.ultimatelauncher.apps.LaunchCounts
 import app.ultimatelauncher.apps.UsageAccess
-import com.android.launcher3.model.data.AppInfo
+import com.android.launcher3.model.data.ItemInfo
 import java.util.concurrent.TimeUnit
 
 /**
@@ -16,7 +16,7 @@ import java.util.concurrent.TimeUnit
  */
 data class DrawerSortKeys(private val values: Map<String, Long> = emptyMap()) {
 
-    operator fun get(app: AppInfo): Long = values[app.toComponentKey().toString()]
+    operator fun get(app: ItemInfo): Long = app.componentKey?.let { values[it.toString()] }
         ?: app.targetPackage?.let { values[it] }
         ?: 0L
 

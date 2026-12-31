@@ -1216,7 +1216,7 @@
     <string name="theme_delete_question">\u201c%1$s\u201d verwijderen?</string>
     <string name="theme_delete_description">Het uiterlijk van je startscherm blijft zoals het is.</string>
     <string name="theme_open">Een themabestand openen</string>
-    <string name="theme_open_description">Van iemand anders of van een andere telefoon. De naam eindigt op \u201claunchertheme\u201d.</string>
+    <string name="theme_open_description">Van iemand anders of van een andere telefoon. De naam eindigt op \u201claunchertheme\u201d. Je kunt ook in een bestandsbeheerder op het bestand tikken, of het met de launcher delen.</string>
     <string name="theme_open_error">Dit is geen thema, of het bestand is beschadigd</string>
     <string name="theme_follows_phone">Meewisselen met je telefoon</string>
     <string name="theme_follows_phone_description">Licht als je telefoon licht is, en donker als die donker is</string>
@@ -1801,7 +1801,7 @@
     <string name="guide_look">Maak het van jezelf</string>
     <string name="guide_themes">Een nieuw uiterlijk met één tik</string>
     <string name="guide_themes_summary">Kant-en-klare thema\u2019s, willekeurige thema\u2019s en een thema uit je eigen achtergrondafbeelding</string>
-    <string name="guide_themes_steps">Tik op een thema om het te zien en tik dan op \u201cDit thema gebruiken\u201d. Je apps en widgets blijven waar ze zijn.\n\u201cWillekeurig thema\u201d mengt een nieuw thema elke keer dat je op \u201cHusselen\u201d tikt.\n\u201cThema uit mijn achtergrondafbeelding\u201d vindt kleuren die bij je eigen afbeelding passen.\nTik op \u201cTerugzetten\u201d als je je vorige uiterlijk mooier vond.</string>
+    <string name="guide_themes_steps">Tik op een thema om het te zien en tik dan op \u201cDit thema gebruiken\u201d. Je apps en widgets blijven waar ze zijn.\n\u201cWillekeurig thema\u201d mengt een nieuw thema elke keer dat je op \u201cHusselen\u201d tikt.\n\u201cThema uit mijn achtergrondafbeelding\u201d vindt kleuren die bij je eigen afbeelding passen.\nTik op \u201cTerugzetten\u201d als je je vorige uiterlijk mooier vond.\nWil je een themabestand van iemand anders openen? Tik erop in een bestandsbeheerder of deel het met de launcher. Het komt dan onder \u201cMijn thema\u2019s\u201d.</string>
     <string name="guide_pages">Pagina\u2019s toevoegen, verplaatsen en verbergen</string>
     <string name="guide_pages_summary">Paginabeheer toont alle pagina\u2019s tegelijk</string>
     <string name="guide_pages_steps">Houd een lege plek op het startscherm vast en tik op \u201cPaginabeheer\u201d.\nHoud een pagina vast om die te verplaatsen. Eronder kun je de pagina verbergen, verwijderen of instellen als de pagina die de startknop opent.\nAls je meer plek voor iconen nodig hebt, kies je meer kolommen en rijen.</string>
@@ -1862,4 +1862,22 @@
     <string name="guide_slow">De launcher is traag of is vastgelopen</string>
     <string name="guide_slow_summary">Bekijk wat het meeste kost</string>
     <string name="guide_slow_steps">De check-up meet hoe soepel alles gaat, en zegt wat je kunt uitzetten.\nTik daar na het vastlopen op \u201cProbleemrapport delen\u201d. Je apps, mappen en berichten staan er niet in.</string>
+    <string name="pick_folder">Een map kiezen</string>
+    <string name="pick_folder_empty">Er zijn nog geen mappen. Sleep op het startscherm een app op een andere om er een te maken.</string>
+    <string name="pick_widget_from_folder">Uit deze map</string>
+    <string name="pick_widget_search">Apps en widgets zoeken</string>
+    <string name="drawer_hide_all_tab">Tabblad \u201cAlle\u201d verbergen</string>
+    <string name="drawer_hide_all_tab_description">Apps die in geen enkele map zitten, krijgen het tabblad \u201cOverig\u201d aan het einde</string>
+    <string name="action_folder">Een map openen</string>
+    <string name="action_folder_gone">Deze map staat niet op dit startscherm</string>
+    <string name="action_folder_gone_drawer">Deze map staat niet in de app-lade</string>
+    <string name="search_part_google_bar">De eigen zoekbalk van Google</string>
+    <string name="search_part_google_bar_description">Ziet eruit als de widget van Google, met de knoppen voor je stem en de camera</string>
+    <string name="folder_order">Volgorde van de apps</string>
+    <string name="folder_order_mine">Mijn volgorde</string>
+    <string name="folder_order_like_all">Zoals alle mappen</string>
+    <string name="folder_order_description">Voor alle mappen zonder eigen volgorde. Nieuwe apps gaan vanzelf naar hun plek, en je eigen volgorde blijft bewaard.</string>
+    <string name="folder_order_drawer_description">Je kunt je eigen volgorde hieronder nog steeds wijzigen. Die wordt gebruikt met \u201cMijn volgorde\u201d.</string>
+    <string name="icon_menu_symbols">Alleen symbolen in het menu van iconen</string>
+    <string name="icon_menu_symbols_description">Maakt het kleiner. Houd een symbool vast om de naam te zien. De snelkoppelingen van de app houden hun tekst.</string>
 </resources>

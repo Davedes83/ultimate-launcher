@@ -8,6 +8,7 @@ import androidx.annotation.DrawableRes
 import androidx.core.net.toUri
 import app.ultimatelauncher.apps.openApp
 import app.ultimatelauncher.apps.openShortcut
+import app.ultimatelauncher.folder.openFolder
 import app.ultimatelauncher.home.HomeActivity
 import app.ultimatelauncher.widgets.popup.PopupWidgets
 import app.ultimatelauncher.widgets.popup.WidgetPopupView
@@ -44,6 +45,27 @@ data class OpenShortcut(val app: ComponentKey, val appName: String, val id: Stri
     override fun getLabel(context: Context) = context.getString(R.string.action_shortcut_named, appName, name)
     override fun getName(context: Context) = name
     override suspend fun run(launcher: HomeActivity, source: View?) = launcher.openShortcut(app, id, source)
+}
+
+/**
+ * Opens a folder on the home screen, in the dock or in the app drawer.
+ *
+ * @property name what the user called it, or empty.
+ */
+data class OpenFolder(val id: Int, val name: String, val isInDrawer: Boolean = false) : Action {
+    override val icon get() = R.drawable.ic_folder
+    override fun getLabel(context: Context) = if (name.isEmpty()) context.getString(R.string.action_folder) else context.getString(R.string.action_open_app_named, name)
+    override fun getName(context: Context) = name.ifEmpty { context.getString(R.string.unnamed_folder) }
+    override suspend fun run(launcher: HomeActivity, source: View?) = launcher.openFolder(this)
+
+    /**
+     * The folder that this one stands for, or null if it's gone. The home screens of other modes and of other launchers
+     * have their own numbers, so a folder with the same name is fine too. After it got another name, the number is left.
+     */
+    fun <T> findIn(folders: List<T>, getId: (T) -> Int, getName: (T) -> String): T? {
+        val sameName = folders.filter { name.isNotEmpty() && getName(it) == name }
+        return sameName.firstOrNull { getId(it) == id } ?: sameName.firstOrNull() ?: folders.firstOrNull { getId(it) == id }
+    }
 }
 
 data class OpenWebsite(val address: String) : Action {

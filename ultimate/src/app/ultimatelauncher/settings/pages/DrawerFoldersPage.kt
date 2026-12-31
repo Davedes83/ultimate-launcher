@@ -1,7 +1,8 @@
 package app.ultimatelauncher.settings.pages
 
 import android.widget.Toast
-import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Add
@@ -19,7 +20,9 @@ import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import app.ultimatelauncher.apps.UsageAccess
 import app.ultimatelauncher.drawer.DrawerFolders
+import app.ultimatelauncher.folder.FolderOrder
 import app.ultimatelauncher.settings.LocalNavigation
 import app.ultimatelauncher.settings.Route
 import app.ultimatelauncher.settings.asState
@@ -28,6 +31,7 @@ import app.ultimatelauncher.settings.ui.AppCheckRow
 import app.ultimatelauncher.settings.ui.AppIcon
 import app.ultimatelauncher.settings.ui.AppListPage
 import app.ultimatelauncher.settings.ui.CardGroup
+import app.ultimatelauncher.settings.ui.ChoiceRow
 import app.ultimatelauncher.settings.ui.GroupTitle
 import app.ultimatelauncher.settings.ui.MoreMenu
 import app.ultimatelauncher.settings.ui.PageFrame
@@ -37,6 +41,7 @@ import app.ultimatelauncher.settings.ui.SettingRow
 import app.ultimatelauncher.settings.ui.SwitchRow
 import app.ultimatelauncher.settings.ui.TextDialog
 import app.ultimatelauncher.settings.ui.rememberApps
+import app.ultimatelauncher.settings.ui.rememberUsageAccess
 import app.ultimatelauncher.settings.ui.text
 import app.ultimatelauncher.settings.ultimateSettings
 import com.android.launcher3.R
@@ -55,13 +60,18 @@ fun DrawerFoldersPage() {
     var isAdding by remember { mutableStateOf(false) }
     PageFrame(text(R.string.app_drawer_folder)) {
         CardGroup {
-            listOf(
+            listOfNotNull(
                 Triple(s.folderApps, R.string.apps_in_folder_label, R.string.apps_in_folder_description),
                 Triple(s.hideSingleAppFolders, R.string.hide_single_app_folders_label, R.string.hide_single_app_folders_description),
                 Triple(s.drawerTabs, R.string.drawer_tabs_label, R.string.drawer_tabs_description),
+                Triple(s.hideAllTab, R.string.drawer_hide_all_tab, R.string.drawer_hide_all_tab_description).takeIf { s.drawerTabs.asState().value },
             ).forEach { (setting, title, summary) ->
                 val isOn = setting.asState().value
                 SwitchRow(text(title), isOn, setting::set, summary = text(summary))
+            }
+            ChoiceRow(s.drawerFolderOrder, text(R.string.folder_order), FolderOrder.options, summary = text(R.string.folder_order_description))
+            if (s.drawerFolderOrder.asState().value == FolderOrder.MOST_USED && !rememberUsageAccess()) {
+                ActionRow(text(R.string.usage_access_label), { context.startActivity(UsageAccess.requestIntent(context)) }, summary = text(R.string.drawer_sort_usage_access_description))
             }
         }
         CardGroup {
@@ -137,7 +147,11 @@ fun DrawerFolderPage(folderId: Int) {
         },
         top = {
             item(key = "chosen") {
-                Box(Modifier.padding(bottom = 8.dp)) {
+                Column(Modifier.padding(bottom = 8.dp), Arrangement.spacedBy(16.dp)) {
+                    CardGroup {
+                        val orders = ultimateSettings().drawerFolderOrders
+                        ChoiceRow(text(R.string.folder_order), orders.asState().value[folderId], FolderOrder.optionsForOne, { orders[folderId] = it }, summary = text(R.string.folder_order_drawer_description))
+                    }
                     if (inFolder.isNotEmpty()) {
                         ReorderGroup(inFolder, { it.id }, { apps -> save(apps.map { it.id }) }, text(R.string.folder_in_it)) { app, handle ->
                             SettingRow(app.label, start = { AppIcon(app) }, end = handle)

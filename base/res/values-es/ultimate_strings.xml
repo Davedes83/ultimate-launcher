@@ -1228,7 +1228,7 @@
     <string name="theme_delete_question">¿Eliminar \u201c%1$s\u201d?</string>
     <string name="theme_delete_description">El aspecto de tu pantalla de inicio se queda como está.</string>
     <string name="theme_open">Abrir archivo de tema</string>
-    <string name="theme_open_description">De un amigo o de otro teléfono. El nombre del archivo termina en \u201claunchertheme\u201d.</string>
+    <string name="theme_open_description">De un amigo o de otro teléfono. El nombre del archivo termina en \u201claunchertheme\u201d. También puedes tocar el archivo en un administrador de archivos o compartirlo con el lanzador.</string>
     <string name="theme_open_error">Esto no es un tema o el archivo está dañado</string>
     <string name="theme_follows_phone">Cambiar junto con el teléfono</string>
     <string name="theme_follows_phone_description">Claro cuando tu teléfono está en claro, oscuro cuando está en oscuro</string>
@@ -1813,7 +1813,7 @@
     <string name="guide_look">Hazlo tuyo</string>
     <string name="guide_themes">Un aspecto nuevo con un toque</string>
     <string name="guide_themes_summary">Temas listos, aleatorios y uno creado a partir de tu fondo de pantalla</string>
-    <string name="guide_themes_steps">Toca un tema para verlo y luego toca \u201cUsar este tema\u201d. Tus aplicaciones y widgets se quedan donde están.\n\u201cTema aleatorio\u201d crea una mezcla nueva cada vez que tocas \u201cMezclar\u201d.\n\u201cTema de mi fondo de pantalla\u201d encuentra colores que combinan con tu propia imagen.\nToca \u201cVolver atrás\u201d si te gustaba más tu aspecto anterior.</string>
+    <string name="guide_themes_steps">Toca un tema para verlo y luego toca \u201cUsar este tema\u201d. Tus aplicaciones y widgets se quedan donde están.\n\u201cTema aleatorio\u201d crea una mezcla nueva cada vez que tocas \u201cMezclar\u201d.\n\u201cTema de mi fondo de pantalla\u201d encuentra colores que combinan con tu propia imagen.\nToca \u201cVolver atrás\u201d si te gustaba más tu aspecto anterior.\nPara abrir un archivo de tema de un amigo, tócalo en un administrador de archivos o compártelo con el lanzador. Se guarda en \u201cMis temas\u201d.</string>
     <string name="guide_pages">Añadir, mover y ocultar páginas</string>
     <string name="guide_pages_summary">El gestor de páginas las muestra todas a la vez</string>
     <string name="guide_pages_steps">Mantén pulsado un lugar vacío de la pantalla de inicio y toca \u201cGestor de páginas\u201d.\nMantén pulsada una página para moverla. Debajo puedes ocultarla, eliminarla o convertirla en la página que abre el botón de inicio.\nSi necesitas más lugares para iconos, elige más columnas y filas.</string>
@@ -1874,4 +1874,22 @@
     <string name="guide_slow">El lanzador va lento o se bloqueó</string>
     <string name="guide_slow_summary">Mira qué es lo que más consume</string>
     <string name="guide_slow_steps">La revisión mide la fluidez de todo y dice qué puedes desactivar.\nDespués de un bloqueo, toca allí \u201cCompartir informe del problema\u201d. No incluye tus aplicaciones, carpetas ni mensajes.</string>
+    <string name="pick_folder">Elegir una carpeta</string>
+    <string name="pick_folder_empty">Aún no hay carpetas. Arrastra una aplicación sobre otra en la pantalla de inicio para crear una.</string>
+    <string name="pick_widget_from_folder">De esta carpeta</string>
+    <string name="pick_widget_search">Buscar aplicaciones y widgets</string>
+    <string name="drawer_hide_all_tab">Ocultar la pestaña \u201cTodas\u201d</string>
+    <string name="drawer_hide_all_tab_description">Las aplicaciones que no están en ninguna carpeta van a la pestaña \u201cOtras\u201d, al final</string>
+    <string name="action_folder">Abrir una carpeta</string>
+    <string name="action_folder_gone">Esta carpeta no está en esta pantalla de inicio</string>
+    <string name="action_folder_gone_drawer">Esta carpeta no está en el cajón de aplicaciones</string>
+    <string name="search_part_google_bar">Barra de búsqueda propia de Google</string>
+    <string name="search_part_google_bar_description">Se ve como el widget de Google, con sus botones para la voz y la cámara</string>
+    <string name="folder_order">Orden de las aplicaciones</string>
+    <string name="folder_order_mine">Mi orden</string>
+    <string name="folder_order_like_all">Como todas las carpetas</string>
+    <string name="folder_order_description">Para todas las carpetas sin un orden propio. Las aplicaciones nuevas van a su lugar por sí solas y tu propio orden sigue guardado.</string>
+    <string name="folder_order_drawer_description">Aún puedes cambiar tu propio orden abajo. Se usa con \u201cMi orden\u201d.</string>
+    <string name="icon_menu_symbols">Solo símbolos en el menú de los iconos</string>
+    <string name="icon_menu_symbols_description">Lo hace más pequeño. Mantén pulsado un símbolo para ver su nombre. Los accesos directos de la aplicación conservan su texto.</string>
 </resources>

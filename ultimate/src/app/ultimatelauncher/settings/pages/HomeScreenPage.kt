@@ -109,7 +109,7 @@ internal fun homeScreenPage(s: UltimateSettings, context: Context) = page(R.stri
 /** What widgets look like and how large they can be. */
 internal fun widgetsPage(s: UltimateSettings) = page(R.string.widget_button_text) {
     val hasGlass: Condition = { s.widgetGlass.kind.asState().value != GlassKind.NONE }
-    content { GlassPreview() }
+    preview { GlassPreview() }
     group(R.string.widgets_background) {
         glass(s, s.widgetGlass)
         wallpaperAccess { s.widgetGlass.kind.asState().value.needsWallpaper }

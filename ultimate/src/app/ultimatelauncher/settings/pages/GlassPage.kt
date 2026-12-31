@@ -59,7 +59,6 @@ import app.ultimatelauncher.settings.UltimateSettings
 import app.ultimatelauncher.settings.asState
 import app.ultimatelauncher.settings.ui.Condition
 import app.ultimatelauncher.settings.ui.GroupBuilder
-import app.ultimatelauncher.settings.ui.GroupTitle
 import app.ultimatelauncher.settings.ui.Option
 import app.ultimatelauncher.settings.ui.PageBuilder
 import app.ultimatelauncher.settings.ui.SliderUnit
@@ -81,7 +80,7 @@ internal fun glassPage(s: UltimateSettings) = page(R.string.glass_label) {
     val hasWidgetGlass: Condition = { s.widgetGlass.kind.asState().value != GlassKind.NONE }
     val isSame: Condition = { s.sameLook.asState().value }
     val needsWallpaper: Condition = { listOf(s.widgetGlass, s.folderGlass, s.drawerGlass, s.menuGlass).map { it.kind.asState().value }.any { it.needsWallpaper } }
-    content { GlassPreview() }
+    preview { GlassPreview() }
     group(isVisible = { s.solidBackgrounds.asState().value }) { custom { SolidBackgroundsRow() } }
     group(isVisible = { needsWallpaper() && rememberWallpaperAccess() != WallpaperAccess.ALLOWED }) { wallpaperAccess(needsWallpaper) }
     sameLook(s)
@@ -273,27 +272,24 @@ internal fun GlassPreview() {
     val date = remember { DateFormat.getDateInstance(DateFormat.MEDIUM).format(Date()) }
     val smooth = remember { Paint(Paint.FILTER_BITMAP_FLAG) }
     val icons = listOf(MaterialTheme.colorScheme.primary, MaterialTheme.colorScheme.tertiary, MaterialTheme.colorScheme.secondary, MaterialTheme.colorScheme.error)
-    Column(Modifier.fillMaxWidth()) {
-        GroupTitle(text(R.string.preview_label))
-        Canvas(Modifier.padding(horizontal = 16.dp).fillMaxWidth().height(212.dp).clip(MaterialTheme.shapes.extraLarge)) {
-            val picture = wallpaper?.picture ?: return@Canvas
-            // The part in the middle, as large as on the home screen
-            val scale = max(size.width / PREVIEW_WIDTH, size.height / picture.height)
-            val matrix = Matrix().apply {
-                setScale(scale, scale)
-                postTranslate((size.width - picture.width * scale) / 2, (size.height - picture.height * scale) / 2)
-            }
-            drawIntoCanvas { it.nativeCanvas.drawBitmap(picture, matrix, smooth) }
-            val space = 24.dp.toPx()
-            val folderSize = 96.dp.toPx()
-            val widgetArea = RectF(space, space * 1.2f, size.width - folderSize - 2 * space, size.height - space * 1.2f)
-            widget.draw(this, widgetArea, corners.dp.toPx(), matrix)
-            drawTexts(texts, widgetArea, time, date, widget.textColor)
-            val folderTop = (size.height - folderSize) / 2
-            val folderArea = RectF(size.width - folderSize - space, folderTop, size.width - space, folderTop + folderSize)
-            folder.draw(this, folderArea, 30.dp.toPx(), matrix)
-            drawIcons(folderArea, icons)
+    Canvas(Modifier.padding(horizontal = 16.dp).fillMaxWidth().height(212.dp).clip(MaterialTheme.shapes.extraLarge)) {
+        val picture = wallpaper?.picture ?: return@Canvas
+        // The part in the middle, as large as on the home screen
+        val scale = max(size.width / PREVIEW_WIDTH, size.height / picture.height)
+        val matrix = Matrix().apply {
+            setScale(scale, scale)
+            postTranslate((size.width - picture.width * scale) / 2, (size.height - picture.height * scale) / 2)
         }
+        drawIntoCanvas { it.nativeCanvas.drawBitmap(picture, matrix, smooth) }
+        val space = 24.dp.toPx()
+        val folderSize = 96.dp.toPx()
+        val widgetArea = RectF(space, space * 1.2f, size.width - folderSize - 2 * space, size.height - space * 1.2f)
+        widget.draw(this, widgetArea, corners.dp.toPx(), matrix)
+        drawTexts(texts, widgetArea, time, date, widget.textColor)
+        val folderTop = (size.height - folderSize) / 2
+        val folderArea = RectF(size.width - folderSize - space, folderTop, size.width - space, folderTop + folderSize)
+        folder.draw(this, folderArea, 30.dp.toPx(), matrix)
+        drawIcons(folderArea, icons)
     }
 }
 

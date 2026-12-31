@@ -4,6 +4,8 @@ import android.content.Context
 import androidx.lifecycle.DefaultLifecycleObserver
 import androidx.lifecycle.LifecycleOwner
 import androidx.lifecycle.lifecycleScope
+import app.ultimatelauncher.folder.FolderOrder
+import app.ultimatelauncher.folder.FolderSorting
 import app.ultimatelauncher.settings.Setting
 import app.ultimatelauncher.settings.UltimateSettings
 import com.android.launcher3.InvariantDeviceProfile.OnIDPChangeListener
@@ -60,7 +62,7 @@ class DrawerList<T>(
     /** What the folders showed last. Unless something changed they are used again, so they don't have to be drawn again. */
     private var folderInfos = emptyMap<String, FolderInfo>()
 
-    /** All apps and one tab per folder or category, or empty if tabs are turned off. */
+    /** All apps, unless the user hides them, and one tab per folder or category. Or empty if tabs are turned off. */
     var tabs: List<DrawerTab> = emptyList()
         private set
     var selectedTab: String? = null
@@ -80,7 +82,8 @@ class DrawerList<T>(
         updateSortOrder()
         if (isPersonal) {
             context.lifecycleScope.launch { folders.all.collect { if (it != null) updateAdapterItems() } }
-            listOf<Setting<*>>(settings.drawerList, settings.drawerTabs, settings.folderApps, settings.hideSingleAppFolders, settings.appCategories, settings.categoriesPerRow, settings.newAppsTile)
+            context.lifecycleScope.launch { FolderSorting.usage.collect { if (it != null && hasFoldersByUse()) updateAdapterItems() } }
+            listOf<Setting<*>>(settings.drawerList, settings.drawerTabs, settings.hideAllTab, settings.folderApps, settings.hideSingleAppFolders, settings.appCategories, settings.categoriesPerRow, settings.newAppsTile, settings.drawerFolderOrder, settings.drawerFolderOrders)
                 .forEach { it.onChange(context) { updateAdapterItems() } }
         }
     }
@@ -174,8 +177,12 @@ class DrawerList<T>(
         val folders = folders.all.value.orEmpty()
         if (folders.isEmpty()) return emptyList()
         val byKey = apps.associateBy { it.key }
-        return folders.map { Group("folder ${it.id}", it.title, it.apps.mapNotNull(byKey::get), it.id) }.filter { it.apps.isNotEmpty() }
+        return folders.map {
+            Group(getKey(it.id), it.title, FolderSorting.sort(context, it.apps.mapNotNull(byKey::get), FolderSorting.getDrawerOrder(context, it.id)), it.id)
+        }.filter { it.apps.isNotEmpty() }
     }
+
+    private fun hasFoldersByUse() = !hasCategories && folders.all.value.orEmpty().any { FolderSorting.getDrawerOrder(context, it.id) == FolderOrder.MOST_USED }
 
     /** Right after the user chose this layout the categories aren't known yet. Then the list changes as soon as they are. */
     private fun getCategories(apps: List<AppInfo>, withNew: Boolean): List<Group> {
@@ -237,16 +244,28 @@ class DrawerList<T>(
     }
 
     /** Shows only the apps of the selected tab. */
-    private fun addTab(apps: List<AppInfo>, groups: List<Group>, startPosition: Int): Int {
-        tabs = if (groups.isEmpty()) {
-            emptyList()
-        } else {
-            listOf(DrawerTab(null, context.getString(R.string.drawer_tab_all))) + groups.map { DrawerTab(it.key, it.title) }
+    private fun addTab(apps: List<AppInfo>, folders: List<Group>, startPosition: Int): Int {
+        val hidesAll = settings.hideAllTab.value
+        val groups = if (hidesAll) addOthers(folders, apps) else folders
+        tabs = when {
+            groups.isEmpty() -> emptyList()
+            hidesAll -> groups.map { DrawerTab(it.key, it.title) }
+            else -> listOf(DrawerTab(null, context.getString(R.string.drawer_tab_all))) + groups.map { DrawerTab(it.key, it.title) }
         }
-        val selected = groups.firstOrNull { it.key == selectedTab }?.apps?.toSet()
         // While the categories load it's not certain yet that the tab is gone
-        if (selected == null && groups.isNotEmpty()) selectedTab = null
+        if (tabs.isNotEmpty() && tabs.none { it.key == selectedTab }) selectedTab = tabs.first().key
+        val selected = groups.firstOrNull { it.key == selectedTab }?.apps?.toSet()
         return super.addAppsWithSections(if (selected == null) apps else apps.filter(selected::contains), startPosition)
+    }
+
+    /** Apps that are in none of the [groups] would only be in the tab for all apps, so they get one at the end. */
+    private fun addOthers(groups: List<Group>, apps: List<AppInfo>): List<Group> {
+        if (groups.isEmpty()) return groups
+        val others = apps - groups.flatMapTo(HashSet()) { it.apps }
+        if (others.isEmpty()) return groups
+        // One of the categories has the same name, and the ones that are still loading go there
+        val category = groups.filter { it.key == AppCategory.OTHER.name }
+        return groups - category.toSet() + Group(AppCategory.OTHER.name, context.getString(AppCategory.OTHER.title), category.flatMap { it.apps } + others)
     }
 
     companion object {
@@ -258,6 +277,9 @@ class DrawerList<T>(
         /** These numbers of tiles fit in a grid of 12 columns. */
         private val TILE_COUNTS = listOf(2, 3, 4, 6, 12)
         private const val TILE_SPANS = 12
+
+        /** The key of a folder that the user made, for its [DrawerItem] and its tab. */
+        fun getKey(folderId: Int) = "folder $folderId"
 
         /** Makes the columns of the grid so narrow that both apps and tiles fit. */
         @JvmStatic

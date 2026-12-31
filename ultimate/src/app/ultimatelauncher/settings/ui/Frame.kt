@@ -61,7 +61,7 @@ import com.android.launcher3.R
 private val MAX_WIDTH = 640.dp
 
 /** In dp. */
-private const val LOW = 480
+internal const val LOW = 480
 
 internal val GROUP_SPACE = 14.dp
 
@@ -227,5 +227,5 @@ fun Badge(symbol: Symbol, modifier: Modifier = Modifier) {
     Box(
         modifier.size(44.dp).clip(MaterialTheme.shapes.large).background(Brush.linearGradient(listOf(from, to))),
         Alignment.Center,
-    ) { Icon(symbol.icon, null, Modifier.size(24.dp), Color.White) }
+    ) { Icon(symbol.icon, null, Modifier.size(24.dp), if (from == Color.White) Color.Black else Color.White) }
 }

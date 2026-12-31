@@ -9,6 +9,7 @@ import androidx.activity.compose.BackHandler
 import androidx.activity.compose.LocalActivity
 import androidx.annotation.StringRes
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.navigationBarsPadding
@@ -32,10 +33,12 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import app.ultimatelauncher.apps.AppShortcuts
+import app.ultimatelauncher.dock.search.GoogleSearch
 import app.ultimatelauncher.dock.search.SearchApp
 import app.ultimatelauncher.dock.search.SearchBarLook
 import app.ultimatelauncher.dock.search.SearchTarget
 import app.ultimatelauncher.dock.search.SearchWidgetPart
+import app.ultimatelauncher.dock.search.key
 import app.ultimatelauncher.dock.search.packageName
 import app.ultimatelauncher.settings.asState
 import app.ultimatelauncher.settings.ui.AppEntry
@@ -97,6 +100,9 @@ fun SearchPartPage(isSecond: Boolean) {
     val searches by produceState(listOf(SearchApp.LAUNCHER)) {
         value = withContext(Dispatchers.IO) { SearchApp.entries.filter { it.hasApp(context) } }
     }
+    val googleBars by produceState(emptyList<AppWidgetProviderInfo>()) {
+        value = withContext(Dispatchers.IO) { GoogleSearch.findWidgets(context) }
+    }
     var isPicking by remember { mutableStateOf(false) }
     var asked by remember { mutableStateOf<AppEntry?>(null) }
 
@@ -106,16 +112,16 @@ fun SearchPartPage(isSecond: Boolean) {
         if (old is SearchTarget.Widget && old.widgetId != null && old != target) SearchWidgetPart.getHost(context).deleteWidget(old.widgetId)
     }
 
-    fun chooseWidget(info: AppWidgetProviderInfo) {
+    fun chooseWidget(info: AppWidgetProviderInfo, name: String = info.loadLabel(context.packageManager)) {
         if (activity == null) return
         scope.launch {
             // Android may ask the user first
             val widgetId = SearchWidgetPart.getHost(context).addWidget(activity, info) ?: return@launch
-            choose(SearchTarget.Widget(ComponentKey(info.provider, info.profile).toString(), info.loadLabel(context.packageManager), widgetId))
+            choose(SearchTarget.Widget(ComponentKey(info.provider, info.profile).toString(), name, widgetId))
         }
     }
 
-    asked?.let { app -> AppSheet(app, ::choose, ::chooseWidget, onDismiss = { asked = null }) }
+    asked?.let { app -> AppSheet(app, ::choose, { chooseWidget(it) }, onDismiss = { asked = null }) }
     if (isPicking) {
         BackHandler { isPicking = false }
         PickAppPage(text(R.string.search_part_other_app)) {
@@ -132,8 +138,27 @@ fun SearchPartPage(isSecond: Boolean) {
     }
     ListPageFrame(text(title)) { padding ->
         LazyColumn(Modifier.fillMaxSize(), contentPadding = padding) {
-            item(key = "preview") { SearchBarPreview() }
+            item(key = "preview") {
+                Column {
+                    GroupTitle(text(R.string.preview_label))
+                    SearchBarPreview()
+                }
+            }
+            val isGoogleBar = (chosen as? SearchTarget.Widget)?.key?.componentName in googleBars.map { it.provider }
             title(R.string.search_part_searches)
+            if (googleBars.isNotEmpty()) {
+                item(key = "google bar") {
+                    CardGroup(Modifier.padding(bottom = 8.dp)) {
+                        RadioRow(
+                            title = text(R.string.search_part_google_bar),
+                            isChosen = isGoogleBar,
+                            onChoose = { if (!isGoogleBar) chooseWidget(googleBars.first(), context.getString(SearchApp.GOOGLE.label)) },
+                            summary = text(R.string.search_part_google_bar_description),
+                            end = { SearchLogo(SearchApp.GOOGLE) },
+                        )
+                    }
+                }
+            }
             cardItems(searches, { it.id }) { app ->
                 RadioRow(
                     title = text(app.label),
@@ -143,7 +168,7 @@ fun SearchPartPage(isSecond: Boolean) {
                     end = { SearchLogo(app) },
                 )
             }
-            val chosenPackage = chosen.takeIf { it !is SearchTarget.Known }?.packageName
+            val chosenPackage = chosen.takeIf { it !is SearchTarget.Known && !isGoogleBar }?.packageName
             val shown = apps.orEmpty()
                 .filter { it.packageName in SUGGESTED || it.packageName == chosenPackage }
                 .distinctBy { it.packageName }
@@ -168,7 +193,7 @@ fun SearchPartPage(isSecond: Boolean) {
                         onClick = {
                             scope.launch {
                                 val key = pickWidget(activity ?: return@launch)?.widget ?: return@launch
-                                SearchWidgetPart.getHost(context).findProvider(key)?.let(::chooseWidget)
+                                SearchWidgetPart.getHost(context).findProvider(key)?.let { chooseWidget(it) }
                             }
                         },
                     )

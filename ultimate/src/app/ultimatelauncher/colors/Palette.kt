@@ -68,7 +68,7 @@ enum class Family(internal val resources: () -> IntArray) {
  * Colors that go well with each other. Each [Family] has shades from 0, which is white, to 1000, which is
  * black.
  */
-class Palette private constructor(private val shades: Map<Family, IntArray>) {
+class Palette private constructor(private val shades: Map<Family, IntArray>, private val isBlackAndWhite: Boolean = false) {
 
     private val tones = ConcurrentHashMap<Pair<Family, Float>, Int>()
 
@@ -80,6 +80,23 @@ class Palette private constructor(private val shades: Map<Family, IntArray>) {
         return shades.getValue(family)[index]
     }
 
+    /**
+     * Black or white for something that would have the main color, or null with every other style. In [PaletteStyle.BLACK_AND_WHITE],
+     * the shades of gray are only for backgrounds.
+     */
+    @ColorInt
+    fun blackOrWhite(isWhite: Boolean): Int? = when {
+        !isBlackAndWhite -> null
+        isWhite -> Color.WHITE
+        else -> Color.BLACK
+    }
+
+    /**
+     * The same for something that looks like the main color as long as the user doesn't choose another one. A [source] outside
+     * of the launcher would bring a color back.
+     */
+    fun blackOrWhiteFor(source: ColorSource, isWhite: Boolean): Int? = if (source is ColorSource.Phone || source is ColorSource.Wallpaper) blackOrWhite(isWhite) else null
+
     /** A color of any [lightness], which matters if two of them have to differ only a bit. */
     @ColorInt
     fun getTone(family: Family, @FloatRange(from = 0.0, to = 100.0) lightness: Float): Int = tones.getOrPut(family to lightness) {
@@ -90,10 +107,18 @@ class Palette private constructor(private val shades: Map<Family, IntArray>) {
     /** These replace the colors of the phone in widgets. */
     @RequiresApi(31)
     fun toResources() = SparseIntArray(Family.entries.size * SHADES.size).apply {
-        for ((family, colors) in shades) family.resources().forEachIndexed { i, id -> put(id, colors[i]) }
+        for ((family, colors) in shades) family.resources().forEachIndexed { i, id -> put(id, findMainColor(family, SHADES[i]) ?: colors[i]) }
     }
 
-    override fun equals(other: Any?) = other is Palette && shades.all { (family, colors) -> colors.contentEquals(other.shades[family]) }
+    /** Widgets have the main colors in these two shades: the first one if they're dark, and the second one if they're light. */
+    private fun findMainColor(family: Family, shade: Int): Int? = when {
+        family == Family.NEUTRAL || family == Family.NEUTRAL_VARIANT -> null
+        shade == 200 -> blackOrWhite(isWhite = true)
+        shade == 600 -> blackOrWhite(isWhite = false)
+        else -> null
+    }
+
+    override fun equals(other: Any?) = other is Palette && isBlackAndWhite == other.isBlackAndWhite && shades.all { (family, colors) -> colors.contentEquals(other.shades[family]) }
 
     override fun hashCode() = shades.values.fold(0) { hash, colors -> 31 * hash + colors.contentHashCode() }
 
@@ -106,7 +131,7 @@ class Palette private constructor(private val shades: Map<Family, IntArray>) {
 
         fun of(@ColorInt color: Int, style: PaletteStyle): Palette {
             val scheme = ColorScheme(color or Color.BLACK, style.style)
-            return create { family ->
+            return create(isBlackAndWhite = style == PaletteStyle.BLACK_AND_WHITE) { family ->
                 when (family) {
                     Family.NEUTRAL -> scheme.neutral1
                     Family.NEUTRAL_VARIANT -> scheme.neutral2
@@ -117,7 +142,7 @@ class Palette private constructor(private val shades: Map<Family, IntArray>) {
             }
         }
 
-        private fun create(getShades: (Family) -> IntArray) = Palette(Family.entries.associateWithTo(EnumMap(Family::class.java), getShades))
+        private fun create(isBlackAndWhite: Boolean = false, getShades: (Family) -> IntArray) = Palette(Family.entries.associateWithTo(EnumMap(Family::class.java), getShades), isBlackAndWhite)
 
         /** Google's code leaves out white. */
         private fun TonalPalette.toShades() = intArrayOf(Color.WHITE, *allShades.toIntArray())

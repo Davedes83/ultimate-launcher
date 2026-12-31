@@ -1216,7 +1216,7 @@
     <string name="theme_delete_question">\u201c%1$s\u201d মুছবেন?</string>
     <string name="theme_delete_description">আপনার হোম স্ক্রিনের লুক যেমন আছে তেমনই থাকবে।</string>
     <string name="theme_open">থিমের ফাইল খুলুন</string>
-    <string name="theme_open_description">বন্ধু বা অন্য ফোন থেকে। নামের শেষে \u201claunchertheme\u201d থাকে।</string>
+    <string name="theme_open_description">বন্ধু বা অন্য ফোন থেকে। নামের শেষে \u201claunchertheme\u201d থাকে। আপনি ফাইল ম্যানেজারেও ফাইলটিতে ট্যাপ করতে পারেন, অথবা সেটি লঞ্চারে শেয়ার করতে পারেন।</string>
     <string name="theme_open_error">এটি কোনও থিম নয়, বা ফাইলটি নষ্ট</string>
     <string name="theme_follows_phone">আপনার ফোনের সঙ্গে বদলান</string>
     <string name="theme_follows_phone_description">আপনার ফোন লাইট থাকলে লাইট, ডার্ক থাকলে ডার্ক</string>
@@ -1801,7 +1801,7 @@
     <string name="guide_look">নিজের মতো করুন</string>
     <string name="guide_themes">এক ট্যাপেই নতুন লুক</string>
     <string name="guide_themes_summary">তৈরি থিম, র‍্যান্ডম থিম, আর আপনার নিজের ওয়ালপেপার থেকে একটি</string>
-    <string name="guide_themes_steps">কোনও থিম দেখতে তাতে ট্যাপ করুন, তারপর \u201cএই থিম ব্যবহার করুন\u201d ট্যাপ করুন। আপনার অ্যাপ ও উইজেট যেখানে আছে সেখানেই থাকে।\n\u201cশাফল করুন\u201d ট্যাপ করলেই \u201cর‍্যান্ডম থিম\u201d প্রতিবার নতুন একটি বানায়।\n\u201cআমার ওয়ালপেপার থেকে থিম\u201d আপনার নিজের ছবির সঙ্গে মানানসই রং খুঁজে দেয়।\nআগের লুক বেশি ভালো লাগলে \u201cআগের মতো করুন\u201d ট্যাপ করুন।</string>
+    <string name="guide_themes_steps">কোনও থিম দেখতে তাতে ট্যাপ করুন, তারপর \u201cএই থিম ব্যবহার করুন\u201d ট্যাপ করুন। আপনার অ্যাপ ও উইজেট যেখানে আছে সেখানেই থাকে।\n\u201cশাফল করুন\u201d ট্যাপ করলেই \u201cর‍্যান্ডম থিম\u201d প্রতিবার নতুন একটি বানায়।\n\u201cআমার ওয়ালপেপার থেকে থিম\u201d আপনার নিজের ছবির সঙ্গে মানানসই রং খুঁজে দেয়।\nআগের লুক বেশি ভালো লাগলে \u201cআগের মতো করুন\u201d ট্যাপ করুন।\nবন্ধুর পাঠানো থিমের ফাইল খুলতে ফাইল ম্যানেজারে সেটিতে ট্যাপ করুন বা লঞ্চারে শেয়ার করুন। সেটি \u201cআমার থিম\u201d-এ চলে যায়।</string>
     <string name="guide_pages">পেজ যোগ করুন, সরান ও লুকান</string>
     <string name="guide_pages_summary">পেজ ম্যানেজার সব পেজ একসঙ্গে দেখায়</string>
     <string name="guide_pages_steps">হোম স্ক্রিনের খালি জায়গা ধরে রেখে \u201cপেজ ম্যানেজার\u201d ট্যাপ করুন।\nসরাতে পেজ ধরে রাখুন। তার নিচে সেটি লুকাতে বা মুছতে পারেন, বা হোম বোতামে যে পেজ খোলে সেটি করতে পারেন।\nআইকনের জন্য আরও জায়গা লাগলে আরও কলাম ও সারি বেছে নিন।</string>
@@ -1862,4 +1862,22 @@
     <string name="guide_slow">লঞ্চার ধীর বা আটকে গেছে</string>
     <string name="guide_slow_summary">সবচেয়ে ভারী কী তা দেখুন</string>
     <string name="guide_slow_steps">চেক-আপ মাপে সব কিছু কতটা স্মুথ, আর জানায় আপনি কী কী বন্ধ করতে পারেন।\nহ্যাং হওয়ার পরে সেখানে \u201cসমস্যার রিপোর্ট শেয়ার করুন\u201d ট্যাপ করুন। আপনার অ্যাপ, ফোল্ডার ও মেসেজ এতে থাকে না।</string>
+    <string name="pick_folder">ফোল্ডার বেছে নিন</string>
+    <string name="pick_folder_empty">এখনও কোনও ফোল্ডার নেই। ফোল্ডার বানাতে হোম স্ক্রিনে একটি অ্যাপ টেনে আরেকটির উপর আনুন।</string>
+    <string name="pick_widget_from_folder">এই ফোল্ডার থেকে</string>
+    <string name="pick_widget_search">অ্যাপ ও উইজেট সার্চ করুন</string>
+    <string name="drawer_hide_all_tab">\u201cসব\u201d ট্যাব লুকান</string>
+    <string name="drawer_hide_all_tab_description">যেসব অ্যাপ কোনও ফোল্ডারে নেই, সেগুলি শেষের \u201cঅন্যান্য\u201d ট্যাবে থাকে</string>
+    <string name="action_folder">ফোল্ডার খুলুন</string>
+    <string name="action_folder_gone">এই ফোল্ডারটি এই হোম স্ক্রিনে নেই</string>
+    <string name="action_folder_gone_drawer">এই ফোল্ডারটি অ্যাপ ড্রয়ারে নেই</string>
+    <string name="search_part_google_bar">Google-এর নিজের সার্চ বার</string>
+    <string name="search_part_google_bar_description">Google-এর উইজেটের মতো দেখতে, ভয়েস ও ক্যামেরার বোতাম সহ</string>
+    <string name="folder_order">অ্যাপের ক্রম</string>
+    <string name="folder_order_mine">আমার ক্রম</string>
+    <string name="folder_order_like_all">সব ফোল্ডারের মতো</string>
+    <string name="folder_order_description">যেসব ফোল্ডারের নিজস্ব ক্রম নেই, সেগুলির জন্য। নতুন অ্যাপ নিজে থেকেই নিজের জায়গায় যায়, আর আপনার নিজের ক্রম সেভ থাকে।</string>
+    <string name="folder_order_drawer_description">আপনি এখনও নিচে নিজের ক্রম বদলাতে পারেন। এটি \u201cআমার ক্রম\u201d-এর সঙ্গে ব্যবহার হয়।</string>
+    <string name="icon_menu_symbols">আইকনের মেনুতে শুধু চিহ্ন</string>
+    <string name="icon_menu_symbols_description">মেনু ছোট করে। কোনও চিহ্নের নাম দেখতে সেটি ধরে রাখুন। অ্যাপের শর্টকাটে লেখা থেকে যায়।</string>
 </resources>

@@ -24,6 +24,8 @@ class Group internal constructor(
     val items: List<Item>,
     /** False for things that aren't settings, for example a preview. */
     val isCard: Boolean = true,
+    /** A preview that stays at the top while the page scrolls. */
+    val isPinned: Boolean = false,
 )
 
 /** One setting. It can be found by its [title] and [summary] if it has a title. */
@@ -70,6 +72,11 @@ class PageBuilder internal constructor() {
     /** Something without a card, for example a preview. */
     fun content(isVisible: Condition? = null, content: @Composable () -> Unit) {
         groups += Group(null, null, isVisible.whileMainIsOn(), listOf(Item(null, null, null, content)), isCard = false)
+    }
+
+    /** Shows what the settings change. It stays at the top while the page scrolls, and there can be only one. */
+    fun preview(isVisible: Condition? = null, content: @Composable () -> Unit) {
+        groups += Group(null, null, isVisible.whileMainIsOn(), listOf(Item(null, null, null, content)), isCard = false, isPinned = true)
     }
 
     /** Groups that are also shown while the main switch is off. */

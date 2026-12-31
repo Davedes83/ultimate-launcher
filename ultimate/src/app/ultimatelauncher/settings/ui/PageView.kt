@@ -91,6 +91,7 @@ private class GroupPlaces(private val scroll: ScrollState) {
     var groups by mutableStateOf(emptyList<Group>())
 
     var content: LayoutCoordinates? = null
+    val preview = PinnedPlace(scroll)
 
     private val coordinates = mutableMapOf<Group, LayoutCoordinates>()
 
@@ -101,7 +102,7 @@ private class GroupPlaces(private val scroll: ScrollState) {
     val current: Group? by derivedStateOf {
         val now = scroll.value
         chosen?.takeIf { it in groups && (scroll.isScrollInProgress || chosenAt == now) }
-            ?: groups.lastOrNull { getOffset(it)?.let { offset -> offset <= now + MARGIN } == true }
+            ?: groups.lastOrNull { getOffset(it)?.let { offset -> offset <= now + preview.covered + MARGIN } == true }
             ?: groups.firstOrNull()
     }
 
@@ -117,7 +118,7 @@ private class GroupPlaces(private val scroll: ScrollState) {
     }
 
     suspend fun scrollTo(group: Group) {
-        val offset = getOffset(group) ?: return
+        val offset = getOffset(group)?.let { it - preview.covered } ?: return
         chosen = group
         chosenAt = -1
         scroll.animateScrollTo(offset)
@@ -168,6 +169,7 @@ private fun GroupButton(title: String, isCurrent: Boolean, onClick: () -> Unit) 
 
 @Composable
 private fun GroupView(group: Group, found: Int?, places: GroupPlaces) {
+    if (group.isPinned) return PinnedPreview(group, places.preview) { places.content }
     Conditional(group.isVisible, GROUP_SPACE) {
         if (group.isCard) {
             CardGroup(

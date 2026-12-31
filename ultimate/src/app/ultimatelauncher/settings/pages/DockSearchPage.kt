@@ -4,7 +4,6 @@ import android.view.ContextThemeWrapper
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
-import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
@@ -31,7 +30,6 @@ import app.ultimatelauncher.settings.asState
 import app.ultimatelauncher.settings.ui.ChoiceRow
 import app.ultimatelauncher.settings.ui.Condition
 import app.ultimatelauncher.settings.ui.GroupBuilder
-import app.ultimatelauncher.settings.ui.GroupTitle
 import app.ultimatelauncher.settings.ui.Option
 import app.ultimatelauncher.settings.ui.SliderUnit
 import app.ultimatelauncher.settings.ui.SwitchRow
@@ -50,7 +48,7 @@ internal fun dockSearchPage(s: UltimateSettings) = page(R.string.search_dock_lab
     group(isVisible = { !hasDock() }) {
         action(R.string.show_hotseat_title, R.string.enable_dock_to_access_qsb_settings) { s.isHotseatEnabled.set(true) }
     }
-    content(isVisible = isShown) { SearchBarPreview() }
+    preview(isVisible = isShown) { SearchBarPreview() }
     group(isVisible = hasDock) {
         switch(s.hasDockSearch, R.string.search_bar_show, R.string.search_bar_show_description)
         switch(s.hasTwoSearchParts, R.string.search_two_parts, R.string.search_two_parts_description, isVisible = isShown)
@@ -113,23 +111,20 @@ private fun nameOf(target: Setting<SearchTarget>) = target.asState().value.getNa
 @Composable
 internal fun SearchBarPreview() {
     val context = LocalContext.current
-    Column(Modifier.fillMaxWidth()) {
-        GroupTitle(text(R.string.preview_label))
-        Box(
-            modifier = Modifier
-                .padding(horizontal = 16.dp)
-                .fillMaxWidth()
-                .height(112.dp)
-                .clip(MaterialTheme.shapes.extraLarge)
-                .background(MaterialTheme.colorScheme.surfaceContainerHigh)
-                .hideFromReaders(),
-            contentAlignment = Alignment.Center,
-        ) {
-            Image(rememberDrawablePainter(rememberWallpaper()), null, Modifier.matchParentSize(), Alignment.BottomCenter, ContentScale.Crop)
-            AndroidView(
-                factory = { DockSearchBar(ContextThemeWrapper(context, Themes.getActivityThemeRes(context))).hideFromReaders() },
-                modifier = Modifier.padding(horizontal = 16.dp).fillMaxWidth().height(dimensionResource(R.dimen.qsb_widget_height) - 12.dp),
-            )
-        }
+    Box(
+        modifier = Modifier
+            .padding(horizontal = 16.dp)
+            .fillMaxWidth()
+            .height(112.dp)
+            .clip(MaterialTheme.shapes.extraLarge)
+            .background(MaterialTheme.colorScheme.surfaceContainerHigh)
+            .hideFromReaders(),
+        contentAlignment = Alignment.Center,
+    ) {
+        Image(rememberDrawablePainter(rememberWallpaper()), null, Modifier.matchParentSize(), Alignment.BottomCenter, ContentScale.Crop)
+        AndroidView(
+            factory = { DockSearchBar(ContextThemeWrapper(context, Themes.getActivityThemeRes(context))).hideFromReaders() },
+            modifier = Modifier.padding(horizontal = 16.dp).fillMaxWidth().height(dimensionResource(R.dimen.qsb_widget_height) - 12.dp),
+        )
     }
 }

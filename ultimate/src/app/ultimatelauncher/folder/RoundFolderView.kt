@@ -467,7 +467,7 @@ class RoundFolderView private constructor(
             val launcher = icon.getActivity() as? Launcher ?: return false
             val style = UltimateSettings.get(launcher).openFolderStyle.value
             if (style == OpenFolderStyle.GRID || !launcher.isInState(LauncherState.NORMAL)) return false
-            val apps = icon.mInfo.getContents().filter { it is WorkspaceItemInfo || it is AppPairInfo || it is FolderInfo }
+            val apps = FolderSorting.sort(launcher, icon.mInfo).filter { it is WorkspaceItemInfo || it is AppPairInfo || it is FolderInfo }
             if (apps.isEmpty()) return false
             // It opens like the folder around it
             val outer = if (icon.outerFolder == null) null else getOpenView<RoundFolderView>(launcher, TYPE_COMPOSE_VIEW) ?: return false
