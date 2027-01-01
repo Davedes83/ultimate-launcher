@@ -28,6 +28,9 @@ abstract class GlanceSource(
     /** If Android already allows what is needed for it. */
     open fun hasAccess() = true
 
+    /** Whether the user still has to choose a place for it. */
+    open val needsPlace get() = false
+
     /** Only runs while someone looks at At a Glance. It can assume that the user has turned it on. */
     abstract fun getNews(): Flow<GlanceNews>
 }

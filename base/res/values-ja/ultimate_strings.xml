@@ -421,7 +421,7 @@
     <!-- Weather -->
     <string name="weather_label">天気</string>
     <string name="weather_choose_place">天気の場所を選択</string>
-    <string name="weather_choose_place_description">選択すると、ホーム画面にも天気が表示されます</string>
+    <string name="weather_choose_place_description">検索、雨のお知らせ、ホーム画面に使われます</string>
     <string name="weather_now">%1$s、%2$s</string>
     <string name="weather_in_place">%1$s: %2$s</string>
     <string name="weather_high_low">最高 %1$s、最低 %2$s</string>
@@ -465,6 +465,13 @@
     <string name="weather_wrong_key">%1$s でこのキーが受け付けられないか、ご利用のプランにこの機能が含まれていません。新しいキーは、使えるようになるまで数時間かかることがあります。</string>
     <string name="weather_limit">%1$s のプランで現在利用できる上限に達しました</string>
     <string name="weather_unknown_answer">%1$s には現在、この場所の天気がありません</string>
+    <string name="weather_breezy_access">ランチャーが Breezy Weather の天気を読み取る必要があります。データがスマートフォンの外に出ることはありません。</string>
+    <string name="weather_breezy_source">Breezy Weather の天気です。ランチャーはインターネットではなく、アプリから取得します。</string>
+    <string name="weather_breezy_missing">Breezy Weather はこのスマートフォンにもうありません。下で別のサービスを選択してください。</string>
+    <string name="weather_breezy_version">ランチャーはこのバージョンの Breezy Weather を読み取れません。6.1.0 以降が必要です。</string>
+    <string name="weather_breezy_no_place">%1$s は Breezy Weather の場所に登録されていません。下で別の場所を選択するか、Breezy Weather で追加してください。</string>
+    <string name="weather_breezy_open">Breezy Weather を開く</string>
+    <string name="weather_breezy_open_description">場所を追加できます</string>
     <string name="weather_clear">晴れ</string>
     <string name="weather_partly_cloudy">晴れ時々曇り</string>
     <string name="weather_cloudy">曇り</string>
@@ -1503,7 +1510,7 @@
     <string name="smartspace_time_description">日付の横に時刻を表示します</string>
     <string name="smartspace_time_format_description">12 時間または 24 時間</string>
     <string name="maximum_number_of_targets_description">カードが多いほど、スワイプして見られる内容が増えます</string>
-    <string name="smartspace_weather_description">選択した場所の気温</string>
+    <string name="smartspace_weather_description">選択したサービスから、選択した場所の天気を表示します。Google の天気の代わりになります。</string>
     <string name="weather_from_google_description">Google 独自のウィジェットに表示される内容</string>
     <string name="smartspace_torch_description">ライトがオンの間、お知らせします</string>
     <string name="smartspace_battery_description">充電中またはバッテリー残量が少ないときに表示します</string>
@@ -1820,7 +1827,7 @@
     <string name="guide_modes_steps">「モードを追加」をタップし、そのホーム画面を好きなように並べます。もう一方のホーム画面は変わりません。\n自動で始まるタイミングを選択します。設定した時間、Bluetooth デバイスへの接続中、Wi-Fi ネットワークへの接続中から選べます。</string>
     <string name="guide_glance">日付と天気</string>
     <string name="guide_glance_summary">最初のページの上部に表示されます</string>
-    <string name="guide_glance_steps">天気、予定、アラーム、音楽など、表示したいものをオンにします。\n「天気の場所」をタップして、お住まいの市区町村を選択します。\nスタイル、サイズ、位置は自由に選べます。</string>
+    <string name="guide_glance_steps">予定、アラーム、音楽など、表示したいものをオンにします。\n天気は Google から取得されます。別のサービスを使うには、「天気」をオンにして場所を選択します。\nスタイル、サイズ、位置は自由に選べます。</string>
     <string name="guide_safe">データを守る</string>
     <string name="guide_backup">すべてを保存</string>
     <string name="guide_backup_summary">1 つのファイルに、手動または自動で</string>

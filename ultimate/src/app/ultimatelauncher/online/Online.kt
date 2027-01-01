@@ -2,6 +2,8 @@ package app.ultimatelauncher.online
 
 import android.content.Context
 import android.util.Log
+import app.ultimatelauncher.online.weather.Breezy
+import app.ultimatelauncher.online.weather.WeatherSource
 import app.ultimatelauncher.settings.UltimateSettings
 import java.io.IOException
 import kotlinx.coroutines.Dispatchers
@@ -26,7 +28,7 @@ object Online {
     }
 
     /** The weather where the user is, or where they chose to see it. */
-    suspend fun getForecast(context: Context): Forecast? = if (isOn(context)) loadForecast(context).getOrNull() else null
+    suspend fun getForecast(context: Context): Forecast? = if (WeatherService.isAllowed(UltimateSettings.get(context))) loadForecast(context).getOrNull() else null
 
     suspend fun getForecast(context: Context, place: Place): Forecast? = loadForecast(context, place).getOrNull()
 
@@ -34,12 +36,17 @@ object Online {
     suspend fun loadForecast(context: Context): Result<Forecast> {
         val prefs = UltimateSettings.get(context)
         val place = prefs.weatherPlace.value ?: return Result.failure(IOException("There's no place"))
-        val current = if (place.isHere) MyLocation.update(context, place) else place
+        // Breezy Weather finds out itself where the phone is
+        val isMoving = place.isHere && WeatherService.getSource(prefs) != WeatherSource.BREEZY
+        val current = if (isMoving) MyLocation.update(context, place) else place
         if (current != place) prefs.weatherPlace.set(current)
-        return loadForecast(context, current)
+        return tryToLoad { WeatherService.getForecast(context, current, isOwnPlace = true) }
     }
 
-    suspend fun loadForecast(context: Context, place: Place): Result<Forecast> = tryToLoad { WeatherService.getForecast(context, place) }
+    suspend fun loadForecast(context: Context, place: Place): Result<Forecast> = tryToLoad { WeatherService.getForecast(context, place, isOwnPlace = false) }
+
+    /** What the user has in the app Breezy Weather. */
+    suspend fun loadBreezyPlaces(context: Context): Result<List<Place>> = tryToLoad { Breezy.getPlaces(context) }
 
     /** Null if it didn't work, empty if there is no such place. */
     suspend fun findPlaces(context: Context, name: String, language: String): List<Place>? = load { WeatherService.findPlaces(context, name, language) }

@@ -421,7 +421,7 @@
     <!-- Weather -->
     <string name="weather_label">天气</string>
     <string name="weather_choose_place">选择天气地点</string>
-    <string name="weather_choose_place_description">这样天气也会显示在主屏幕上</string>
+    <string name="weather_choose_place_description">用于搜索、降雨提醒和主屏幕</string>
     <string name="weather_now">%1$s，%2$s</string>
     <string name="weather_in_place">%1$s：%2$s</string>
     <string name="weather_high_low">最高 %1$s，最低 %2$s</string>
@@ -465,6 +465,13 @@
     <string name="weather_wrong_key">%1$s 不接受您的密钥，或者您的套餐不包含此功能。新密钥可能需要几个小时才能生效。</string>
     <string name="weather_limit">您在 %1$s 的套餐额度目前已用完</string>
     <string name="weather_unknown_answer">%1$s 目前没有此地点的天气</string>
+    <string name="weather_breezy_access">启动器需要读取 Breezy Weather 的天气。这些信息会保留在您的手机上。</string>
+    <string name="weather_breezy_source">天气来自 Breezy Weather。启动器从该应用获取天气，而不是从互联网获取。</string>
+    <string name="weather_breezy_missing">这部手机上已没有 Breezy Weather。请在下方选择其他服务。</string>
+    <string name="weather_breezy_version">启动器无法读取此版本的 Breezy Weather。需要 6.1.0 或更高版本。</string>
+    <string name="weather_breezy_no_place">%1$s 不在您的 Breezy Weather 地点中。请在下方选择其他地点，或在 Breezy Weather 中添加。</string>
+    <string name="weather_breezy_open">打开 Breezy Weather</string>
+    <string name="weather_breezy_open_description">可添加更多地点</string>
     <string name="weather_clear">晴</string>
     <string name="weather_partly_cloudy">局部多云</string>
     <string name="weather_cloudy">多云</string>
@@ -1503,7 +1510,7 @@
     <string name="smartspace_time_description">在日期旁边显示时间</string>
     <string name="smartspace_time_format_description">12 小时制或 24 小时制</string>
     <string name="maximum_number_of_targets_description">卡片越多，可滑动查看的内容就越多</string>
-    <string name="smartspace_weather_description">您所选地点的气温</string>
+    <string name="smartspace_weather_description">来自您选择的服务，显示您所选地点的天气。会取代来自 Google 的天气。</string>
     <string name="weather_from_google_description">Google 自带微件显示的内容</string>
     <string name="smartspace_torch_description">手电筒打开时提醒您</string>
     <string name="smartspace_battery_description">手机充电或电量不足时显示</string>
@@ -1820,7 +1827,7 @@
     <string name="guide_modes_steps">点按\u201c添加模式\u201d，然后按您的喜好排列其主屏幕。您的另一个主屏幕保持不变。\n选择自动启动的时机：在设定的时间、连接蓝牙设备时或连接 WLAN 网络时。</string>
     <string name="guide_glance">日期和天气</string>
     <string name="guide_glance_summary">位于第一页顶部</string>
-    <string name="guide_glance_steps">开启您想看到的内容，例如天气、日程、闹钟或音乐。\n点按\u201c天气地点\u201d，然后选择您所在的城镇。\n样式、大小和位置都由您决定。</string>
+    <string name="guide_glance_steps">开启您想看到的内容，例如日程、闹钟或音乐。\n天气来自 Google。如需使用其他服务，请开启\u201c天气\u201d并选择您的地点。\n样式、大小和位置都由您决定。</string>
     <string name="guide_safe">保障数据安全</string>
     <string name="guide_backup">保存所有内容</string>
     <string name="guide_backup_summary">保存到一个文件中，可手动或自动进行</string>

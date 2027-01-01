@@ -43,6 +43,8 @@ import app.ultimatelauncher.glance.GlanceSource
 import app.ultimatelauncher.glance.GlanceStyle
 import app.ultimatelauncher.glance.cards.GoogleCards
 import app.ultimatelauncher.glance.cards.TipCards
+import app.ultimatelauncher.settings.LocalNavigation
+import app.ultimatelauncher.settings.Route
 import app.ultimatelauncher.settings.UltimateSettings
 import app.ultimatelauncher.settings.asState
 import app.ultimatelauncher.settings.ui.CardGroup
@@ -147,6 +149,7 @@ private fun DrawScope.draw(style: GlanceStyle, colors: List<Color>) {
 internal fun GlanceSourceRow(source: GlanceSource) {
     val glance = Glance.get(LocalContext.current)
     val isOn by source.setting.asState()
+    val navigation = LocalNavigation.current
     var hasAccess by remember { mutableStateOf(source.hasAccess()) }
     val update = {
         if (hasAccess != source.hasAccess()) {
@@ -163,7 +166,8 @@ internal fun GlanceSourceRow(source: GlanceSource) {
     SwitchRow(label, isOn, {
         source.setting.set(it)
         if (it && !hasAccess) ask()
-    }, summary = text(source.description))
+        if (it && source.needsPlace) navigation.navigate(Route.Weather())
+    }, summary = text(if (isOn && source.needsPlace) R.string.weather_choose_place else source.description))
     if (isOn && !hasAccess) NoticeRow(text(R.string.glance_access_title), text(getReason(source.access)), text(R.string.glass_access_allow), ask)
 }
 

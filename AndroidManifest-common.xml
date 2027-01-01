@@ -43,6 +43,8 @@
     <uses-permission android:name="android.permission.EXPAND_STATUS_BAR" />
     <uses-permission android:name="android.permission.VIBRATE"/>
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- The weather from the app Breezy Weather, if the user chooses it -->
+    <uses-permission android:name="org.breezyweather.READ_PROVIDER" />
 
     <!--
     Permissions required for read/write access to the workspace data. These permission name

@@ -10,9 +10,14 @@ import com.android.launcher3.LauncherAppState
 import com.android.launcher3.R
 import com.android.launcher3.icons.BitmapRenderer
 import kotlin.coroutines.resume
+import kotlin.time.Duration.Companion.seconds
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.suspendCancellableCoroutine
 import kotlinx.coroutines.withContext
+import kotlinx.coroutines.withTimeoutOrNull
+
+/** Usually it takes less than a second. */
+private val TIMEOUT = 10.seconds
 
 /** Draws the main page as it is now, without the wallpaper. Null if the launcher can't load it. */
 suspend fun drawHomePicture(app: Context): Bitmap? = withContext(Dispatchers.Main) {
@@ -20,7 +25,10 @@ suspend fun drawHomePicture(app: Context): Bitmap? = withContext(Dispatchers.Mai
     val profile = LauncherAppState.getIDP(context)
     val view = HomePreview(context, profile, hasExampleGlance = true, app = context)
     try {
-        suspendCancellableCoroutine { waiting -> view.doWhenReady { waiting.resume(Unit) } }
+        val isReady = withTimeoutOrNull(TIMEOUT) {
+            suspendCancellableCoroutine<Unit> { waiting -> view.doWhenReady { if (waiting.isActive) waiting.resume(Unit) } }
+        }
+        if (isReady == null) return@withContext null
         val screen = profile.getDeviceProfile(context).deviceProperties
         view.measure(exactly(screen.widthPx), exactly(screen.heightPx))
         view.layout(0, 0, screen.widthPx, screen.heightPx)

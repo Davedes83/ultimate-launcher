@@ -433,7 +433,7 @@
     <!-- Weather -->
     <string name="weather_label">Wetter</string>
     <string name="weather_choose_place">Ort für das Wetter auswählen</string>
-    <string name="weather_choose_place_description">Dann wird es auch auf dem Startbildschirm angezeigt</string>
+    <string name="weather_choose_place_description">Für die Suche, Regenwarnungen und den Startbildschirm</string>
     <string name="weather_now">%1$s, %2$s</string>
     <string name="weather_in_place">%1$s: %2$s</string>
     <string name="weather_high_low">Max. %1$s, min. %2$s</string>
@@ -477,6 +477,13 @@
     <string name="weather_wrong_key">%1$s akzeptiert deinen Schlüssel nicht, oder dein Tarif enthält das nicht. Es kann ein paar Stunden dauern, bis ein neuer Schlüssel funktioniert.</string>
     <string name="weather_limit">Du hast das Kontingent deines Tarifs bei %1$s vorerst aufgebraucht</string>
     <string name="weather_unknown_answer">%1$s hat im Moment kein Wetter für diesen Ort</string>
+    <string name="weather_breezy_access">Der Launcher muss das Wetter aus Breezy Weather lesen. Es bleibt auf deinem Smartphone.</string>
+    <string name="weather_breezy_source">Wetter von Breezy Weather. Der Launcher holt es aus der App, nicht aus dem Internet.</string>
+    <string name="weather_breezy_missing">Breezy Weather ist nicht mehr auf diesem Smartphone. Wähle unten einen anderen Dienst aus.</string>
+    <string name="weather_breezy_version">Der Launcher kann diese Version von Breezy Weather nicht lesen. Er braucht 6.1.0 oder neuer.</string>
+    <string name="weather_breezy_no_place">%1$s gehört nicht zu deinen Orten in Breezy Weather. Wähle unten einen anderen aus oder füge ihn dort hinzu.</string>
+    <string name="weather_breezy_open">Breezy Weather öffnen</string>
+    <string name="weather_breezy_open_description">Um weitere Orte hinzuzufügen</string>
     <string name="weather_clear">Klar</string>
     <string name="weather_partly_cloudy">Teilweise bewölkt</string>
     <string name="weather_cloudy">Bewölkt</string>
@@ -1515,7 +1522,7 @@
     <string name="smartspace_time_description">Zeigt die Uhrzeit neben dem Datum</string>
     <string name="smartspace_time_format_description">12 oder 24 Stunden</string>
     <string name="maximum_number_of_targets_description">Mehr Karten bedeuten mehr zum Durchwischen</string>
-    <string name="smartspace_weather_description">Die Temperatur an dem Ort, den du ausgewählt hast</string>
+    <string name="smartspace_weather_description">Von einem Dienst deiner Wahl, für einen Ort deiner Wahl. Ersetzt das Wetter von Google.</string>
     <string name="weather_from_google_description">Was das eigene Widget von Google anzeigt</string>
     <string name="smartspace_torch_description">Erinnert dich, solange die Taschenlampe an ist</string>
     <string name="smartspace_battery_description">Zeigt, wenn das Smartphone geladen wird oder der Akku schwach ist</string>
@@ -1832,7 +1839,7 @@
     <string name="guide_modes_steps">Tippe auf \u201eModus hinzufügen\u201c und richte seinen Startbildschirm ein, wie du möchtest. Dein anderer bleibt, wie er ist.\nWähle aus, wann er von selbst beginnt: zu einer festen Zeit, mit einem Bluetooth-Gerät oder in einem WLAN.</string>
     <string name="guide_glance">Datum und Wetter</string>
     <string name="guide_glance_summary">Oben auf der ersten Seite</string>
-    <string name="guide_glance_steps">Aktiviere, was du sehen möchtest, zum Beispiel das Wetter, Termine, Wecker oder Musik.\nTippe auf \u201eOrt für das Wetter\u201c und wähle deinen Ort aus.\nStil, Größe und Position bestimmst du.</string>
+    <string name="guide_glance_steps">Aktiviere, was du sehen möchtest, zum Beispiel Termine, Wecker oder Musik.\nDas Wetter kommt von Google. Für einen anderen Dienst aktiviere \u201eWetter\u201c und wähle deinen Ort aus.\nStil, Größe und Position bestimmst du.</string>
     <string name="guide_safe">Auf Nummer sicher</string>
     <string name="guide_backup">Alles speichern</string>
     <string name="guide_backup_summary">In einer Datei, von Hand oder automatisch</string>

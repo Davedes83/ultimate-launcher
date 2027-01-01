@@ -30,7 +30,7 @@ class AnswerSource : SearchSource {
     }
 
     private fun convert(request: SearchRequest): RowResult? {
-        val result = UnitConverter.convert(request.query) ?: return null
+        val result = UnitConverter.convert(request.query, DecimalFormatSymbols.getInstance(Locale.getDefault()).decimalSeparator) ?: return null
         return createAnswer(request, result.to, result.from)
     }
 

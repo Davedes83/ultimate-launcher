@@ -11,6 +11,7 @@ import android.content.pm.PackageManager
 import android.content.res.ColorStateList
 import android.graphics.drawable.Drawable
 import android.os.Bundle
+import android.os.UserHandle
 import android.os.UserManager
 import android.provider.Settings
 import android.service.notification.StatusBarNotification
@@ -32,6 +33,7 @@ import app.ultimatelauncher.settings.pages.NotificationAccess
 import com.android.launcher3.R
 import com.android.launcher3.Utilities
 import com.android.launcher3.notification.NotificationListener
+import java.util.concurrent.ConcurrentHashMap
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.MainScope
@@ -50,8 +52,13 @@ class NotificationsWidgetView @JvmOverloads constructor(
     private var scope: CoroutineScope? = null
     private var items: List<Item> = emptyList()
 
-    override fun onAttachedToWindow() {
-        super.onAttachedToWindow()
+    /** The icons of apps, by package and user. They're loaded again each time that the user comes back. */
+    private val icons = ConcurrentHashMap<Pair<String, UserHandle>, Drawable>()
+
+    /** Notifications can change many times a minute, so this only listens while someone can see it. */
+    private fun startListening() {
+        if (scope != null) return
+        icons.clear()
         scope = MainScope().also {
             it.launch {
                 ActiveNotifications.list.collect { notifications ->
@@ -62,16 +69,25 @@ class NotificationsWidgetView @JvmOverloads constructor(
         }
     }
 
-    override fun onDetachedFromWindow() {
-        super.onDetachedFromWindow()
+    private fun stopListening() {
         scope?.cancel()
         scope = null
+    }
+
+    override fun onDetachedFromWindow() {
+        super.onDetachedFromWindow()
+        stopListening()
     }
 
     override fun onWindowVisibilityChanged(visibility: Int) {
         super.onWindowVisibilityChanged(visibility)
         // The times changed, and the user may be back from allowing access
-        if (visibility == VISIBLE && isAttachedToWindow) showItems()
+        if (visibility == VISIBLE && isAttachedToWindow) {
+            showItems()
+            startListening()
+        } else {
+            stopListening()
+        }
     }
 
     override fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) {
@@ -95,12 +111,12 @@ class NotificationsWidgetView @JvmOverloads constructor(
         runCatching { getApplicationLabel(getApplicationInfo(sbn.packageName, 0)) }.getOrDefault(sbn.packageName)
     }
 
-    private fun loadIcon(sbn: StatusBarNotification): Drawable? = try {
+    private fun loadIcon(sbn: StatusBarNotification): Drawable? = icons[sbn.packageName to sbn.user] ?: try {
         val packageManager = context.packageManager
         val icon = packageManager.getApplicationIcon(sbn.packageName)
         // Android's own notifications can be for all users. Asking for the badge of that "user" isn't allowed
         val isProfile = sbn.user in context.getSystemService(UserManager::class.java).userProfiles
-        if (isProfile) packageManager.getUserBadgedIcon(icon, sbn.user) else icon
+        (if (isProfile) packageManager.getUserBadgedIcon(icon, sbn.user) else icon).also { icons[sbn.packageName to sbn.user] = it }
     } catch (_: PackageManager.NameNotFoundException) {
         // Apps in a work profile only
         sbn.notification.smallIcon?.loadDrawable(context)

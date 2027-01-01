@@ -1,5 +1,6 @@
 package app.ultimatelauncher.search.commands
 
+import app.ultimatelauncher.search.NumberReader
 import java.math.BigDecimal
 import java.math.MathContext
 import java.util.Locale
@@ -82,12 +83,12 @@ object UnitConverter {
         (unit.names.toList() + unit.symbol).map { it.lowercase(Locale.ROOT) to unit }
     }.toMap()
 
-    private val QUERY = Regex("""(?:convert\s+)?(-?\d+(?:[.,]\d+)?)\s*(.+?)(?:\s+(?:in|to|into|as|=)\s+(.+))?""")
+    private val QUERY = Regex("""(?:convert\s+)?(-?)(${NumberReader.PATTERN})\s*(.+?)(?:\s+(?:in|to|into|as|=)\s+(.+))?""")
 
-    fun convert(query: String): Result? {
+    fun convert(query: String, decimalSeparator: Char = '.'): Result? {
         val match = QUERY.matchEntire(query.trim().lowercase(Locale.ROOT)) ?: return null
-        val (number, fromName, toName) = match.destructured
-        val value = number.replace(',', '.').toDoubleOrNull() ?: return null
+        val (sign, number, fromName, toName) = match.destructured
+        val value = NumberReader.read(number, decimalSeparator)?.toDouble()?.let { if (sign.isEmpty()) it else -it } ?: return null
         val from = UNITS_BY_NAME[fromName.trim()] ?: return null
         val to = UNITS_BY_NAME[toName.trim().ifEmpty { from.other }.lowercase(Locale.ROOT)] ?: return null
         if (from.kind != to.kind || from === to) return null

@@ -48,7 +48,7 @@ class Forecast(
 }
 
 /** A weather code of the World Meteorological Organization, and whether the sun is up. */
-class Sky(val code: Int, private val isDay: Boolean) {
+class Sky(val code: Int, val isDay: Boolean) {
 
     @get:DrawableRes
     val icon get() = when (code) {

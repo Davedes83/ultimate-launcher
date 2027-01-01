@@ -2,6 +2,7 @@ package app.ultimatelauncher.online
 
 import android.content.Context
 import androidx.annotation.WorkerThread
+import app.ultimatelauncher.online.weather.Breezy
 import app.ultimatelauncher.online.weather.WeatherRequest
 import app.ultimatelauncher.online.weather.WeatherSource
 import app.ultimatelauncher.settings.UltimateSettings
@@ -21,17 +22,29 @@ object WeatherService {
     /** Old weather is worse than none. */
     private const val MAX_OFFLINE_AGE_MS = 3 * 60 * 60_000L
 
-    /** The one in use. Until the user has given a key for the chosen one, it's the one that needs none. */
-    fun getSource(settings: UltimateSettings): WeatherSource = settings.weatherSource.value.takeIf { !it.needsKey || getKey(settings, it).isNotEmpty() } ?: WeatherSource.OPEN_METEO
+    /**
+     * The one in use. Until the user has given a key for the chosen one, it's the one that needs none.
+     *
+     * @param isOwnPlace is false for a place from the search. Breezy only knows the ones that the user has there.
+     */
+    fun getSource(settings: UltimateSettings, isOwnPlace: Boolean = true): WeatherSource {
+        val chosen = settings.weatherSource.value
+        val isUsable = if (chosen == WeatherSource.BREEZY) isOwnPlace else !chosen.needsKey || getKey(settings, chosen).isNotEmpty()
+        return if (isUsable) chosen else WeatherSource.OPEN_METEO
+    }
+
+    /** Breezy Weather is on the phone, so the launcher doesn't go online for it. */
+    fun isAllowed(settings: UltimateSettings) = settings.useInternet.value || getSource(settings) == WeatherSource.BREEZY
 
     private fun getKey(settings: UltimateSettings, source: WeatherSource) = settings.weatherKeys.value[source.name].orEmpty()
 
     @WorkerThread
     @Synchronized
     @Throws(IOException::class, JSONException::class)
-    fun getForecast(context: Context, place: Place): Forecast {
+    fun getForecast(context: Context, place: Place, isOwnPlace: Boolean): Forecast {
         val settings = UltimateSettings.get(context)
-        val source = getSource(settings)
+        val source = getSource(settings, isOwnPlace)
+        val api = source.api ?: return Breezy.getForecast(context, place)
         val key = getKey(settings, source)
         // Two digits are about a kilometre. That's enough for the weather, and doesn't tell the address
         val latitude = Math.round(place.latitude * 100) / 100.0
@@ -39,12 +52,12 @@ object WeatherService {
         val cache = "weather_${source.name}_${key.hashCode()}_${latitude}_$longitude"
         fun read(answers: String, loadedAt: Long): Forecast = try {
             val list = JSONArray(answers)
-            source.api.read((0 until list.length()).map(list::getString), place, loadedAt)
+            api.read((0 until list.length()).map(list::getString), place, loadedAt)
         } catch (e: DateTimeException) {
             throw JSONException("Unknown time: ${e.message}")
         }
         val answers = AnswerCache.get(context, cache, MAX_AGE_MS) ?: try {
-            JSONArray(source.api.load(WeatherRequest(context, latitude, longitude, key))).toString().also {
+            JSONArray(api.load(WeatherRequest(context, latitude, longitude, key))).toString().also {
                 read(it, 0)
                 AnswerCache.put(context, cache, it)
             }

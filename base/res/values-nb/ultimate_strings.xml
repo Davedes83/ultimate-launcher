@@ -433,7 +433,7 @@
     <!-- Weather -->
     <string name="weather_label">Vær</string>
     <string name="weather_choose_place">Velg et sted for været</string>
-    <string name="weather_choose_place_description">Da vises det også på startskjermen</string>
+    <string name="weather_choose_place_description">For søket, regnvarsler og startskjermen</string>
     <string name="weather_now">%1$s, %2$s</string>
     <string name="weather_in_place">%1$s: %2$s</string>
     <string name="weather_high_low">Høyest %1$s, lavest %2$s</string>
@@ -477,6 +477,13 @@
     <string name="weather_wrong_key">%1$s godtar ikke nøkkelen din, eller abonnementet ditt omfatter ikke dette. Det kan ta noen timer før en ny nøkkel virker.</string>
     <string name="weather_limit">Du har brukt opp det abonnementet ditt hos %1$s tillater for øyeblikket</string>
     <string name="weather_unknown_answer">%1$s har ikke noe vær for dette stedet akkurat nå</string>
+    <string name="weather_breezy_access">Launcheren må kunne lese været fra Breezy Weather. Det blir på telefonen din.</string>
+    <string name="weather_breezy_source">Vær fra Breezy Weather. Launcheren henter det fra appen, ikke fra internett.</string>
+    <string name="weather_breezy_missing">Breezy Weather er ikke lenger på denne telefonen. Velg en annen tjeneste nedenfor.</string>
+    <string name="weather_breezy_version">Launcheren kan ikke lese denne versjonen av Breezy Weather. Den trenger 6.1.0 eller nyere.</string>
+    <string name="weather_breezy_no_place">%1$s er ikke et av stedene dine i Breezy Weather. Velg et annet nedenfor, eller legg det til der.</string>
+    <string name="weather_breezy_open">Åpne Breezy Weather</string>
+    <string name="weather_breezy_open_description">For å legge til flere steder</string>
     <string name="weather_clear">Klart</string>
     <string name="weather_partly_cloudy">Delvis skyet</string>
     <string name="weather_cloudy">Skyet</string>
@@ -1515,7 +1522,7 @@
     <string name="smartspace_time_description">Viser klokkeslettet ved siden av datoen</string>
     <string name="smartspace_time_format_description">12 eller 24 timer</string>
     <string name="maximum_number_of_targets_description">Flere kort gir mer å sveipe gjennom</string>
-    <string name="smartspace_weather_description">Temperaturen på stedet du har valgt</string>
+    <string name="smartspace_weather_description">Fra en tjeneste du velger, for et sted du velger. Erstatter været fra Google.</string>
     <string name="weather_from_google_description">Det Googles egen modul viser</string>
     <string name="smartspace_torch_description">Minner deg på det mens lommelykten er på</string>
     <string name="smartspace_battery_description">Viser når telefonen lader eller batteriet er lavt</string>
@@ -1832,7 +1839,7 @@
     <string name="guide_modes_steps">Trykk på \u00abLegg til en modus\u00bb og ordne startskjermen som du vil. Den andre blir som den er.\nVelg når den skal starte av seg selv: på et bestemt tidspunkt, med en Bluetooth-enhet eller på et wifi-nettverk.</string>
     <string name="guide_glance">Dato og vær</string>
     <string name="guide_glance_summary">Øverst på den første siden</string>
-    <string name="guide_glance_steps">Slå på det du vil se, for eksempel været, avtaler, alarmer eller musikk.\nTrykk på \u00abSted for været\u00bb og velg stedet ditt.\nStil, størrelse og plassering bestemmer du selv.</string>
+    <string name="guide_glance_steps">Slå på det du vil se, for eksempel avtaler, alarmer eller musikk.\nVæret kommer fra Google. Vil du ha en annen tjeneste, slår du på \u00abVær\u00bb og velger stedet ditt.\nStil, størrelse og plassering bestemmer du selv.</string>
     <string name="guide_safe">Ta vare på alt</string>
     <string name="guide_backup">Lagre alt</string>
     <string name="guide_backup_summary">I én fil, manuelt eller automatisk</string>

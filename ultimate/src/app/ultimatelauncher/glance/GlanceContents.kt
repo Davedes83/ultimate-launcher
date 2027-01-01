@@ -35,7 +35,7 @@ class GlanceContents(private val context: Context, settings: UltimateSettings, p
             GlanceStyle.ONE_LINE -> listOf(listOfNotNull(date(date.getTitle(now)), weather?.toPart()))
             GlanceStyle.CLOCK -> listOf(listOfNotNull(date(date.getDate(now)), weather?.toPart()))
             GlanceStyle.DAY -> listOf(listOf(date(date.getDayName(now))), listOfNotNull(date(date.getMonth(now)), weather?.toPart()))
-            GlanceStyle.WEATHER -> listOf(listOf(date(date.getTitle(now))), listOfNotNull(weather?.let { GlancePart(it.details.ifEmpty { it.label }, tap = it.tap) }))
+            GlanceStyle.WEATHER -> listOf(listOf(date(date.getTitle(now))), listOfNotNull(weather?.takeIf { it.details.isNotEmpty() }?.let { GlancePart(it.details, tap = it.tap) }))
         }
         return GlancePage("date", lines.filter { it.isNotEmpty() })
     }

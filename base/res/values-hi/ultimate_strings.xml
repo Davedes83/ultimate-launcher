@@ -433,7 +433,7 @@
     <!-- Weather -->
     <string name="weather_label">मौसम</string>
     <string name="weather_choose_place">मौसम के लिए जगह चुनें</string>
-    <string name="weather_choose_place_description">इसके बाद मौसम होम स्क्रीन पर भी दिखेगा</string>
+    <string name="weather_choose_place_description">खोज, बारिश की चेतावनी और होम स्क्रीन के लिए</string>
     <string name="weather_now">%1$s, %2$s</string>
     <string name="weather_in_place">%1$s: %2$s</string>
     <string name="weather_high_low">सबसे ज़्यादा %1$s, सबसे कम %2$s</string>
@@ -477,6 +477,13 @@
     <string name="weather_wrong_key">%1$s आपकी key स्वीकार नहीं कर रहा या आपके प्लान में यह शामिल नहीं है। नई key के काम करने में कुछ घंटे लग सकते हैं।</string>
     <string name="weather_limit">%1$s के आपके प्लान की अभी की लिमिट खत्म हो गई है</string>
     <string name="weather_unknown_answer">%1$s के पास अभी इस जगह के मौसम की जानकारी नहीं है</string>
+    <string name="weather_breezy_access">लॉन्चर को Breezy Weather से मौसम की जानकारी पढ़नी होगी। यह आपके फ़ोन पर ही रहती है।</string>
+    <string name="weather_breezy_source">मौसम की जानकारी Breezy Weather से। लॉन्चर इसे इंटरनेट से नहीं, ऐप से लेता है।</string>
+    <string name="weather_breezy_missing">Breezy Weather अब इस फ़ोन पर नहीं है। नीचे कोई दूसरी सेवा चुनें।</string>
+    <string name="weather_breezy_version">लॉन्चर Breezy Weather का यह वर्शन नहीं पढ़ सकता। इसके लिए 6.1.0 या नया वर्शन चाहिए।</string>
+    <string name="weather_breezy_no_place">%1$s, Breezy Weather में आपकी जगहों में नहीं है। नीचे कोई दूसरी जगह चुनें या इसे वहां जोड़ें।</string>
+    <string name="weather_breezy_open">Breezy Weather खोलें</string>
+    <string name="weather_breezy_open_description">और जगहें जोड़ने के लिए</string>
     <string name="weather_clear">साफ़ आसमान</string>
     <string name="weather_partly_cloudy">कहीं-कहीं बादल</string>
     <string name="weather_cloudy">बादल छाए हैं</string>
@@ -1515,7 +1522,7 @@
     <string name="smartspace_time_description">तारीख के बगल में समय दिखाता है</string>
     <string name="smartspace_time_format_description">12 या 24 घंटे</string>
     <string name="maximum_number_of_targets_description">ज़्यादा कार्ड यानी स्वाइप करके देखने के लिए ज़्यादा चीज़ें</string>
-    <string name="smartspace_weather_description">आपकी चुनी हुई जगह का तापमान</string>
+    <string name="smartspace_weather_description">आपकी चुनी हुई सेवा से, आपकी चुनी हुई जगह के लिए। यह Google से मिली मौसम की जानकारी की जगह दिखता है।</string>
     <string name="weather_from_google_description">Google का अपना विजेट जो दिखाता है</string>
     <string name="smartspace_torch_description">फ़्लैशलाइट चालू रहने पर आपको याद दिलाता है</string>
     <string name="smartspace_battery_description">दिखाता है कि फ़ोन कब चार्ज हो रहा है या बैटरी कम है</string>
@@ -1832,7 +1839,7 @@
     <string name="guide_modes_steps">\u201cमोड जोड़ें\u201d पर टैप करें और उसकी होम स्क्रीन को अपनी पसंद से लगाएं। आपकी दूसरी होम स्क्रीन वैसी ही रहती है।\nचुनें कि यह अपने-आप कब शुरू हो: तय समय पर, ब्लूटूथ डिवाइस के साथ या वाई-फ़ाई नेटवर्क पर।</string>
     <string name="guide_glance">तारीख और मौसम</string>
     <string name="guide_glance_summary">पहले पेज पर सबसे ऊपर</string>
-    <string name="guide_glance_steps">जो देखना चाहते हैं उसे चालू करें, जैसे मौसम, अपॉइंटमेंट, अलार्म या संगीत।\n\u201cमौसम की जगह\u201d पर टैप करें और अपना शहर चुनें।\nस्टाइल, साइज़ और जगह आपकी मर्ज़ी की है।</string>
+    <string name="guide_glance_steps">जो देखना चाहते हैं उसे चालू करें, जैसे अपॉइंटमेंट, अलार्म या संगीत।\nमौसम की जानकारी Google से आती है। किसी दूसरी सेवा के लिए \u201cमौसम\u201d चालू करें और अपनी जगह चुनें।\nस्टाइल, साइज़ और जगह आपकी मर्ज़ी की है।</string>
     <string name="guide_safe">इसे सुरक्षित रखें</string>
     <string name="guide_backup">सब कुछ सेव करें</string>
     <string name="guide_backup_summary">एक फ़ाइल में, खुद या अपने-आप</string>

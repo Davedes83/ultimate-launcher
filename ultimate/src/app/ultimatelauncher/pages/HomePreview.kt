@@ -31,6 +31,7 @@ class HomePreview(
     app: Context = context.applicationContext,
 ) : FrameLayout(context) {
     private val onReady = RunnableList()
+    private val renderer: LauncherPreviewRenderer
     private var page: View? = null
     private var isOver = false
 
@@ -44,7 +45,7 @@ class HomePreview(
             animate().alpha(1f).setStartDelay(150).setDuration(300)
         }
         addView(waiting, LayoutParams(WRAP_CONTENT, WRAP_CONTENT, Gravity.CENTER))
-        LauncherPreviewRenderer(
+        renderer = LauncherPreviewRenderer(
             context,
             LauncherPreviewRenderer.MAIN_PAGE,
             null,
@@ -52,7 +53,8 @@ class HomePreview(
             Themes.getActivityThemeRes(context),
             profile,
             if (hasExampleGlance) R.layout.glance_placeholder else 0,
-        ).initialRender.thenAcceptAsync({ if (!isOver) show(it) }, MAIN_EXECUTOR)
+        )
+        renderer.initialRender.thenAcceptAsync({ if (!isOver) show(it) }, MAIN_EXECUTOR)
     }
 
     /** Also if the page couldn't be loaded. */
@@ -61,6 +63,8 @@ class HomePreview(
     fun close() {
         isOver = true
         removeAllViews()
+        // It only does this itself if it was in a window. Until then, it gets all changes of the home screen
+        renderer.onViewDestroyed()
     }
 
     private fun show(view: View?) {

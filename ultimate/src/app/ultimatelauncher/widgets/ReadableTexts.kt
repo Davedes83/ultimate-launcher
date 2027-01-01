@@ -119,7 +119,20 @@ class ReadableTexts private constructor(private val host: AppWidgetHostView, pri
         return true
     }
 
-    private fun hasNewTexts() = host.descendants.any { it is TextView && it.isShown && it.text.isNotEmpty() && texts[it]?.changed != it.currentTextColor }
+    private fun hasNewTexts() = host.descendants.any { it is TextView && canFit(it) && texts[it]?.changed != it.currentTextColor && it.isShown && isOpaqueEnough(it) }
+
+    /** [visit] leaves out what nobody can see. */
+    private fun isOpaqueEnough(view: View): Boolean {
+        var opacity = 1f
+        var current: View? = view
+        while (current != null && current !== host) {
+            opacity *= findOpacity(current)
+            current = current.parent as? View
+        }
+        return opacity >= LEAST_OPACITY
+    }
+
+    private fun findOpacity(view: View) = view.alpha * (if (Utilities.ATLEAST_Q) view.transitionAlpha else 1f)
 
     private fun checkLater(wait: Long) {
         if (isWaiting) return
@@ -154,7 +167,7 @@ class ReadableTexts private constructor(private val host: AppWidgetHostView, pri
     /** Goes through everything in the order in which it's drawn, so [layers] always has what is behind the [view]. */
     private fun visit(view: View, left: Float, top: Float, opacityOfParent: Float) {
         if (!view.isVisible) return
-        val opacity = opacityOfParent * view.alpha * (if (Utilities.ATLEAST_Q) view.transitionAlpha else 1f)
+        val opacity = opacityOfParent * findOpacity(view)
         if (opacity < LEAST_OPACITY) return
         val x = left + view.left + view.translationX
         val y = top + view.top + view.translationY
@@ -174,9 +187,11 @@ class ReadableTexts private constructor(private val host: AppWidgetHostView, pri
 
     // Texts
 
+    /** A text with a gradient doesn't use its color. */
+    private fun canFit(view: TextView) = !view.text.isNullOrBlank() && view.width != 0 && view.paint.shader == null
+
     private fun fitText(view: TextView, x: Float, y: Float) {
-        // A text with a gradient doesn't use its color
-        if (view.text.isNullOrBlank() || view.width == 0 || view.paint.shader != null) return
+        if (!canFit(view)) return
         val old = texts[view]
         val color = view.currentTextColor
         val original = if (old != null && old.changed == color) old.original else color

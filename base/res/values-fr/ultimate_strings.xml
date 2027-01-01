@@ -445,7 +445,7 @@
     <!-- Weather -->
     <string name="weather_label">Météo</string>
     <string name="weather_choose_place">Choisir un lieu pour la météo</string>
-    <string name="weather_choose_place_description">Elle s\u2019affiche alors aussi sur l\u2019écran d\u2019accueil</string>
+    <string name="weather_choose_place_description">Pour la recherche, les alertes de pluie et l\u2019écran d\u2019accueil</string>
     <string name="weather_now">%1$s, %2$s</string>
     <string name="weather_in_place">%1$s\u00a0: %2$s</string>
     <string name="weather_high_low">Max. %1$s, min. %2$s</string>
@@ -489,6 +489,13 @@
     <string name="weather_wrong_key">%1$s n\u2019accepte pas votre clé, ou votre forfait n\u2019inclut pas cette fonction. Une nouvelle clé peut mettre quelques heures à fonctionner.</string>
     <string name="weather_limit">Vous avez épuisé pour l\u2019instant ce que permet votre forfait chez %1$s</string>
     <string name="weather_unknown_answer">%1$s n\u2019a pas de météo pour ce lieu en ce moment</string>
+    <string name="weather_breezy_access">Le lanceur doit lire la météo de Breezy Weather. Elle reste sur votre téléphone.</string>
+    <string name="weather_breezy_source">Météo de Breezy Weather. Le lanceur l\u2019obtient de l\u2019application, pas d\u2019Internet.</string>
+    <string name="weather_breezy_missing">Breezy Weather n\u2019est plus sur ce téléphone. Choisissez un autre service ci-dessous.</string>
+    <string name="weather_breezy_version">Le lanceur ne peut pas lire cette version de Breezy Weather. Il lui faut la version 6.1.0 ou une plus récente.</string>
+    <string name="weather_breezy_no_place">%1$s ne fait pas partie de vos lieux dans Breezy Weather. Choisissez-en un autre ci-dessous, ou ajoutez-le là-bas.</string>
+    <string name="weather_breezy_open">Ouvrir Breezy Weather</string>
+    <string name="weather_breezy_open_description">Pour ajouter d\u2019autres lieux</string>
     <string name="weather_clear">Dégagé</string>
     <string name="weather_partly_cloudy">Partiellement nuageux</string>
     <string name="weather_cloudy">Nuageux</string>
@@ -1527,7 +1534,7 @@
     <string name="smartspace_time_description">Affiche l\u2019heure à côté de la date</string>
     <string name="smartspace_time_format_description">12 ou 24 heures</string>
     <string name="maximum_number_of_targets_description">Plus de cartes, c\u2019est plus de balayages pour les parcourir</string>
-    <string name="smartspace_weather_description">La température du lieu que vous avez choisi</string>
+    <string name="smartspace_weather_description">D\u2019un service de votre choix, pour un lieu de votre choix. Remplace la météo de Google.</string>
     <string name="weather_from_google_description">Ce qu\u2019affiche le widget de Google</string>
     <string name="smartspace_torch_description">Vous le rappelle tant que la lampe de poche est allumée</string>
     <string name="smartspace_battery_description">Indique quand le téléphone se recharge ou que la batterie est faible</string>
@@ -1844,7 +1851,7 @@
     <string name="guide_modes_steps">Appuyez sur \u00ab\u00a0Ajouter un mode\u00a0\u00bb et organisez son écran d\u2019accueil comme vous le souhaitez. L\u2019autre reste tel quel.\nChoisissez quand il démarre tout seul\u00a0: à une heure précise, avec un appareil Bluetooth ou sur un réseau Wi-Fi.</string>
     <string name="guide_glance">Date et météo</string>
     <string name="guide_glance_summary">En haut de la première page</string>
-    <string name="guide_glance_steps">Activez ce que vous voulez voir, par exemple la météo, les rendez-vous, les alarmes ou la musique.\nAppuyez sur \u00ab\u00a0Lieu pour la météo\u00a0\u00bb et choisissez votre ville.\nLe style, la taille et la position dépendent de vous.</string>
+    <string name="guide_glance_steps">Activez ce que vous voulez voir, par exemple les rendez-vous, les alarmes ou la musique.\nLa météo vient de Google. Pour un autre service, activez \u00ab\u00a0Météo\u00a0\u00bb et choisissez votre lieu.\nLe style, la taille et la position dépendent de vous.</string>
     <string name="guide_safe">En lieu sûr</string>
     <string name="guide_backup">Tout enregistrer</string>
     <string name="guide_backup_summary">Dans un seul fichier, à la main ou automatiquement</string>

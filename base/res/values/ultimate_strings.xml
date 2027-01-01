@@ -444,7 +444,7 @@
     <!-- Weather -->
     <string name="weather_label">Weather</string>
     <string name="weather_choose_place">Choose a place for the weather</string>
-    <string name="weather_choose_place_description">Then it also shows on the home screen</string>
+    <string name="weather_choose_place_description">For the search, rain warnings and the home screen</string>
     <string name="weather_now">%1$s, %2$s</string>
     <string name="weather_in_place">%1$s: %2$s</string>
     <string name="weather_high_low">High %1$s, low %2$s</string>
@@ -488,6 +488,14 @@
     <string name="weather_wrong_key">%1$s doesn\u2019t accept your key, or your plan doesn\u2019t include this. A new key can take a few hours until it works.</string>
     <string name="weather_limit">You used up what your plan at %1$s allows for now</string>
     <string name="weather_unknown_answer">%1$s has no weather for this place right now</string>
+    <!-- Breezy Weather is another app. Its name stays the same in all languages -->
+    <string name="weather_breezy_access">The launcher needs to read the weather from Breezy Weather. It stays on your phone.</string>
+    <string name="weather_breezy_source">Weather by Breezy Weather. The launcher gets it from the app, not from the internet.</string>
+    <string name="weather_breezy_missing">Breezy Weather isn\u2019t on this phone any more. Choose another service below.</string>
+    <string name="weather_breezy_version">The launcher can\u2019t read this version of Breezy Weather. It needs 6.1.0 or newer.</string>
+    <string name="weather_breezy_no_place">%1$s isn\u2019t one of your places in Breezy Weather. Choose another one below, or add it there.</string>
+    <string name="weather_breezy_open">Open Breezy Weather</string>
+    <string name="weather_breezy_open_description">To add more places</string>
     <string name="weather_clear">Clear</string>
     <string name="weather_partly_cloudy">Partly cloudy</string>
     <string name="weather_cloudy">Cloudy</string>
@@ -1544,7 +1552,7 @@
     <string name="smartspace_time_description">Shows the time next to the date</string>
     <string name="smartspace_time_format_description">12 or 24 hours</string>
     <string name="maximum_number_of_targets_description">More cards mean more to swipe through</string>
-    <string name="smartspace_weather_description">The temperature at the place that you chose</string>
+    <string name="smartspace_weather_description">From a service of your choice, for a place of your choice. Replaces the weather from Google.</string>
     <string name="weather_from_google_description">What Google\u2019s own widget shows</string>
     <string name="smartspace_torch_description">Reminds you while the flashlight is on</string>
     <string name="smartspace_battery_description">Shows when the phone charges or the battery is low</string>
@@ -1868,7 +1876,7 @@
     <string name="guide_modes_steps">Tap \u201cAdd a mode\u201d and arrange its home screen as you like. Your other one stays as it is.\nChoose when it starts by itself: at a set time, with a Bluetooth device or on a Wi-Fi network.</string>
     <string name="guide_glance">Date and weather</string>
     <string name="guide_glance_summary">At the top of the first page</string>
-    <string name="guide_glance_steps">Turn on what you want to see, for example the weather, appointments, alarms or music.\nTap \u201cPlace for the weather\u201d and choose your town.\nStyle, size and position are up to you.</string>
+    <string name="guide_glance_steps">Turn on what you want to see, for example appointments, alarms or music.\nThe weather comes from Google. For another service, turn on \u201cWeather\u201d and choose your place.\nStyle, size and position are up to you.</string>
     <string name="guide_safe">Keep it safe</string>
     <string name="guide_backup">Save everything</string>
     <string name="guide_backup_summary">In one file, by hand or automatically</string>

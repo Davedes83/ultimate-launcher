@@ -17,6 +17,7 @@ import app.ultimatelauncher.settings.Route
 import app.ultimatelauncher.settings.SettingsActivity
 import app.ultimatelauncher.settings.UltimateSettings
 import com.android.launcher3.R
+import java.text.DecimalFormatSymbols
 import java.text.NumberFormat
 import java.time.LocalDate
 import java.time.format.DateTimeFormatter
@@ -37,7 +38,7 @@ class OnlineAnswerSource : SearchSource {
     override suspend fun find(request: SearchRequest): List<Section> {
         val context = request.launcher
         val weather = WEATHER.matchEntire(request.query)
-        val conversion = CurrencyParser.parse(request.query, getHomeCurrency(context))
+        val conversion = CurrencyParser.parse(request.query, getHomeCurrency(context), DecimalFormatSymbols.getInstance(Locale.getDefault()).decimalSeparator)
         if (weather == null && conversion == null) return emptyList()
         delay(TYPING_MS)
         val row = withTimeoutOrNull(TIMEOUT) {

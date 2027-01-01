@@ -51,7 +51,7 @@ object WallpaperThemes {
             val isGray = traits.colors.isEmpty()
             val color = colors[number % colors.size]
             val hue = Cam.fromInt(color).hue
-            val recipe = RandomTheme.mix(setup, traits.mood, findGlass(traits.detail), traits.canHaveSymbols, color, hue, s.weatherPlace.value != null)
+            val recipe = RandomTheme.mix(setup, traits.mood, findGlass(traits.detail), traits.canHaveSymbols, color, hue, s.hasOwnWeather)
             val isBlackAndWhite = isGray && number % 2 == 0
             recipe.copy(
                 style = if (isBlackAndWhite) PaletteStyle.BLACK_AND_WHITE else STYLES.random(),

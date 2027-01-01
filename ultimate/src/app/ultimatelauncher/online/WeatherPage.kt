@@ -24,6 +24,7 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -52,20 +53,26 @@ import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.compose.LifecycleResumeEffect
+import androidx.lifecycle.lifecycleScope
+import app.ultimatelauncher.online.weather.Breezy
 import app.ultimatelauncher.online.weather.WeatherSource
 import app.ultimatelauncher.settings.UltimateSettings
 import app.ultimatelauncher.settings.asState
 import app.ultimatelauncher.settings.ui.ActionRow
 import app.ultimatelauncher.settings.ui.CardGroup
 import app.ultimatelauncher.settings.ui.ChoiceRow
+import app.ultimatelauncher.settings.ui.NoticeRow
 import app.ultimatelauncher.settings.ui.Option
 import app.ultimatelauncher.settings.ui.PageFrame
 import app.ultimatelauncher.settings.ui.SettingRow
 import app.ultimatelauncher.settings.ui.SwitchRow
 import app.ultimatelauncher.settings.ui.TextDialog
+import app.ultimatelauncher.settings.ui.WarningRow
 import app.ultimatelauncher.settings.ui.growWithText
 import app.ultimatelauncher.settings.ui.hasLargeText
 import app.ultimatelauncher.settings.ui.openWebsite
+import app.ultimatelauncher.settings.ui.rememberPermission
 import app.ultimatelauncher.settings.ultimateSettings
 import com.android.launcher3.R
 import java.io.IOException
@@ -95,19 +102,21 @@ fun WeatherPage(otherPlace: Place?) {
     var attempt by remember { mutableIntStateOf(0) }
 
     // With the service or the key, also the one in use can be another one
-    prefs.weatherSource.asState()
+    prefs.weatherSource.asState().value
     val keys = prefs.weatherKeys.asState().value
-    val source = WeatherService.getSource(prefs)
+    val source = WeatherService.getSource(prefs, isOwnPlace = otherPlace == null)
+    val isBreezy = source == WeatherSource.BREEZY
+    val breezy = rememberPermission(Breezy.PERMISSION)
 
-    LaunchedEffect(place, isOn, source, keys, attempt) {
-        if (place == null || !isOn) return@LaunchedEffect
+    LaunchedEffect(place, isOn, source, keys, breezy.isGranted, attempt) {
+        if (place == null || !isOn && !isBreezy) return@LaunchedEffect
         state = WeatherState.Loading
         val forecast = if (otherPlace == null) Online.loadForecast(context) else Online.loadForecast(context, place)
         state = forecast.fold({ WeatherState.Loaded(it) }, { WeatherState.Failed(it) })
     }
 
     PageFrame(title = place?.name ?: stringResource(R.string.weather_label)) {
-        if (!isOn) {
+        if (!isOn && !isBreezy) {
             CardGroup {
                 SwitchRow(
                     setting = prefs.useInternet,
@@ -115,15 +124,23 @@ fun WeatherPage(otherPlace: Place?) {
                     summary = stringResource(R.string.online_needed),
                 )
             }
+            // This one also works without the internet
+            if (otherPlace == null && Breezy.isInstalled(context)) ServiceSettings(prefs, breezy.ask)
             return@PageFrame
         }
-        if (place != null) {
+        if (isBreezy && !Breezy.isInstalled(context)) {
+            CardGroup { WarningRow(stringResource(R.string.weather_breezy_missing)) }
+        } else if (isBreezy && !breezy.isGranted) {
+            CardGroup {
+                NoticeRow(stringResource(R.string.glance_access_title), stringResource(R.string.weather_breezy_access), stringResource(R.string.glass_access_allow), breezy.ask)
+            }
+        } else if (place != null) {
             when (val current = state) {
                 WeatherState.Loading -> Box(Modifier.fillMaxWidth().height(160.dp), Alignment.Center) { CircularProgressIndicator() }
 
                 is WeatherState.Failed -> CardGroup {
                     ActionRow(
-                        title = describe(current.error, source),
+                        title = describe(current.error, source, place),
                         summary = stringResource(R.string.online_try_again),
                         onClick = { attempt++ },
                     )
@@ -133,9 +150,10 @@ fun WeatherPage(otherPlace: Place?) {
             }
         }
         if (otherPlace == null) {
-            PlaceSettings()
+            if (isBreezy) BreezyPlaces(breezy.isGranted) else PlaceSettings()
+            HomeSettings()
             UnitSettings(prefs)
-            ServiceSettings(prefs)
+            ServiceSettings(prefs, breezy.ask)
         } else if (otherPlace != ownPlace) {
             CardGroup {
                 ActionRow(
@@ -146,7 +164,7 @@ fun WeatherPage(otherPlace: Place?) {
             }
         }
         Text(
-            text = stringResource(R.string.weather_source, source.label),
+            text = if (isBreezy) stringResource(R.string.weather_breezy_source) else stringResource(R.string.weather_source, source.label),
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             modifier = Modifier.padding(horizontal = 32.dp, vertical = 8.dp),
@@ -155,8 +173,15 @@ fun WeatherPage(otherPlace: Place?) {
 }
 
 @Composable
-private fun describe(error: Throwable, source: WeatherSource): String = when ((error as? HttpException)?.code) {
-    null -> stringResource(if (error is IOException) R.string.online_no_connection else R.string.weather_unknown_answer, source.label)
+private fun describe(error: Throwable, source: WeatherSource, place: Place): String = when ((error as? HttpException)?.code) {
+    null -> when ((error as? Breezy.ProblemException)?.problem) {
+        null -> stringResource(if (error is IOException) R.string.online_no_connection else R.string.weather_unknown_answer, source.label)
+        Breezy.Problem.NOT_INSTALLED -> stringResource(R.string.weather_breezy_missing)
+        Breezy.Problem.NOT_ALLOWED -> stringResource(R.string.weather_breezy_access)
+        Breezy.Problem.OTHER_VERSION -> stringResource(R.string.weather_breezy_version)
+        Breezy.Problem.NO_SUCH_PLACE -> stringResource(R.string.weather_breezy_no_place, place.name)
+    }
+
     401, 403 -> stringResource(R.string.weather_wrong_key, source.label)
     402, 429 -> stringResource(R.string.weather_limit, source.label)
     else -> stringResource(R.string.weather_unknown_answer, source.label)
@@ -183,7 +208,7 @@ private fun TemperatureUnit.describe() = when (this) {
 
 /** Where the weather comes from. People who pay for a service can use it with their own key. */
 @Composable
-private fun ServiceSettings(prefs: UltimateSettings) {
+private fun ServiceSettings(prefs: UltimateSettings, askForBreezy: () -> Unit) {
     val context = LocalContext.current
     val source = prefs.weatherSource.asState().value
     val keys = prefs.weatherKeys.asState().value
@@ -195,10 +220,11 @@ private fun ServiceSettings(prefs: UltimateSettings) {
         ChoiceRow(
             title = stringResource(R.string.weather_service_label),
             value = source,
-            options = remember { WeatherSource.entries.map { Option(it) { it.describe() } } },
+            options = remember(source) { WeatherSource.entries.filter { it != WeatherSource.BREEZY || it == source || Breezy.isInstalled(context) }.map { Option(it) { it.describe() } } },
             onChoose = {
                 prefs.weatherSource.set(it)
                 if (it.needsKey && keys[it.name].isNullOrEmpty()) isWriting = true
+                if (it == WeatherSource.BREEZY) askForBreezy()
             },
         )
         if (website != null) {
@@ -227,7 +253,7 @@ private fun ServiceSettings(prefs: UltimateSettings) {
 }
 
 @Composable
-private fun WeatherSource.describe() = if (needsKey) label else stringResource(R.string.weather_service_free, label)
+private fun WeatherSource.describe() = if (needsKey || this == WeatherSource.BREEZY) label else stringResource(R.string.weather_service_free, label)
 
 @Composable
 private fun ForecastView(forecast: Forecast) {
@@ -424,6 +450,44 @@ private fun PlaceSettings() {
             )
         }
     }
+}
+
+/** Breezy Weather only has the weather for the places that the user has there. */
+@Composable
+private fun BreezyPlaces(isAllowed: Boolean) {
+    val context = LocalContext.current
+    val placeSetting = ultimateSettings().weatherPlace
+    val chosen = placeSetting.asState().value
+    var places by remember { mutableStateOf(emptyList<Place>()) }
+    // The user may come back with a new one
+    LifecycleResumeEffect(isAllowed) {
+        val loading = lifecycleScope.launch { places = if (isAllowed) Online.loadBreezyPlaces(context).getOrDefault(emptyList()) else emptyList() }
+        onPauseOrDispose { loading.cancel() }
+    }
+    val open = remember { context.packageManager.getLaunchIntentForPackage(Breezy.PACKAGE) }
+    if (!isAllowed || open == null) return
+    CardGroup(title = stringResource(R.string.weather_place)) {
+        places.forEach { place ->
+            SettingRow(
+                title = if (place.isHere) stringResource(R.string.weather_my_location) else place.name,
+                summary = if (place.isHere) place.name.takeIf { it != stringResource(R.string.weather_my_location) } else place.region,
+                end = { RadioButton(selected = chosen != null && (if (place.isHere) chosen.isHere else !chosen.isHere && place.latitude == chosen.latitude && place.longitude == chosen.longitude), onClick = null) },
+                onClick = { placeSetting.set(place) },
+            )
+        }
+        ActionRow(
+            title = stringResource(R.string.weather_breezy_open),
+            summary = stringResource(R.string.weather_breezy_open_description),
+            onClick = { context.startActivity(open) },
+        )
+    }
+}
+
+@Composable
+private fun HomeSettings() {
+    val prefs = ultimateSettings()
+    val placeSetting = prefs.weatherPlace
+    val place = placeSetting.asState().value
     if (place != null) {
         CardGroup {
             SwitchRow(

@@ -445,7 +445,7 @@
     <!-- Weather -->
     <string name="weather_label">Clima</string>
     <string name="weather_choose_place">Escolher um lugar para o clima</string>
-    <string name="weather_choose_place_description">Assim, ele também aparece na tela inicial</string>
+    <string name="weather_choose_place_description">Para a pesquisa, os avisos de chuva e a tela inicial</string>
     <string name="weather_now">%1$s, %2$s</string>
     <string name="weather_in_place">%1$s: %2$s</string>
     <string name="weather_high_low">Máx. %1$s, mín. %2$s</string>
@@ -489,6 +489,13 @@
     <string name="weather_wrong_key">%1$s não aceita sua chave, ou seu plano não inclui isto. Uma chave nova pode levar algumas horas para funcionar.</string>
     <string name="weather_limit">Você já usou o que seu plano em %1$s permite por enquanto</string>
     <string name="weather_unknown_answer">%1$s não tem o clima deste lugar no momento</string>
+    <string name="weather_breezy_access">O launcher precisa ler o clima do Breezy Weather. Ele fica no seu celular.</string>
+    <string name="weather_breezy_source">Clima do Breezy Weather. O launcher o obtém do app, não da internet.</string>
+    <string name="weather_breezy_missing">O Breezy Weather não está mais neste celular. Escolha outro serviço abaixo.</string>
+    <string name="weather_breezy_version">O launcher não consegue ler esta versão do Breezy Weather. Ele precisa da 6.1.0 ou mais recente.</string>
+    <string name="weather_breezy_no_place">%1$s não é um dos seus lugares no Breezy Weather. Escolha outro abaixo ou adicione-o lá.</string>
+    <string name="weather_breezy_open">Abrir o Breezy Weather</string>
+    <string name="weather_breezy_open_description">Para adicionar mais lugares</string>
     <string name="weather_clear">Céu limpo</string>
     <string name="weather_partly_cloudy">Parcialmente nublado</string>
     <string name="weather_cloudy">Nublado</string>
@@ -1527,7 +1534,7 @@
     <string name="smartspace_time_description">Mostra a hora ao lado da data</string>
     <string name="smartspace_time_format_description">12 ou 24 horas</string>
     <string name="maximum_number_of_targets_description">Mais cartões significam mais para deslizar</string>
-    <string name="smartspace_weather_description">A temperatura no lugar que você escolheu</string>
+    <string name="smartspace_weather_description">De um serviço à sua escolha, para um lugar à sua escolha. Substitui o clima do Google.</string>
     <string name="weather_from_google_description">O que o widget do próprio Google mostra</string>
     <string name="smartspace_torch_description">Lembra você enquanto a lanterna está ligada</string>
     <string name="smartspace_battery_description">Mostra quando o celular está carregando ou com pouca bateria</string>
@@ -1844,7 +1851,7 @@
     <string name="guide_modes_steps">Toque em \u201cAdicionar um modo\u201d e organize a tela inicial dele como quiser. A outra fica como está.\nEscolha quando ele começa sozinho: em um horário definido, com um dispositivo Bluetooth ou em uma rede Wi-Fi.</string>
     <string name="guide_glance">Data e clima</string>
     <string name="guide_glance_summary">No topo da primeira página</string>
-    <string name="guide_glance_steps">Ative o que você quer ver, por exemplo, o clima, compromissos, alarmes ou música.\nToque em \u201cLugar para o clima\u201d e escolha sua cidade.\nEstilo, tamanho e posição ficam por sua conta.</string>
+    <string name="guide_glance_steps">Ative o que você quer ver, por exemplo, compromissos, alarmes ou música.\nO clima vem do Google. Para usar outro serviço, ative \u201cClima\u201d e escolha seu lugar.\nEstilo, tamanho e posição ficam por sua conta.</string>
     <string name="guide_safe">Mantenha tudo seguro</string>
     <string name="guide_backup">Salvar tudo</string>
     <string name="guide_backup_summary">Em um arquivo, manualmente ou automaticamente</string>

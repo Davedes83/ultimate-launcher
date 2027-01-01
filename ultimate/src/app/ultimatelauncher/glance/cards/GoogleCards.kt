@@ -22,19 +22,27 @@ import app.ultimatelauncher.glance.GlanceRank
 import app.ultimatelauncher.glance.GlanceSource
 import app.ultimatelauncher.glance.GlanceSymbol
 import app.ultimatelauncher.glance.GlanceTap
+import app.ultimatelauncher.glance.GlanceStyle
 import app.ultimatelauncher.glance.GlanceWeather
+import app.ultimatelauncher.online.Forecast
+import app.ultimatelauncher.online.usesFahrenheit
 import app.ultimatelauncher.settings.UltimateSettings
 import app.ultimatelauncher.util.tapIntent
 import app.ultimatelauncher.widgets.ExtraWidgetHost
 import com.android.launcher3.LauncherPrefs
 import com.android.launcher3.R
+import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.channels.awaitClose
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.callbackFlow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.flowOf
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.onStart
 
 /** Reads what Google's own At a Glance widget shows. That widget isn't on the screen. */
-class GoogleCards(private val context: Context, settings: UltimateSettings) : GlanceSource(settings.smartspaceAagWidget, R.string.weather_from_google, R.string.weather_from_google_description, GlanceAccess.GOOGLE_WIDGET) {
+class GoogleCards(private val context: Context, private val settings: UltimateSettings, private val forecasts: Forecasts) : GlanceSource(settings.smartspaceAagWidget, R.string.weather_from_google, R.string.weather_from_google_description, GlanceAccess.GOOGLE_WIDGET) {
 
     private val info = findWidget(context)
     private val slot = WidgetSlot(context, HOST_ID, LauncherPrefs.getDevicePrefs(context), "smartspaceWidgetId")
@@ -51,18 +59,34 @@ class GoogleCards(private val context: Context, settings: UltimateSettings) : Gl
     override fun getNews(): Flow<GlanceNews> {
         val info = info ?: return flowOf(GlanceNews.NONE)
         val widgetId = slot.add(info) ?: return flowOf(GlanceNews.NONE)
-        return callbackFlow {
+        val widget = callbackFlow {
             val host = Host(context) { trySend(read(it)) }
             host.startListening()
             trySend(read(host.createView(context, widgetId, info)))
             awaitClose { host.stopListening() }
         }
+        return combine(widget, getToday(), settings.temperatureUnit.flow) { news, today, _ -> GlanceNews(news.cards, news.weather?.let { addDetails(it, today) }) }
     }
+
+    /** Google's widget only knows how warm it is now. Only one style has room for more. */
+    @OptIn(ExperimentalCoroutinesApi::class)
+    private fun getToday(): Flow<Forecast.Day?> = settings.glanceStyle.flow.flatMapLatest { style ->
+        if (style == GlanceStyle.WEATHER) forecasts.flow.map { it?.today }.onStart { emit(null) } else flowOf(null)
+    }
+
+    private fun addDetails(weather: GlanceWeather, today: Forecast.Day?) = GlanceWeather(
+        text = weather.text,
+        details = GoogleWeather.describe(weather.label, weather.text, today?.high, today?.low, usesFahrenheit(context)),
+        label = weather.label.ifEmpty { context.getString(R.string.weather_label) },
+        symbol = weather.symbol,
+        tap = weather.tap,
+    )
 
     private fun read(widget: View): GlanceNews {
         val views = (widget as AppWidgetHostView).descendants
         val texts = views.filterIsInstance<TextView>().filter { !it.text.isNullOrBlank() }.toList()
-        val pictures = views.filterIsInstance<ImageView>().mapNotNull { (it.drawable as? BitmapDrawable)?.bitmap }.toList()
+        val pictureViews = views.filterIsInstance<ImageView>().filter { (it.drawable as? BitmapDrawable)?.bitmap != null }.toList()
+        val pictures = pictureViews.map { (it.drawable as BitmapDrawable).bitmap }
         val temperature = texts.lastOrNull { TEMPERATURE.containsMatchIn(it.text) }
         val others = texts - setOfNotNull(temperature)
         return GlanceNews(
@@ -87,12 +111,19 @@ class GoogleCards(private val context: Context, settings: UltimateSettings) : Gl
                 GlanceWeather(
                     text = temperature.text.toString().trim(),
                     details = "",
-                    label = context.getString(R.string.weather_label),
+                    label = findWords(widget, pictureViews.last(), temperature),
                     symbol = GlanceSymbol(Icon.createWithBitmap(pictures.last()), isColored = true),
                     tap = temperature.findTap(),
                 )
             },
         )
+    }
+
+    /** What the picture shows, for example "Partly cloudy", or an empty text. Google only tells it for screen readers. */
+    private fun findWords(widget: View, picture: View, temperature: TextView): String {
+        val around = generateSequence<View>(temperature) { it.parent as? View }.takeWhile { it !== widget }
+        return (sequenceOf(picture) + around).map { GoogleWeather.findWords(it.contentDescription?.toString().orEmpty()) }
+            .firstOrNull { it.isNotEmpty() && !it.equals(context.getString(R.string.weather_label), ignoreCase = true) }.orEmpty()
     }
 
     /** The button is one of the views around the text. */

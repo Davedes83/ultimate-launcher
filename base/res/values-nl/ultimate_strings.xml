@@ -433,7 +433,7 @@
     <!-- Weather -->
     <string name="weather_label">Weer</string>
     <string name="weather_choose_place">Een plaats kiezen voor het weer</string>
-    <string name="weather_choose_place_description">Dan staat het ook op het startscherm</string>
+    <string name="weather_choose_place_description">Voor het zoeken, regenwaarschuwingen en het startscherm</string>
     <string name="weather_now">%1$s, %2$s</string>
     <string name="weather_in_place">%1$s: %2$s</string>
     <string name="weather_high_low">Max. %1$s, min. %2$s</string>
@@ -477,6 +477,13 @@
     <string name="weather_wrong_key">%1$s accepteert je sleutel niet, of dit zit niet in je abonnement. Het kan een paar uur duren voordat een nieuwe sleutel werkt.</string>
     <string name="weather_limit">Je hebt voor nu opgebruikt wat je abonnement bij %1$s toestaat</string>
     <string name="weather_unknown_answer">%1$s heeft op dit moment geen weer voor deze plaats</string>
+    <string name="weather_breezy_access">De launcher moet het weer uit Breezy Weather kunnen lezen. Het blijft op je telefoon.</string>
+    <string name="weather_breezy_source">Weer van Breezy Weather. De launcher haalt het uit de app, niet van internet.</string>
+    <string name="weather_breezy_missing">Breezy Weather staat niet meer op deze telefoon. Kies hieronder een andere dienst.</string>
+    <string name="weather_breezy_version">De launcher kan deze versie van Breezy Weather niet lezen. Versie 6.1.0 of nieuwer is nodig.</string>
+    <string name="weather_breezy_no_place">%1$s is niet een van je plaatsen in Breezy Weather. Kies hieronder een andere, of voeg de plaats daar toe.</string>
+    <string name="weather_breezy_open">Breezy Weather openen</string>
+    <string name="weather_breezy_open_description">Om meer plaatsen toe te voegen</string>
     <string name="weather_clear">Helder</string>
     <string name="weather_partly_cloudy">Half bewolkt</string>
     <string name="weather_cloudy">Bewolkt</string>
@@ -1515,7 +1522,7 @@
     <string name="smartspace_time_description">Toont de tijd naast de datum</string>
     <string name="smartspace_time_format_description">12 of 24 uur</string>
     <string name="maximum_number_of_targets_description">Meer kaarten betekent meer om doorheen te vegen</string>
-    <string name="smartspace_weather_description">De temperatuur op de plaats die je hebt gekozen</string>
+    <string name="smartspace_weather_description">Van een dienst naar keuze, voor een plaats naar keuze. Vervangt het weer van Google.</string>
     <string name="weather_from_google_description">Wat de eigen widget van Google toont</string>
     <string name="smartspace_torch_description">Herinnert je eraan zolang de zaklamp aan is</string>
     <string name="smartspace_battery_description">Toont wanneer de telefoon oplaadt of de batterij bijna leeg is</string>
@@ -1832,7 +1839,7 @@
     <string name="guide_modes_steps">Tik op \u201cEen modus toevoegen\u201d en deel het startscherm ervan in zoals je wilt. Je andere blijft zoals het is.\nKies wanneer de modus vanzelf begint: op een vast tijdstip, met een Bluetooth-apparaat of op een wifi-netwerk.</string>
     <string name="guide_glance">Datum en weer</string>
     <string name="guide_glance_summary">Bovenaan de eerste pagina</string>
-    <string name="guide_glance_steps">Zet aan wat je wilt zien, bijvoorbeeld het weer, afspraken, wekkers of muziek.\nTik op \u201cPlaats voor het weer\u201d en kies je woonplaats.\nStijl, grootte en positie bepaal je zelf.</string>
+    <string name="guide_glance_steps">Zet aan wat je wilt zien, bijvoorbeeld afspraken, wekkers of muziek.\nHet weer komt van Google. Wil je een andere dienst, zet dan \u201cWeer\u201d aan en kies je plaats.\nStijl, grootte en positie bepaal je zelf.</string>
     <string name="guide_safe">Houd het veilig</string>
     <string name="guide_backup">Alles opslaan</string>
     <string name="guide_backup_summary">In één bestand, met de hand of automatisch</string>

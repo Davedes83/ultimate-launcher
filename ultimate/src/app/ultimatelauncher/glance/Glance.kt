@@ -37,8 +37,8 @@ class Glance private constructor(context: Context) {
 
     /** The ones that the user can turn on, in this order. */
     val sources: List<GlanceSource> = listOf(
+        GoogleCards(context, settings, forecasts),
         WeatherNews(context, settings, forecasts),
-        GoogleCards(context, settings),
         RainCards(context, settings, forecasts),
         EventCards(context, settings),
         AlarmCards(context, settings),
@@ -57,8 +57,8 @@ class Glance private constructor(context: Context) {
     val news: StateFlow<GlanceNews> = combine(available.map(::listen)) { all ->
         GlanceNews(
             cards = all.flatMap { it.cards }.sortedByDescending { it.rank },
-            // There's only room for one, and the first source is the place that the user chose
-            weather = all.firstNotNullOfOrNull { it.weather },
+            // There's only room for one, and whoever turns on another weather than Google's wants to see that
+            weather = all.mapNotNull { it.weather }.lastOrNull(),
         )
     }.stateIn(MainScope(), SharingStarted.WhileSubscribed(), GlanceNews.NONE)
 

@@ -457,7 +457,7 @@
     <!-- Weather -->
     <string name="weather_label">Погода</string>
     <string name="weather_choose_place">Выберите место для погоды</string>
-    <string name="weather_choose_place_description">Тогда она появится и на главном экране</string>
+    <string name="weather_choose_place_description">Для поиска, предупреждений о дожде и главного экрана</string>
     <string name="weather_now">%1$s, %2$s</string>
     <string name="weather_in_place">%1$s: %2$s</string>
     <string name="weather_high_low">Макс. %1$s, мин. %2$s</string>
@@ -501,6 +501,13 @@
     <string name="weather_wrong_key">%1$s не принимает ваш ключ, или это не входит в ваш тариф. Новый ключ может заработать через несколько часов.</string>
     <string name="weather_limit">Лимит вашего тарифа в %1$s пока исчерпан</string>
     <string name="weather_unknown_answer">У %1$s сейчас нет погоды для этого места</string>
+    <string name="weather_breezy_access">Лаунчеру нужно читать погоду из Breezy Weather. Она остаётся на вашем телефоне.</string>
+    <string name="weather_breezy_source">Погода из Breezy Weather. Лаунчер берёт её из приложения, а не из интернета.</string>
+    <string name="weather_breezy_missing">Breezy Weather больше нет на этом телефоне. Выберите другую службу ниже.</string>
+    <string name="weather_breezy_version">Лаунчер не может прочитать эту версию Breezy Weather. Нужна версия 6.1.0 или новее.</string>
+    <string name="weather_breezy_no_place">Места \u00ab%1$s\u00bb нет среди ваших мест в Breezy Weather. Выберите другое ниже или добавьте его там.</string>
+    <string name="weather_breezy_open">Открыть Breezy Weather</string>
+    <string name="weather_breezy_open_description">Чтобы добавить другие места</string>
     <string name="weather_clear">Ясно</string>
     <string name="weather_partly_cloudy">Переменная облачность</string>
     <string name="weather_cloudy">Облачно</string>
@@ -1539,7 +1546,7 @@
     <string name="smartspace_time_description">Показывает время рядом с датой</string>
     <string name="smartspace_time_format_description">12 или 24 часа</string>
     <string name="maximum_number_of_targets_description">Чем больше карточек, тем больше можно листать</string>
-    <string name="smartspace_weather_description">Температура в выбранном месте</string>
+    <string name="smartspace_weather_description">Из выбранной вами службы, для выбранного вами места. Заменяет погоду от Google.</string>
     <string name="weather_from_google_description">То, что показывает собственный виджет Google</string>
     <string name="smartspace_torch_description">Напоминает, пока фонарик включён</string>
     <string name="smartspace_battery_description">Показывает, когда телефон заряжается или батарея разряжена</string>
@@ -1856,7 +1863,7 @@
     <string name="guide_modes_steps">Нажмите \u00abДобавить режим\u00bb и расположите всё на его главном экране, как вам нравится. Другой останется как есть.\nВыберите, когда он включается сам: в заданное время, при подключении по Bluetooth или в сети Wi-Fi.</string>
     <string name="guide_glance">Дата и погода</string>
     <string name="guide_glance_summary">Вверху первой страницы</string>
-    <string name="guide_glance_steps">Включите то, что хотите видеть, например погоду, встречи, будильники или музыку.\nНажмите \u00abМесто для погоды\u00bb и выберите свой город.\nСтиль, размер и положение зависят от вас.</string>
+    <string name="guide_glance_steps">Включите то, что хотите видеть, например встречи, будильники или музыку.\nПогода приходит от Google. Чтобы использовать другую службу, включите \u00abПогода\u00bb и выберите своё место.\nСтиль, размер и положение зависят от вас.</string>
     <string name="guide_safe">Берегите свои данные</string>
     <string name="guide_backup">Сохраните всё</string>
     <string name="guide_backup_summary">В одном файле, вручную или автоматически</string>

@@ -433,7 +433,7 @@
     <!-- Weather -->
     <string name="weather_label">আবহাওয়া</string>
     <string name="weather_choose_place">আবহাওয়ার জন্য জায়গা বেছে নিন</string>
-    <string name="weather_choose_place_description">তারপর এটি হোম স্ক্রিনেও দেখা যায়</string>
+    <string name="weather_choose_place_description">সার্চ, বৃষ্টির সতর্কতা ও হোম স্ক্রিনের জন্য</string>
     <string name="weather_now">%1$s, %2$s</string>
     <string name="weather_in_place">%1$s: %2$s</string>
     <string name="weather_high_low">সর্বোচ্চ %1$s, সর্বনিম্ন %2$s</string>
@@ -477,6 +477,13 @@
     <string name="weather_wrong_key">%1$s আপনার key নিচ্ছে না, অথবা আপনার প্ল্যানে এটি নেই। নতুন key কাজ শুরু করতে কয়েক ঘণ্টা লাগতে পারে।</string>
     <string name="weather_limit">%1$s-এ আপনার প্ল্যানে যতটা পাওয়া যায়, আপাতত তার সবটা ব্যবহার হয়ে গেছে</string>
     <string name="weather_unknown_answer">এই জায়গার জন্য %1$s-এর কাছে এখন আবহাওয়ার তথ্য নেই</string>
+    <string name="weather_breezy_access">লঞ্চারকে Breezy Weather থেকে আবহাওয়া পড়তে হবে। এটি আপনার ফোনেই থাকে।</string>
+    <string name="weather_breezy_source">আবহাওয়া Breezy Weather থেকে। লঞ্চার এটি ইন্টারনেট থেকে নয়, অ্যাপ থেকে নেয়।</string>
+    <string name="weather_breezy_missing">Breezy Weather আর এই ফোনে নেই। নিচে অন্য পরিষেবা বেছে নিন।</string>
+    <string name="weather_breezy_version">লঞ্চার Breezy Weather-এর এই ভার্সন পড়তে পারে না। 6.1.0 বা তার নতুন ভার্সন দরকার।</string>
+    <string name="weather_breezy_no_place">%1$s Breezy Weather-এ আপনার জায়গাগুলোর মধ্যে নেই। নিচে অন্য জায়গা বেছে নিন, অথবা সেখানে এটি যোগ করুন।</string>
+    <string name="weather_breezy_open">Breezy Weather খুলুন</string>
+    <string name="weather_breezy_open_description">আরও জায়গা যোগ করতে</string>
     <string name="weather_clear">পরিষ্কার আকাশ</string>
     <string name="weather_partly_cloudy">আংশিক মেঘলা</string>
     <string name="weather_cloudy">মেঘলা</string>
@@ -1515,7 +1522,7 @@
     <string name="smartspace_time_description">তারিখের পাশে সময় দেখায়</string>
     <string name="smartspace_time_format_description">১২ বা ২৪ ঘণ্টা</string>
     <string name="maximum_number_of_targets_description">বেশি কার্ড মানে সোয়াইপ করে দেখার মতো আরও কিছু</string>
-    <string name="smartspace_weather_description">আপনার বেছে নেওয়া জায়গার তাপমাত্রা</string>
+    <string name="smartspace_weather_description">আপনার বেছে নেওয়া পরিষেবা থেকে, আপনার বেছে নেওয়া জায়গার জন্য। Google-এর আবহাওয়ার বদলে এটি দেখা যায়।</string>
     <string name="weather_from_google_description">Google-এর নিজের উইজেট যা দেখায়</string>
     <string name="smartspace_torch_description">ফ্ল্যাশলাইট চালু থাকলে মনে করিয়ে দেয়</string>
     <string name="smartspace_battery_description">ফোন চার্জ হলে বা ব্যাটারি কম থাকলে দেখায়</string>
@@ -1832,7 +1839,7 @@
     <string name="guide_modes_steps">\u201cমোড যোগ করুন\u201d ট্যাপ করে তার হোম স্ক্রিন নিজের পছন্দমতো সাজান। আপনার অন্যটি যেমন আছে তেমনই থাকে।\nএটি নিজে থেকে কখন শুরু হবে বেছে নিন: নির্দিষ্ট সময়ে, ব্লুটুথ ডিভাইসের সঙ্গে বা ওয়াই-ফাই নেটওয়ার্কে।</string>
     <string name="guide_glance">তারিখ ও আবহাওয়া</string>
     <string name="guide_glance_summary">প্রথম পেজের উপরে</string>
-    <string name="guide_glance_steps">যা দেখতে চান তা চালু করুন, যেমন আবহাওয়া, অ্যাপয়েন্টমেন্ট, অ্যালার্ম বা গান।\n\u201cআবহাওয়ার জায়গা\u201d ট্যাপ করে আপনার শহর বেছে নিন।\nস্টাইল, সাইজ ও জায়গা আপনার ইচ্ছা।</string>
+    <string name="guide_glance_steps">যা দেখতে চান তা চালু করুন, যেমন অ্যাপয়েন্টমেন্ট, অ্যালার্ম বা গান।\nআবহাওয়া Google থেকে আসে। অন্য পরিষেবার জন্য \u201cআবহাওয়া\u201d চালু করে আপনার জায়গা বেছে নিন।\nস্টাইল, সাইজ ও জায়গা আপনার ইচ্ছা।</string>
     <string name="guide_safe">নিরাপদে রাখুন</string>
     <string name="guide_backup">সব কিছু সেভ করুন</string>
     <string name="guide_backup_summary">একটি ফাইলে, নিজে হাতে বা নিজে থেকেই</string>

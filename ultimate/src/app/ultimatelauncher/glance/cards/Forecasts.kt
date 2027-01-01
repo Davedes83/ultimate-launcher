@@ -40,9 +40,9 @@ class Forecasts(context: Context, settings: UltimateSettings) {
 
     /** Null if there's no place, or if it can't be loaded. */
     @OptIn(ExperimentalCoroutinesApi::class)
-    val flow: SharedFlow<Forecast?> = combine(settings.weatherPlace.flow, settings.useInternet.flow, settings.weatherSource.flow, settings.weatherKeys.flow) { place, isOn, _, keys ->
+    val flow: SharedFlow<Forecast?> = combine(settings.weatherPlace.flow, settings.useInternet.flow, settings.weatherSource.flow, settings.weatherKeys.flow) { place, _, _, keys ->
         // It's loaded again if any of these is another one
-        Triple(place.takeIf { isOn }, WeatherService.getSource(settings), keys)
+        Triple(place.takeIf { WeatherService.isAllowed(settings) }, WeatherService.getSource(settings), keys)
     }.distinctUntilChanged().transformLatest { (place) ->
         if (place == null) {
             emit(null)
@@ -67,6 +67,8 @@ private fun Sky.toSymbol(context: Context) = GlanceSymbol(Icon.createWithResourc
 
 /** The weather next to the date. */
 class WeatherNews(private val context: Context, private val settings: UltimateSettings, private val forecasts: Forecasts) : GlanceSource(settings.smartspaceWeather, R.string.weather_label, R.string.smartspace_weather_description) {
+
+    override val needsPlace get() = settings.weatherPlace.value == null || !WeatherService.isAllowed(settings)
 
     override fun getNews(): Flow<GlanceNews> = combine(forecasts.flow, settings.temperatureUnit.flow) { forecast, _ -> GlanceNews(weather = forecast?.let(::describe)) }
 

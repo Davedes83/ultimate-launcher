@@ -40,11 +40,13 @@ class AppCategories @Inject constructor(@ApplicationContext private val context:
         private set
 
     /**
-     * Called with all apps before the drawer gets them, so that it never has to show them without
+     * Called with all apps of the phone before the drawer gets them, so that it never has to show them without
      * their categories first. Does nothing when the drawer doesn't show categories.
      */
     @WorkerThread
     fun prepare(apps: Collection<AppInfo>) {
+        // An app that comes back later is a new one
+        entries.keys.retainAll(apps.mapNotNullTo(mutableSetOf()) { it.targetPackage })
         if (settings.drawerList.value) return
         val isFirst = entries.isEmpty()
         load(apps)

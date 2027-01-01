@@ -42,7 +42,7 @@ class Calculator(private val decimalSeparator: Char = '.') {
 
                 char.isDigit() || char in ".," && input.getOrNull(i + 1)?.isDigit() == true -> {
                     val number = NUMBER.matchAt(input, i)?.value ?: return null
-                    tokens += Number(parse(number) ?: return null)
+                    tokens += Number(NumberReader.read(number, decimalSeparator) ?: return null)
                     i += number.length
                 }
 
@@ -66,18 +66,6 @@ class Calculator(private val decimalSeparator: Char = '.') {
             }
         }
         return tokens
-    }
-
-    /** "1,234.5" and "1.234,5" mean the same, but not in the same country. */
-    private fun parse(number: String): BigDecimal? {
-        val groups = if (decimalSeparator == ',') '.' else ','
-        val isGrouped = Regex("""\d{1,3}(\$groups\d{3})+(\$decimalSeparator\d+)?""").matches(number)
-        val plain = when {
-            isGrouped -> number.replace(groups.toString(), "").replace(decimalSeparator, '.')
-            number.count { it == '.' || it == ',' } <= 1 -> number.replace(',', '.')
-            else -> return null
-        }
-        return plain.toBigDecimalOrNull()
     }
 
     /** Reads the tokens from left to right. The functions that call others come later in the order of calculation. */

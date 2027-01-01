@@ -86,7 +86,7 @@ object RandomTheme {
     fun create(s: UltimateSettings): Recipe {
         val art = TakeTurns(s.recentArt).next(ArtKind.entries) { it.name }
         val ideas = if (art in FOR_LIQUID_GLASS) WITH_MUCH_GLASS else SetupIdea.entries
-        return create(art, TakeTurns(s.recentSetups).next(ideas) { it.name }, s.weatherPlace.value != null)
+        return create(art, TakeTurns(s.recentSetups).next(ideas) { it.name }, s.hasOwnWeather)
     }
 
     private fun create(art: ArtKind, idea: SetupIdea, hasWeather: Boolean, random: Random = Random.Default): Recipe {

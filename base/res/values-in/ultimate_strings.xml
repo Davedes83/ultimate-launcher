@@ -421,7 +421,7 @@
     <!-- Weather -->
     <string name="weather_label">Cuaca</string>
     <string name="weather_choose_place">Pilih tempat untuk cuaca</string>
-    <string name="weather_choose_place_description">Setelah itu, cuaca juga tampil di layar utama</string>
+    <string name="weather_choose_place_description">Untuk pencarian, peringatan hujan, dan layar utama</string>
     <string name="weather_now">%1$s, %2$s</string>
     <string name="weather_in_place">%1$s: %2$s</string>
     <string name="weather_high_low">Tertinggi %1$s, terendah %2$s</string>
@@ -465,6 +465,13 @@
     <string name="weather_wrong_key">%1$s tidak menerima kunci Anda, atau paket Anda tidak mencakup ini. Kunci baru mungkin perlu beberapa jam sebelum berfungsi.</string>
     <string name="weather_limit">Batas paket Anda di %1$s sudah habis untuk saat ini</string>
     <string name="weather_unknown_answer">%1$s saat ini tidak memiliki cuaca untuk tempat ini</string>
+    <string name="weather_breezy_access">Peluncur perlu membaca cuaca dari Breezy Weather. Datanya tetap di ponsel Anda.</string>
+    <string name="weather_breezy_source">Cuaca dari Breezy Weather. Peluncur mengambilnya dari aplikasi itu, bukan dari internet.</string>
+    <string name="weather_breezy_missing">Breezy Weather sudah tidak ada di ponsel ini. Pilih layanan lain di bawah.</string>
+    <string name="weather_breezy_version">Peluncur tidak dapat membaca versi Breezy Weather ini. Diperlukan versi 6.1.0 atau yang lebih baru.</string>
+    <string name="weather_breezy_no_place">%1$s bukan salah satu tempat Anda di Breezy Weather. Pilih yang lain di bawah, atau tambahkan di sana.</string>
+    <string name="weather_breezy_open">Buka Breezy Weather</string>
+    <string name="weather_breezy_open_description">Untuk menambahkan tempat lain</string>
     <string name="weather_clear">Cerah</string>
     <string name="weather_partly_cloudy">Cerah berawan</string>
     <string name="weather_cloudy">Berawan</string>
@@ -1503,7 +1510,7 @@
     <string name="smartspace_time_description">Menampilkan waktu di samping tanggal</string>
     <string name="smartspace_time_format_description">12 atau 24 jam</string>
     <string name="maximum_number_of_targets_description">Lebih banyak kartu berarti lebih banyak yang dapat digeser</string>
-    <string name="smartspace_weather_description">Suhu di tempat yang Anda pilih</string>
+    <string name="smartspace_weather_description">Dari layanan pilihan Anda, untuk tempat pilihan Anda. Menggantikan cuaca dari Google.</string>
     <string name="weather_from_google_description">Yang ditampilkan widget milik Google</string>
     <string name="smartspace_torch_description">Mengingatkan Anda selama lampu senter menyala</string>
     <string name="smartspace_battery_description">Menampilkan saat ponsel mengisi daya atau baterai lemah</string>
@@ -1820,7 +1827,7 @@
     <string name="guide_modes_steps">Ketuk \u201cTambahkan mode\u201d dan susun layar utamanya sesuka Anda. Layar utama yang lain tidak berubah.\nPilih kapan mode dimulai sendiri: pada waktu tertentu, dengan perangkat Bluetooth, atau di jaringan Wi-Fi.</string>
     <string name="guide_glance">Tanggal dan cuaca</string>
     <string name="guide_glance_summary">Di bagian atas halaman pertama</string>
-    <string name="guide_glance_steps">Aktifkan yang ingin Anda lihat, misalnya cuaca, janji, alarm, atau musik.\nKetuk \u201cTempat untuk cuaca\u201d dan pilih kota Anda.\nGaya, ukuran, dan posisi terserah Anda.</string>
+    <string name="guide_glance_steps">Aktifkan yang ingin Anda lihat, misalnya janji, alarm, atau musik.\nCuaca berasal dari Google. Untuk layanan lain, aktifkan \u201cCuaca\u201d dan pilih tempat Anda.\nGaya, ukuran, dan posisi terserah Anda.</string>
     <string name="guide_safe">Jaga tetap aman</string>
     <string name="guide_backup">Simpan semuanya</string>
     <string name="guide_backup_summary">Dalam satu file, secara manual atau otomatis</string>

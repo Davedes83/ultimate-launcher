@@ -28,7 +28,7 @@ object BackupWriter {
      * @param picture shows the home screen when the user chooses from several backups.
      * @param hasOwnFiles is false for a backup that stays on this phone, which already has the icons, pictures and fonts.
      */
-    suspend fun write(context: Context, target: Uri, parts: Set<BackupPart>, picture: Bitmap, hasOwnFiles: Boolean = true) {
+    suspend fun write(context: Context, target: Uri, parts: Set<BackupPart>, picture: Bitmap?, hasOwnFiles: Boolean = true) {
         Backup.withTemporaryFolder(context) { folder ->
             val hasHome = BackupPart.HOME in parts
             if (hasHome) {
@@ -41,7 +41,7 @@ object BackupWriter {
                 ZipOutputStream(output.buffered()).use { zip ->
                     zip.putNextEntry(ZipEntry(BackupFiles.INFO))
                     zip.write(info.write().encodeToByteArray())
-                    zip.addPicture(picture)
+                    if (picture != null) zip.addPicture(picture)
                     if (hasHome) zip.addHome(context, folder, hasOwnFiles)
                     if (BackupPart.WALLPAPER in parts) zip.addWallpaper(context)
                 }

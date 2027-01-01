@@ -445,7 +445,7 @@
     <!-- Weather -->
     <string name="weather_label">Meteo</string>
     <string name="weather_choose_place">Scegli un luogo per il meteo</string>
-    <string name="weather_choose_place_description">Così appare anche nella schermata Home</string>
+    <string name="weather_choose_place_description">Per la ricerca, gli avvisi di pioggia e la schermata Home</string>
     <string name="weather_now">%1$s, %2$s</string>
     <string name="weather_in_place">%1$s: %2$s</string>
     <string name="weather_high_low">Max %1$s, min %2$s</string>
@@ -489,6 +489,13 @@
     <string name="weather_wrong_key">%1$s non accetta la tua chiave, oppure il tuo piano non include questa funzione. Una nuova chiave può impiegare qualche ora prima di funzionare.</string>
     <string name="weather_limit">Per ora hai esaurito ciò che il tuo piano su %1$s consente</string>
     <string name="weather_unknown_answer">Al momento %1$s non ha il meteo per questo luogo</string>
+    <string name="weather_breezy_access">Il launcher deve leggere il meteo da Breezy Weather. Resta sul tuo telefono.</string>
+    <string name="weather_breezy_source">Meteo di Breezy Weather. Il launcher lo prende dall\u2019app, non da internet.</string>
+    <string name="weather_breezy_missing">Breezy Weather non è più su questo telefono. Scegli un altro servizio qui sotto.</string>
+    <string name="weather_breezy_version">Il launcher non può leggere questa versione di Breezy Weather. Serve la 6.1.0 o una più recente.</string>
+    <string name="weather_breezy_no_place">%1$s non è tra i tuoi luoghi in Breezy Weather. Scegline un altro qui sotto, oppure aggiungilo lì.</string>
+    <string name="weather_breezy_open">Apri Breezy Weather</string>
+    <string name="weather_breezy_open_description">Per aggiungere altri luoghi</string>
     <string name="weather_clear">Sereno</string>
     <string name="weather_partly_cloudy">Parzialmente nuvoloso</string>
     <string name="weather_cloudy">Nuvoloso</string>
@@ -1527,7 +1534,7 @@
     <string name="smartspace_time_description">Mostra l\u2019ora accanto alla data</string>
     <string name="smartspace_time_format_description">12 o 24 ore</string>
     <string name="maximum_number_of_targets_description">Più schede informative significano più scorrimenti</string>
-    <string name="smartspace_weather_description">La temperatura nel luogo che hai scelto</string>
+    <string name="smartspace_weather_description">Da un servizio a tua scelta, per un luogo a tua scelta. Sostituisce il meteo di Google.</string>
     <string name="weather_from_google_description">Ciò che mostra il widget di Google</string>
     <string name="smartspace_torch_description">Ti avvisa finché la torcia è accesa</string>
     <string name="smartspace_battery_description">Mostra quando il telefono è in carica o la batteria è scarica</string>
@@ -1844,7 +1851,7 @@
     <string name="guide_modes_steps">Tocca \u201cAggiungi una modalità\u201d e disponi la sua schermata Home come preferisci. L\u2019altra resta com\u2019è.\nScegli quando inizia da sola: a un orario stabilito, con un dispositivo Bluetooth o su una rete Wi-Fi.</string>
     <string name="guide_glance">Data e meteo</string>
     <string name="guide_glance_summary">In cima alla prima pagina</string>
-    <string name="guide_glance_steps">Attiva ciò che vuoi vedere, per esempio il meteo, gli appuntamenti, le sveglie o la musica.\nTocca \u201cLuogo per il meteo\u201d e scegli la tua città.\nStile, dimensioni e posizione li decidi tu.</string>
+    <string name="guide_glance_steps">Attiva ciò che vuoi vedere, per esempio gli appuntamenti, le sveglie o la musica.\nIl meteo arriva da Google. Per un altro servizio, attiva \u201cMeteo\u201d e scegli il tuo luogo.\nStile, dimensioni e posizione li decidi tu.</string>
     <string name="guide_safe">Tieni tutto al sicuro</string>
     <string name="guide_backup">Salva tutto</string>
     <string name="guide_backup_summary">In un unico file, a mano o automaticamente</string>

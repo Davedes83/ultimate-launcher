@@ -33,7 +33,9 @@ fun usesFahrenheit(context: Context) = when (UltimateSettings.get(context).tempe
     TemperatureUnit.FAHRENHEIT -> true
 }
 
-fun formatTemperature(context: Context, celsius: Double): String = "${(if (usesFahrenheit(context)) celsius * 1.8 + 32 else celsius).roundToInt()}°"
+fun formatTemperature(context: Context, celsius: Double): String = "${(if (usesFahrenheit(context)) toFahrenheit(celsius) else celsius).roundToInt()}°"
+
+fun toFahrenheit(celsius: Double) = celsius * 1.8 + 32
 
 fun formatWind(context: Context, kmPerHour: Double): String = if (getPhoneLocale(context).country in MILES_COUNTRIES) {
     context.getString(R.string.weather_mph, (kmPerHour / KM_PER_MILE).roundToInt())

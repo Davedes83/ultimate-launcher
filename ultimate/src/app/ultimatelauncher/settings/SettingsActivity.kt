@@ -10,9 +10,13 @@ import androidx.activity.enableEdgeToEdge
 import androidx.annotation.StringRes
 import app.ultimatelauncher.dock.search.SearchWidgetPart
 import app.ultimatelauncher.glance.cards.TipCards
+import app.ultimatelauncher.online.Place
 import app.ultimatelauncher.theme.EdgeToEdge
 import app.ultimatelauncher.theme.UltimateTheme
 import app.ultimatelauncher.widgets.stack.WidgetStacks
+import com.android.launcher3.util.ComponentKey
+import java.io.IOException
+import java.util.Base64
 
 /** The settings of the launcher. Other parts of it can also open one of the screens on its own. */
 class SettingsActivity : ComponentActivity() {
@@ -34,11 +38,24 @@ class SettingsActivity : ComponentActivity() {
         intent.data?.let(Route::fromLink)?.let { return it }
         val text = intent.getStringExtra(ROUTE) ?: return Route.Start
         return try {
-            SettingsFile.JSON.decodeFromString<Route>(text)
+            SettingsFile.JSON.decodeFromString<Route>(text).also { it.check() }
         } catch (e: IllegalArgumentException) {
             Log.w("SettingsActivity", "There is no such screen", e)
             Route.Start
+        } catch (e: IOException) {
+            Log.w("SettingsActivity", "There is no such file", e)
+            Route.Start
         }
+    }
+
+    /** Any app can open these, also with a text that the screen can't read. */
+    private fun Route.check() = when (this) {
+        is Route.ChooseIcon -> requireNotNull(ComponentKey.fromString(app))
+        is Route.PackIcons -> requireNotNull(ComponentKey.fromString(app))
+        is Route.Weather -> if (place.isEmpty()) Unit else SettingsFile.JSON.decodeFromString<Place>(place)
+        is Route.Restore -> Base64.getUrlDecoder().decode(source)
+        is Route.License -> assets.open(asset).close()
+        else -> Unit
     }
 
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {

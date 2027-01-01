@@ -26,6 +26,7 @@ Each one belongs to a feature, and everything else works without it.
 | Contacts, phone | Finding contacts in the search, calling and texting from it |
 | Calendar | Your next appointment in At a Glance |
 | Location | The weather where you are, if you choose that instead of a town (roughly is enough). Modes that start on a Wi-Fi network need the exact one, because Android only then tells an app the name of the network |
+| Breezy Weather | The weather and your places from that app, if you choose it as the weather service. They stay on your phone |
 | Photos, videos, music, all files | Finding files in the search. Android also only shows the wallpaper to apps with access to all files, and glass needs to see it to blur or bend it |
 | Usage access | Recent apps in the search, app suggestions, sorting by use, and the pause before apps that you want to open less |
 | Notification access | Dots and numbers on icons, the notifications widget, the song that is playing |

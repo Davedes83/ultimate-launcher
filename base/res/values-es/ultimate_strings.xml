@@ -445,7 +445,7 @@
     <!-- Weather -->
     <string name="weather_label">Tiempo</string>
     <string name="weather_choose_place">Elige un lugar para el tiempo</string>
-    <string name="weather_choose_place_description">Así también aparece en la pantalla de inicio</string>
+    <string name="weather_choose_place_description">Para la búsqueda, los avisos de lluvia y la pantalla de inicio</string>
     <string name="weather_now">%1$s, %2$s</string>
     <string name="weather_in_place">%1$s: %2$s</string>
     <string name="weather_high_low">Máx. %1$s, mín. %2$s</string>
@@ -489,6 +489,13 @@
     <string name="weather_wrong_key">%1$s no acepta tu clave o tu plan no incluye esto. Una clave nueva puede tardar unas horas en funcionar.</string>
     <string name="weather_limit">Agotaste por ahora lo que permite tu plan de %1$s</string>
     <string name="weather_unknown_answer">%1$s no tiene ahora el tiempo de este lugar</string>
+    <string name="weather_breezy_access">El lanzador necesita leer el tiempo de Breezy Weather. No sale de tu teléfono.</string>
+    <string name="weather_breezy_source">Tiempo de Breezy Weather. El lanzador lo obtiene de la aplicación, no de internet.</string>
+    <string name="weather_breezy_missing">Breezy Weather ya no está en este teléfono. Elige otro servicio abajo.</string>
+    <string name="weather_breezy_version">El lanzador no puede leer esta versión de Breezy Weather. Necesita la 6.1.0 o una posterior.</string>
+    <string name="weather_breezy_no_place">%1$s no es uno de tus lugares en Breezy Weather. Elige otro abajo o añádelo allí.</string>
+    <string name="weather_breezy_open">Abrir Breezy Weather</string>
+    <string name="weather_breezy_open_description">Para añadir más lugares</string>
     <string name="weather_clear">Despejado</string>
     <string name="weather_partly_cloudy">Parcialmente nublado</string>
     <string name="weather_cloudy">Nublado</string>
@@ -1527,7 +1534,7 @@
     <string name="smartspace_time_description">Muestra la hora junto a la fecha</string>
     <string name="smartspace_time_format_description">12 o 24 horas</string>
     <string name="maximum_number_of_targets_description">Con más tarjetas hay más que ver al deslizar</string>
-    <string name="smartspace_weather_description">La temperatura en el lugar que elegiste</string>
+    <string name="smartspace_weather_description">De un servicio que tú eliges, para un lugar que tú eliges. Sustituye al tiempo de Google.</string>
     <string name="weather_from_google_description">Lo que muestra el widget propio de Google</string>
     <string name="smartspace_torch_description">Te lo recuerda mientras la linterna está encendida</string>
     <string name="smartspace_battery_description">Muestra cuándo se carga el teléfono o queda poca batería</string>
@@ -1844,7 +1851,7 @@
     <string name="guide_modes_steps">Toca \u201cAñadir un modo\u201d y ordena su pantalla de inicio como quieras. La otra se queda como está.\nElige cuándo empieza por sí solo: a una hora determinada, con un dispositivo Bluetooth o en una red Wi-Fi.</string>
     <string name="guide_glance">Fecha y tiempo</string>
     <string name="guide_glance_summary">En la parte superior de la primera página</string>
-    <string name="guide_glance_steps">Activa lo que quieras ver, por ejemplo el tiempo, las citas, las alarmas o la música.\nToca \u201cLugar para el tiempo\u201d y elige tu localidad.\nTú decides el estilo, el tamaño y la posición.</string>
+    <string name="guide_glance_steps">Activa lo que quieras ver, por ejemplo las citas, las alarmas o la música.\nEl tiempo viene de Google. Para usar otro servicio, activa \u201cTiempo\u201d y elige tu lugar.\nTú decides el estilo, el tamaño y la posición.</string>
     <string name="guide_safe">Mantenlo a salvo</string>
     <string name="guide_backup">Guardarlo todo</string>
     <string name="guide_backup_summary">En un archivo, a mano o automáticamente</string>

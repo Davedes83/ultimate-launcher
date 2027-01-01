@@ -46,7 +46,7 @@ object GlanceRank {
     const val ALARM = -10
 }
 
-/** The weather next to the date. [text] is the temperature, and [details] is empty if only that is known. */
+/** The weather next to the date. [text] is the temperature. [details] has more for a style with room for it, or is empty. */
 class GlanceWeather(val text: String, val details: String, val label: String, val symbol: GlanceSymbol, val tap: GlanceTap?)
 
 /** What a tap does. */

@@ -1,6 +1,6 @@
 # Privacy policy for Ultimate Launcher
 
-Last updated: 29 December 2026
+Last updated: 2 January 2027
 
 This privacy policy is for the Google Play version of Ultimate Launcher, a home screen app for Android phones and tablets.
 
@@ -17,6 +17,7 @@ The launcher uses this on your phone and never sends it anywhere:
 - Usage access, if you allow it
 - Your calendar, if you allow it
 - Your notifications and the song that is playing, if you allow notification access
+- The weather and your places from the app Breezy Weather, if you choose it as the weather service and allow it
 - Your recent searches, at most 50, and only if you turn them on
 - Copies of the pictures and videos that you chose for icons, the dock or the wallpaper
 - Copies of earlier home screens

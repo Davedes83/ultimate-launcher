@@ -110,6 +110,7 @@ class UltimateSettings private constructor(private val context: Context) {
             OldSettingsFile(context, "preferences").moveTo(it)
             splitSwipeUp(it)
             joinMenuSwitches(it)
+            keepWeather(it)
             OldSuggestions.moveTo(context, it, NEVER_SUGGESTED)
         },
         reloader,
@@ -476,7 +477,7 @@ class UltimateSettings private constructor(private val context: Context) {
     val announcedVersion = device.text("announced_version", "")
 
     /** Where to show the weather for, or null if the user didn't choose a place. */
-    val weatherPlace = own.json<Place?>("weather_place", null)
+    val weatherPlace = own.json<Place?>(WEATHER_PLACE, null)
     val weatherSource = own.choice("weather_source", WeatherSource.OPEN_METEO)
     val temperatureUnit = own.choice("temperature_unit", TemperatureUnit.AUTOMATIC)
 
@@ -502,7 +503,10 @@ class UltimateSettings private constructor(private val context: Context) {
     val smartspacePosition = own.choice("smartspace_position", GlancePosition.START)
     val glanceStyle = own.choice("glance_style", GlanceStyle.TWO_LINES)
     val smartspaceAagWidget = own.flag("enable_smartspace_aag_widget", true)
-    val smartspaceWeather = own.flag("enable_smartspace_add_on_weather", true)
+    val smartspaceWeather = own.flag(OWN_WEATHER, false)
+
+    /** Whether At a Glance surely has the weather. Nobody knows if Google's widget does. */
+    val hasOwnWeather get() = smartspaceWeather.value && weatherPlace.value != null
     val glanceRain = own.flag("glance_rain", true)
     val glanceEvents = own.flag("glance_events", false)
     val glanceAlarm = own.flag("glance_alarm", true)
@@ -825,6 +829,10 @@ class UltimateSettings private constructor(private val context: Context) {
 
         private const val ICON_MENU = "icon_menu"
 
+        private const val WEATHER_PLACE = "weather_place"
+        private const val OWN_WEATHER = "enable_smartspace_add_on_weather"
+        private const val WEATHER_IS_KEPT = "weather_is_kept"
+
         @SuppressLint("StaticFieldLeak")
         @Volatile
         private var instance: UltimateSettings? = null
@@ -849,6 +857,18 @@ class UltimateSettings private constructor(private val context: Context) {
                     ?: swipeUp.takeIf { it != textOf(SimpleAction.APP_DRAWER) }
                 putString(BOTTOM_EDGE_SWIPE, atEdge ?: search)
                 if (swipeUp == search) remove(SWIPE_UP)
+            }
+        }
+
+        /**
+         * Until version 1.1.5, the weather was on for everyone who had chosen a place. Since then it's off at first, so
+         * that Google's is shown. This only looks once, because a new place doesn't turn it on any more.
+         */
+        private fun keepWeather(file: SharedPreferences) {
+            if (file.contains(WEATHER_IS_KEPT)) return
+            file.edit {
+                if (file.contains(WEATHER_PLACE) && !file.contains(OWN_WEATHER)) putBoolean(OWN_WEATHER, true)
+                putBoolean(WEATHER_IS_KEPT, true)
             }
         }
 

@@ -105,7 +105,8 @@ class LayoutHistory private constructor(private val context: Context) {
     }
 
     private suspend fun save(reason: Reason) = saving.withLock {
-        val picture = drawHomePicture(context) ?: return@withLock
+        // A copy without a picture is better than none
+        val picture = drawHomePicture(context)
         val description = describeLayout()
         val mode = currentMode
         withContext(Dispatchers.IO) {
