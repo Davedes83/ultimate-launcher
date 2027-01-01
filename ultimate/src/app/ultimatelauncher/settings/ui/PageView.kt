@@ -65,9 +65,15 @@ private val ROW_SPACE = 1.dp
 /** A screen with fewer groups doesn't need buttons for them. */
 private const val MIN_GROUPS_WITH_BUTTONS = 4
 
-/** [found] is the title of the setting that the user searched for. The page scrolls to it and lights it up. */
+/** A setting to scroll to and light up. Another one with the same [title] does it again. */
+class Found(@StringRes val title: Int)
+
+/** Goes to the setting that is in the way of another one. */
+internal val LocalShowSetting = staticCompositionLocalOf<(Obstacle) -> Unit> { {} }
+
+/** [found] is the setting that the user searched for. The page scrolls to it and lights it up. */
 @Composable
-fun PageView(page: Page, @StringRes found: Int? = null, subtitle: String? = null, symbol: Symbol? = null) {
+fun PageView(page: Page, found: Found? = null, subtitle: String? = null, symbol: Symbol? = null) {
     val scroll = rememberScrollState()
     val groups = page.groups.filter { it.title != null && it.isVisible?.invoke() ?: true }
     val places = remember(page, scroll) { GroupPlaces(scroll) }
@@ -168,7 +174,7 @@ private fun GroupButton(title: String, isCurrent: Boolean, onClick: () -> Unit) 
 }
 
 @Composable
-private fun GroupView(group: Group, found: Int?, places: GroupPlaces) {
+private fun GroupView(group: Group, found: Found?, places: GroupPlaces) {
     if (group.isPinned) return PinnedPreview(group, places.preview) { places.content }
     Conditional(group.isVisible, GROUP_SPACE) {
         if (group.isCard) {
@@ -184,9 +190,9 @@ private fun GroupView(group: Group, found: Int?, places: GroupPlaces) {
 }
 
 @Composable
-private fun ItemView(item: Item, found: Int?) {
+private fun ItemView(item: Item, found: Found?) {
     Conditional(item.isVisible) {
-        if (item.title != null && item.title == found) Highlighted(item.content) else item.content()
+        if (found != null && item.title == found.title) Highlighted(found, item.content) else item.content()
     }
 }
 
@@ -245,11 +251,11 @@ internal val LocalIsFound = staticCompositionLocalOf { false }
 
 /** Scrolls to the content and lights it up twice. */
 @Composable
-private fun Highlighted(content: @Composable () -> Unit) {
+private fun Highlighted(found: Found, content: @Composable () -> Unit) {
     val requester = remember { BringIntoViewRequester() }
     val strength = remember { Animatable(0f) }
     val color = MaterialTheme.colorScheme.primary
-    LaunchedEffect(Unit) {
+    LaunchedEffect(found) {
         delay(350) // until the screen is open
         requester.bringIntoView()
         repeat(2) {

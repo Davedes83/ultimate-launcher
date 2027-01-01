@@ -1880,4 +1880,9 @@
     <string name="folder_order_drawer_description">Je kunt je eigen volgorde hieronder nog steeds wijzigen. Die wordt gebruikt met \u201cMijn volgorde\u201d.</string>
     <string name="icon_menu_symbols">Alleen symbolen in het menu van iconen</string>
     <string name="icon_menu_symbols_description">Maakt het kleiner. Houd een symbool vast om de naam te zien. De snelkoppelingen van de app houden hun tekst.</string>
+    <string name="setting_unused">Niet gebruikt vanwege \u201c%1$s\u201d</string>
+    <string name="search_tab_recent">Recent</string>
+    <string name="search_tab_most_used">Meest gebruikt</string>
+    <string name="search_tabs_label">Tabbladen boven de recente apps</string>
+    <string name="search_tabs_description">Toont ook de apps die je het meest gebruikt, en nieuwe en bijgewerkte apps. De zoekfunctie opent altijd met de recente apps.</string>
 </resources>

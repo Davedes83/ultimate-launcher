@@ -11,6 +11,8 @@ import app.ultimatelauncher.settings.UltimateSettings
 import app.ultimatelauncher.settings.asState
 import app.ultimatelauncher.settings.ui.Condition
 import app.ultimatelauncher.settings.ui.SliderUnit
+import app.ultimatelauncher.settings.ui.and
+import app.ultimatelauncher.settings.ui.needs
 import app.ultimatelauncher.settings.ui.page
 import app.ultimatelauncher.settings.ui.text
 import com.android.launcher3.R
@@ -33,13 +35,14 @@ internal fun dockPage(s: UltimateSettings) = page(R.string.dock_label) {
                 askForAccess(it.glass)
             })
         }
-        glassTint(s.dockGlass) { hasGlass() && !isSame() }
+        glassTint(s, s.dockGlass) { hasGlass() && !isSame() }
         searchBarGlassSwitch(s) { hasGlass() && s.hasDockSearch.asState().value }
         wallpaperAccess { hasBackground() && s.dockStyle.asState().value.glass?.needsWallpaper == true }
-        color(s.hotseatBackgroundColor, R.string.hotseat_bg_color_label, R.string.hotseat_bg_color_description) { isFree() && s.dockStyle.asState().value == DockStyle.COLOR }
-        switch(s.dockShadow, R.string.dock_shadow, R.string.dock_shadow_description) { hasBackground() && s.dockStyle.asState().value != DockStyle.COLOR }
-        slider(s.hotseatBackgroundCornerRadius, R.string.hotseat_bg_corner_radius, 0f..100f, 1f, SliderUnit.DP, R.string.hotseat_bg_corner_radius_description, hasBackground)
-        slider(s.hotseatBGAlpha, R.string.hotseat_bg_alpha, 5..100, 5, SliderUnit.PERCENT, R.string.background_opacity_description) { isFree() && !hasGlass() }
+        color(s.hotseatBackgroundColor, R.string.hotseat_bg_color_label, R.string.hotseat_bg_color_description, isVisible = { isFree() && s.dockStyle.asState().value == DockStyle.COLOR })
+        switch(s.dockShadow, R.string.dock_shadow, R.string.dock_shadow_description, obstacle = needs(R.string.hotseat_background, isMet = hasBackground) and
+            needs(R.string.dock_style) { s.dockStyle.asState().value != DockStyle.COLOR })
+        slider(s.hotseatBackgroundCornerRadius, R.string.hotseat_bg_corner_radius, 0f..100f, 1f, SliderUnit.DP, R.string.hotseat_bg_corner_radius_description, obstacle = needs(R.string.hotseat_background, isMet = hasBackground))
+        slider(s.hotseatBGAlpha, R.string.hotseat_bg_alpha, 5..100, 5, SliderUnit.PERCENT, R.string.background_opacity_description, { isFree() && !hasGlass() }, notSolid(s))
     }
     group(R.string.search_bar_label) {
         link(Route.Search(SearchRoute.DOCK_SEARCH), R.string.search_bar_label, R.string.dock_search_bar_description) {
@@ -61,7 +64,7 @@ internal fun dockPage(s: UltimateSettings) = page(R.string.dock_label) {
     }
     group(R.string.icons) {
         switch(s.enableLabelInDock, R.string.show_labels, R.string.dock_labels_description)
-        switch(s.dockSuggestions, R.string.dock_suggestions, R.string.dock_suggestions_description) { s.enableGlobalPrediction.asState().value }
+        switch(s.dockSuggestions, R.string.dock_suggestions, R.string.dock_suggestions_description, obstacle = needs(R.string.global_predictions_label, Route.Suggestions) { s.enableGlobalPrediction.asState().value })
         switch(s.foldersInDock, R.string.dock_folders, R.string.dock_folders_description)
     }
 }

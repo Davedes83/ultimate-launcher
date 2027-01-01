@@ -16,7 +16,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
 /** What the search shows before anything is typed: the apps used last, and the last searches. */
-class StartPage(private val launcher: HomeActivity) {
+class StartPage(private val launcher: HomeActivity, private val chosenTab: StartTab) {
     private val settings = UltimateSettings.get(launcher)
     private val suggestions = Suggestions.get(launcher)
 
@@ -29,21 +29,27 @@ class StartPage(private val launcher: HomeActivity) {
     @WorkerThread
     fun load(apps: List<AppInfo>): List<Result> = buildList {
         val columns = launcher.deviceProfile.numShownAllAppsColumns
-        var recentApps = emptyList<AppInfo>()
+        val hasTabs = settings.searchTabs.value
+        val tab = if (hasTabs) chosenTab else StartTab.RECENT
+        var tabApps = emptyList<AppInfo>()
         if (settings.searchResultRecentApps.value) {
-            recentApps = RecentApps.find(launcher, apps, settings.recentAppsRows.value * columns)
-            if (recentApps.isNotEmpty()) add(HeaderResult("recent", launcher.getString(R.string.recent_apps_label), 0))
-            recentApps.mapTo(this, ::AppResult)
+            tabApps = tab.find(launcher, apps, settings.recentAppsRows.value * columns)
+            if (hasTabs) {
+                add(TabsResult(tab))
+            } else if (tabApps.isNotEmpty()) {
+                add(HeaderResult("recent", launcher.getString(R.string.recent_apps_label), 0))
+            }
+            tabApps.mapTo(this, ::AppResult)
         }
         if (showsSuggestions) {
             val byKey = apps.associateBy { it.toComponentKey() }
             val suggested = suggestions.now.value.orEmpty().asSequence()
                 .mapNotNull { suggestion -> byKey[suggestion.app]?.let { it to suggestion.reason } }
-                .filter { (app) -> app !in recentApps }.take(columns).toList()
+                .filter { (app) -> app !in tabApps }.take(columns).toList()
             if (suggested.isNotEmpty()) add(HeaderResult("suggested", createSuggestionsTitle(suggested.map { it.second }), 0))
             suggested.mapTo(this) { (app) -> AppResult(app) }
         }
-        if (settings.searchResultRecentApps.value && !UsageAccess.isGranted(launcher)) add(createAccessHint())
+        if (settings.searchResultRecentApps.value && tab != StartTab.NEW && !UsageAccess.isGranted(launcher)) add(createAccessHint())
         if (showsSearches) {
             val searches = RecentSearches.getInstance(launcher).getAll().take(settings.maxRecentResultCount.value)
             if (searches.isNotEmpty()) add(HeaderResult("searches", launcher.getString(R.string.recent_searches), 0))

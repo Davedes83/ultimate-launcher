@@ -10,6 +10,7 @@ import app.ultimatelauncher.settings.ui.Condition
 import app.ultimatelauncher.settings.ui.Option
 import app.ultimatelauncher.settings.ui.RadioRow
 import app.ultimatelauncher.settings.ui.SettingRow
+import app.ultimatelauncher.settings.ui.needs
 import app.ultimatelauncher.settings.ui.page
 import app.ultimatelauncher.settings.ui.text
 import com.android.launcher3.R
@@ -46,14 +47,14 @@ internal fun themedIconsPage(s: UltimateSettings) = page(R.string.themed_icon_ti
     }
     group(R.string.themed_icons_group, isVisible = areOn) {
         // The pack has nothing to add if all icons are made from the normal ones
-        val usesPack: Condition = { !s.forceIconMonochrome.asState().value }
-        custom(R.string.themed_icons_source_title) { ThemedIconPack(s, usesPack()) }
+        val usesPack = needs(R.string.enforce_themed_icons_title) { !s.forceIconMonochrome.asState().value }
+        custom(R.string.themed_icons_source_title, obstacle = usesPack) { ThemedIconPack(s) }
         choice(
             s.prioritizeThemedIconSource,
             R.string.what_to_apply_first,
             listOf(Option(false) { text(R.string.themed_icons_system) }, Option(true) { text(R.string.themed_icons_source_title) }),
             R.string.what_to_apply_first_description,
-            isEnabled = usesPack,
+            obstacle = usesPack,
         )
         switch(s.forceIconMonochrome, R.string.enforce_themed_icons_title, R.string.enforce_themed_icons_description)
         switch(s.transparentIconBackground, R.string.transparent_background_icons_label, R.string.transparent_background_icons_description)
@@ -61,7 +62,7 @@ internal fun themedIconsPage(s: UltimateSettings) = page(R.string.themed_icon_ti
 }
 
 @Composable
-private fun ThemedIconPack(s: UltimateSettings, isEnabled: Boolean) {
+private fun ThemedIconPack(s: UltimateSettings) {
     val title = text(R.string.themed_icons_source_title)
     val packs = rememberIconPacks { findThemed() }.orEmpty()
     val chosen by s.themedIconPackPackage.asState()
@@ -74,7 +75,6 @@ private fun ThemedIconPack(s: UltimateSettings, isEnabled: Boolean) {
         value = chosen,
         options = listOf(Option("") { text(R.string.themed_icons_off_label) }) + packs.map { pack -> Option(pack.packageName) { pack.label } },
         onChoose = s.themedIconPackPackage::set,
-        isEnabled = isEnabled,
         end = packs.firstOrNull { it.packageName == chosen }?.let { { PackPicture(it) } },
     )
 }

@@ -1892,4 +1892,9 @@
     <string name="folder_order_drawer_description">Puoi ancora cambiare il tuo ordine qui sotto. Viene usato con \u201cIl mio ordine\u201d.</string>
     <string name="icon_menu_symbols">Solo simboli nel menu delle icone</string>
     <string name="icon_menu_symbols_description">Lo rende più piccolo. Tieni premuto un simbolo per vederne il nome. Le scorciatoie dell\u2019app mantengono il testo.</string>
+    <string name="setting_unused">Non usata a causa di \u201c%1$s\u201d</string>
+    <string name="search_tab_recent">Recenti</string>
+    <string name="search_tab_most_used">Più usate</string>
+    <string name="search_tabs_label">Schede sopra le app recenti</string>
+    <string name="search_tabs_description">Mostra anche le app che usi di più e quelle nuove e aggiornate. La ricerca si apre sempre con le app recenti.</string>
 </resources>

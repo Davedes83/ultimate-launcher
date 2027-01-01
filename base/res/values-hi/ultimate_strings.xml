@@ -1880,4 +1880,9 @@
     <string name="folder_order_drawer_description">आप अब भी नीचे अपना क्रम बदल सकते हैं। यह \u201cमेरा क्रम\u201d के साथ इस्तेमाल होता है।</string>
     <string name="icon_menu_symbols">आइकॉन के मेन्यू में सिर्फ़ निशान</string>
     <string name="icon_menu_symbols_description">मेन्यू को छोटा करता है। किसी निशान का नाम देखने के लिए उसे दबाकर रखें। ऐप के शॉर्टकट का टेक्स्ट बना रहता है।</string>
+    <string name="setting_unused">\u201c%1$s\u201d की वजह से इस्तेमाल नहीं हो रहा</string>
+    <string name="search_tab_recent">हाल ही के</string>
+    <string name="search_tab_most_used">ज़्यादा इस्तेमाल</string>
+    <string name="search_tabs_label">हाल ही के ऐप के ऊपर टैब</string>
+    <string name="search_tabs_description">वे ऐप भी दिखाता है जिन्हें आप सबसे ज़्यादा इस्तेमाल करते हैं, साथ ही नए और अपडेट किए गए ऐप। सर्च हमेशा हाल ही के ऐप के साथ खुलता है।</string>
 </resources>

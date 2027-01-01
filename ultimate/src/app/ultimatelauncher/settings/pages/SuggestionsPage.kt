@@ -11,6 +11,7 @@ import app.ultimatelauncher.settings.asState
 import app.ultimatelauncher.settings.ui.Condition
 import app.ultimatelauncher.settings.ui.Option
 import app.ultimatelauncher.settings.ui.SwitchRow
+import app.ultimatelauncher.settings.ui.needs
 import app.ultimatelauncher.settings.ui.page
 import app.ultimatelauncher.settings.ui.rememberUsageAccess
 import app.ultimatelauncher.settings.ui.text
@@ -26,7 +27,7 @@ internal fun suggestionsPage(s: UltimateSettings, context: Context) = page(R.str
 
     group(R.string.suggestions_places) {
         switch(s.showSuggestedAppsInDrawer, R.string.app_drawer_label, R.string.suggestions_in_drawer)
-        switch(s.suggestionsInSearch, R.string.search_settings_label, R.string.suggestions_in_search, isVisible = isOwn)
+        switch(s.suggestionsInSearch, R.string.search_settings_label, R.string.suggestions_in_search, obstacle = needs(R.string.prediction_mode_label, isMet = isOwn))
         switch(s.dockSuggestions, R.string.dock_label, R.string.dock_suggestions_description)
     }
 

@@ -447,6 +447,7 @@ class UltimateSettings private constructor(private val context: Context) {
     val maxAppSearchResultCount = own.number("max_search_result_count", 5)
     val searchResultRecentApps = shared.flag("pref_searchResultRecentApps", true)
     val recentAppsRows = shared.number("pref_recentAppsRows", 2)
+    val searchTabs = own.flag("search_tabs", true)
     val searchResultRecentSuggestion = shared.flag("pref_searchResultRecentSuggestion", false, LAUNCHER)
     val maxRecentResultCount = own.number("max_recent_result_count", 2)
     val searchResultCalculator = shared.flag("pref_searchResultCalculator", true)

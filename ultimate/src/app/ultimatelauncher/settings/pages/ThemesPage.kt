@@ -69,6 +69,7 @@ import app.ultimatelauncher.settings.ui.Option
 import app.ultimatelauncher.settings.ui.SwitchRow
 import app.ultimatelauncher.settings.ui.WarningRow
 import app.ultimatelauncher.settings.ui.card
+import app.ultimatelauncher.settings.ui.needs
 import app.ultimatelauncher.settings.ui.page
 import app.ultimatelauncher.settings.ui.text
 import app.ultimatelauncher.themes.DailySource
@@ -96,7 +97,7 @@ internal fun themesPage(s: UltimateSettings) = page(R.string.themes_label) {
     group(R.string.themes_random) { custom(R.string.themes_random, R.string.themes_random_description) { RandomThemes(s) } }
     group(R.string.daily_theme) {
         custom(R.string.daily_theme, R.string.daily_theme_description) { DailyThemes(s) }
-        switch(s.themeLockScreen, R.string.theme_lock_screen, R.string.daily_theme_lock_screen_description, isVisible = { s.dailyTheme.value })
+        switch(s.themeLockScreen, R.string.theme_lock_screen, R.string.daily_theme_lock_screen_description, obstacle = needs(R.string.daily_theme) { s.dailyTheme.asState().value })
     }
     group(R.string.themes_own) { custom(R.string.themes_own, R.string.themes_own_description) { OwnThemes() } }
     group(R.string.themes_colors, R.string.themes_colors_footer) {

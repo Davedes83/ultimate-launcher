@@ -38,6 +38,21 @@ class Item internal constructor(
 
 typealias Condition = @Composable () -> Boolean
 
+/** The setting with this [title] makes another one useless. It's on the screen [route], or on the same one without that. */
+class Obstacle(@StringRes val title: Int, val route: Route? = null)
+
+/** Finds what is in the way of a setting now, or null if the setting works. */
+typealias ObstacleFinder = @Composable () -> Obstacle?
+
+/** For a setting that only works while [isMet], which depends on the setting with this [title]. */
+fun needs(@StringRes title: Int, route: Route? = null, isMet: Condition): ObstacleFinder {
+    val obstacle = Obstacle(title, route)
+    return { if (isMet()) null else obstacle }
+}
+
+/** The first one that is in the way. */
+infix fun ObstacleFinder.and(other: ObstacleFinder): ObstacleFinder = { this() ?: other() }
+
 /** One of the values that the user can choose for a setting. */
 class Option<T>(val value: T, val isEnabled: Boolean = true, val label: @Composable () -> String)
 
@@ -99,14 +114,22 @@ class PageBuilder internal constructor() {
 class GroupBuilder internal constructor() {
     internal val items = mutableListOf<Item>()
 
-    /** Something that the other functions can't show. */
+    /** Something that the other functions can't show. While the [obstacle] is there, it's gray and only says why. */
     fun custom(
         @StringRes title: Int? = null,
         @StringRes summary: Int? = null,
         isVisible: Condition? = null,
+        obstacle: ObstacleFinder? = null,
         content: @Composable () -> Unit,
     ) {
-        items += Item(title, summary, isVisible, content)
+        items += if (title == null || obstacle == null) {
+            Item(title, summary, isVisible, content)
+        } else {
+            Item(title, summary, isVisible) {
+                val found = obstacle()
+                if (found == null) content() else UnusedRow(text(title), found)
+            }
+        }
     }
 
     fun switch(
@@ -115,7 +138,8 @@ class GroupBuilder internal constructor() {
         @StringRes summary: Int,
         isEnabled: Condition? = null,
         isVisible: Condition? = null,
-    ) = custom(title, summary, isVisible) {
+        obstacle: ObstacleFinder? = null,
+    ) = custom(title, summary, isVisible, obstacle) {
         val isOn = setting.asState().value
         SwitchRow(text(title), isOn, setting::set, summary = text(summary), isEnabled = isEnabled?.invoke() ?: true)
     }
@@ -127,7 +151,8 @@ class GroupBuilder internal constructor() {
         @StringRes summary: Int? = null,
         isEnabled: Condition? = null,
         isVisible: Condition? = null,
-    ) = custom(title, summary, isVisible) {
+        obstacle: ObstacleFinder? = null,
+    ) = custom(title, summary, isVisible, obstacle) {
         val value = setting.asState().value
         ChoiceRow(text(title), value, options, setting::set, summary = summary?.let { text(it) }, isEnabled = isEnabled?.invoke() ?: true)
     }
@@ -141,7 +166,8 @@ class GroupBuilder internal constructor() {
         unit: SliderUnit = SliderUnit.NONE,
         @StringRes summary: Int? = null,
         isVisible: Condition? = null,
-    ) = custom(title, summary, isVisible) {
+        obstacle: ObstacleFinder? = null,
+    ) = custom(title, summary, isVisible, obstacle) {
         val value = setting.asState().value
         SliderRow(text(title), value, range, summary = summary?.let { text(it) }, step = step, unit = unit, onReset = setting.takeReset(value)) { setting.set(it) }
     }
@@ -154,7 +180,8 @@ class GroupBuilder internal constructor() {
         unit: SliderUnit = SliderUnit.FACTOR,
         @StringRes summary: Int? = null,
         isVisible: Condition? = null,
-    ) = custom(title, summary, isVisible) {
+        obstacle: ObstacleFinder? = null,
+    ) = custom(title, summary, isVisible, obstacle) {
         val value = setting.asState().value
         SliderRow(text(title), value, range, step, unit, setting::set, summary = summary?.let { text(it) }, onReset = setting.takeReset(value))
     }
@@ -163,7 +190,7 @@ class GroupBuilder internal constructor() {
     private fun <T> Setting<T>.takeReset(value: T): (() -> Unit)? = if (value == defaultValue) null else ::reset
 
     /** A number of columns or rows that is different for each grid of the home screen until the user sets it. */
-    fun slider(setting: GridSetting, @StringRes title: Int, range: IntRange, @StringRes summary: Int? = null, isVisible: Condition? = null) = custom(title, summary, isVisible) {
+    fun slider(setting: GridSetting, @StringRes title: Int, range: IntRange, @StringRes summary: Int? = null, isVisible: Condition? = null, obstacle: ObstacleFinder? = null) = custom(title, summary, isVisible, obstacle) {
         GridSlider(setting, text(title), range, summary?.let { text(it) })
     }
 
@@ -198,8 +225,9 @@ class GroupBuilder internal constructor() {
         @StringRes summary: Int? = null,
         end: (@Composable () -> Unit)? = null,
         isVisible: Condition? = null,
+        obstacle: ObstacleFinder? = null,
         value: (@Composable () -> String?)? = null,
-    ) = custom(title, summary, isVisible) {
+    ) = custom(title, summary, isVisible, obstacle) {
         LinkRow(text(title), to, summary = summary?.let { text(it) }, value = value?.invoke(), end = end)
     }
 

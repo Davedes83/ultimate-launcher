@@ -31,6 +31,7 @@ import app.ultimatelauncher.drawer.DrawerSearchPlace
 import app.ultimatelauncher.drawer.findDrawerTextColor
 import app.ultimatelauncher.home.launcher
 import app.ultimatelauncher.search.SearchEngine
+import app.ultimatelauncher.search.StartTab
 import app.ultimatelauncher.search.SearchMode
 import app.ultimatelauncher.settings.UltimateSettings
 import com.android.launcher3.DeviceProfile
@@ -164,7 +165,10 @@ class SearchBox(context: Context, attrs: AttributeSet?) :
     fun openByUser() {
         show()
         if (field.hasFocus()) {
-            if (query.isEmpty() && !isStartShown) showStart()
+            if (query.isEmpty() && (!isStartShown || engine.startTab != StartTab.RECENT)) {
+                engine.startTab = StartTab.RECENT
+                showStart()
+            }
         } else {
             isOpenedByUser = true
             field.requestFocus()
@@ -223,6 +227,11 @@ class SearchBox(context: Context, attrs: AttributeSet?) :
 
     fun showAll(section: String) = engine.open(section)
 
+    fun select(tab: StartTab) {
+        engine.startTab = tab
+        showStart()
+    }
+
     /** Runs [action] now, or as soon as the results for the text are there. */
     fun whenShown(action: () -> Unit) = engine.whenShown(action)
 
@@ -252,6 +261,8 @@ class SearchBox(context: Context, attrs: AttributeSet?) :
             if (isStartShown) return
         }
         isStartShown = false
+        // The search opens with the first tab again
+        engine.startTab = StartTab.RECENT
         shownQuery = null
         if (panel.searchResultList.setSearchResults(null)) panel.mSearchRecyclerView.onSearchResultsChanged()
         panel.onClearSearchResult()

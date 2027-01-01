@@ -15,6 +15,7 @@ import app.ultimatelauncher.search.AppResult
 import app.ultimatelauncher.search.RecentSearches
 import app.ultimatelauncher.search.ResultAction
 import app.ultimatelauncher.search.RowResult
+import app.ultimatelauncher.search.StartTab
 import app.ultimatelauncher.settings.UltimateSettings
 import com.android.launcher3.LauncherState
 import com.android.launcher3.R
@@ -118,6 +119,8 @@ class ResultAdapterProvider(private val panel: SearchPanel) :
 
     override fun showAll(section: String) = box.showAll(section)
 
+    override fun select(tab: StartTab) = box.select(tab)
+
     private fun copy(text: String) {
         launcher.getSystemService(ClipboardManager::class.java).setPrimaryClip(ClipData.newPlainText(null, text))
         // Newer versions of Android show it themselves
@@ -138,6 +141,7 @@ class ResultAdapterProvider(private val panel: SearchPanel) :
             SearchItem.TYPE_HEADER,
             SearchItem.TYPE_FOOTER,
             SearchItem.TYPE_MESSAGE,
+            SearchItem.TYPE_TABS,
         )
     }
 }

@@ -48,6 +48,11 @@ data class HeaderResult(val section: String, val title: String, val hiddenCount:
     override val key get() = "header:$section"
 }
 
+/** The names of the tabs, above the apps of the [selected] one. */
+data class TabsResult(val selected: StartTab) : Result {
+    override val key get() = "tabs"
+}
+
 /** The buttons at the end. */
 data class FooterResult(val showsAllAppsButton: Boolean) : Result {
     override val key get() = "footer"

@@ -1880,4 +1880,9 @@
     <string name="folder_order_drawer_description">আপনি এখনও নিচে নিজের ক্রম বদলাতে পারেন। এটি \u201cআমার ক্রম\u201d-এর সঙ্গে ব্যবহার হয়।</string>
     <string name="icon_menu_symbols">আইকনের মেনুতে শুধু চিহ্ন</string>
     <string name="icon_menu_symbols_description">মেনু ছোট করে। কোনও চিহ্নের নাম দেখতে সেটি ধরে রাখুন। অ্যাপের শর্টকাটে লেখা থেকে যায়।</string>
+    <string name="setting_unused">\u201c%1$s\u201d-এর কারণে ব্যবহার হচ্ছে না</string>
+    <string name="search_tab_recent">সাম্প্রতিক</string>
+    <string name="search_tab_most_used">বেশি ব্যবহৃত</string>
+    <string name="search_tabs_label">সম্প্রতি ব্যবহার করা অ্যাপের উপরে ট্যাব</string>
+    <string name="search_tabs_description">আপনি যেসব অ্যাপ সবচেয়ে বেশি ব্যবহার করেন সেগুলো এবং নতুন ও আপডেট হওয়া অ্যাপও দেখায়। সার্চ সবসময় সম্প্রতি ব্যবহার করা অ্যাপ দিয়ে খোলে।</string>
 </resources>

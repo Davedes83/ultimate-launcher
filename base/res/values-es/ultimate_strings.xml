@@ -1892,4 +1892,9 @@
     <string name="folder_order_drawer_description">Aún puedes cambiar tu propio orden abajo. Se usa con \u201cMi orden\u201d.</string>
     <string name="icon_menu_symbols">Solo símbolos en el menú de los iconos</string>
     <string name="icon_menu_symbols_description">Lo hace más pequeño. Mantén pulsado un símbolo para ver su nombre. Los accesos directos de la aplicación conservan su texto.</string>
+    <string name="setting_unused">No se usa debido a \u201c%1$s\u201d</string>
+    <string name="search_tab_recent">Recientes</string>
+    <string name="search_tab_most_used">Más usadas</string>
+    <string name="search_tabs_label">Pestañas sobre las aplicaciones recientes</string>
+    <string name="search_tabs_description">Muestra también las aplicaciones que más usas, y las nuevas y actualizadas. La búsqueda siempre se abre con las aplicaciones recientes.</string>
 </resources>

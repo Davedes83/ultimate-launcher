@@ -1868,4 +1868,9 @@
     <string name="folder_order_drawer_description">Anda tetap dapat mengubah urutan Anda sendiri di bawah. Urutan ini digunakan dengan \u201cUrutan saya\u201d.</string>
     <string name="icon_menu_symbols">Hanya simbol di menu ikon</string>
     <string name="icon_menu_symbols_description">Membuatnya lebih kecil. Tekan lama simbol untuk melihat namanya. Pintasan aplikasi tetap menampilkan teksnya.</string>
+    <string name="setting_unused">Tidak digunakan karena \u201c%1$s\u201d</string>
+    <string name="search_tab_recent">Terbaru</string>
+    <string name="search_tab_most_used">Sering digunakan</string>
+    <string name="search_tabs_label">Tab di atas aplikasi terbaru</string>
+    <string name="search_tabs_description">Juga menampilkan aplikasi yang paling sering Anda gunakan, serta yang baru dan diperbarui. Pencarian selalu terbuka dengan aplikasi terbaru.</string>
 </resources>

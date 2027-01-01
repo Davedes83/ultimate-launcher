@@ -37,7 +37,7 @@ internal fun filesPage(s: UltimateSettings, context: Context) = page(R.string.se
         custom(R.string.search_pref_result_files_title) {
             SwitchRow(text(R.string.search_pref_result_files_title), s.searchResultFilesToggle.asState().value, { setFindsFiles(s, context, it) }, summary = text(R.string.search_pref_result_files_description), isEnabled = hasAccess())
         }
-        slider(s.maxFileResultCount, R.string.max_file_result_count_title, 3..10, summary = R.string.max_results_description) { hasAccess() && s.searchResultFilesToggle.asState().value }
+        slider(s.maxFileResultCount, R.string.max_file_result_count_title, 3..10, summary = R.string.max_results_description, isVisible = { hasAccess() && s.searchResultFilesToggle.asState().value })
     }
     group(R.string.search_pref_files_search_on) {
         custom(R.string.search_pref_result_all_files_title, isVisible = { FileAccess.canAskForEverything }) {

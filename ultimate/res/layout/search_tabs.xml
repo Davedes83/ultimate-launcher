@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- All tabs are equally wide and fill the screen. It only scrolls if a name doesn't fit, for example because the text is large -->
+<HorizontalScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:paddingHorizontal="10dp"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:measureWithLargestChild="true"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tab_recent"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:background="@drawable/search_tab"
+            android:gravity="center"
+            android:maxLines="1"
+            android:paddingHorizontal="14dp"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tab_most_used"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:background="@drawable/search_tab"
+            android:gravity="center"
+            android:maxLines="1"
+            android:paddingHorizontal="14dp"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tab_new"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:background="@drawable/search_tab"
+            android:gravity="center"
+            android:maxLines="1"
+            android:paddingHorizontal="14dp"
+            android:textSize="14sp" />
+    </LinearLayout>
+</HorizontalScrollView>

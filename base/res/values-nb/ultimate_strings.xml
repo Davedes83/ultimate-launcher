@@ -1880,4 +1880,9 @@
     <string name="folder_order_drawer_description">Du kan fortsatt endre din egen rekkefølge nedenfor. Den brukes med \u00abMin rekkefølge\u00bb.</string>
     <string name="icon_menu_symbols">Bare symboler i menyen for ikoner</string>
     <string name="icon_menu_symbols_description">Gjør den mindre. Hold inne et symbol for å se navnet. Snarveiene til appen beholder teksten.</string>
+    <string name="setting_unused">Ikke i bruk på grunn av \u00ab%1$s\u00bb</string>
+    <string name="search_tab_recent">Nylige</string>
+    <string name="search_tab_most_used">Mest brukt</string>
+    <string name="search_tabs_label">Faner over nylige apper</string>
+    <string name="search_tabs_description">Viser også appene du bruker mest, og nye og oppdaterte apper. Søket åpnes alltid med nylige apper.</string>
 </resources>

@@ -16,6 +16,8 @@ import app.ultimatelauncher.settings.UltimateSettings
 import app.ultimatelauncher.settings.asState
 import app.ultimatelauncher.settings.ui.GroupBuilder
 import app.ultimatelauncher.settings.ui.SliderUnit
+import app.ultimatelauncher.settings.ui.and
+import app.ultimatelauncher.settings.ui.needs
 import app.ultimatelauncher.settings.ui.page
 import app.ultimatelauncher.settings.ui.text
 import com.android.launcher3.R
@@ -29,10 +31,10 @@ internal fun menusPage(s: UltimateSettings) = page(R.string.menus_label) {
     }
     group(R.string.widgets_background) {
         glass(s, s.menuGlass, hasTransparency = false)
-        switch(s.hasMenuTransparency, R.string.menu_own_transparency, R.string.menu_own_transparency_description)
-        slider(s.menuTransparency, R.string.glass_transparency, 0..90, 5, SliderUnit.PERCENT, R.string.menu_transparency_description) { s.hasMenuTransparency.asState().value }
+        switch(s.hasMenuTransparency, R.string.menu_own_transparency, R.string.menu_own_transparency_description, obstacle = notSolid(s))
+        slider(s.menuTransparency, R.string.glass_transparency, 0..90, 5, SliderUnit.PERCENT, R.string.menu_transparency_description, obstacle = notSolid(s) and needs(R.string.menu_own_transparency) { s.hasMenuTransparency.asState().value })
         wallpaperAccess { s.menuGlass.kind.asState().value.needsWallpaper }
-        color(s.menuColor, R.string.menu_color, R.string.menu_color_description) { !s.sameLook.asState().value && s.menuGlass.kind.asState().value == GlassKind.NONE }
+        color(s.menuColor, R.string.menu_color, R.string.menu_color_description, isVisible = { !s.sameLook.asState().value && s.menuGlass.kind.asState().value == GlassKind.NONE })
     }
     group(R.string.menus_contents) {
         link(Route.IconMenu, R.string.menu_of_apps, R.string.menu_of_apps_description)

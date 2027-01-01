@@ -17,6 +17,7 @@ import app.ultimatelauncher.settings.UltimateSettings
 import app.ultimatelauncher.settings.asState
 import app.ultimatelauncher.settings.ui.Condition
 import app.ultimatelauncher.settings.ui.Option
+import app.ultimatelauncher.settings.ui.needs
 import app.ultimatelauncher.settings.ui.page
 import app.ultimatelauncher.settings.ui.text
 import app.ultimatelauncher.util.AnimationSpeed
@@ -28,12 +29,12 @@ import kotlinx.coroutines.launch
 internal fun lookPage(s: UltimateSettings) = page(R.string.look_label) {
     group(R.string.colors) {
         choice(s.launcherTheme, R.string.theme_label, ThemeChoice.options, R.string.theme_description)
-        switch(s.pureBlack, R.string.pure_black_label, R.string.pure_black_description) { s.launcherTheme.asState().value != ThemeChoice.LIGHT }
+        switch(s.pureBlack, R.string.pure_black_label, R.string.pure_black_description, obstacle = needs(R.string.theme_label) { s.launcherTheme.asState().value != ThemeChoice.LIGHT })
         color(s.accentColor, R.string.accent_color, R.string.accent_color_description)
     }
     group(R.string.fonts_label) {
         val hasSeveral: Condition = { s.hasSeveralFonts.asState().value }
-        font(s.mainFont, R.string.font_main, R.string.font_main_description) { !hasSeveral() }
+        font(s.mainFont, R.string.font_main, R.string.font_main_description, obstacle = needs(R.string.fonts_several_label) { !hasSeveral() })
         switch(s.hasSeveralFonts, R.string.fonts_several_label, R.string.fonts_several_description)
         font(s.fontWorkspace, R.string.font_for_names, isVisible = hasSeveral)
         font(s.fontHeading, R.string.font_for_headings, isVisible = hasSeveral)
@@ -43,7 +44,7 @@ internal fun lookPage(s: UltimateSettings) = page(R.string.look_label) {
     }
     group(R.string.animations_label) {
         choice(s.animationDuration, R.string.animation_speed_label, AnimationSpeed.options, R.string.animation_speed_description)
-        choice(s.closingAppOverlay, R.string.app_closing_animation, ClosingEffect.entries.map { Option(it) { text(it.label) } }, R.string.app_closing_animation_description) { s.enableGnc.asState().value }
+        choice(s.closingAppOverlay, R.string.app_closing_animation, ClosingEffect.entries.map { Option(it) { text(it.label) } }, R.string.app_closing_animation_description, isVisible = { s.enableGnc.asState().value })
     }
 }
 
@@ -64,7 +65,7 @@ internal fun iconsPage(s: UltimateSettings, context: Context) = page(R.string.ic
     }
     group(R.string.auto_adaptive_icons_label, R.string.adaptive_icon_background_description) {
         switch(s.wrapAdaptiveIcons, R.string.reshape_unthemed_icons_title, R.string.reshape_unthemed_icons_description)
-        slider(s.coloredBackgroundLightness, R.string.background_lightness_label, 0f..1f, 0.1f, summary = R.string.background_lightness_description) { s.wrapAdaptiveIcons.asState().value }
+        slider(s.coloredBackgroundLightness, R.string.background_lightness_label, 0f..1f, 0.1f, summary = R.string.background_lightness_description, obstacle = needs(R.string.reshape_unthemed_icons_title) { s.wrapAdaptiveIcons.asState().value })
     }
     group(R.string.icons_more) {
         switch(s.alwaysReloadIcons, R.string.always_reload_icons_label, R.string.always_reload_icons_description)

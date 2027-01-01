@@ -67,6 +67,7 @@ import app.ultimatelauncher.settings.ui.GroupTitle
 import app.ultimatelauncher.settings.ui.LinkRow
 import app.ultimatelauncher.settings.ui.ListPageFrame
 import app.ultimatelauncher.settings.ui.MoreMenu
+import app.ultimatelauncher.settings.ui.ObstacleFinder
 import app.ultimatelauncher.settings.ui.Option
 import app.ultimatelauncher.settings.ui.RadioRow
 import app.ultimatelauncher.settings.ui.SearchField
@@ -117,7 +118,7 @@ private val WEIGHTS = mapOf(
 )
 
 /** The row that opens the [FontPage]. */
-internal fun GroupBuilder.font(setting: Setting<LauncherFont>, @StringRes title: Int, @StringRes summary: Int? = null, isVisible: Condition? = null) = custom(title, summary, isVisible) {
+internal fun GroupBuilder.font(setting: Setting<LauncherFont>, @StringRes title: Int, @StringRes summary: Int? = null, isVisible: Condition? = null, obstacle: ObstacleFinder? = null) = custom(title, summary, isVisible, obstacle) {
     val font by setting.asState()
     LinkRow(text(title), Route.Font(setting.key), summary = summary?.let { text(it) }, value = font.label, end = { Sample(font) })
 }

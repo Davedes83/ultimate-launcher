@@ -9,6 +9,7 @@ import app.ultimatelauncher.settings.Route
 import app.ultimatelauncher.settings.UltimateSettings
 import app.ultimatelauncher.settings.asState
 import app.ultimatelauncher.settings.ui.Condition
+import app.ultimatelauncher.settings.ui.needs
 import app.ultimatelauncher.settings.ui.page
 import app.ultimatelauncher.settings.ui.text
 import com.android.launcher3.R
@@ -37,8 +38,8 @@ internal fun foldersPage(s: UltimateSettings) = page(R.string.folders_label) {
         wallpaperAccess { s.folderGlass.kind.asState().value.needsWallpaper }
         val isPlain: Condition = { !s.sameLook.asState().value && s.folderGlass.kind.asState().value == GlassKind.NONE }
         color(s.folderColor, R.string.folder_preview_bg_color_label, R.string.folder_color_description, isPlain)
-        slider(s.folderPreviewBackgroundOpacity, R.string.folder_preview_bg_opacity_label, 0f..1f, 0.1f, summary = R.string.folder_preview_opacity_description, isVisible = isPlain)
-        slider(s.folderBackgroundOpacity, R.string.folder_bg_opacity_label, 0f..1f, 0.1f, summary = R.string.folder_opacity_description, isVisible = isPlain)
+        slider(s.folderPreviewBackgroundOpacity, R.string.folder_preview_bg_opacity_label, 0f..1f, 0.1f, summary = R.string.folder_preview_opacity_description, isVisible = isPlain, obstacle = notSolid(s))
+        slider(s.folderBackgroundOpacity, R.string.folder_bg_opacity_label, 0f..1f, 0.1f, summary = R.string.folder_opacity_description, isVisible = isPlain, obstacle = notSolid(s))
     }
     group(R.string.grid) {
         slider(s.folderColumns, R.string.max_folder_columns, 2..5, R.string.max_folder_columns_description)
@@ -46,6 +47,6 @@ internal fun foldersPage(s: UltimateSettings) = page(R.string.folders_label) {
     }
     group(R.string.icons) {
         switch(s.showIconLabelsOnHomeScreenFolder, R.string.show_labels, R.string.folder_labels_description)
-        slider(s.homeIconLabelFolderSizeFactor, R.string.label_size, 0.5f..1.5f, 0.1f, summary = R.string.label_size_description) { s.showIconLabelsOnHomeScreenFolder.asState().value }
+        slider(s.homeIconLabelFolderSizeFactor, R.string.label_size, 0.5f..1.5f, 0.1f, summary = R.string.label_size_description, obstacle = needs(R.string.show_labels) { s.showIconLabelsOnHomeScreenFolder.asState().value })
     }
 }

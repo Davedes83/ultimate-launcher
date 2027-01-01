@@ -163,6 +163,17 @@ fun SettingRow(
     }
 }
 
+/** A setting that does nothing because of another one. A tap shows that one, and the reason isn't gray, so it can be read. */
+@Composable
+internal fun UnusedRow(title: String, obstacle: Obstacle) {
+    val show = LocalShowSetting.current
+    SettingRow(
+        title = { Text(title, Modifier.alpha(DISABLED_ALPHA)) },
+        summary = { Text(text(R.string.setting_unused, text(obstacle.title))) },
+        onClick = { show(obstacle) },
+    )
+}
+
 @Composable
 private fun WithText(style: TextStyle, color: Color, content: @Composable () -> Unit) {
     CompositionLocalProvider(LocalTextStyle provides style, LocalContentColor provides color, content = content)

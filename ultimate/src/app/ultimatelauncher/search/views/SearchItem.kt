@@ -7,6 +7,7 @@ import app.ultimatelauncher.search.MessageResult
 import app.ultimatelauncher.search.Result
 import app.ultimatelauncher.search.RowResult
 import app.ultimatelauncher.search.ShortcutResult
+import app.ultimatelauncher.search.TabsResult
 import com.android.launcher3.allapps.BaseAllAppsAdapter
 import com.android.launcher3.allapps.BaseAllAppsAdapter.AdapterItem
 import java.util.Objects
@@ -51,6 +52,7 @@ class SearchItem(
         const val TYPE_HEADER = 1 shl 14
         const val TYPE_FOOTER = 1 shl 15
         const val TYPE_MESSAGE = 1 shl 16
+        const val TYPE_TABS = 1 shl 17
 
         private fun getType(result: Result) = when (result) {
             is AppResult -> TYPE_APP
@@ -59,6 +61,7 @@ class SearchItem(
             is HeaderResult -> TYPE_HEADER
             is FooterResult -> TYPE_FOOTER
             is MessageResult -> TYPE_MESSAGE
+            is TabsResult -> TYPE_TABS
         }
     }
 }

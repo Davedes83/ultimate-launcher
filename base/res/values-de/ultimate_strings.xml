@@ -1880,4 +1880,9 @@
     <string name="folder_order_drawer_description">Deine eigene Reihenfolge kannst du unten weiterhin ändern. Sie wird mit \u201eMeine Reihenfolge\u201c verwendet.</string>
     <string name="icon_menu_symbols">Menü der Symbole ohne Text</string>
     <string name="icon_menu_symbols_description">Macht es kleiner. Halte ein Symbol im Menü gedrückt, um seinen Namen zu sehen. Die Verknüpfungen der App behalten ihren Text.</string>
+    <string name="setting_unused">Wird wegen \u201e%1$s\u201c nicht verwendet</string>
+    <string name="search_tab_recent">Zuletzt</string>
+    <string name="search_tab_most_used">Häufig</string>
+    <string name="search_tabs_label">Tabs über den zuletzt verwendeten Apps</string>
+    <string name="search_tabs_description">Zeigt auch die Apps, die du am häufigsten verwendest, sowie neue und aktualisierte. Die Suche öffnet sich immer mit den zuletzt verwendeten Apps.</string>
 </resources>

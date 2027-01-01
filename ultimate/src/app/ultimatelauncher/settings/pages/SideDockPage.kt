@@ -38,6 +38,7 @@ import app.ultimatelauncher.settings.ui.Option
 import app.ultimatelauncher.settings.ui.ReorderGroup
 import app.ultimatelauncher.settings.ui.SettingRow
 import app.ultimatelauncher.settings.ui.SliderUnit
+import app.ultimatelauncher.settings.ui.needs
 import app.ultimatelauncher.settings.ui.page
 import app.ultimatelauncher.settings.ui.rememberApps
 import app.ultimatelauncher.settings.ui.text
@@ -58,8 +59,9 @@ internal fun sideDockPage(s: UltimateSettings) = page(R.string.side_dock_label) 
         choice(s.sideDockEdge, R.string.side_dock_edge, SideDockEdge.entries.map { Option(it) { text(it.label) } }, R.string.side_dock_edge_description)
         slider(s.sideDockPlace, R.string.side_dock_height, SideDockHandle.PLACES, 0.01f, summary = R.string.side_dock_height_description)
         switch(s.sideDockHandle, R.string.side_dock_handle, R.string.side_dock_handle_description)
-        slider(s.sideDockHandleLength, R.string.side_dock_handle_length, 24..160, 4, SliderUnit.DP, R.string.side_dock_handle_length_description) { s.sideDockHandle.asState().value }
-        slider(s.sideDockHandleTransparency, R.string.side_dock_handle_transparency, 0..95, 5, SliderUnit.PERCENT, R.string.side_dock_handle_transparency_description) { s.sideDockHandle.asState().value }
+        val hasHandle = needs(R.string.side_dock_handle) { s.sideDockHandle.asState().value }
+        slider(s.sideDockHandleLength, R.string.side_dock_handle_length, 24..160, 4, SliderUnit.DP, R.string.side_dock_handle_length_description, obstacle = hasHandle)
+        slider(s.sideDockHandleTransparency, R.string.side_dock_handle_transparency, 0..95, 5, SliderUnit.PERCENT, R.string.side_dock_handle_transparency_description, obstacle = hasHandle)
         if (!Edition.isPlay) switch(s.sideDockEverywhere, R.string.side_dock_everywhere, R.string.side_dock_everywhere_description)
         custom(isVisible = { !Edition.isPlay && s.sideDockEverywhere.asState().value && !rememberAccessibility() }) {
             val context = LocalContext.current
@@ -74,7 +76,7 @@ internal fun sideDockPage(s: UltimateSettings) = page(R.string.side_dock_label) 
     group(R.string.style) {
         choice(s.sideDockShape, R.string.side_dock_shape, SideDockShape.entries.map { Option(it) { text(it.label) } }, R.string.side_dock_shape_description)
         glass(s, s.sideDockGlass) { isFloating(s) }
-        color(s.sideDockColor, R.string.side_dock_color, R.string.side_dock_color_description) { isFloating(s) && !s.sameLook.asState().value && s.sideDockGlass.kind.asState().value == GlassKind.NONE }
+        color(s.sideDockColor, R.string.side_dock_color, R.string.side_dock_color_description, isVisible = { isFloating(s) && !s.sameLook.asState().value && s.sideDockGlass.kind.asState().value == GlassKind.NONE })
         slider(s.sideDockIconSize, R.string.side_dock_icon_size, 32..72, 4, SliderUnit.DP, R.string.side_dock_icon_size_description)
         slider(s.sideDockColumns, R.string.side_dock_columns, 1..3, summary = R.string.side_dock_columns_description)
         switch(s.sideDockNames, R.string.show_labels, R.string.side_dock_names_description)

@@ -66,6 +66,7 @@ import app.ultimatelauncher.settings.ui.CardGroup
 import app.ultimatelauncher.settings.ui.Condition
 import app.ultimatelauncher.settings.ui.GroupBuilder
 import app.ultimatelauncher.settings.ui.LinkRow
+import app.ultimatelauncher.settings.ui.ObstacleFinder
 import app.ultimatelauncher.settings.ui.PageFrame
 import app.ultimatelauncher.settings.ui.SettingRow
 import app.ultimatelauncher.settings.ui.TextRow
@@ -95,7 +96,7 @@ private fun getTitles(s: UltimateSettings) = mapOf(
 )
 
 /** The row that opens the [ColorPage]. */
-internal fun GroupBuilder.color(setting: Setting<ColorSource>, @StringRes title: Int, @StringRes summary: Int? = null, isVisible: Condition? = null) = custom(title, summary, isVisible) {
+internal fun GroupBuilder.color(setting: Setting<ColorSource>, @StringRes title: Int, @StringRes summary: Int? = null, isVisible: Condition? = null, obstacle: ObstacleFinder? = null) = custom(title, summary, isVisible, obstacle) {
     val source by setting.asState()
     LinkRow(text(title), Route.Color(setting.key), summary = summary?.let { text(it) }, value = source.label, end = { ColorDot(source, isLikeMain = setting.defaultValue != ColorSource.Automatic) })
 }

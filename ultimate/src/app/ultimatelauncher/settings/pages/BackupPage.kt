@@ -27,6 +27,7 @@ import app.ultimatelauncher.settings.ui.ActionRow
 import app.ultimatelauncher.settings.ui.ChoiceRow
 import app.ultimatelauncher.settings.ui.Condition
 import app.ultimatelauncher.settings.ui.Option
+import app.ultimatelauncher.settings.ui.needs
 import app.ultimatelauncher.settings.ui.page
 import app.ultimatelauncher.settings.ui.text
 import com.android.launcher3.R
@@ -45,7 +46,7 @@ internal fun backupPage(s: UltimateSettings) = page(R.string.backup_and_restore_
     group(R.string.scheduled_backup_heading) {
         val isOn: Condition = { s.scheduledBackupFrequency.asState().value != BackupFrequency.OFF }
         custom(R.string.scheduled_backup_label) { Schedule(s) }
-        custom(R.string.scheduled_backup_folder, isVisible = isOn) { Folder(s) }
+        custom(R.string.scheduled_backup_folder, obstacle = needs(R.string.scheduled_backup_label, isMet = isOn)) { Folder(s) }
         custom(R.string.scheduled_backup_now, isVisible = { isOn() && s.scheduledBackupFolder.asState().value.isNotEmpty() }) { BackUpNow(s) }
     }
 }

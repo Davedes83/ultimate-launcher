@@ -1904,4 +1904,9 @@
     <string name="folder_order_drawer_description">Ваш порядок по-прежнему можно изменить ниже. Он используется с настройкой \u00abМой порядок\u00bb.</string>
     <string name="icon_menu_symbols">Только символы в меню иконок</string>
     <string name="icon_menu_symbols_description">Делает его меньше. Удерживайте символ, чтобы увидеть его название. У ярлыков приложения текст остаётся.</string>
+    <string name="setting_unused">Не используется из-за настройки \u00ab%1$s\u00bb</string>
+    <string name="search_tab_recent">Недавние</string>
+    <string name="search_tab_most_used">Частые</string>
+    <string name="search_tabs_label">Вкладки над недавними приложениями</string>
+    <string name="search_tabs_description">Показывает также приложения, которыми вы пользуетесь чаще всего, а также новые и обновлённые. Поиск всегда открывается с недавними приложениями.</string>
 </resources>

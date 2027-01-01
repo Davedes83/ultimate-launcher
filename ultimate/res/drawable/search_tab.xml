@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gets the color of the text. Only the selected tab has a background -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:insetLeft="3dp"
+    android:insetTop="6dp"
+    android:insetRight="3dp"
+    android:insetBottom="6dp">
+    <selector>
+        <item android:state_selected="true">
+            <shape android:shape="rectangle">
+                <corners android:radius="18dp" />
+                <solid android:color="#26ffffff" />
+            </shape>
+        </item>
+        <item android:state_pressed="true">
+            <shape android:shape="rectangle">
+                <corners android:radius="18dp" />
+                <solid android:color="#1affffff" />
+            </shape>
+        </item>
+        <item android:drawable="@android:color/transparent" />
+    </selector>
+</inset>

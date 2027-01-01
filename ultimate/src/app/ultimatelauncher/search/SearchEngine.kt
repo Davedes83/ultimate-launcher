@@ -63,6 +63,9 @@ class SearchEngine(private val launcher: HomeActivity, private val getApps: () -
     private val opened = mutableSetOf<Place>()
     private var show: () -> Unit = {}
 
+    /** What [showStart] shows. */
+    var startTab = StartTab.RECENT
+
     /** The list still belongs to the last query. */
     private var isWaiting = false
     private var afterShown: (() -> Unit)? = null
@@ -153,7 +156,7 @@ class SearchEngine(private val launcher: HomeActivity, private val getApps: () -
         cancel(true)
         lastQuery = ""
         found = emptyMap()
-        val start = StartPage(launcher)
+        val start = StartPage(launcher, startTab)
         if (!start.isOn) return false
         val apps = getApps().asList()
         job = scope.launch {

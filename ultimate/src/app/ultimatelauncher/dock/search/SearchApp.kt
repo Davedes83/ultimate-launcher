@@ -91,13 +91,17 @@ enum class SearchApp(
     /** Starts to listen right away. */
     fun findVoiceIntent(context: Context): Intent? {
         val intent = when (this) {
-            GOOGLE -> Intent(Intent.ACTION_VOICE_COMMAND).setPackage(packageName)
+            GOOGLE, PIXEL_SEARCH -> return findGoogleVoice(context.packageManager)
             GOOGLE_GO -> Intent(action).setPackage(packageName).putExtra("openMic", true)
-            PIXEL_SEARCH -> Intent(Intent.ACTION_VOICE_COMMAND)
             else -> Intent().setClassName(packageName ?: return null, voiceScreen ?: return null)
         }
         return intent.addFlags(FLAGS).takeIf { context.packageManager.resolveActivity(it, 0) != null }
     }
+
+    /** The Google app still takes the older request, but newer versions close again without showing anything. */
+    private fun findGoogleVoice(manager: PackageManager) = listOf(VOICE_ASSIST, Intent.ACTION_VOICE_COMMAND)
+        .map { Intent(it).setPackage(GoogleSearch.PACKAGE).addFlags(FLAGS) }
+        .firstOrNull { manager.resolveActivity(it, 0) != null }
 
     /** Their search bars have a button for Google Lens. */
     val usesLens get() = this == GOOGLE || this == PIXEL_SEARCH
@@ -148,6 +152,7 @@ enum class SearchApp(
 
 private const val FLAGS = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
 private const val GLOBAL_SEARCH = "android.search.action.GLOBAL_SEARCH"
+private const val VOICE_ASSIST = "android.intent.action.VOICE_ASSIST"
 private const val CHROMIUM_WIDGET = "org.chromium.chrome.browser.searchwidget.SearchWidgetProviderActivity"
 private const val CHROMIUM_SEARCH = "org.chromium.chrome.browser.searchwidget.SearchActivity"
 private const val CHROMIUM_VOICE = "org.chromium.chrome.browser.VoiceSearchActivity"

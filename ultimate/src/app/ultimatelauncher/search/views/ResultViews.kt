@@ -26,6 +26,8 @@ import app.ultimatelauncher.search.MessageResult
 import app.ultimatelauncher.search.ResultAction
 import app.ultimatelauncher.search.RowResult
 import app.ultimatelauncher.search.ShortcutResult
+import app.ultimatelauncher.search.StartTab
+import app.ultimatelauncher.search.TabsResult
 import app.ultimatelauncher.settings.Route
 import app.ultimatelauncher.settings.SettingsActivity
 import com.android.launcher3.BubbleTextView
@@ -48,6 +50,8 @@ interface ResultHost {
     fun open(view: View)
 
     fun showAll(section: String)
+
+    fun select(tab: StartTab)
 }
 
 /** A view for one kind of result. */
@@ -104,6 +108,7 @@ abstract class ResultViewHolder(view: View, protected val host: ResultHost) : Ba
                 SearchItem.TYPE_HEADER -> HeaderHolder(inflate(R.layout.search_header), host)
                 SearchItem.TYPE_FOOTER -> FooterHolder(inflate(R.layout.search_footer), host)
                 SearchItem.TYPE_MESSAGE -> MessageHolder(inflate(R.layout.search_message), host)
+                SearchItem.TYPE_TABS -> TabsHolder(inflate(R.layout.search_tabs), host)
                 else -> error("Unknown type $type")
             }
         }
@@ -205,6 +210,35 @@ private class HeaderHolder(view: View, host: ResultHost) : ResultViewHolder(view
     }
 
     override fun open() = Unit
+}
+
+private class TabsHolder(view: View, host: ResultHost) : ResultViewHolder(view, host) {
+    private val tabs = StartTab.entries.zip(listOf(R.id.tab_recent, R.id.tab_most_used, R.id.tab_new).map { view.requireViewById<TextView>(it) })
+
+    init {
+        val color = findDrawerTextColor(view.context) ?: LauncherColors.accent(view.context)
+        tabs.forEach { (tab, name) ->
+            setFont(name, TextRole.HEADING)
+            name.setText(tab.label)
+            name.setTextColor(color)
+            name.backgroundTintList = ColorStateList.valueOf(color)
+            name.setOnClickListener { if (!it.isSelected) host.select(tab) }
+        }
+    }
+
+    override fun show(item: SearchItem) {
+        val selected = (item.result as TabsResult).selected
+        tabs.forEach { (tab, name) ->
+            name.isSelected = tab == selected
+            name.alpha = if (name.isSelected) 1f else UNSELECTED_ALPHA
+        }
+    }
+
+    override fun open() = Unit
+
+    private companion object {
+        const val UNSELECTED_ALPHA = 0.75f
+    }
 }
 
 private class FooterHolder(view: View, host: ResultHost) : ResultViewHolder(view, host) {

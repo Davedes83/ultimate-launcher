@@ -6,6 +6,11 @@
     <string name="recent_apps_usage_access_title">See every recent app</string>
     <string name="recent_apps_usage_access_subtitle">Tap to turn on usage access</string>
     <string name="recent_apps_usage_access_description">Without usage access, only apps opened from the launcher are shown</string>
+    <!-- Three tabs next to each other, so they have to be short. The third one is category_new -->
+    <string name="search_tab_recent">Recent</string>
+    <string name="search_tab_most_used">Most used</string>
+    <string name="search_tabs_label">Tabs above the recent apps</string>
+    <string name="search_tabs_description">Also shows the apps you use most, and new and updated ones. The search always opens with the recent apps.</string>
     <string name="recent_apps_rows">Rows of recent apps</string>
 
     <!-- Gestures -->
@@ -605,6 +610,8 @@
     <string name="glass_menus_description">When you hold an icon or the wallpaper</string>
     <string name="glass_side_dock_description">With the shape \u201cFloating\u201d</string>
     <string name="same_look_title">Same look everywhere</string>
+    <!-- Shown under a setting that does nothing now. %1$s is the name of the other setting that is the reason. -->
+    <string name="setting_unused">Not used because of \u201c%1$s\u201d</string>
     <string name="same_look">Use one look everywhere</string>
     <string name="same_look_description">For widgets, folders, the dock, the app drawer and menus at once</string>
     <string name="same_look_footer">Turn it off, and everything looks as it did before.</string>

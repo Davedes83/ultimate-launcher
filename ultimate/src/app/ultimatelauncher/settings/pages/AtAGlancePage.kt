@@ -13,6 +13,7 @@ import app.ultimatelauncher.settings.UltimateSettings
 import app.ultimatelauncher.settings.asState
 import app.ultimatelauncher.settings.ui.Condition
 import app.ultimatelauncher.settings.ui.Option
+import app.ultimatelauncher.settings.ui.needs
 import app.ultimatelauncher.settings.ui.page
 import app.ultimatelauncher.settings.ui.text
 import com.android.launcher3.R
@@ -41,11 +42,11 @@ internal fun atAGlancePage(s: UltimateSettings, context: Context, isWidget: Bool
         // Some calendars always show the same
         val canChoose: Condition = { s.smartspaceCalendar.asState().value == GlanceCalendar.GREGORIAN }
         // One of the two has to stay
-        switch(s.smartspaceShowDate, R.string.smartspace_date, R.string.smartspace_date_description, isEnabled = { s.smartspaceShowTime.asState().value }, isVisible = canChoose)
-        choice(s.smartspaceCalendar, R.string.smartspace_calendar, GlanceCalendar.entries.map { Option(it) { text(it.label) } }, R.string.smartspace_calendar_description, isEnabled = {
+        switch(s.smartspaceShowDate, R.string.smartspace_date, R.string.smartspace_date_description, isEnabled = { s.smartspaceShowTime.asState().value }, obstacle = needs(R.string.smartspace_calendar, isMet = canChoose))
+        choice(s.smartspaceCalendar, R.string.smartspace_calendar, GlanceCalendar.entries.map { Option(it) { text(it.label) } }, R.string.smartspace_calendar_description, obstacle = needs(R.string.smartspace_date) {
             s.smartspaceShowDate.asState().value || !canChoose()
         })
-        switch(s.smartspaceShowTime, R.string.smartspace_time, R.string.smartspace_time_description, isEnabled = { s.smartspaceShowDate.asState().value }, isVisible = canChoose)
+        switch(s.smartspaceShowTime, R.string.smartspace_time, R.string.smartspace_time_description, isEnabled = { s.smartspaceShowDate.asState().value }, obstacle = needs(R.string.smartspace_calendar, isMet = canChoose))
         choice(s.smartspaceTimeFormat, R.string.smartspace_time_format, GlanceTimeFormat.entries.map { Option(it) { text(it.label) } }, R.string.smartspace_time_format_description)
     }
     group(R.string.smartspacer_settings, isVisible = { !isWidget && s.smartspaceMode.asState().value == GlanceMode.SMARTSPACER }) {

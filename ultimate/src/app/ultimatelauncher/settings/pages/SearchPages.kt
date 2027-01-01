@@ -21,10 +21,13 @@ import app.ultimatelauncher.settings.asState
 import app.ultimatelauncher.settings.ui.Condition
 import app.ultimatelauncher.settings.ui.GroupBuilder
 import app.ultimatelauncher.settings.ui.LinkSwitchRow
+import app.ultimatelauncher.settings.ui.ObstacleFinder
 import app.ultimatelauncher.settings.ui.Option
 import app.ultimatelauncher.settings.ui.SliderUnit
 import app.ultimatelauncher.settings.ui.SwitchRow
 import app.ultimatelauncher.settings.ui.TextRow
+import app.ultimatelauncher.settings.ui.and
+import app.ultimatelauncher.settings.ui.needs
 import app.ultimatelauncher.settings.ui.page
 import app.ultimatelauncher.settings.ui.rememberPermission
 import app.ultimatelauncher.settings.ui.text
@@ -37,17 +40,27 @@ internal fun searchPage(s: UltimateSettings, context: Context) = page(R.string.s
     // The other one only finds apps
     val isFullSearch: Condition = { !SearchMode.isAppsOnly(s.searchAlgorithm.asState().value) }
 
+    val findsAll = needs(R.string.search_mode, isMet = isFullSearch)
+
     group(R.string.recent_apps_label) {
         switch(s.searchResultRecentApps, R.string.recent_apps_label, R.string.recent_apps_description)
-        slider(s.recentAppsRows, R.string.recent_apps_rows, 1..4, summary = R.string.recent_apps_rows_description) { s.searchResultRecentApps.asState().value }
+        val hasRecentApps = needs(R.string.recent_apps_label) { s.searchResultRecentApps.asState().value }
+        switch(s.searchTabs, R.string.search_tabs_label, R.string.search_tabs_description, obstacle = hasRecentApps)
+        slider(s.recentAppsRows, R.string.recent_apps_rows, 1..4, summary = R.string.recent_apps_rows_description, obstacle = hasRecentApps)
         usageAccess(R.string.recent_apps_usage_access_description) { s.searchResultRecentApps.asState().value }
     }
-    group(isVisible = { s.enableGlobalPrediction.asState().value && s.suggestionSource.asState().value == SuggestionSource.OWN }) {
-        switch(s.suggestionsInSearch, R.string.app_predictions_label, R.string.suggestions_in_search)
+    group {
+        switch(
+            s.suggestionsInSearch,
+            R.string.app_predictions_label,
+            R.string.suggestions_in_search,
+            obstacle = needs(R.string.global_predictions_label, Route.Suggestions) { s.enableGlobalPrediction.asState().value } and
+                needs(R.string.prediction_mode_label, Route.Suggestions) { s.suggestionSource.asState().value == SuggestionSource.OWN },
+        )
     }
     group(R.string.show_search_result_types) {
         linkSwitch(s, SearchProviderId.APPS, isEnabled = isFullSearch) { text(R.string.search_apps_description) }
-        linkSwitch(s, SearchProviderId.WEB, isVisible = isFullSearch) {
+        linkSwitch(s, SearchProviderId.WEB, obstacle = findsAll) {
             val provider by s.webSuggestionProvider.asState()
             when {
                 !s.useInternet.asState().value -> text(R.string.online_needed)
@@ -55,17 +68,17 @@ internal fun searchPage(s: UltimateSettings, context: Context) = page(R.string.s
                 else -> text(R.string.search_pref_result_web_provider_description, text(provider.label))
             }
         }
-        if (!Edition.isPlay) linkSwitch(s, SearchProviderId.CONTACTS, { rememberPermission(Manifest.permission.READ_CONTACTS).isGranted }, isFullSearch) {
+        if (!Edition.isPlay) linkSwitch(s, SearchProviderId.CONTACTS, { rememberPermission(Manifest.permission.READ_CONTACTS).isGranted }, findsAll) {
             text(R.string.search_pref_result_contacts_description)
         }
-        if (!Edition.isPlay) linkSwitch(s, SearchProviderId.FILES, { FileAccess.of(context).collectAsStateWithLifecycle().value.isAny }, isFullSearch) {
+        if (!Edition.isPlay) linkSwitch(s, SearchProviderId.FILES, { FileAccess.of(context).collectAsStateWithLifecycle().value.isAny }, findsAll) {
             text(R.string.search_pref_result_files_description)
         }
-        linkSwitch(s, SearchProviderId.SETTINGS, isVisible = isFullSearch) { text(R.string.search_phone_settings_description) }
-        linkSwitch(s, SearchProviderId.HISTORY, isVisible = isFullSearch) { text(R.string.search_history_description) }
-        switch(s.searchResultCalculator, R.string.all_apps_search_result_calculator, R.string.search_calculator_description, isVisible = isFullSearch)
-        switch(s.searchResultCommands, R.string.commands_label, R.string.commands_description, isVisible = isFullSearch)
-        link(Route.Online, R.string.online_label, R.string.online_summary, isVisible = isFullSearch)
+        linkSwitch(s, SearchProviderId.SETTINGS, obstacle = findsAll) { text(R.string.search_phone_settings_description) }
+        linkSwitch(s, SearchProviderId.HISTORY, obstacle = findsAll) { text(R.string.search_history_description) }
+        switch(s.searchResultCalculator, R.string.all_apps_search_result_calculator, R.string.search_calculator_description, obstacle = findsAll)
+        switch(s.searchResultCommands, R.string.commands_label, R.string.commands_description, obstacle = findsAll)
+        link(Route.Online, R.string.online_label, R.string.online_summary, obstacle = findsAll)
     }
     group(R.string.search_how) {
         choice(
@@ -77,7 +90,7 @@ internal fun searchPage(s: UltimateSettings, context: Context) = page(R.string.s
             ),
             R.string.search_mode_description,
         )
-        choice(s.hiddenAppsInSearch, R.string.show_hidden_apps_in_search_results, HiddenAppsInSearch.options, R.string.hidden_apps_in_search_description) { s.hiddenApps.asState().value.isNotEmpty() }
+        choice(s.hiddenAppsInSearch, R.string.show_hidden_apps_in_search_results, HiddenAppsInSearch.options, R.string.hidden_apps_in_search_description, isVisible = { s.hiddenApps.asState().value.isNotEmpty() })
     }
     group(R.string.search_bars) {
         link(Route.Drawer, R.string.search_drawer_label, R.string.search_drawer_description) { text(s.drawerSearchPlace.asState().value.label) }
@@ -187,9 +200,9 @@ private fun contactsPage(s: UltimateSettings) = page(R.string.search_pref_result
                 summary = text(if (access.isGranted) R.string.search_pref_result_contacts_description else R.string.permissions_needed),
             )
         }
-        slider(s.maxPeopleResultCount, R.string.max_people_result_count_title, 2..10, summary = R.string.max_people_description) {
+        slider(s.maxPeopleResultCount, R.string.max_people_result_count_title, 2..10, summary = R.string.max_people_description, isVisible = {
             s.searchResultPeople.asState().value && rememberPermission(Manifest.permission.READ_CONTACTS).isGranted
-        }
+        })
     }
 }
 
@@ -198,9 +211,9 @@ private fun GroupBuilder.linkSwitch(
     s: UltimateSettings,
     type: SearchProviderId,
     isEnabled: Condition? = null,
-    isVisible: Condition? = null,
+    obstacle: ObstacleFinder? = null,
     summary: (@Composable () -> String)? = null,
-) = custom(type.title, isVisible = isVisible) {
+) = custom(type.title, obstacle = obstacle) {
     val navigation = LocalNavigation.current
     val setting = type.getSetting(s)
     val isOn = setting.asState().value

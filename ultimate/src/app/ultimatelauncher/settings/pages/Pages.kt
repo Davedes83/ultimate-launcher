@@ -3,15 +3,23 @@ package app.ultimatelauncher.settings.pages
 import android.content.Context
 import androidx.annotation.StringRes
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.runtime.staticCompositionLocalOf
 import app.ultimatelauncher.Edition
 import app.ultimatelauncher.home.RecentsProvider
 import app.ultimatelauncher.online.onlinePage
 import app.ultimatelauncher.search.SearchProviderId
 import app.ultimatelauncher.search.SearchRoute
+import app.ultimatelauncher.settings.LocalNavigation
 import app.ultimatelauncher.settings.Route
 import app.ultimatelauncher.settings.UltimateSettings
+import app.ultimatelauncher.settings.ui.Found
+import app.ultimatelauncher.settings.ui.LocalShowSetting
+import app.ultimatelauncher.settings.ui.Obstacle
 import app.ultimatelauncher.settings.ui.Page
 import app.ultimatelauncher.settings.ui.PageView
 import app.ultimatelauncher.settings.ui.text
@@ -78,7 +86,18 @@ class Pages(context: Context) {
 @Composable
 fun PageScreen(route: Route) {
     val pages = LocalPages.current
-    val found = remember { pages.takeNext() }
+    val navigation = LocalNavigation.current
+    var found by remember { mutableStateOf(pages.takeNext()?.let(::Found)) }
     val section = Sections.find(route)
-    PageView(pages[route], found, section?.summary?.let { text(it) }, section?.symbol)
+    val show = { obstacle: Obstacle ->
+        if (obstacle.route == null || obstacle.route == route) {
+            found = Found(obstacle.title)
+        } else {
+            pages.lightUp(obstacle.title)
+            navigation.navigate(obstacle.route)
+        }
+    }
+    CompositionLocalProvider(LocalShowSetting provides show) {
+        PageView(pages[route], found, section?.summary?.let { text(it) }, section?.symbol)
+    }
 }

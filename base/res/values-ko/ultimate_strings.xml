@@ -1868,4 +1868,9 @@
     <string name="folder_order_drawer_description">직접 정한 순서는 아래에서 계속 변경할 수 있습니다. 이 순서는 \u201c내 순서\u201d에서 사용됩니다.</string>
     <string name="icon_menu_symbols">아이콘 메뉴에 기호만 표시</string>
     <string name="icon_menu_symbols_description">메뉴가 더 작아집니다. 기호를 길게 누르면 이름이 표시됩니다. 앱의 바로가기에는 글자가 그대로 표시됩니다.</string>
+    <string name="setting_unused">\u201c%1$s\u201d 설정 때문에 사용되지 않습니다</string>
+    <string name="search_tab_recent">최근</string>
+    <string name="search_tab_most_used">많이 사용</string>
+    <string name="search_tabs_label">최근 앱 위에 탭 표시</string>
+    <string name="search_tabs_description">가장 많이 사용하는 앱과 새 앱, 업데이트된 앱도 표시합니다. 검색은 항상 최근 앱으로 열립니다.</string>
 </resources>

@@ -33,7 +33,9 @@ import app.ultimatelauncher.settings.ui.GroupBuilder
 import app.ultimatelauncher.settings.ui.Option
 import app.ultimatelauncher.settings.ui.SliderUnit
 import app.ultimatelauncher.settings.ui.SwitchRow
+import app.ultimatelauncher.settings.ui.and
 import app.ultimatelauncher.settings.ui.hideFromReaders
+import app.ultimatelauncher.settings.ui.needs
 import app.ultimatelauncher.settings.ui.page
 import app.ultimatelauncher.settings.ui.rememberWallpaper
 import app.ultimatelauncher.settings.ui.text
@@ -51,7 +53,7 @@ internal fun dockSearchPage(s: UltimateSettings) = page(R.string.search_dock_lab
     preview(isVisible = isShown) { SearchBarPreview() }
     group(isVisible = hasDock) {
         switch(s.hasDockSearch, R.string.search_bar_show, R.string.search_bar_show_description)
-        switch(s.hasTwoSearchParts, R.string.search_two_parts, R.string.search_two_parts_description, isVisible = isShown)
+        switch(s.hasTwoSearchParts, R.string.search_two_parts, R.string.search_two_parts_description, obstacle = needs(R.string.search_bar_show) { s.hasDockSearch.asState().value })
     }
     group(isVisible = isShown) {
         link(Route.DockSearchPart(), R.string.search_part_opens, R.string.search_part_opens_description, isVisible = { !isSplit() }) { nameOf(s.firstSearchTarget) }
@@ -74,14 +76,14 @@ internal fun dockSearchPage(s: UltimateSettings) = page(R.string.search_dock_lab
                 askForAccess(if (it == SearchBarStyle.DOCK) s.dockGlassKind else it.glass)
             }, summary = text(R.string.dock_search_style_description))
         }
-        glassTint(s.dockSearchGlass) { s.dockSearchStyle.asState().value.glass != null }
+        glassTint(s, s.dockSearchGlass) { s.dockSearchStyle.asState().value.glass != null }
         wallpaperAccess { searchBarGlass(s)?.needsWallpaper == true }
-        switch(s.showSearchNames, R.string.search_part_names, R.string.search_part_names_description, isVisible = isSplit)
+        switch(s.showSearchNames, R.string.search_part_names, R.string.search_part_names_description, obstacle = needs(R.string.search_two_parts, isMet = isSplit))
         switch(s.themedHotseatQsb, R.string.apply_accent_color_label, R.string.apply_accent_color_description)
         slider(s.hotseatQsbCornerRadius, R.string.corner_radius_label, 0f..1f, 0.05f, summary = R.string.corner_radius_description)
-        slider(s.hotseatQsbAlpha, R.string.qsb_hotseat_background_transparency, 0..100, 5, SliderUnit.PERCENT, R.string.background_opacity_description) { searchBarGlass(s) == null }
+        slider(s.hotseatQsbAlpha, R.string.qsb_hotseat_background_transparency, 0..100, 5, SliderUnit.PERCENT, R.string.background_opacity_description, obstacle = needs(R.string.dock_style) { searchBarGlass(s) == null } and notSolid(s))
         slider(s.hotseatQsbStrokeWidth, R.string.qsb_hotseat_stroke_width, 0f..10f, 1f, SliderUnit.NONE, R.string.qsb_hotseat_stroke_width_description)
-        color(s.strokeColorStyle, R.string.qsb_hotseat_stroke_color, R.string.search_outline_color_description, isVisible = { s.hotseatQsbStrokeWidth.asState().value > 0f })
+        color(s.strokeColorStyle, R.string.qsb_hotseat_stroke_color, R.string.search_outline_color_description, obstacle = needs(R.string.qsb_hotseat_stroke_width) { s.hotseatQsbStrokeWidth.asState().value > 0f })
     }
 }
 

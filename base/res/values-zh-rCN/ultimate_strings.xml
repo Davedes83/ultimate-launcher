@@ -1868,4 +1868,9 @@
     <string name="folder_order_drawer_description">您仍可在下方更改自己的顺序。选择\u201c我的顺序\u201d时会使用该顺序。</string>
     <string name="icon_menu_symbols">图标菜单仅显示符号</string>
     <string name="icon_menu_symbols_description">让菜单更小。按住符号即可查看其名称。应用的快捷方式仍会显示文字。</string>
+    <string name="setting_unused">因\u201c%1$s\u201d设置而未使用</string>
+    <string name="search_tab_recent">最近</string>
+    <string name="search_tab_most_used">最常使用</string>
+    <string name="search_tabs_label">最近用过的应用上方的标签页</string>
+    <string name="search_tabs_description">还会显示您最常使用的应用，以及新安装和更新过的应用。搜索打开时始终先显示最近用过的应用。</string>
 </resources>

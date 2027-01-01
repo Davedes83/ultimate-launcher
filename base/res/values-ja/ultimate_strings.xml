@@ -1868,4 +1868,9 @@
     <string name="folder_order_drawer_description">自分で決めた順序は、引き続き下で変更できます。この順序は「自分の順序」で使われます。</string>
     <string name="icon_menu_symbols">アイコンのメニューを記号だけにする</string>
     <string name="icon_menu_symbols_description">メニューが小さくなります。記号を長押しすると名前が表示されます。アプリのショートカットの文字はそのまま残ります。</string>
+    <string name="setting_unused">「%1$s」の設定により使用されていません</string>
+    <string name="search_tab_recent">最近</string>
+    <string name="search_tab_most_used">よく使う</string>
+    <string name="search_tabs_label">最近使ったアプリの上にタブを表示</string>
+    <string name="search_tabs_description">よく使うアプリや、新しいアプリ、更新されたアプリも表示します。検索は常に最近使ったアプリから始まります。</string>
 </resources>

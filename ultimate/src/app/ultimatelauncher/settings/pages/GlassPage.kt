@@ -63,6 +63,7 @@ import app.ultimatelauncher.settings.ui.Option
 import app.ultimatelauncher.settings.ui.PageBuilder
 import app.ultimatelauncher.settings.ui.SliderUnit
 import app.ultimatelauncher.settings.ui.SwitchRow
+import app.ultimatelauncher.settings.ui.needs
 import app.ultimatelauncher.settings.ui.page
 import app.ultimatelauncher.settings.ui.text
 import app.ultimatelauncher.settings.ultimateSettings
@@ -110,17 +111,17 @@ internal fun PageBuilder.sameLook(s: UltimateSettings) = group(R.string.same_loo
         val look = listOf(glass.kind, glass.tone, glass.transparency, s.everywhereColor).map { it.asState().value }
         LaunchedEffect(look) { SameLook.update(s) }
     }
-    glassChoice(s.everywhereGlass, GlassKind.entries - GlassKind.NONE, isVisible = isOn)
+    glassChoice(s, s.everywhereGlass, GlassKind.entries - GlassKind.NONE, isVisible = isOn)
 }
 
 /** The look and its color. While everything has the same look, there's only the way to change that. */
 internal fun GroupBuilder.glass(s: UltimateSettings, glass: GlassSettings, hasTransparency: Boolean = true, isVisible: Condition = { true }) {
     val isSame: Condition = { s.sameLook.asState().value }
     link(Route.Glass, R.string.dock_style, R.string.same_look_is_on, isVisible = { isVisible() && isSame() }) { text(R.string.same_look_short) }
-    glassChoice(glass, if (glass.color == null) GlassKind.forMost else GlassKind.entries, hasTransparency) { isVisible() && !isSame() }
+    glassChoice(s, glass, if (glass.color == null) GlassKind.forMost else GlassKind.entries, hasTransparency) { isVisible() && !isSame() }
 }
 
-private fun GroupBuilder.glassChoice(glass: GlassSettings, kinds: List<GlassKind>, hasTransparency: Boolean = true, isVisible: Condition) {
+private fun GroupBuilder.glassChoice(s: UltimateSettings, glass: GlassSettings, kinds: List<GlassKind>, hasTransparency: Boolean = true, isVisible: Condition) {
     val isKind = { isRight: (GlassKind) -> Boolean -> @Composable { isVisible() && isRight(glass.kind.asState().value) } }
     custom(R.string.dock_style, isVisible = isVisible) {
         val kind by glass.kind.asState()
@@ -136,18 +137,21 @@ private fun GroupBuilder.glassChoice(glass: GlassSettings, kinds: List<GlassKind
     }
     glass.color?.let { color(it, R.string.glass_color, R.string.glass_color_description, isKind { it == GlassKind.COLOR }) }
     glassTone(glass, isKind { it != GlassKind.NONE && it != GlassKind.COLOR })
-    if (hasTransparency) glassTransparency(glass, isKind { it != GlassKind.NONE })
+    if (hasTransparency) glassTransparency(s, glass, isKind { it != GlassKind.NONE })
 }
 
+/** Solid backgrounds aren't transparent at all. */
+internal fun notSolid(s: UltimateSettings) = needs(R.string.ease_solid, Route.Ease) { !s.solidBackgrounds.asState().value }
+
 /** The rows for the color of glass. */
-internal fun GroupBuilder.glassTint(glass: GlassTint, isVisible: Condition) {
+internal fun GroupBuilder.glassTint(s: UltimateSettings, glass: GlassTint, isVisible: Condition) {
     glassTone(glass, isVisible)
-    glassTransparency(glass, isVisible)
+    glassTransparency(s, glass, isVisible)
 }
 
 private fun GroupBuilder.glassTone(glass: GlassTint, isVisible: Condition) = choice(glass.tone, R.string.glass_tone, GlassTone.entries.map { Option(it) { text(it.label) } }, R.string.glass_tone_description, isVisible = isVisible)
 
-private fun GroupBuilder.glassTransparency(glass: GlassTint, isVisible: Condition) = slider(glass.transparency, R.string.glass_transparency, 0..100, 5, SliderUnit.PERCENT, R.string.glass_transparency_description, isVisible)
+private fun GroupBuilder.glassTransparency(s: UltimateSettings, glass: GlassTint, isVisible: Condition) = slider(glass.transparency, R.string.glass_transparency, 0..100, 5, SliderUnit.PERCENT, R.string.glass_transparency_description, isVisible, notSolid(s))
 
 // Widgets that stay as they are
 
