@@ -33,6 +33,7 @@ import com.android.launcher3.util.IntSet;
 import java.util.ArrayList;
 
 import javax.inject.Inject;
+import app.ultimatelauncher.pages.HiddenPages;
 import app.ultimatelauncher.settings.UltimateSettings;
 
 /**
@@ -115,6 +116,12 @@ public class WorkspaceItemSpaceFinder {
         if (!found) {
             // Still no position found. Add a new screen to the end.
             screenId = mModel.getModelDbController().getNewScreenId();
+            // The database doesn't have the items yet that are only in the lists above. Without
+            // this, the "new" page could be one that is already full.
+            for (int i = 0; i < screenItems.size(); i++) {
+                int usedId = (int) screenItems.keyAt(i);
+                if (!HiddenPages.isHidden(usedId)) screenId = Math.max(screenId, usedId + 1);
+            }
 
             // Save the screen id for binding in the workspace
             workspaceScreens.add(screenId);

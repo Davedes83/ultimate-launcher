@@ -10,10 +10,13 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.ime
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
@@ -26,6 +29,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -39,7 +43,10 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.TextUnit
@@ -64,6 +71,7 @@ import app.ultimatelauncher.settings.ui.ChoiceRow
 import app.ultimatelauncher.settings.ui.Condition
 import app.ultimatelauncher.settings.ui.GroupBuilder
 import app.ultimatelauncher.settings.ui.GroupTitle
+import app.ultimatelauncher.settings.ui.LOW
 import app.ultimatelauncher.settings.ui.LinkRow
 import app.ultimatelauncher.settings.ui.ListPageFrame
 import app.ultimatelauncher.settings.ui.MoreMenu
@@ -157,10 +165,16 @@ fun FontPage(key: String) {
     var query by rememberSaveable { mutableStateOf("") }
 
     ListPageFrame(text(title), actions = { MoreMenu(R.string.action_reset to setting::reset) }) { padding ->
-        LazyColumn(Modifier.fillMaxSize(), contentPadding = padding) {
+        val isTyping = WindowInsets.ime.getBottom(LocalDensity.current) > 0
+        // A phone that is held sideways has no room for a preview that stays
+        val isPinned = LocalConfiguration.current.screenHeightDp >= LOW
+        val preview: @Composable () -> Unit = { PreviewWithReset(chosen, isForEverything = setting == s.mainFont, setting::set) }
+        LazyColumn(Modifier.fillMaxSize().padding(top = padding.calculateTopPadding()), contentPadding = PaddingValues(bottom = padding.calculateBottomPadding())) {
             item(key = "search") { SearchField(query, { query = it }, text(R.string.font_search)) }
+            if (query.isBlank() || !isTyping) {
+                if (isPinned) stickyHeader(key = "preview") { preview() } else item(key = "preview") { preview() }
+            }
             if (query.isBlank()) {
-                item(key = "preview") { FontPreview(chosen, isForEverything = setting == s.mainFont) }
                 item(key = "shape") { FontShape(chosen, setting::set) }
                 item(key = "own title") { GroupTitle(text(R.string.fonts_own)) }
                 item(key = "own") { OwnFontRows(own, chosen, setting::set) }
@@ -258,6 +272,19 @@ private fun FontShape(font: LauncherFont, onChange: (LauncherFont) -> Unit) = Ca
         ChoiceRow(text(R.string.font_thickness), font.weight, font.weights.map { Option(it) { getWeightName(it) } }, { onChange(font.with(weight = it)) }, summary = text(R.string.font_thickness_description))
     }
     if (font.canBeItalic) SwitchRow(text(R.string.font_variant_italic), font.isItalic, { onChange(font.with(isItalic = it)) }, summary = text(R.string.font_italic_description))
+}
+
+/** Stays above the list, so that one sees every font on it. */
+@Composable
+private fun PreviewWithReset(font: LauncherFont, isForEverything: Boolean, onChange: (LauncherFont) -> Unit) = Column(
+    // Otherwise a tap would go to the fonts behind it
+    Modifier.background(MaterialTheme.colorScheme.background).pointerInput(Unit) { }.padding(bottom = 8.dp),
+) {
+    Row(Modifier.fillMaxWidth().padding(end = 16.dp), verticalAlignment = Alignment.CenterVertically) {
+        Box(Modifier.weight(1f)) { GroupTitle(text(R.string.preview_label)) }
+        TextButton({ onChange(PhoneFont()) }, enabled = font != PhoneFont()) { Text(text(R.string.font_reset_to_phone)) }
+    }
+    FontPreview(font, isForEverything)
 }
 
 /** A piece of the home screen with the font. */

@@ -3,6 +3,7 @@ package app.ultimatelauncher.settings.pages
 import androidx.annotation.StringRes
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Accessibility
+import androidx.compose.material.icons.rounded.Animation
 import androidx.compose.material.icons.rounded.Apps
 import androidx.compose.material.icons.rounded.BlurOn
 import androidx.compose.material.icons.rounded.CallToAction
@@ -30,6 +31,7 @@ import androidx.compose.material.icons.rounded.Widgets
 import androidx.compose.material.icons.rounded.Workspaces
 import androidx.navigation.NavDestination
 import androidx.navigation.NavDestination.Companion.hasRoute
+import app.ultimatelauncher.Edition
 import app.ultimatelauncher.home.RecentsProvider
 import app.ultimatelauncher.settings.Route
 import app.ultimatelauncher.settings.asState
@@ -63,6 +65,7 @@ internal object Sections {
             Section(Route.Look, Symbol(Icons.Rounded.Palette, 20f), R.string.look_label, R.string.look_description),
             Section(Route.Icons, Symbol(Icons.Rounded.Interests, 300f), R.string.icons, R.string.icons_description),
             Section(Route.Glass, Symbol(Icons.Rounded.BlurOn, 235f), R.string.glass_label, R.string.glass_description),
+            Section(Route.Animations, Symbol(Icons.Rounded.Animation, 110f), R.string.animations_label, R.string.animations_description),
             Section(Route.Menus, Symbol(Icons.Rounded.Toc, 175f), R.string.menus_label, R.string.menus_description),
         ),
     )
@@ -98,7 +101,7 @@ internal object Sections {
         R.string.sections_launcher,
         listOf(
             Section(Route.Language, Symbol(Icons.Rounded.Translate, 45f), R.string.language_label, R.string.language_summary) { AppLanguage.canChange },
-            Section(Route.Online, Symbol(Icons.Rounded.Language, 215f), R.string.online_label, R.string.online_summary),
+            Section(Route.Online, Symbol(Icons.Rounded.Language, 215f), R.string.online_label, if (Edition.isPlay) R.string.online_summary_store else R.string.online_summary),
             Section(Route.Backup, Symbol(Icons.Rounded.SettingsBackupRestore, 135f), R.string.backup_and_restore_label, R.string.backup_and_restore_summary),
             Section(Route.Ease, Symbol(Icons.Rounded.Accessibility, 330f), R.string.ease_label, R.string.ease_summary),
             Section(Route.Checkup, Symbol(Icons.Rounded.Speed, 105f), R.string.checkup_label, R.string.checkup_summary),

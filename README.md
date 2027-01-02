@@ -39,6 +39,8 @@ and you can bring your home screen along from the launcher that you use now.
 
 ### Home screen
 - Your own number of rows and columns, and apps and folders that can be large, wide or tall. Apps in a large folder open with one tap
+- Folders open as a grid, a circle, an arc for your thumb, or over the whole screen, right where they are or in the middle
+- Widgets inside folders, one or several to swipe between, in the size you like
 - Folders inside folders, if you like it tidy
 - Move, hide and add pages in the page manager, and choose the one that the home button opens
 - Stack several widgets in one place and swipe between them
@@ -60,7 +62,7 @@ and you can bring your home screen along from the launcher that you use now.
 
 ### Gestures and dynamic panel
 - Swipes, taps and pinches with one to five fingers. You choose what each one does
-- Swipe in from the side to open a panel with your favorite apps, shortcuts and actions, also while you use another app
+- Swipe in from the side to open a panel with your favorite apps, folders, shortcuts and actions, also while you use another app. Each one can have its own icon
 
 ### For your day
 - Modes: another home screen for work, for the car or for the evening. They start at a set time, with a Bluetooth device or on a Wi-Fi network
@@ -77,7 +79,8 @@ and you can bring your home screen along from the launcher that you use now.
 - Icon packs, icon shapes, themed icons for every app, fonts and colors
 - Dark icons: the same symbols and colors on a black background, always or together with dark mode
 - Clear, frosted or liquid glass, or plain colors, for the dock, folders, widgets, menus and app drawer
-- Complete themes if you don't want to choose each part yourself: ready-made, random, or made from your wallpaper
+- Complete themes if you don't want to choose each part yourself: ready-made, random, or made from your wallpaper. The settings dissolve into your new home screen when you apply one
+- Choose how apps open: out of the icon, zoom, slide or fade. Since Android 14 this needs one more step in the settings of your phone, and the launcher shows you how
 
 <div align="center">
 <img src="docs/images/koi.webp" width="24%" alt="A look with liquid glass that bends the wallpaper behind it">

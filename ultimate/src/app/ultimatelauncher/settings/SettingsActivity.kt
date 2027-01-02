@@ -11,15 +11,27 @@ import androidx.annotation.StringRes
 import app.ultimatelauncher.dock.search.SearchWidgetPart
 import app.ultimatelauncher.glance.cards.TipCards
 import app.ultimatelauncher.online.Place
+import app.ultimatelauncher.settings.pages.IconTarget
+import app.ultimatelauncher.settings.pages.ThemePictures
 import app.ultimatelauncher.theme.EdgeToEdge
 import app.ultimatelauncher.theme.UltimateTheme
+import app.ultimatelauncher.themes.effect.ThemeEffect
 import app.ultimatelauncher.widgets.stack.WidgetStacks
-import com.android.launcher3.util.ComponentKey
 import java.io.IOException
 import java.util.Base64
 
 /** The settings of the launcher. Other parts of it can also open one of the screens on its own. */
 class SettingsActivity : ComponentActivity() {
+    override fun onStart() {
+        super.onStart()
+        ThemePictures.onSettingsVisible()
+    }
+
+    override fun onStop() {
+        super.onStop()
+        ThemePictures.onSettingsHidden()
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -32,6 +44,11 @@ class SettingsActivity : ComponentActivity() {
             }
         }
         TipCards.onSettingsOpened(this)
+    }
+
+    override fun onResume() {
+        super.onResume()
+        ThemeEffect.onScreen(window)
     }
 
     private fun findStart(): Route {
@@ -50,8 +67,8 @@ class SettingsActivity : ComponentActivity() {
 
     /** Any app can open these, also with a text that the screen can't read. */
     private fun Route.check() = when (this) {
-        is Route.ChooseIcon -> requireNotNull(ComponentKey.fromString(app))
-        is Route.PackIcons -> requireNotNull(ComponentKey.fromString(app))
+        is Route.ChooseIcon -> requireNotNull(IconTarget.parse(app))
+        is Route.PackIcons -> requireNotNull(IconTarget.parse(app))
         is Route.Weather -> if (place.isEmpty()) Unit else SettingsFile.JSON.decodeFromString<Place>(place)
         is Route.Restore -> Base64.getUrlDecoder().decode(source)
         is Route.License -> assets.open(asset).close()
@@ -61,6 +78,7 @@ class SettingsActivity : ComponentActivity() {
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         super.onActivityResult(requestCode, resultCode, data)
         WidgetStacks.getInstance(this).host.onActivityResult(requestCode, resultCode)
+        WidgetStacks.forFolders(this).host.onActivityResult(requestCode, resultCode)
         SearchWidgetPart.getHost(this).onActivityResult(requestCode, resultCode)
     }
 

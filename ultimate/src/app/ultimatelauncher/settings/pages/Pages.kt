@@ -34,6 +34,7 @@ class Pages(context: Context) {
 
     internal val all: Map<Route, Page> = buildMap {
         put(Route.Look, lookPage(settings))
+        put(Route.Animations, animationsPage(settings))
         put(Route.Icons, iconsPage(settings, app))
         put(Route.ThemedIcons, themedIconsPage(settings))
         put(Route.Glass, glassPage(settings))

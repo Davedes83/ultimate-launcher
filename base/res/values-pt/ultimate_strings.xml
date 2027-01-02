@@ -656,7 +656,7 @@
     <string name="side_dock_edit">Escolher o que fica no painel dinâmico</string>
     <string name="side_dock_removed">%1$s não está mais no painel dinâmico</string>
     <string name="side_dock_contents">No painel</string>
-    <string name="side_dock_contents_description">Com o painel aberto, mantenha um ícone pressionado para movê-lo ou arraste-o para fora para removê-lo.</string>
+    <string name="side_dock_contents_description">Toque em algo na lista para escolher outro ícone para isso. Com o painel aberto, mantenha um ícone pressionado para movê-lo ou arraste-o para fora para removê-lo.</string>
     <string name="side_dock_choose_apps">Escolher apps</string>
     <string name="side_dock_add_action">Adicionar outra coisa</string>
     <string name="side_dock_add_action_description">Por exemplo, um site, uma nova conversa em um app, um widget ou a lanterna</string>
@@ -826,6 +826,16 @@
     <string name="whats_new_earlier">Mostrar mudanças anteriores</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>Pastas na tela inteira\nAbra suas pastas como uma tela cheia de apps, direto sobre o papel de parede. Você encontra isto em \u201cPastas\u201d, \u201cAbrir pastas como\u201d. As pastas também podem abrir no meio da tela em vez de exatamente onde estão.</item>
+        <item>Widgets em todo tipo de pasta\nO widget de uma pasta agora também aparece no círculo, no arco e na tela cheia. Mantenha-o pressionado e arraste as bordas para mudar o tamanho. Adicione outro e eles dividem o mesmo lugar: deslize para o lado para alternar entre eles.</item>
+        <item>Pastas dentro de pastas ao arrastar\nEm uma pasta aberta, arraste um app sobre outro para colocar os dois em uma nova pasta.</item>
+        <item>Pastas no painel dinâmico\nColoque um grupo de apps em um só lugar do painel. Além disso, tudo no painel agora pode ter um ícone próprio.</item>
+        <item>Escolha como os apps abrem\nA partir do ícone, aproximando, deslizando para cima, entrando pelo lado ou surgindo aos poucos. Desde o Android 14, é preciso mais um passo nas configurações do celular, e o launcher mostra qual. Você encontra isto na nova página \u201cAnimações\u201d, junto com a velocidade.</item>
+        <item>Temas se dissolvem\nQuando você aplica um tema, as configurações se dissolvem, e sua nova tela inicial está atrás delas. Você pode desativar isto em \u201cTemas\u201d.</item>
+        <item>\u201cTema do meu papel de parede\u201d usa sempre o mais novo\nDepois que você muda o tema ou o papel de parede, as ideias e a prévia combinam com a nova imagem.</item>
+        <item>O clima como o Google diz\nCom o clima do Google, \u201cAt a Glance\u201d agora mostra só o que o Google diz e não fala mais de chuva enquanto o sol brilha.</item>
+        <item>Fontes mais fáceis de comparar\nA prévia fica no topo enquanto você rola, e \u201cPadrão do celular\u201d traz de volta a fonte do seu celular.</item>
+        <item>Mais rápido e estável\nNovos formatos de ícones e pastas aparecem mais cedo. O launcher não falha mais quando muitos apps novos não cabem em uma página nova. Um toque ao lado do nome de uma pasta redonda a fecha.</item>
         <item>O launcher fala mais quatorze idiomas\nAlemão, italiano, francês, português, holandês, espanhol, russo, norueguês, chinês, japonês, coreano, indonésio, hindi e bengali. Ele usa o idioma do seu celular. A partir do Android 13, você pode escolher outro só para o launcher nas configurações, em \u201cIdioma\u201d. Se algum texto soar estranho, avise no GitHub.</item>
         <item>Digite comandos no seu idioma\nA pesquisa entende \u201ctimer 10\u201d, \u201calarme 7h30\u201d ou \u201cligar para mãe\u201d, e também horários como \u201c8 da noite\u201d. Os comandos em inglês continuam funcionando.</item>
         <item>Pastas dentro de pastas\nColoque uma pasta dentro de outra: arraste-a até lá e segure por um momento, ou mantenha-a pressionada e toque em \u201cMover para uma pasta\u201d. Ela abre no mesmo lugar, e voltar leva você à pasta em volta. Você ativa isto em \u201cPastas\u201d.</item>
@@ -1299,7 +1309,7 @@
     <string name="language_summary">O idioma do launcher, se você quiser um diferente do celular</string>
     <string name="language_phone">Igual ao celular</string>
     <string name="look_label">Cores e fontes</string>
-    <string name="look_description">Claro ou escuro, a cor principal, as fontes e as animações</string>
+    <string name="look_description">Claro ou escuro, a cor principal e as fontes</string>
     <string name="icons_description">Pacotes de ícones, formas e ícones temáticos</string>
     <string name="glass_description">Um só visual para a dock, as pastas, os widgets e mais</string>
     <string name="menus_label">Menus pop-up</string>
@@ -1334,7 +1344,7 @@
     <string name="folder_background">Fundo</string>
     <string name="folders_in_folders">Pastas dentro de pastas</string>
     <string name="folders_in_folders_allow">Permitir pastas dentro de pastas</string>
-    <string name="folders_in_folders_description">Arraste uma pasta sobre outra e segure por um momento, ou mantenha uma pasta pressionada e toque em \u201cMover para uma pasta\u201d. Se você desativar isto, as que você já tem continuam.</string>
+    <string name="folders_in_folders_description">Arraste uma pasta sobre outra e segure por um momento, ou mantenha uma pasta pressionada e toque em \u201cMover para uma pasta\u201d. Em uma pasta aberta, arraste um app sobre outro. Se você desativar isto, as que você já tem continuam.</string>
     <string name="move_into_folder">Mover para uma pasta</string>
     <string name="dock_margins">Espaço em volta do fundo</string>
     <string name="dock_margins_description">A distância entre o fundo e as bordas da tela e os ícones</string>
@@ -1415,7 +1425,7 @@
     <string name="theme_description">Deixa o launcher claro, escuro ou igual ao seu celular</string>
     <string name="accent_color_description">Colore botões, menus e ícones temáticos</string>
     <string name="font_main_description">As letras em todo o launcher</string>
-    <string name="animation_speed_description">A velocidade com que apps e pastas abrem e fecham</string>
+    <string name="animation_speed_description">A velocidade com que a gaveta de apps, as pastas, as páginas e os menus se movem</string>
     <string name="app_closing_animation_description">O que você vê quando um app volta para a tela inicial</string>
     <string name="icon_pack_description">Substitui os ícones dos seus apps pelos de um pacote</string>
     <string name="icon_shape_description">Recorta todos os ícones na mesma forma</string>
@@ -1904,4 +1914,47 @@
     <string name="search_tab_most_used">Mais usados</string>
     <string name="search_tabs_label">Abas acima dos apps recentes</string>
     <string name="search_tabs_description">Mostra também os apps que você mais usa, e os novos e atualizados. A pesquisa sempre abre com os apps recentes.</string>
+    <string name="crash_notifications_tip_store">Toque para permitir notificações. Assim, você recebe um relatório se o launcher falhar</string>
+    <string name="folder_widget_add">Adicionar outro widget</string>
+    <string name="folder_widget_add_description">Eles dividem o mesmo lugar. Deslize para o lado para alternar entre eles.</string>
+    <string name="folder_widget_page_description">Mostrado com a pasta aberta. Se você adicionar mais de um, deslize para o lado para alternar entre eles.</string>
+    <string name="folder_widget_rotation_on_open">Sempre que você abre a pasta</string>
+    <string name="folder_widget_size_description">Mantenha o widget pressionado na pasta aberta e arraste as bordas dele</string>
+    <string name="folder_widget_usual_size">Voltar ao tamanho normal</string>
+    <string name="online_summary_store">Clima, câmbio e sugestões da Web</string>
+    <string name="open_folder_full_screen">Tela cheia</string>
+    <string name="open_folder_in_middle">Abrir no meio da tela</string>
+    <string name="open_folder_in_middle_description">Em vez de exatamente onde a pasta está</string>
+    <string name="side_dock_add_folder">Adicionar uma pasta</string>
+    <string name="side_dock_add_folder_description">Um grupo de apps que abre no painel</string>
+    <string name="side_dock_folder_contents">Na pasta</string>
+    <string name="side_dock_folder_close">Fechar a pasta</string>
+    <string name="side_dock_own_icon">Escolher outro ícone</string>
+    <string name="font_reset_to_phone">Padrão do celular</string>
+    <string name="theme_after">Depois de aplicar um tema</string>
+    <string name="theme_effect">Ir para a tela inicial com um efeito</string>
+    <string name="theme_effect_description">As configurações se dissolvem, e sua nova tela inicial está atrás delas</string>
+    <string name="theme_applying">Mudando o tema\u2026</string>
+    <string name="animations_description">A velocidade com que tudo se move</string>
+    <string name="animations_apps">Apps</string>
+    <string name="animations_speed">Velocidade</string>
+    <string name="app_opening_animation">Animação de abertura de apps</string>
+    <string name="app_opening_animation_description">O que você vê ao abrir um app pelo launcher</string>
+    <string name="app_opening_own">Usar as animações de abertura do launcher</string>
+    <string name="app_opening_own_description">Desde o Android 14, elas só funcionam quando a animação do próprio Android entre apps está desativada</string>
+    <string name="app_opening_own_step_title">Só mais um passo</string>
+    <string name="app_opening_own_step">Toque em \u201cEscala anim. de transição\u201d em \u201cOpções do desenvolvedor\u201d e escolha \u201cAnimação desligada\u201d. Deixe as outras duas escalas como estão. Todo o celular passa então de um app para outro sem animação.</string>
+    <string name="app_opening_own_open">Abrir \u201cOpções do desenvolvedor\u201d</string>
+    <string name="app_opening_own_hidden_title">Ative primeiro \u201cOpções do desenvolvedor\u201d</string>
+    <string name="app_opening_own_hidden">Abra \u201cSobre o telefone\u201d e toque sete vezes no número da versão. Em alguns telefones, ele fica um passo adiante, em \u201cInformações do software\u201d ou \u201cVersão\u201d. Em telefones Xiaomi, toque na versão do sistema operacional. Depois, volte aqui.</string>
+    <string name="app_opening_own_about">Abrir \u201cSobre o telefone\u201d</string>
+    <string name="app_opening_own_animator">\u201cEscala duração Animator\u201d está desativada, então o launcher não consegue mostrar animações. Defina como 1x em \u201cOpções do desenvolvedor\u201d.</string>
+    <string name="app_opening_own_back_title">A animação do próprio Android ainda está desativada</string>
+    <string name="app_opening_own_back">Para tê-la de volta, defina \u201cEscala anim. de transição\u201d como 1x em \u201cOpções do desenvolvedor\u201d.</string>
+    <string name="app_opening_icon">A partir do ícone</string>
+    <string name="app_opening_zoom">Aproximar</string>
+    <string name="app_opening_slide_up">Deslizar para cima</string>
+    <string name="app_opening_slide_in">Entrar pelo lado</string>
+    <string name="app_opening_fade">Surgir aos poucos</string>
+    <string name="app_opening_none">Nenhuma</string>
 </resources>

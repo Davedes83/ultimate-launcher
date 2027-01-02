@@ -5,6 +5,7 @@ import android.content.Context
 import android.content.res.Configuration
 import app.ultimatelauncher.colors.Palettes
 import app.ultimatelauncher.settings.UltimateSettings
+import com.android.launcher3.LauncherAppState
 import com.android.launcher3.LauncherPrefs
 import com.android.launcher3.concurrent.annotations.Ui
 import com.android.launcher3.dagger.ApplicationContext
@@ -70,6 +71,15 @@ class IconThemeManager @Inject constructor(
 
     private fun update() = uiExecutor.execute { verifyIconState() }
 
+    /** For another shape of the folders, no icon has to be drawn again. That would take several seconds with many apps. */
+    override fun onStateChanged(oldState: IconState, newState: IconState) {
+        if (newState.copy(folderShape = oldState.folderShape) == oldState) {
+            LauncherAppState.getInstance(context).model.rebindCallbacks()
+        } else {
+            super.onStateChanged(oldState, newState)
+        }
+    }
+
     override fun parseIconState(oldState: IconState?): IconState {
         val icons = settings.iconShape.value.now()
         val folders = settings.folderShape.value.now()
@@ -80,7 +90,7 @@ class IconThemeManager @Inject constructor(
         val colors = if (themeController != null) ThemedIconDrawable.getColors(context).joinToString() else ""
         return IconState(
             // Saved icons are only used as long as this stays the same
-            iconMask = (style.map { it.value } + icons.outline + folders.outline + colors + if (IconStyle.isDark) DarkIcon.VERSION else false).joinToString(":"),
+            iconMask = (style.map { it.value } + icons.outline + colors + if (IconStyle.isDark) DarkIcon.VERSION else false).joinToString(":"),
             folderRadius = 1f,
             themeController = themeController,
             iconShape = icons.getDelegate(),

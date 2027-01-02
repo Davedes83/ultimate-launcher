@@ -33,6 +33,7 @@ suspend fun HomeActivity.openAppDrawer() = if (UltimateSettings.get(this).deckLa
 /** The search with the recent apps, and with the keyboard. */
 suspend fun HomeActivity.openSearch() {
     isSearchOpenedFromHome = isInState(LauncherState.NORMAL)
+    allAppsController.setFromTop(isSearchOpenedFromHome && gestures.isSwipingDown)
     val search = appsView.searchUiManager
     search.setDirectFocus(true)
     search.editText?.let { field ->

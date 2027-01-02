@@ -31,10 +31,14 @@ class PopupWidgets private constructor(context: Context) {
         return widgetId
     }
 
-    private fun prefKey(key: ComponentKey) = "popup_widget:$key"
+    /** Whether [widgetId] is one of these. Folders can use them too. */
+    fun isRemembered(widgetId: Int) = prefs.all.any { (key, id) -> key.startsWith(PREFIX) && id == widgetId }
+
+    private fun prefKey(key: ComponentKey) = "$PREFIX$key"
 
     companion object {
         private const val HOST_ID = 1029
+        private const val PREFIX = "popup_widget:"
 
         @Volatile
         private var instance: PopupWidgets? = null

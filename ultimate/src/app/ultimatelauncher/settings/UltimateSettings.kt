@@ -9,6 +9,7 @@ import app.ultimatelauncher.backup.BackupFrequency
 import app.ultimatelauncher.checkup.SpeedResult
 import app.ultimatelauncher.checkup.StartTime
 import app.ultimatelauncher.closing.ClosingEffect
+import app.ultimatelauncher.closing.OpeningEffect
 import app.ultimatelauncher.colors.ColorSource
 import app.ultimatelauncher.colors.PaletteStyle
 import app.ultimatelauncher.colors.WallpaperTextColor
@@ -23,6 +24,8 @@ import app.ultimatelauncher.drawer.DrawerSearchPlace
 import app.ultimatelauncher.drawer.DrawerSortOrder
 import app.ultimatelauncher.ease.EaseSize
 import app.ultimatelauncher.findApp
+import app.ultimatelauncher.folder.FolderCard
+import app.ultimatelauncher.folder.FolderCards
 import app.ultimatelauncher.folder.FolderIconStyle
 import app.ultimatelauncher.folder.FolderOrder
 import app.ultimatelauncher.folder.FolderSpeed
@@ -52,6 +55,7 @@ import app.ultimatelauncher.grid.Sideways
 import app.ultimatelauncher.icons.Corners
 import app.ultimatelauncher.icons.DarkIcons
 import app.ultimatelauncher.icons.IconShape
+import app.ultimatelauncher.icons.PackIcon
 import app.ultimatelauncher.online.Place
 import app.ultimatelauncher.online.TemperatureUnit
 import app.ultimatelauncher.online.weather.WeatherSource
@@ -252,6 +256,9 @@ class UltimateSettings private constructor(private val context: Context) {
 
     /** Apps and other actions, in the order in which they are shown. */
     val sideDockItems = own.json("side_dock_items", emptyList<Action>())
+
+    /** By [app.ultimatelauncher.sidedock.SideDockIcons.getKey]. */
+    val sideDockIcons = own.json("side_dock_icons", emptyMap<String, PackIcon>())
     val sideDockEdge = own.choice("side_dock_edge", SideDockEdge.RIGHT)
 
     /** Where the middle of the strip is, from 0 at the top of the screen to 1. */
@@ -302,6 +309,9 @@ class UltimateSettings private constructor(private val context: Context) {
     val folderIconStyle = own.choice("folder_icon_style", FolderIconStyle.GRID, GRID)
     val openFolderStyle = own.choice("open_folder_style", OpenFolderStyle.GRID)
 
+    /** Instead of around their icon. Only for the grid. */
+    val foldersInMiddle = own.flag("folders_in_middle", false)
+
     /** Whether folders can be moved into others. The ones that are in one already stay there. */
     val foldersInFolders = own.flag("folders_in_folders", false)
 
@@ -315,7 +325,10 @@ class UltimateSettings private constructor(private val context: Context) {
     val showIconLabelsOnHomeScreenFolder = own.flag("show_icon_labels_on_home_screen_folder", true, GRID)
     val homeIconLabelFolderSizeFactor = own.decimal("home_icon_label_folder_size_factor", 1f, GRID)
 
-    /** The widgets that are shown with open folders, by the id of the folder. */
+    /** The widgets that are shown with open folders, by the id of the folder, see [FolderCards]. */
+    val folderCards = own.json("folder_cards", emptyMap<Int, List<FolderCard>>())
+
+    /** The same until version 1.1.6, with a single widget for each folder. */
     val folderWidgets = shared.map("pref_folderWidgets", { it.toInt() }, ComponentKey::fromString)
 
     // Icons and names
@@ -341,7 +354,7 @@ class UltimateSettings private constructor(private val context: Context) {
     val darkIcons = own.choice("dark_icons", DarkIcons.OFF)
     val iconShape = own.shape("icon_shape")
     val customIconShape = own.customShape("custom_icon_shape") { iconShape.set(it) }
-    val alwaysReloadIcons = own.flag("always_reload_icons", true)
+    val alwaysReloadIcons = own.flag("always_reload_icons", false)
     val customAppName = shared.map("pref_appNameMap", ComponentKey::fromString, { it }, GRID)
 
     /** Extra names for the search, see [app.ultimatelauncher.search.AppNicknames]. */
@@ -623,6 +636,11 @@ class UltimateSettings private constructor(private val context: Context) {
 
     val animationDuration = shared.decimal("pref_animationDuration", AnimationSpeed.DEFAULT_DURATION)
     val vibrationFeedbackLevel = shared.number("pref_vibrationFeedbackLevel", FeedbackLevel.DEFAULT.ordinal, onChange = ::applyVibration)
+    /** After the user has applied one, see [app.ultimatelauncher.themes.effect.ThemeEffect]. */
+    val themeEffect = own.flag("theme_effect", true)
+    val openingEffect = own.choice("app_opening", OpeningEffect.ICON)
+    /** For Android 14 and newer, see [app.ultimatelauncher.closing.OwnOpening]. */
+    val ownOpening = own.flag("app_opening_own", false)
     val closingAppOverlay = own.parsed("closing_app_overlay", { ClosingEffect.NONE }, ClosingEffect::find, { it.id })
     val overrideWindowCornerRadius = shared.flag("pref_overrideWindowCornerRadius", false, LAUNCHER)
     val windowCornerRadius = shared.number("pref_windowCornerRadius", 80, LAUNCHER)
@@ -783,12 +801,12 @@ class UltimateSettings private constructor(private val context: Context) {
 
     private fun SettingsFile.action(key: String, default: Action): Setting<Action> = json(key, default)
 
+    /** [app.ultimatelauncher.icons.IconThemeManager] shows a new one. With a reload here too, all icons would be drawn twice. */
     private fun SettingsFile.shape(key: String) = parsed(
         key,
         getDefault = { IconShape.ofPhone(context) },
         parse = { IconShape.parse(it, context) },
         format = { it.key },
-        ICONS,
     )
 
     /** The shape that the user made, also while another one is in use. */

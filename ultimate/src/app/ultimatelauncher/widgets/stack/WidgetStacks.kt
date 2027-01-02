@@ -8,10 +8,13 @@ import androidx.activity.ComponentActivity
 import androidx.annotation.StringRes
 import androidx.core.content.edit
 import app.ultimatelauncher.backup.SavedStack
+import app.ultimatelauncher.folder.FolderCard
+import app.ultimatelauncher.folder.FolderCards
 import app.ultimatelauncher.settings.Route
 import app.ultimatelauncher.settings.SettingsActivity
 import app.ultimatelauncher.util.LenientJson
 import app.ultimatelauncher.widgets.ExtraWidgetHost
+import app.ultimatelauncher.widgets.popup.PopupWidgets
 import com.android.launcher3.LauncherPrefs
 import com.android.launcher3.R
 import com.android.launcher3.util.ComponentKey
@@ -35,16 +38,17 @@ data class StackContents(
     val missing: List<String> = emptyList(),
 )
 
-/** Remembers which widgets are in the stacks on the home screen. A stack has the id of its own widget. */
-class WidgetStacks private constructor(context: Context) {
+/**
+ * Remembers which widgets are in the stacks on the home screen. A stack has the id of its own widget. The widgets of folders
+ * are stacks too, see [FolderCards].
+ */
+class WidgetStacks private constructor(private val context: Context, val host: ExtraWidgetHost) {
 
     private val prefs = LauncherPrefs.getDevicePrefs(context)
     private val stacks = mutableMapOf<Int, MutableStateFlow<StackContents>>()
 
     /** Which widget each stack showed last. */
     private val shownPositions = mutableMapOf<Int, Int>()
-
-    val host = ExtraWidgetHost(context, HOST_ID, hasGlass = true)
 
     operator fun get(stackId: Int): StateFlow<StackContents> = getFlow(stackId).asStateFlow()
 
@@ -54,7 +58,8 @@ class WidgetStacks private constructor(context: Context) {
         val new = change(old)
         prefs.edit { putString(prefKey(stackId), LenientJson.encodeToString(new)) }
         flow.value = new
-        (old.widgetIds - new.widgetIds.toSet()).forEach(host::deleteWidget)
+        if (FolderCards.isFolder(stackId)) FolderCards.save(context, stackId, getNames(new), new)
+        (old.widgetIds - new.widgetIds.toSet()).filterNot { FolderCards.isFolder(stackId) && isUsedElsewhere(it) }.forEach(host::deleteWidget)
     }
 
     fun remove(stackId: Int) {
@@ -63,6 +68,35 @@ class WidgetStacks private constructor(context: Context) {
         stacks.remove(stackId)
         shownPositions.remove(stackId)
     }
+
+    private fun getNames(contents: StackContents) = contents.widgetIds.mapNotNull(::findName) + contents.missing
+
+    private fun findName(widgetId: Int) = host.getInfo(widgetId)?.let { ComponentKey(it.provider, it.profile).toString() }
+
+    /** Until version 1.1.6, folders with the same widget shared it, also with widgets that pop up. */
+    private fun isUsedElsewhere(widgetId: Int) = PopupWidgets.getInstance(context).isRemembered(widgetId) ||
+        prefs.all.keys.filter { it.startsWith("$PREFIX-") }.any { widgetId in getFlow(it.removePrefix(PREFIX).toInt()).value.widgetIds }
+
+    /** Puts what is in the [card] of a folder into its stack, if it isn't there yet. */
+    fun fit(stackId: Int, card: FolderCard) {
+        val old = getFlow(stackId).value
+        val rotation = StackRotation.entries.firstOrNull { it.name == card.rotation } ?: StackRotation.OFF
+        if (getNames(old).sorted() == card.widgets.sorted() && old.rotation == rotation) return
+        // The same widget can be there twice, with other settings
+        val known = old.widgetIds.toMutableList()
+        val ids = mutableListOf<Int>()
+        val missing = card.widgets.filter { name ->
+            val id = known.firstOrNull { findName(it) == name }?.also(known::remove)
+                ?: ComponentKey.fromString(name)?.let(PopupWidgets.getInstance(context)::getWidgetId)?.takeIf { it !in ids }
+            if (id != null) ids += id
+            id == null
+        }
+        update(stackId) { StackContents(ids, rotation, missing) }
+        addMissing(stackId)
+    }
+
+    /** False if all of its apps are gone. */
+    fun canShow(stackId: Int) = getFlow(stackId).value.run { widgetIds.any { host.getInfo(it) != null } || missing.any { findProvider(it) != null } }
 
     /** The stack [oldId] now has the number [newId]. */
     fun move(oldId: Int, newId: Int) {
@@ -103,17 +137,28 @@ class WidgetStacks private constructor(context: Context) {
         )
     }
 
-    private fun prefKey(stackId: Int) = "widget_stack:$stackId"
+    private fun prefKey(stackId: Int) = "$PREFIX$stackId"
 
     companion object {
         const val HOST_ID = 1031
+        private const val PREFIX = "widget_stack:"
 
         @Volatile
         private var instance: WidgetStacks? = null
 
         fun getInstance(context: Context): WidgetStacks = instance ?: synchronized(this) {
-            instance ?: WidgetStacks(context.applicationContext).also { instance = it }
+            instance ?: context.applicationContext.let { WidgetStacks(it, ExtraWidgetHost(it, HOST_ID, hasGlass = true)) }.also { instance = it }
         }
+
+        @Volatile
+        private var ofFolders: WidgetStacks? = null
+
+        fun forFolders(context: Context): WidgetStacks = ofFolders ?: synchronized(this) {
+            ofFolders ?: context.applicationContext.let { WidgetStacks(it, PopupWidgets.getInstance(it).host) }.also { ofFolders = it }
+        }
+
+        /** The one that has the stack [stackId]. */
+        fun getInstance(context: Context, stackId: Int): WidgetStacks = if (FolderCards.isFolder(stackId)) forFolders(context) else getInstance(context)
     }
 }
 

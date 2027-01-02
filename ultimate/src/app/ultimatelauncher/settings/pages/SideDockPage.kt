@@ -1,9 +1,12 @@
 package app.ultimatelauncher.settings.pages
 
 import android.content.Intent
+import android.graphics.Bitmap
 import android.provider.Settings
 import androidx.activity.ComponentActivity
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.size
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.runtime.Composable
@@ -11,23 +14,30 @@ import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.unit.dp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
 import app.ultimatelauncher.Edition
 import app.ultimatelauncher.gestures.AccessibilityActions
+import app.ultimatelauncher.gestures.Action
 import app.ultimatelauncher.gestures.OpenApp
+import app.ultimatelauncher.gestures.PanelFolder
 import app.ultimatelauncher.gestures.SimpleAction
 import app.ultimatelauncher.glass.GlassKind
+import app.ultimatelauncher.icons.PackIcon
 import app.ultimatelauncher.settings.LocalNavigation
 import app.ultimatelauncher.settings.Route
-import app.ultimatelauncher.settings.SettingsFile
+import app.ultimatelauncher.settings.SettingsActivity
 import app.ultimatelauncher.settings.UltimateSettings
 import app.ultimatelauncher.settings.asState
 import app.ultimatelauncher.settings.ui.ActionRow
@@ -45,11 +55,14 @@ import app.ultimatelauncher.settings.ui.text
 import app.ultimatelauncher.settings.ultimateSettings
 import app.ultimatelauncher.sidedock.SideDockEdge
 import app.ultimatelauncher.sidedock.SideDockHandle
+import app.ultimatelauncher.sidedock.SideDockIcons
 import app.ultimatelauncher.sidedock.SideDockShape
 import app.ultimatelauncher.sidedock.SideDockTrial
 import com.android.launcher3.R
-import com.android.launcher3.util.ComponentKey
+import com.android.launcher3.util.Executors.MODEL_EXECUTOR
+import kotlinx.coroutines.asCoroutineDispatcher
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.withContext
 
 /** The dock that slides in from the side of the screen. */
 internal fun sideDockPage(s: UltimateSettings) = page(R.string.side_dock_label) {
@@ -104,22 +117,30 @@ private fun SideDockContents(s: UltimateSettings) {
     val navigation = LocalNavigation.current
     val context = LocalContext.current
     val items by s.sideDockItems.asState()
+    val icons by s.sideDockIcons.asState()
     var isChoosing by rememberSaveable { mutableStateOf(false) }
     if (items.isNotEmpty()) {
         ReorderGroup(
             items = items,
-            key = { SettingsFile.JSON.encodeToString(it) },
+            key = SideDockIcons::getKey,
             onReorder = s.sideDockItems::set,
             title = text(R.string.side_dock_contents),
         ) { action, handle ->
             val name = remember(action) { action.getName(context) }
             SettingRow(
                 title = name,
-                start = { ActionPicture(action) },
+                start = { PanelPicture(action, icons[SideDockIcons.getKey(action)]) },
                 end = {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         IconButton({ s.sideDockItems.set(items - action) }) { Icon(painterResource(R.drawable.ic_close), text(R.string.widget_stack_remove, name)) }
                         handle()
+                    }
+                },
+                onClick = {
+                    if (action is PanelFolder) {
+                        navigation.navigate(Route.PanelFolder(action.id))
+                    } else {
+                        context.startActivity(SettingsActivity.createIntent(context, Route.ChooseIcon(IconTarget.PanelEntry(SideDockIcons.getKey(action)).toString())))
                     }
                 },
             )
@@ -127,6 +148,11 @@ private fun SideDockContents(s: UltimateSettings) {
     }
     CardGroup(footer = text(R.string.side_dock_contents_description)) {
         ActionRow(title = text(R.string.side_dock_choose_apps), onClick = { navigation.navigate(Route.DynamicPanelApps) })
+        ActionRow(
+            title = text(R.string.side_dock_add_folder),
+            summary = text(R.string.side_dock_add_folder_description),
+            onClick = { navigation.navigate(Route.PanelFolder((items.filterIsInstance<PanelFolder>().maxOfOrNull { it.id } ?: 0) + 1)) },
+        )
         ActionRow(title = text(R.string.side_dock_add_action), summary = text(R.string.side_dock_add_action_description), onClick = { isChoosing = true })
     }
     ActionSheet(
@@ -136,6 +162,17 @@ private fun SideDockContents(s: UltimateSettings) {
         isOpen = isChoosing,
         onDismiss = { isChoosing = false },
     )
+}
+
+/** The own icon, or the usual one. */
+@Composable
+private fun PanelPicture(action: Action, icon: PackIcon?) {
+    val context = LocalContext.current
+    val picture by produceState<Bitmap?>(null, action, icon) {
+        value = if (icon == null) null else withContext(MODEL_EXECUTOR.asCoroutineDispatcher()) { SideDockIcons.load(context, action)?.icon }
+    }
+    val loaded = picture
+    if (loaded != null) Image(loaded.asImageBitmap(), null, Modifier.size(32.dp)) else ActionPicture(action)
 }
 
 /** The apps in the dynamic panel. New ones come after the others. */
@@ -148,11 +185,9 @@ fun SideDockAppsPage() {
         title = text(R.string.side_dock_choose_apps),
         chosen = items.filterIsInstance<OpenApp>().mapTo(mutableSetOf()) { it.app.toString() },
         onChange = { chosen ->
-            val kept = items.filter { it !is OpenApp || it.app.toString() in chosen }
-            val before = kept.filterIsInstance<OpenApp>().map { it.app.toString() }.toSet()
-            val names = apps.orEmpty().associate { it.id to it.label }
-            val added = chosen.filter { it !in before }.mapNotNull { id -> ComponentKey.fromString(id)?.let { OpenApp(it, names[id].orEmpty()) } }
-            setting.set(kept + added)
+            val before = items.filterIsInstance<OpenApp>()
+            val after = before.change(chosen, apps.orEmpty().associate { it.id to it.label })
+            setting.set(items.filter { it !is OpenApp || it in after } + (after - before.toSet()))
         },
     )
 }

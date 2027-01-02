@@ -52,7 +52,8 @@ class HomeSwipes(private val launcher: HomeActivity) : TouchController {
         if (ev.actionMasked != MotionEvent.ACTION_MOVE) return true
         val move = findMove(ev, DISTANCE_DP * density * settings.swipeSensitivity.value.distance) ?: return true
         isDone = true
-        launcher.gestures.run(getSetting(move))
+        val setting = getSetting(move)
+        if (move == Move.DOWN || move == Move.DOWN_WITH_TWO) launcher.gestures.runDown(setting.value) else launcher.gestures.run(setting)
         return true
     }
 

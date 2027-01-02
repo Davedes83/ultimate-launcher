@@ -94,6 +94,6 @@ class MultiFingerTouch(private val launcher: HomeActivity) {
     private fun run(fingers: Int, move: MultiFingerMove) {
         val action = actions[move.key(fingers)] ?: return
         if (hasVibration) launcher.dragLayer.performHapticFeedback(HapticFeedbackConstants.LONG_PRESS)
-        launcher.gestures.run(action)
+        if (move == MultiFingerMove.SWIPE_DOWN) launcher.gestures.runDown(action, vibrates = false) else launcher.gestures.run(action)
     }
 }

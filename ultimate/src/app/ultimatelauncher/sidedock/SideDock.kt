@@ -138,6 +138,8 @@ private class SideDockSheet(private val launcher: HomeActivity) :
         if (animate) panel.hide() else onHidden()
     }
 
+    override fun onBackInvoked() = panel.goBack()
+
     override fun onHidden() {
         mIsOpen = false
         launcher.dragLayer.removeView(this)

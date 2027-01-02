@@ -27,10 +27,9 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -72,21 +71,30 @@ private object LastIdeas {
     /** What the ideas are made for. */
     private var source: Any? = null
 
+    /** The wallpaper that was there when the user chose the [picture]. */
+    private var pickedOn = 0
+
     suspend fun update(context: Context, s: UltimateSettings, access: WallpaperAccess) {
-        // The picture that the user has chosen stays when it's the wallpaper
-        if (picture != null) return
-        val new = listOf(WallpaperManager.getInstance(context).getWallpaperId(WallpaperManager.FLAG_SYSTEM), WallpaperLook.get(context).colors, access)
+        val id = getWallpaperId(context)
+        // The picture that the user has chosen stays until there's another wallpaper
+        if (picture != null && id == pickedOn) return
+        picture = null
+        val new = listOf(id, WallpaperLook.get(context).version.value, access)
         if (new == source) return
         val found = withContext(Dispatchers.Default) { WallpaperTraits.ofCurrent(context) }
         source = new
         start(s, found)
     }
 
+    private fun getWallpaperId(context: Context) = WallpaperManager.getInstance(context).getWallpaperId(WallpaperManager.FLAG_SYSTEM)
+
     /** @return false if the picture can't be read. */
     suspend fun use(context: Context, s: UltimateSettings, chosen: Uri): Boolean {
         val (file, found) = withContext(Dispatchers.IO) { WallpaperThemes.prepare(context, chosen)?.let { it to WallpaperThemes.getTraits(it) } } ?: return false
         if (found == null) return false
         picture = file
+        pickedOn = getWallpaperId(context)
+        source = null
         start(s, found)
         return true
     }
@@ -116,7 +124,7 @@ internal fun WallpaperThemesSection(s: UltimateSettings) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     val access = rememberWallpaperAccess()
-    val changes = rememberWallpaperChanges()
+    val changes by WallpaperLook.get(context).version.collectAsState()
     LaunchedEffect(changes, access) { LastIdeas.update(context, s, access) }
     val picker = rememberLauncherForActivityResult(PickVisualMedia()) { chosen ->
         if (chosen != null) scope.launch { if (!LastIdeas.use(context, s, chosen)) context.tell(R.string.themes_wallpaper_error) }
@@ -163,17 +171,4 @@ private fun Findings(traits: WallpaperTraits, isPicked: Boolean) = Column(Modifi
         val words = listOfNotNull(R.string.wallpaper_gray.takeIf { traits.colors.isEmpty() }, traits.detail?.label).map { text(it) }
         Text(words.joinToString(" · "), style = MaterialTheme.typography.labelLarge)
     }
-}
-
-/** Another number after each change of the wallpaper. */
-@Composable
-private fun rememberWallpaperChanges(): Int {
-    val context = LocalContext.current
-    var changes by remember { mutableIntStateOf(0) }
-    DisposableEffect(context) {
-        val listener = WallpaperLook.Listener { changes++ }
-        WallpaperLook.get(context).addListener(listener)
-        onDispose { WallpaperLook.get(context).removeListener(listener) }
-    }
-    return changes
 }

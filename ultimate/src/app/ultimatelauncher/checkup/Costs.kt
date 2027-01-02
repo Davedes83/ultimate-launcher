@@ -21,7 +21,7 @@ enum class Cost(val id: String, @param:StringRes val title: Int, @param:StringRe
     LIQUID_GLASS("liquid_glass", R.string.cost_liquid_glass, R.string.cost_liquid_glass_description, Route.Glass),
     WIDGETS("widgets", R.string.cost_widgets, R.string.cost_widgets_description, Route.Widgets),
     PANEL("panel", R.string.cost_panel, R.string.cost_panel_description, Route.DynamicPanel),
-    SLOW_ANIMATIONS("slow_animations", R.string.cost_slow_animations, R.string.cost_slow_animations_description, Route.Look),
+    SLOW_ANIMATIONS("slow_animations", R.string.cost_slow_animations, R.string.cost_slow_animations_description, Route.Animations),
 }
 
 object Costs {

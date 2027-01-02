@@ -656,7 +656,7 @@
     <string name="side_dock_edit">Choisir le contenu du panneau dynamique</string>
     <string name="side_dock_removed">%1$s n\u2019est plus dans le panneau dynamique</string>
     <string name="side_dock_contents">Dans le panneau</string>
-    <string name="side_dock_contents_description">Dans le panneau ouvert, appuyez longuement sur une icône pour la déplacer, ou faites-la glisser dehors pour la supprimer.</string>
+    <string name="side_dock_contents_description">Appuyez sur un élément de la liste pour lui choisir une autre icône. Dans le panneau ouvert, appuyez longuement sur une icône pour la déplacer, ou faites-la glisser dehors pour la supprimer.</string>
     <string name="side_dock_choose_apps">Choisir des applis</string>
     <string name="side_dock_add_action">Ajouter autre chose</string>
     <string name="side_dock_add_action_description">Par exemple un site Web, une nouvelle discussion dans une appli, un widget ou la lampe de poche</string>
@@ -826,6 +826,16 @@
     <string name="whats_new_earlier">Afficher les changements précédents</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>Des dossiers sur tout l\u2019écran\nOuvrez vos dossiers comme un écran entier d\u2019applis, directement sur le fond d\u2019écran. Vous trouverez cette option sous \u00ab\u00a0Dossiers\u00a0\u00bb, \u00ab\u00a0Ouvrir les dossiers en\u00a0\u00bb. Les dossiers peuvent aussi s\u2019ouvrir au milieu de l\u2019écran plutôt qu\u2019à l\u2019endroit où ils se trouvent.</item>
+        <item>Des widgets dans tous les types de dossiers\nLe widget d\u2019un dossier apparaît maintenant aussi dans le cercle, l\u2019arc et le plein écran. Appuyez longuement dessus et faites glisser ses bords pour changer sa taille. Ajoutez-en un autre et ils partagent le même endroit\u00a0: balayez sur le côté pour passer de l\u2019un à l\u2019autre.</item>
+        <item>Des dossiers dans les dossiers en glissant\nDans un dossier ouvert, faites glisser une appli sur une autre pour placer les deux dans un nouveau dossier.</item>
+        <item>Des dossiers dans le panneau dynamique\nPlacez un groupe d\u2019applis au même endroit dans le panneau. De plus, chaque élément du panneau peut maintenant avoir sa propre icône.</item>
+        <item>Choisissez comment les applis s\u2019ouvrent\nDepuis l\u2019icône, en zoom avant, en glissant vers le haut, en entrant par le côté ou en fondu. Depuis Android 14, il faut une étape de plus dans les paramètres de votre téléphone, et le lanceur vous montre laquelle. Vous trouverez ce choix sur la nouvelle page \u00ab\u00a0Animations\u00a0\u00bb, avec la vitesse.</item>
+        <item>Les thèmes se dissolvent\nQuand vous appliquez un thème, les paramètres se dissolvent et votre nouvel écran d\u2019accueil apparaît derrière. Vous pouvez désactiver cet effet sous \u00ab\u00a0Thèmes\u00a0\u00bb.</item>
+        <item>\u00ab\u00a0Thème à partir de mon fond d\u2019écran\u00a0\u00bb utilise toujours le plus récent\nAprès un changement de thème ou de fond d\u2019écran, les idées et l\u2019aperçu correspondent à la nouvelle image.</item>
+        <item>La météo telle que Google l\u2019annonce\nAvec la météo de Google, \u00ab\u00a0Aperçu\u00a0\u00bb n\u2019affiche plus que ce que dit Google\u00a0: il ne vous parle donc plus de pluie quand le soleil brille.</item>
+        <item>Des polices plus faciles à comparer\nL\u2019aperçu reste en haut pendant que vous faites défiler, et \u00ab\u00a0Par défaut du téléphone\u00a0\u00bb rétablit la police de votre téléphone.</item>
+        <item>Plus rapide et plus stable\nLes nouvelles formes d\u2019icônes et de dossiers apparaissent plus vite. Le lanceur ne plante plus quand de nombreuses nouvelles applis ne tiennent pas sur une nouvelle page. Un appui à côté du nom d\u2019un dossier rond le ferme.</item>
         <item>Le launcher parle quatorze langues de plus\nAllemand, italien, français, portugais, néerlandais, espagnol, russe, norvégien, chinois, japonais, coréen, indonésien, hindi et bengali. Il utilise la langue de votre téléphone. À partir d\u2019Android 13, vous pouvez en choisir une autre pour le launcher seul dans les paramètres, sous \u00ab\u00a0Langue\u00a0\u00bb. Si un texte sonne bizarrement, signalez-le sur GitHub.</item>
         <item>Saisissez les commandes dans votre langue\nLa recherche comprend \u00ab\u00a0minuteur 10\u00a0\u00bb, \u00ab\u00a0réveil 7h30\u00a0\u00bb ou \u00ab\u00a0appeler maman\u00a0\u00bb, et aussi des heures comme \u00ab\u00a08 heures du soir\u00a0\u00bb. Les commandes en anglais fonctionnent toujours.</item>
         <item>Des dossiers dans les dossiers\nPlacez un dossier dans un autre\u00a0: faites-le glisser dessus et maintenez-le un instant, ou appuyez longuement dessus puis sur \u00ab\u00a0Déplacer dans un dossier\u00a0\u00bb. Il s\u2019ouvre au même endroit, et le retour vous ramène au dossier qui le contient. Cette option s\u2019active sous \u00ab\u00a0Dossiers\u00a0\u00bb.</item>
@@ -1299,7 +1309,7 @@
     <string name="language_summary">La langue du launcher, si vous en voulez une autre que celle du téléphone</string>
     <string name="language_phone">Comme le téléphone</string>
     <string name="look_label">Couleurs et polices</string>
-    <string name="look_description">Clair ou sombre, la couleur principale, les polices et les animations</string>
+    <string name="look_description">Clair ou sombre, la couleur principale et les polices</string>
     <string name="icons_description">Packs d\u2019icônes, formes et icônes à thème</string>
     <string name="glass_description">Une seule apparence pour le dock, les dossiers, les widgets et plus encore</string>
     <string name="menus_label">Menus contextuels</string>
@@ -1334,7 +1344,7 @@
     <string name="folder_background">Arrière-plan</string>
     <string name="folders_in_folders">Des dossiers dans les dossiers</string>
     <string name="folders_in_folders_allow">Autoriser les dossiers dans les dossiers</string>
-    <string name="folders_in_folders_description">Faites glisser un dossier sur un autre et maintenez-le un instant, ou appuyez longuement sur un dossier, puis sur \u00ab\u00a0Déplacer dans un dossier\u00a0\u00bb. Si vous désactivez cette option, ceux que vous avez restent.</string>
+    <string name="folders_in_folders_description">Faites glisser un dossier sur un autre et maintenez-le un instant, ou appuyez longuement sur un dossier, puis sur \u00ab\u00a0Déplacer dans un dossier\u00a0\u00bb. Dans un dossier ouvert, faites glisser une appli sur une autre. Si vous désactivez cette option, ceux que vous avez restent.</string>
     <string name="move_into_folder">Déplacer dans un dossier</string>
     <string name="dock_margins">Espace autour de l\u2019arrière-plan</string>
     <string name="dock_margins_description">Distance entre l\u2019arrière-plan et les bords de l\u2019écran ainsi que les icônes</string>
@@ -1415,7 +1425,7 @@
     <string name="theme_description">Rend le lanceur clair, sombre ou identique à votre téléphone</string>
     <string name="accent_color_description">Colore les boutons, les menus et les icônes à thème</string>
     <string name="font_main_description">Les lettres dans tout le lanceur</string>
-    <string name="animation_speed_description">Vitesse d\u2019ouverture et de fermeture des applis et des dossiers</string>
+    <string name="animation_speed_description">Vitesse de déplacement du tiroir d\u2019applis, des dossiers, des pages et des menus</string>
     <string name="app_closing_animation_description">Ce que vous voyez quand une appli revient à l\u2019écran d\u2019accueil</string>
     <string name="icon_pack_description">Remplace les icônes de vos applis par celles d\u2019un pack</string>
     <string name="icon_shape_description">Découpe toutes les icônes dans la même forme</string>
@@ -1904,4 +1914,47 @@
     <string name="search_tab_most_used">Plus utilisées</string>
     <string name="search_tabs_label">Onglets au-dessus des applis récentes</string>
     <string name="search_tabs_description">Affiche aussi les applis que vous utilisez le plus, ainsi que les nouvelles et celles mises à jour. La recherche s\u2019ouvre toujours sur les applis récentes.</string>
+    <string name="crash_notifications_tip_store">Appuyez pour autoriser les notifications\u00a0: vous recevrez un rapport si le lanceur plante</string>
+    <string name="folder_widget_add">Ajouter un autre widget</string>
+    <string name="folder_widget_add_description">Ils partagent le même endroit. Balayez sur le côté pour passer de l\u2019un à l\u2019autre.</string>
+    <string name="folder_widget_page_description">Affiché avec le dossier ouvert. Si vous en ajoutez plusieurs, balayez sur le côté pour passer de l\u2019un à l\u2019autre.</string>
+    <string name="folder_widget_rotation_on_open">À chaque ouverture du dossier</string>
+    <string name="folder_widget_size_description">Appuyez longuement sur le widget dans le dossier ouvert, puis faites glisser ses bords</string>
+    <string name="folder_widget_usual_size">Revenir à la taille habituelle</string>
+    <string name="online_summary_store">Météo, taux de change et suggestions Web</string>
+    <string name="open_folder_full_screen">Plein écran</string>
+    <string name="open_folder_in_middle">Ouvrir au milieu de l\u2019écran</string>
+    <string name="open_folder_in_middle_description">Au lieu de l\u2019endroit où se trouve le dossier</string>
+    <string name="side_dock_add_folder">Ajouter un dossier</string>
+    <string name="side_dock_add_folder_description">Un groupe d\u2019applis qui s\u2019ouvre dans le panneau</string>
+    <string name="side_dock_folder_contents">Dans le dossier</string>
+    <string name="side_dock_folder_close">Fermer le dossier</string>
+    <string name="side_dock_own_icon">Choisir une autre icône</string>
+    <string name="font_reset_to_phone">Par défaut du téléphone</string>
+    <string name="theme_after">Après avoir appliqué un thème</string>
+    <string name="theme_effect">Aller à l\u2019écran d\u2019accueil avec un effet</string>
+    <string name="theme_effect_description">Les paramètres se dissolvent et votre nouvel écran d\u2019accueil apparaît derrière</string>
+    <string name="theme_applying">Changement du thème\u2026</string>
+    <string name="animations_description">La vitesse à laquelle tout bouge</string>
+    <string name="animations_apps">Applis</string>
+    <string name="animations_speed">Vitesse</string>
+    <string name="app_opening_animation">Animation d\u2019ouverture des applis</string>
+    <string name="app_opening_animation_description">Ce que vous voyez quand vous ouvrez une appli depuis le lanceur</string>
+    <string name="app_opening_own">Utiliser les animations d\u2019ouverture du lanceur</string>
+    <string name="app_opening_own_description">Depuis Android 14, elles ne fonctionnent que si l\u2019animation propre à Android entre les applis est désactivée</string>
+    <string name="app_opening_own_step_title">Encore une étape</string>
+    <string name="app_opening_own_step">Appuyez sur \u00ab\u00a0Échelle d\u2019animation des transitions\u00a0\u00bb dans \u00ab\u00a0Options pour les développeurs\u00a0\u00bb et choisissez \u00ab\u00a0Animation désactivée\u00a0\u00bb. Laissez les deux autres échelles telles quelles. Tout votre téléphone passe alors d\u2019une appli à l\u2019autre sans animation.</string>
+    <string name="app_opening_own_open">Ouvrir \u00ab\u00a0Options pour les développeurs\u00a0\u00bb</string>
+    <string name="app_opening_own_hidden_title">Activez d\u2019abord \u00ab\u00a0Options pour les développeurs\u00a0\u00bb</string>
+    <string name="app_opening_own_hidden">Ouvrez \u00ab\u00a0À propos du téléphone\u00a0\u00bb et appuyez sept fois sur le numéro de build. Sur certains téléphones, il se trouve un niveau plus loin, sous \u00ab\u00a0Informations sur le logiciel\u00a0\u00bb ou \u00ab\u00a0Version\u00a0\u00bb. Sur les téléphones Xiaomi, appuyez plutôt sur la version du système. Revenez ensuite ici.</string>
+    <string name="app_opening_own_about">Ouvrir \u00ab\u00a0À propos du téléphone\u00a0\u00bb</string>
+    <string name="app_opening_own_animator">\u00ab\u00a0Échelle de durée d\u2019animation\u00a0\u00bb est désactivé, le lanceur ne peut donc pas afficher d\u2019animations. Réglez ce paramètre sur 1x dans \u00ab\u00a0Options pour les développeurs\u00a0\u00bb.</string>
+    <string name="app_opening_own_back_title">L\u2019animation propre à Android est toujours désactivée</string>
+    <string name="app_opening_own_back">Pour la retrouver, réglez \u00ab\u00a0Échelle d\u2019animation des transitions\u00a0\u00bb sur 1x dans \u00ab\u00a0Options pour les développeurs\u00a0\u00bb.</string>
+    <string name="app_opening_icon">Depuis l\u2019icône</string>
+    <string name="app_opening_zoom">Zoom avant</string>
+    <string name="app_opening_slide_up">Glisser vers le haut</string>
+    <string name="app_opening_slide_in">Entrer par le côté</string>
+    <string name="app_opening_fade">Fondu</string>
+    <string name="app_opening_none">Aucune</string>
 </resources>

@@ -47,14 +47,23 @@ class HomeTexts(private val launcher: Launcher) :
 
     /** The glass may have changed in the settings, and that can need another color. */
     override fun onStart(owner: LifecycleOwner) {
-        if (HomeTone.hasDarkText(launcher) != hasDarkText) (launcher as? HomeActivity)?.recreate() else bars.update()
+        if (!restartIfNeeded()) bars.update()
+    }
+
+    private fun restartIfNeeded(): Boolean {
+        if (HomeTone.hasDarkText(launcher) == hasDarkText) return false
+        (launcher as? HomeActivity)?.recreate()
+        return true
     }
 
     override fun onDestroy(owner: LifecycleOwner) {
         WallpaperLook.get(launcher).removeListener(this)
     }
 
-    override fun onWallpaperChanged() = update()
+    /** Android can tell about a new wallpaper after the home screen has started with it. */
+    override fun onWallpaperChanged() {
+        if (!restartIfNeeded()) update()
+    }
 
     /** Something may have another place now. This comes before it's drawn there. */
     override fun onGlobalLayout() = update()

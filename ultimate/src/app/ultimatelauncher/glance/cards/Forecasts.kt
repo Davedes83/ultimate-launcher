@@ -31,6 +31,8 @@ import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.flatMapLatest
+import kotlinx.coroutines.flow.flowOf
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.shareIn
 import kotlinx.coroutines.flow.transformLatest
@@ -85,10 +87,13 @@ class WeatherNews(private val context: Context, private val settings: UltimateSe
     }
 }
 
-/** Tells when rain or snow starts or ends. */
+/** Tells when rain or snow starts or ends. Not together with the weather of Google, which may say something else. */
 class RainCards(private val context: Context, private val settings: UltimateSettings, private val forecasts: Forecasts) : GlanceSource(settings.glanceRain, R.string.glance_rain, R.string.glance_rain_description) {
 
-    override fun getNews(): Flow<GlanceNews> = forecasts.flow.map { GlanceNews(it?.let(::find)) }
+    @OptIn(ExperimentalCoroutinesApi::class)
+    override fun getNews(): Flow<GlanceNews> = combine(settings.smartspaceAagWidget.flow, settings.smartspaceWeather.flow) { google, own ->
+        GoogleCards.isWeatherShown(context, google, own)
+    }.flatMapLatest { isFromGoogle -> if (isFromGoogle) flowOf(GlanceNews.NONE) else forecasts.flow.map { GlanceNews(it?.let(::find)) } }
 
     private fun find(forecast: Forecast): GlanceCard? {
         val zone = runCatching { ZoneId.of(forecast.place.zone) }.getOrDefault(ZoneId.systemDefault())

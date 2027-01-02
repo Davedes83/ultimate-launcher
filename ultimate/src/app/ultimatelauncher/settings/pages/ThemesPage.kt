@@ -104,6 +104,9 @@ internal fun themesPage(s: UltimateSettings) = page(R.string.themes_label) {
         custom(R.string.themes_colors_from, R.string.themes_colors_footer) { ColorsEverywhere(s) }
         choice(s.launcherTheme, R.string.theme_label, ThemeChoice.options, R.string.theme_description)
     }
+    group(R.string.theme_after) {
+        switch(s.themeEffect, R.string.theme_effect, R.string.theme_effect_description, obstacle = needs(R.string.ease_motion, Route.Ease) { !s.lessMotion.asState().value })
+    }
     sameLook(s)
 }
 

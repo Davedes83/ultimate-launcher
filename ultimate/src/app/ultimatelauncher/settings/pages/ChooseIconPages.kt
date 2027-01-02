@@ -49,6 +49,7 @@ import app.ultimatelauncher.icons.OwnPictures
 import app.ultimatelauncher.icons.PackIcon
 import app.ultimatelauncher.settings.LocalNavigation
 import app.ultimatelauncher.settings.Route
+import app.ultimatelauncher.settings.UltimateSettings
 import app.ultimatelauncher.settings.ui.ActionRow
 import app.ultimatelauncher.settings.ui.CardGroup
 import app.ultimatelauncher.settings.ui.GroupTitle
@@ -59,6 +60,7 @@ import app.ultimatelauncher.settings.ui.SearchField
 import app.ultimatelauncher.settings.ui.SettingRow
 import app.ultimatelauncher.settings.ui.text
 import app.ultimatelauncher.settings.ui.words
+import app.ultimatelauncher.sidedock.SideDockIcons
 import com.android.launcher3.R
 import com.android.launcher3.pm.UserCache
 import com.android.launcher3.util.ComponentKey
@@ -67,18 +69,50 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
-/** Another icon for one app. */
+/** What gets another icon. The text of it is used in routes. */
+sealed interface IconTarget {
+    fun getLabel(context: Context): String
+    fun getApp(context: Context): ComponentKey?
+    fun hasOwnIcon(context: Context): Boolean
+    suspend fun setIcon(context: Context, icon: PackIcon?)
+
+    /** Everywhere. */
+    class App(private val app: ComponentKey) : IconTarget {
+        override fun getLabel(context: Context) = findLabel(context, app)
+        override fun getApp(context: Context) = app
+        override fun hasOwnIcon(context: Context) = CustomIcons.INSTANCE.get(context)[app] != null
+        override suspend fun setIcon(context: Context, icon: PackIcon?) = CustomIcons.INSTANCE.get(context).set(app, icon)
+        override fun toString() = app.toString()
+    }
+
+    /** Something in the dynamic panel, by [SideDockIcons.getKey]. */
+    class PanelEntry(private val key: String) : IconTarget {
+        override fun getLabel(context: Context) = SideDockIcons.find(context, key)?.getName(context) ?: context.getString(R.string.side_dock_label)
+        override fun getApp(context: Context) = SideDockIcons.find(context, key)?.let(SideDockIcons::getApp)
+        override fun hasOwnIcon(context: Context) = key in UltimateSettings.get(context).sideDockIcons.value
+        override suspend fun setIcon(context: Context, icon: PackIcon?) = withContext(Dispatchers.IO) { SideDockIcons.set(context, key, icon) }
+        override fun toString() = PANEL + key
+    }
+
+    companion object {
+        private const val PANEL = "panel:"
+
+        fun parse(text: String): IconTarget? = if (text.startsWith(PANEL)) PanelEntry(text.removePrefix(PANEL)) else ComponentKey.fromString(text)?.let(::App)
+    }
+}
+
+/** Another icon for one app, or for something in the dynamic panel. */
 @Composable
-fun ChooseIconPage(app: ComponentKey) {
+fun ChooseIconPage(target: IconTarget) {
     val context = LocalContext.current
     val navigation = LocalNavigation.current
     val scope = rememberCoroutineScope()
-    val label = remember(app) { findLabel(context, app) }
+    val label = remember(target) { target.getLabel(context) }
     val packs = rememberIconPacks { findInstalled() }
     val suggestions by produceState<List<PackIcon>>(emptyList(), packs) {
-        value = withContext(Dispatchers.IO) { packs.orEmpty().flatMap { suggest(context, it.packageName, app, label) }.sortedByDescending { it.isMadeForApp }.map { it.icon } }
+        value = withContext(Dispatchers.IO) { packs.orEmpty().flatMap { suggest(context, it.packageName, target.getApp(context), label) }.sortedByDescending { it.isMadeForApp }.map { it.icon } }
     }
-    val choose = rememberChoice(app)
+    val choose = rememberChoice(target)
     val picker = rememberLauncherForActivityResult(PickVisualMedia()) { picture ->
         if (picture == null) return@rememberLauncherForActivityResult
         scope.launch {
@@ -88,7 +122,7 @@ fun ChooseIconPage(app: ComponentKey) {
     }
 
     PageFrame(label) {
-        if (CustomIcons.INSTANCE.get(context)[app] != null) {
+        if (target.hasOwnIcon(context)) {
             CardGroup { ActionRow(text(R.string.icon_picker_reset_to_default), onClick = { choose(null) }) }
         }
         if (suggestions.isNotEmpty()) {
@@ -111,9 +145,9 @@ fun ChooseIconPage(app: ComponentKey) {
                 summary = text(R.string.own_icon_description),
                 onClick = { picker.launch(PickVisualMediaRequest(PickVisualMedia.ImageOnly)) },
             )
-            SettingRow(text(R.string.icons_of_other_apps), onClick = { navigation.navigate(Route.PackIcons(app.toString())) })
+            SettingRow(text(R.string.icons_of_other_apps), onClick = { navigation.navigate(Route.PackIcons(target.toString())) })
             packs.orEmpty().forEach { pack ->
-                SettingRow(pack.label, end = { PackPicture(pack) }, onClick = { navigation.navigate(Route.PackIcons(app.toString(), pack.packageName)) })
+                SettingRow(pack.label, end = { PackPicture(pack) }, onClick = { navigation.navigate(Route.PackIcons(target.toString(), pack.packageName)) })
             }
         }
     }
@@ -124,12 +158,12 @@ private const val SUGGESTION_COLUMNS = 5
 
 /** Saves the icon, or removes it, and goes back to the app. */
 @Composable
-private fun rememberChoice(app: ComponentKey): (PackIcon?) -> Unit {
+private fun rememberChoice(target: IconTarget): (PackIcon?) -> Unit {
     val activity = LocalContext.current as Activity
     val scope = rememberCoroutineScope()
     return { icon ->
         scope.launch {
-            CustomIcons.INSTANCE.get(activity).set(app, icon)
+            target.setIcon(activity, icon)
             activity.setResult(Activity.RESULT_OK)
             activity.finish()
         }
@@ -148,9 +182,9 @@ private fun findLabel(context: Context, app: ComponentKey): String {
 private class Suggestion(val icon: PackIcon, val isMadeForApp: Boolean)
 
 /** The icon that a pack has for this app, and others with the name of the app. */
-private fun suggest(context: Context, packageName: String, app: ComponentKey, label: String): List<Suggestion> {
+private fun suggest(context: Context, packageName: String, app: ComponentKey?, label: String): List<Suggestion> {
     val pack = IconPacks.INSTANCE.get(context)[packageName] ?: return emptyList()
-    val made = pack.findIcon(app.componentName)
+    val made = app?.let { pack.findIcon(it.componentName) }
     val name = words(label).joinToString("")
     val similar = if (name.length < 3) emptyList() else pack.getSections().flatMap { it.icons }.filter { words(it.name).joinToString("").contains(name) }
     return listOfNotNull(made?.let { Suggestion(it, isMadeForApp = true) }) +
@@ -159,9 +193,9 @@ private fun suggest(context: Context, packageName: String, app: ComponentKey, la
 
 /** All icons in a pack, or the ones of all apps if [packageName] is empty. */
 @Composable
-fun PackIconsPage(app: ComponentKey, packageName: String) {
+fun PackIconsPage(target: IconTarget, packageName: String) {
     val context = LocalContext.current
-    val choose = rememberChoice(app)
+    val choose = rememberChoice(target)
     val pack = remember { IconPacks.INSTANCE.get(context)[packageName] }
     val sections by produceState<List<IconPack.Section>?>(null) {
         value = withContext(Dispatchers.IO) { pack?.getSections() ?: listOf(IconPack.Section(null, getAppIcons(context))) }

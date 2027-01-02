@@ -33,6 +33,9 @@ sealed interface Route {
     data object Look : Route
 
     @Serializable
+    data object Animations : Route
+
+    @Serializable
     data object Icons : Route
 
     @Serializable
@@ -103,6 +106,13 @@ sealed interface Route {
 
     @Serializable
     data object DynamicPanelApps : Route
+
+    /** One of the folders in the dynamic panel, or a new one. */
+    @Serializable
+    data class PanelFolder(val id: Int) : Route
+
+    @Serializable
+    data class PanelFolderApps(val id: Int) : Route
 
     @Serializable
     data object Drawer : Route
@@ -243,7 +253,7 @@ sealed interface Route {
     @Serializable
     data class PickWidget(val first: String? = null, val isFolder: Boolean = false) : Route
 
-    /** The [app] is a [com.android.launcher3.util.ComponentKey]. */
+    /** The [app] is an [app.ultimatelauncher.settings.pages.IconTarget]. */
     @Serializable
     data class ChooseIcon(val app: String) : Route
 
@@ -259,6 +269,7 @@ sealed interface Route {
             "guide" to Guide,
             "themes" to Themes,
             "look" to Look,
+            "animations" to Animations,
             "icons" to Icons,
             "icon-pack" to IconPack,
             "themed-icons" to ThemedIcons,

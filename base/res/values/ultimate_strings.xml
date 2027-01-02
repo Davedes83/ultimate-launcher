@@ -52,6 +52,7 @@
     <!-- Settings home -->
     <string name="usage_access_label">Usage access</string>
     <string name="crash_notifications_tip">Tap to allow notifications, so you hear about new versions, and get a report if the launcher crashes</string>
+    <string name="crash_notifications_tip_store">Tap to allow notifications, so you get a report if the launcher crashes</string>
 
     <!-- Usage access steps -->
     <string name="usage_access_reason">Usage access lets search show every app you used recently, and lets the app drawer sort by most used. This information stays on your phone.</string>
@@ -107,6 +108,12 @@
     <!-- Widgets in folders -->
     <string name="folder_widget_label">Widget</string>
     <string name="folder_widget_description">Choose a widget to show with the open folder</string>
+    <string name="folder_widget_add">Add another widget</string>
+    <string name="folder_widget_add_description">They share the same place. Swipe sideways to change between them.</string>
+    <string name="folder_widget_page_description">Shown with the open folder. If you add more than one, swipe sideways to change between them.</string>
+    <string name="folder_widget_rotation_on_open">Each time you open the folder</string>
+    <string name="folder_widget_size_description">Hold the widget in the open folder, then drag its edges</string>
+    <string name="folder_widget_usual_size">Back to the usual size</string>
     <string name="folder_widget_remove">Don\u2019t show a widget</string>
 
     <!-- The menu of a widget -->
@@ -418,6 +425,7 @@
     <!-- Internet -->
     <string name="online_label">Internet</string>
     <string name="online_summary">Weather, exchange rates, web suggestions and new versions</string>
+    <string name="online_summary_store">Weather, exchange rates and web suggestions</string>
     <string name="online_switch">Use the internet</string>
     <string name="online_description">The launcher only goes online for what you see here. When this is off, it never goes online.</string>
     <string name="online_needed">Internet access is turned off in the launcher\u2019s settings</string>
@@ -561,6 +569,9 @@
     <string name="open_folder_grid">Grid</string>
     <string name="open_folder_circle">Circle</string>
     <string name="open_folder_arc">Arc for the thumb</string>
+    <string name="open_folder_full_screen">Full screen</string>
+    <string name="open_folder_in_middle">Open in the middle of the screen</string>
+    <string name="open_folder_in_middle_description">Instead of right where the folder is</string>
     <string name="open_folder_edit">Edit folder</string>
 
     <!-- Video wallpaper -->
@@ -658,10 +669,15 @@
     <string name="side_dock_edit">Choose what is in the dynamic panel</string>
     <string name="side_dock_removed">%1$s is no longer in the dynamic panel</string>
     <string name="side_dock_contents">In the panel</string>
-    <string name="side_dock_contents_description">In the open panel, hold an icon to move it, or drag it out to remove it.</string>
+    <string name="side_dock_contents_description">Tap something in the list to choose another icon for it. In the open panel, hold an icon to move it, or drag it out to remove it.</string>
     <string name="side_dock_choose_apps">Choose apps</string>
     <string name="side_dock_add_action">Add something else</string>
     <string name="side_dock_add_action_description">For example a website, a new chat in an app, a widget or the flashlight</string>
+    <string name="side_dock_add_folder">Add a folder</string>
+    <string name="side_dock_add_folder_description">A group of apps that opens in the panel</string>
+    <string name="side_dock_folder_contents">In the folder</string>
+    <string name="side_dock_folder_close">Close the folder</string>
+    <string name="side_dock_own_icon">Choose another icon</string>
     <string name="side_dock_place">Place</string>
     <string name="side_dock_edge">Side of the screen</string>
     <string name="side_dock_left">Left</string>
@@ -831,6 +847,16 @@
     <string name="whats_new_earlier">Show earlier changes</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>Folders over the whole screen\nOpen your folders as a full screen of apps right on the wallpaper. You find it under \u201cFolders\u201d, \u201cOpen folders as\u201d. Folders can also open in the middle of the screen instead of right where they are.</item>
+        <item>Widgets in every kind of folder\nThe widget of a folder now also shows in the circle, the arc and the full screen. Hold it and drag its edges to change its size. Add another one and they share the same place: swipe sideways to change between them.</item>
+        <item>Folders inside folders by dragging\nIn an open folder, drag an app onto another one to put both into a new folder.</item>
+        <item>Folders in the dynamic panel\nPut a group of apps into one place in the panel. Everything in the panel can now have an icon of its own too.</item>
+        <item>Choose how apps open\nOut of the icon, zoom in, slide up, slide in from the side or fade in. Since Android 14, this needs one more step in the settings of your phone, and the launcher shows you how. You find it on the new page \u201cAnimations\u201d, together with the speed.</item>
+        <item>Themes dissolve\nWhen you apply a theme, the settings dissolve and your new home screen is behind them. You can turn it off under \u201cThemes\u201d.</item>
+        <item>Theme from my wallpaper always uses the newest one\nAfter you change a theme or the wallpaper, the ideas and the preview go with the new picture.</item>
+        <item>The weather as Google says it\nWith the weather from Google, At a Glance now only shows what Google says, so it no longer tells you about rain while the sun is shining.</item>
+        <item>Fonts are easier to compare\nThe preview stays at the top while you scroll, and \u201cPhone default\u201d brings back the font of your phone.</item>
+        <item>Quicker and more stable\nNew shapes for icons and folders show sooner. The launcher no longer crashes when many new apps don\u2019t fit on a new page. A tap next to the name of a round folder closes it.</item>
         <item>The launcher speaks fourteen more languages\nGerman, Italian, French, Portuguese, Dutch, Spanish, Russian, Norwegian, Chinese, Japanese, Korean, Indonesian, Hindi and Bengali. It uses the language of your phone. From Android 13, you can choose another one for the launcher alone in the settings, under \u201cLanguage\u201d. If a text sounds odd, please report it on GitHub.</item>
         <item>Type commands in your language\nThe search understands \u201ctimer 10\u201d, \u201calarm 7:30\u201d or \u201ccall mum\u201d in all of these languages, together with times such as \u201c7h30\u201d or \u201c8 in the evening\u201d. The commands in English still work everywhere.</item>
         <item>Folders inside folders\nPut a folder into another one: drag it there and hold it for a moment, or hold it and tap \u201cMove into a folder\u201d. It opens in the same place, and back brings you to the folder around it. You turn it on under \u201cFolders\u201d.</item>
@@ -1167,6 +1193,7 @@
     <string name="font_invalid">This file isn\'t a font</string>
     <string name="fonts_phone">On your phone</string>
     <string name="font_of_phone">Font of your phone</string>
+    <string name="font_reset_to_phone">Phone default</string>
     <string name="font_condensed">Condensed</string>
     <string name="font_serif">Serif</string>
     <string name="font_monospace">Monospace</string>
@@ -1233,8 +1260,12 @@
     <string name="theme_save">Save</string>
     <string name="theme_share">Share</string>
     <string name="theme_undo">Go back</string>
+    <string name="theme_after">After you apply a theme</string>
+    <string name="theme_effect">Go to the home screen with an effect</string>
+    <string name="theme_effect_description">The settings dissolve, and your new home screen is behind them</string>
     <string name="theme_undone">Your look from before is back</string>
     <string name="theme_apply">Use this theme</string>
+    <string name="theme_applying">Changing the theme\u2026</string>
     <string name="theme_applied">Done. \u201cGo back\u201d brings back your look from before.</string>
     <string name="theme_name">Name of the theme</string>
     <string name="theme_default_name">My theme %1$d</string>
@@ -1310,7 +1341,7 @@
     <string name="language_summary">The language of the launcher, if you want another one than on your phone</string>
     <string name="language_phone">Same as the phone</string>
     <string name="look_label">Colors and fonts</string>
-    <string name="look_description">Light or dark, the main color, fonts and animations</string>
+    <string name="look_description">Light or dark, the main color and fonts</string>
     <string name="icons_description">Icon packs, shapes and themed icons</string>
     <string name="glass_description">One look for the dock, folders, widgets and more</string>
     <string name="menus_label">Pop-up menus</string>
@@ -1350,7 +1381,7 @@
     <string name="folder_order_drawer_description">You can still change your own order below. It\u2019s used with \u201cMy order\u201d.</string>
     <string name="folders_in_folders">Folders inside folders</string>
     <string name="folders_in_folders_allow">Allow folders inside folders</string>
-    <string name="folders_in_folders_description">Drag a folder onto another one and hold it there for a moment, or hold a folder and tap \u201cMove into a folder\u201d. If you turn this off, the ones you have stay.</string>
+    <string name="folders_in_folders_description">Drag a folder onto another one and hold it there for a moment, or hold a folder and tap \u201cMove into a folder\u201d. In an open folder, drag an app onto another one. If you turn this off, the ones you have stay.</string>
     <string name="move_into_folder">Move into a folder</string>
     <string name="dock_margins">Space around the background</string>
     <string name="dock_margins_description">How far the background stays away from the edges of the screen and from the icons</string>
@@ -1433,7 +1464,29 @@
     <string name="theme_description">Makes the launcher light, dark or the same as your phone</string>
     <string name="accent_color_description">Colors buttons, menus and themed icons</string>
     <string name="font_main_description">The letters in the whole launcher</string>
-    <string name="animation_speed_description">How fast apps and folders open and close</string>
+    <string name="animation_speed_description">How fast the app drawer, folders, pages and menus move</string>
+    <string name="animations_description">How fast everything moves</string>
+    <string name="animations_apps">Apps</string>
+    <string name="animations_speed">Speed</string>
+    <string name="app_opening_animation">App opening animation</string>
+    <string name="app_opening_animation_description">What you see when you open an app from the launcher</string>
+    <string name="app_opening_own">Use the launcher\u2019s opening animations</string>
+    <string name="app_opening_own_description">Since Android 14, they only work while Android\u2019s own animation between apps is off</string>
+    <string name="app_opening_own_step_title">One more step</string>
+    <string name="app_opening_own_step">Tap \u201cTransition animation scale\u201d in Developer options and choose \u201cAnimation off\u201d. Leave the other two scales as they are. Your whole phone then switches between apps without an animation.</string>
+    <string name="app_opening_own_open">Open Developer options</string>
+    <string name="app_opening_own_hidden_title">Turn on Developer options first</string>
+    <string name="app_opening_own_hidden">Open \u201cAbout phone\u201d and tap the build number seven times. Some phones have it one step further, under \u201cSoftware information\u201d or \u201cVersion\u201d. On Xiaomi phones, tap the OS version instead. Then come back here.</string>
+    <string name="app_opening_own_about">Open About phone</string>
+    <string name="app_opening_own_animator">\u201cAnimator duration scale\u201d is off, so the launcher can\u2019t show animations. Set it to 1x in Developer options.</string>
+    <string name="app_opening_own_back_title">Android\u2019s own animation is still off</string>
+    <string name="app_opening_own_back">To get it back, set \u201cTransition animation scale\u201d to 1x in Developer options.</string>
+    <string name="app_opening_icon">Out of the icon</string>
+    <string name="app_opening_zoom">Zoom in</string>
+    <string name="app_opening_slide_up">Slide up</string>
+    <string name="app_opening_slide_in">Slide in from the side</string>
+    <string name="app_opening_fade">Fade in</string>
+    <string name="app_opening_none">None</string>
     <string name="app_closing_animation_description">What you see when an app goes back to the home screen</string>
     <string name="icon_pack_description">Replaces the icons of your apps with those of a pack</string>
     <string name="icon_shape_description">Cuts all icons into the same shape</string>

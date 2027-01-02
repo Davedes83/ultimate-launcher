@@ -68,6 +68,16 @@ data class OpenFolder(val id: Int, val name: String, val isInDrawer: Boolean = f
     }
 }
 
+/** A folder that is only in the dynamic panel and opens there. */
+data class PanelFolder(val id: Int, val name: String, val apps: List<OpenApp>) : Action {
+    override val icon get() = R.drawable.ic_folder
+    override fun getLabel(context: Context) = getName(context)
+    override fun getName(context: Context) = name.ifEmpty { context.getString(R.string.unnamed_folder) }
+
+    /** The panel shows what's in it. Nothing else can have one. */
+    override suspend fun run(launcher: HomeActivity, source: View?) = Unit
+}
+
 data class OpenWebsite(val address: String) : Action {
     override val icon get() = R.drawable.ic_website
     override fun getLabel(context: Context) = context.getString(R.string.action_open_app_named, getName(context))

@@ -3,6 +3,7 @@ package app.ultimatelauncher.settings.pages
 import androidx.compose.runtime.getValue
 import app.ultimatelauncher.folder.FolderIconStylePreference
 import app.ultimatelauncher.folder.FolderOrder
+import app.ultimatelauncher.folder.OpenFolderStyle
 import app.ultimatelauncher.folder.OpenFolderStylePreference
 import app.ultimatelauncher.glass.GlassKind
 import app.ultimatelauncher.settings.Route
@@ -25,6 +26,7 @@ internal fun foldersPage(s: UltimateSettings) = page(R.string.folders_label) {
             val style by s.openFolderStyle.asState()
             OpenFolderStylePreference(text(R.string.open_folder_style), style, s.openFolderStyle::set)
         }
+        switch(s.foldersInMiddle, R.string.open_folder_in_middle, R.string.open_folder_in_middle_description, obstacle = needs(R.string.open_folder_style) { s.openFolderStyle.asState().value == OpenFolderStyle.GRID })
     }
     group(R.string.drawer_apps) {
         choice(s.folderOrder, R.string.folder_order, FolderOrder.options, R.string.folder_order_description)

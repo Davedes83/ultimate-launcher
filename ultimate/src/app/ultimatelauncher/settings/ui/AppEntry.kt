@@ -64,7 +64,7 @@ private fun loadApps(context: Context): List<AppEntry> {
             val info = AppInfo(context, activity, activity.user)
             icons.getTitleAndIcon(info, DEFAULT_LOOKUP_FLAG)
             // The symbol of the work profile is only drawn together with the icon
-            val icon = info.bitmap.icon.let { if (activity.user == Process.myUserHandle()) it else info.newIcon(context).toPicture(it.width) }
+            val icon = info.bitmap.icon.let { if (activity.user == Process.myUserHandle()) it else info.newIcon(context, 0).toPicture(it.width) }
             AppEntry(ComponentKey(activity.componentName, activity.user), activity.label.toString(), icon, work.isWork(activity.user))
         }
         .sortedWith(compareBy(collator) { it.label })

@@ -38,9 +38,15 @@ object HomeRestarts {
 
     /** The home screen that has to start again. A newer one already knows about the change. */
     private var waiting: HomeActivity? = null
+
+    /** The one that Android replaces right now. That takes a moment. */
+    private var ending: HomeActivity? = null
     private var last = -SOON
     private var inARow = 0
     private var holds = 0
+
+    /** Whether the home screen that is there now will soon be replaced. */
+    val isWaiting get() = waiting != null || ending != null || holds > 0
 
     fun request(home: HomeActivity) {
         if (waiting == null) inARow = if (SystemClock.uptimeMillis() - last < SOON) inARow + 1 else 0
@@ -58,6 +64,7 @@ object HomeRestarts {
 
     fun onDestroy(home: HomeActivity) {
         if (waiting === home) waiting = null
+        if (ending === home) ending = null
     }
 
     /** Runs a [change] that would need several starts, and does it once afterwards. */
@@ -87,6 +94,7 @@ object HomeRestarts {
         if (home.isDestroyed || home.isFinishing) return
         last = SystemClock.uptimeMillis()
         Trouble.note("home screen starts again, $inARow in a row")
+        ending = home
         home.recreateNow()
     }
 }

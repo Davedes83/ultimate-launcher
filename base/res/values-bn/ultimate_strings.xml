@@ -644,7 +644,7 @@
     <string name="side_dock_edit">ডায়নামিক প্যানেলে কী থাকবে বেছে নিন</string>
     <string name="side_dock_removed">%1$s আর ডায়নামিক প্যানেলে নেই</string>
     <string name="side_dock_contents">প্যানেলে যা আছে</string>
-    <string name="side_dock_contents_description">খোলা প্যানেলে কোনও আইকন সরাতে সেটি ধরে রাখুন, আর বাদ দিতে টেনে বাইরে আনুন।</string>
+    <string name="side_dock_contents_description">তালিকার কোনও কিছুর জন্য অন্য আইকন বেছে নিতে সেটিতে ট্যাপ করুন। খোলা প্যানেলে কোনও আইকন সরাতে সেটি ধরে রাখুন, আর বাদ দিতে টেনে বাইরে আনুন।</string>
     <string name="side_dock_choose_apps">অ্যাপ বেছে নিন</string>
     <string name="side_dock_add_action">অন্য কিছু যোগ করুন</string>
     <string name="side_dock_add_action_description">যেমন ওয়েবসাইট, কোনও অ্যাপে নতুন চ্যাট, উইজেট বা ফ্ল্যাশলাইট</string>
@@ -814,6 +814,16 @@
     <string name="whats_new_earlier">আগের পরিবর্তনগুলো দেখান</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>পুরো স্ক্রিন জুড়ে ফোল্ডার\nফোল্ডার সরাসরি ওয়ালপেপারের উপর অ্যাপে ভরা পুরো স্ক্রিন হিসেবে খুলুন। এটি \u201cফোল্ডার\u201d-এর \u201cফোল্ডার যেভাবে খুলবে\u201d-তে পাবেন। ফোল্ডার নিজের জায়গার বদলে স্ক্রিনের মাঝখানেও খুলতে পারে।</item>
+        <item>সব ধরনের ফোল্ডারে উইজেট\nফোল্ডারের উইজেট এখন গোল, ধনুকের মতো ও পুরো স্ক্রিনেও দেখা যায়। সাইজ বদলাতে এটি ধরে রেখে ধার টানুন। আরেকটি যোগ করলে দুটিই একই জায়গায় থাকে: একটি থেকে আরেকটিতে যেতে ডানে বা বাঁয়ে সোয়াইপ করুন।</item>
+        <item>টেনে এনে ফোল্ডারের ভিতরে ফোল্ডার\nখোলা ফোল্ডারে একটি অ্যাপ টেনে আরেকটির উপর আনলে দুটিই একটি নতুন ফোল্ডারে চলে যায়।</item>
+        <item>ডায়নামিক প্যানেলে ফোল্ডার\nপ্যানেলের এক জায়গায় কয়েকটি অ্যাপের গ্রুপ রাখুন। প্যানেলের সবকিছুর এখন নিজস্ব আইকনও থাকতে পারে।</item>
+        <item>অ্যাপ কীভাবে খুলবে বেছে নিন\nআইকন থেকে, জুম ইন, উপরে স্লাইড, পাশ থেকে স্লাইড বা ধীরে ধীরে ফুটে ওঠা। Android 14 থেকে এর জন্য ফোনের সেটিংসে আরও একটি ধাপ লাগে, আর লঞ্চার তা দেখিয়ে দেয়। এটি নতুন পৃষ্ঠা \u201cঅ্যানিমেশন\u201d-এ গতির সঙ্গেই পাবেন।</item>
+        <item>থিম মিলিয়ে গিয়ে বদলায়\nথিম প্রয়োগ করলে সেটিংস ধীরে ধীরে মিলিয়ে যায়, আর তার পিছনে থাকে আপনার নতুন হোম স্ক্রিন। এটি \u201cথিম\u201d-এ গিয়ে বন্ধ করতে পারেন।</item>
+        <item>\u201cআমার ওয়ালপেপার থেকে থিম\u201d সব সময় সবচেয়ে নতুনটি ব্যবহার করে\nথিম বা ওয়ালপেপার বদলানোর পরে আইডিয়া ও প্রিভিউ নতুন ছবির সঙ্গে মেলে।</item>
+        <item>Google যেমন বলে তেমনই আবহাওয়া\nGoogle থেকে আবহাওয়া নিলে \u201cএক নজরে\u201d এখন শুধু Google যা বলে তা-ই দেখায়, তাই রোদ থাকলে আর বৃষ্টির কথা বলে না।</item>
+        <item>ফন্ট তুলনা করা আরও সহজ\nস্ক্রল করার সময় প্রিভিউ উপরেই থাকে, আর \u201cফোনের ডিফল্ট\u201d আপনার ফোনের ফন্ট ফিরিয়ে আনে।</item>
+        <item>আরও দ্রুত ও স্থিতিশীল\nআইকন ও ফোল্ডারের নতুন আকৃতি আরও তাড়াতাড়ি দেখা যায়। অনেক নতুন অ্যাপ নতুন পৃষ্ঠায় না আঁটলে লঞ্চার আর ক্র্যাশ করে না। গোল ফোল্ডারের নামের পাশে ট্যাপ করলে সেটি বন্ধ হয়।</item>
         <item>লঞ্চার এখন আরও চোদ্দটি ভাষায়\nজার্মান, ইতালীয়, ফরাসি, পর্তুগিজ, ডাচ, স্প্যানিশ, রুশ, নরওয়েজীয়, চিনা, জাপানি, কোরীয়, ইন্দোনেশীয়, হিন্দি ও বাংলা। লঞ্চার আপনার ফোনের ভাষা ব্যবহার করে। Android 13 থেকে সেটিংসে \u201cভাষা\u201d থেকে শুধু লঞ্চারের জন্য অন্য ভাষা বেছে নেওয়া যায়। কোনও লেখা অদ্ভুত শোনালে GitHub-এ জানান।</item>
         <item>নিজের ভাষায় কমান্ড টাইপ করুন\nসার্চ \u201cটাইমার 10\u201d, \u201cঅ্যালার্ম 7:30\u201d বা \u201cমাকে কল করুন\u201d বোঝে, আর \u201cরাত 9টা\u201d-র মতো সময়ও বোঝে। \u201cma ke call koro\u201d লিখলেও কাজ হয়। ইংরেজি কমান্ড আগের মতোই কাজ করে।</item>
         <item>ফোল্ডারের ভিতরে ফোল্ডার\nএকটি ফোল্ডার আরেকটির মধ্যে রাখুন: টেনে সেখানে নিয়ে একটু ধরে থাকুন, অথবা ধরে রেখে \u201cফোল্ডারে রাখুন\u201d ট্যাপ করুন। এটি একই জায়গায় খোলে, আর ফিরে গেলে বাইরের ফোল্ডারটি আসে। \u201cফোল্ডার\u201d-এ গিয়ে এটি চালু করতে পারেন।</item>
@@ -1287,7 +1297,7 @@
     <string name="language_summary">লঞ্চারের ভাষা, যদি ফোনের থেকে আলাদা ভাষা চান</string>
     <string name="language_phone">ফোনের মতো</string>
     <string name="look_label">রং ও ফন্ট</string>
-    <string name="look_description">লাইট বা ডার্ক, প্রধান রং, ফন্ট ও অ্যানিমেশন</string>
+    <string name="look_description">লাইট বা ডার্ক, প্রধান রং ও ফন্ট</string>
     <string name="icons_description">আইকন প্যাক, আকার ও থিমযুক্ত আইকন</string>
     <string name="glass_description">ডক, ফোল্ডার, উইজেট ও আরও অনেক কিছুর একই লুক</string>
     <string name="menus_label">পপ-আপ মেনু</string>
@@ -1322,7 +1332,7 @@
     <string name="folder_background">ব্যাকগ্রাউন্ড</string>
     <string name="folders_in_folders">ফোল্ডারের ভিতরে ফোল্ডার</string>
     <string name="folders_in_folders_allow">ফোল্ডারের ভিতরে ফোল্ডার রাখতে দিন</string>
-    <string name="folders_in_folders_description">একটি ফোল্ডার টেনে আরেকটির উপর নিয়ে একটু ধরে থাকুন, অথবা ফোল্ডার ধরে রেখে \u201cফোল্ডারে রাখুন\u201d ট্যাপ করুন। এটি বন্ধ করলে যেগুলো আগে থেকে আছে সেগুলো থেকে যায়।</string>
+    <string name="folders_in_folders_description">একটি ফোল্ডার টেনে আরেকটির উপর নিয়ে একটু ধরে থাকুন, অথবা ফোল্ডার ধরে রেখে \u201cফোল্ডারে রাখুন\u201d ট্যাপ করুন। খোলা ফোল্ডারে একটি অ্যাপ টেনে আরেকটির উপর আনুন। এটি বন্ধ করলে যেগুলো আগে থেকে আছে সেগুলো থেকে যায়।</string>
     <string name="move_into_folder">ফোল্ডারে রাখুন</string>
     <string name="dock_margins">ব্যাকগ্রাউন্ডের চারপাশের জায়গা</string>
     <string name="dock_margins_description">ব্যাকগ্রাউন্ড স্ক্রিনের ধার আর আইকন থেকে কতটা দূরে থাকবে</string>
@@ -1403,7 +1413,7 @@
     <string name="theme_description">লঞ্চারকে লাইট, ডার্ক বা আপনার ফোনের মতো করে</string>
     <string name="accent_color_description">বোতাম, মেনু ও থিমযুক্ত আইকন রং করে</string>
     <string name="font_main_description">পুরো লঞ্চারের অক্ষর</string>
-    <string name="animation_speed_description">অ্যাপ ও ফোল্ডার কত দ্রুত খোলে ও বন্ধ হয়</string>
+    <string name="animation_speed_description">অ্যাপ ড্রয়ার, ফোল্ডার, পৃষ্ঠা ও মেনু কত দ্রুত নড়াচড়া করে</string>
     <string name="app_closing_animation_description">অ্যাপ হোম স্ক্রিনে ফিরে যাওয়ার সময় যা দেখেন</string>
     <string name="icon_pack_description">আপনার অ্যাপের আইকনের বদলে প্যাকের আইকন বসায়</string>
     <string name="icon_shape_description">সব আইকন একই আকারে কাটে</string>
@@ -1892,4 +1902,47 @@
     <string name="search_tab_most_used">বেশি ব্যবহৃত</string>
     <string name="search_tabs_label">সম্প্রতি ব্যবহার করা অ্যাপের উপরে ট্যাব</string>
     <string name="search_tabs_description">আপনি যেসব অ্যাপ সবচেয়ে বেশি ব্যবহার করেন সেগুলো এবং নতুন ও আপডেট হওয়া অ্যাপও দেখায়। সার্চ সবসময় সম্প্রতি ব্যবহার করা অ্যাপ দিয়ে খোলে।</string>
+    <string name="crash_notifications_tip_store">বিজ্ঞপ্তির অনুমতি দিতে ট্যাপ করুন। তাহলে লঞ্চার ক্র্যাশ করলে রিপোর্ট পাবেন</string>
+    <string name="folder_widget_add">আরেকটি উইজেট যোগ করুন</string>
+    <string name="folder_widget_add_description">এগুলি একই জায়গায় থাকে। একটি থেকে আরেকটিতে যেতে ডানে বা বাঁয়ে সোয়াইপ করুন।</string>
+    <string name="folder_widget_page_description">খোলা ফোল্ডারের সঙ্গে দেখানো হয়। একাধিক যোগ করলে একটি থেকে আরেকটিতে যেতে ডানে বা বাঁয়ে সোয়াইপ করুন।</string>
+    <string name="folder_widget_rotation_on_open">প্রতিবার ফোল্ডার খুললে</string>
+    <string name="folder_widget_size_description">খোলা ফোল্ডারে উইজেটটি ধরে রাখুন, তারপর এর ধার টানুন</string>
+    <string name="folder_widget_usual_size">সাধারণ সাইজে ফিরে যান</string>
+    <string name="online_summary_store">আবহাওয়া, টাকার রেট ও ওয়েব সাজেশন</string>
+    <string name="open_folder_full_screen">পুরো স্ক্রিন</string>
+    <string name="open_folder_in_middle">স্ক্রিনের মাঝখানে খুলুন</string>
+    <string name="open_folder_in_middle_description">ফোল্ডারটি যেখানে আছে ঠিক সেখানে না খুলে</string>
+    <string name="side_dock_add_folder">ফোল্ডার যোগ করুন</string>
+    <string name="side_dock_add_folder_description">কয়েকটি অ্যাপের গ্রুপ, যা প্যানেলে খোলে</string>
+    <string name="side_dock_folder_contents">ফোল্ডারের ভিতরে</string>
+    <string name="side_dock_folder_close">ফোল্ডার বন্ধ করুন</string>
+    <string name="side_dock_own_icon">অন্য আইকন বেছে নিন</string>
+    <string name="font_reset_to_phone">ফোনের ডিফল্ট</string>
+    <string name="theme_after">থিম প্রয়োগ করার পরে</string>
+    <string name="theme_effect">ইফেক্ট সহ হোম স্ক্রিনে যান</string>
+    <string name="theme_effect_description">সেটিংস ধীরে ধীরে মিলিয়ে যায়, আর তার পিছনে থাকে আপনার নতুন হোম স্ক্রিন</string>
+    <string name="theme_applying">থিম বদলানো হচ্ছে\u2026</string>
+    <string name="animations_description">সবকিছু কত দ্রুত নড়াচড়া করে</string>
+    <string name="animations_apps">অ্যাপ</string>
+    <string name="animations_speed">গতি</string>
+    <string name="app_opening_animation">অ্যাপ খোলার অ্যানিমেশন</string>
+    <string name="app_opening_animation_description">লঞ্চার থেকে অ্যাপ খুললে যা দেখেন</string>
+    <string name="app_opening_own">লঞ্চারের নিজের অ্যানিমেশন ব্যবহার করুন</string>
+    <string name="app_opening_own_description">Android 14 থেকে এগুলি শুধু তখনই কাজ করে, যখন অ্যাপ বদলানোর সময় Android-এর নিজের অ্যানিমেশন বন্ধ থাকে</string>
+    <string name="app_opening_own_step_title">আর একটি ধাপ</string>
+    <string name="app_opening_own_step">\u201cডেভেলপার বিকল্প\u201d-এ \u201cট্র্যানজিশন অ্যানিমেশন স্কেল\u201d ট্যাপ করে \u201cঅ্যানিমেশন বন্ধ করুন\u201d বেছে নিন। বাকি দুটি স্কেল যেমন আছে তেমনই রাখুন। এরপর পুরো ফোনে অ্যানিমেশন ছাড়াই অ্যাপ বদলাবে।</string>
+    <string name="app_opening_own_open">\u201cডেভেলপার বিকল্প\u201d খুলুন</string>
+    <string name="app_opening_own_hidden_title">আগে \u201cডেভেলপার বিকল্প\u201d চালু করুন</string>
+    <string name="app_opening_own_hidden">\u201cফোন সম্পর্কে\u201d খুলে বিল্ড নম্বরে সাতবার ট্যাপ করুন। কিছু ফোনে এটি আরও এক ধাপ ভিতরে, \u201cসফ্টওয়্যার তথ্য\u201d বা \u201cভার্সন\u201d-এ থাকে। Xiaomi ফোনে এর বদলে OS ভার্সনে ট্যাপ করুন। তারপর এখানে ফিরে আসুন।</string>
+    <string name="app_opening_own_about">\u201cফোন সম্পর্কে\u201d খুলুন</string>
+    <string name="app_opening_own_animator">\u201cঅ্যানিমেটর সময়কাল স্কেল\u201d বন্ধ আছে, তাই লঞ্চার অ্যানিমেশন দেখাতে পারছে না। \u201cডেভেলপার বিকল্প\u201d-এ এটি 1x করে দিন।</string>
+    <string name="app_opening_own_back_title">Android-এর নিজের অ্যানিমেশন এখনও বন্ধ আছে</string>
+    <string name="app_opening_own_back">এটি ফিরে পেতে \u201cডেভেলপার বিকল্প\u201d-এ \u201cট্র্যানজিশন অ্যানিমেশন স্কেল\u201d 1x করে দিন।</string>
+    <string name="app_opening_icon">আইকন থেকে</string>
+    <string name="app_opening_zoom">জুম ইন</string>
+    <string name="app_opening_slide_up">উপরে স্লাইড</string>
+    <string name="app_opening_slide_in">পাশ থেকে স্লাইড</string>
+    <string name="app_opening_fade">ধীরে ধীরে ফুটে ওঠা</string>
+    <string name="app_opening_none">কোনওটিই নয়</string>
 </resources>

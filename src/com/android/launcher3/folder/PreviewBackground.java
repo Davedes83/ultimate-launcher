@@ -45,6 +45,7 @@ import android.view.animation.Interpolator;
 import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 
+import com.android.launcher3.BubbleTextView;
 import com.android.launcher3.CellLayout;
 import com.android.launcher3.DeviceProfile;
 import com.android.launcher3.Flags;
@@ -227,6 +228,18 @@ public class PreviewBackground extends DelegatedCellDrawing {
         }
 
         invalidate();
+    }
+
+    /** For the folder that an app in an open folder turns into. */
+    void setupForApp(Context context, ActivityContext activity, BubbleTextView app) {
+        setup(context, activity, null, app.getMeasuredWidth(), app.getPaddingTop());
+        mBgColor = InnerFolders.getPlateColor(LauncherColors.folder(context));
+        isClipping = false;
+        Rect icon = new Rect();
+        app.getIconBounds(icon);
+        previewSize = icon.width();
+        basePreviewOffsetX = icon.left;
+        basePreviewOffsetY = icon.top;
     }
 
     void setCard(@Nullable RectF card, float radius) {

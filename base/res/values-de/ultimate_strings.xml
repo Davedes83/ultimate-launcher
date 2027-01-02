@@ -644,7 +644,7 @@
     <string name="side_dock_edit">Auswählen, was im dynamischen Panel ist</string>
     <string name="side_dock_removed">%1$s ist nicht mehr im dynamischen Panel</string>
     <string name="side_dock_contents">Im Panel</string>
-    <string name="side_dock_contents_description">Halte im geöffneten Panel ein Symbol gedrückt, um es zu verschieben, oder ziehe es heraus, um es zu entfernen.</string>
+    <string name="side_dock_contents_description">Tippe in der Liste auf etwas, um ein anderes Symbol dafür auszuwählen. Halte im geöffneten Panel ein Symbol gedrückt, um es zu verschieben, oder ziehe es heraus, um es zu entfernen.</string>
     <string name="side_dock_choose_apps">Apps auswählen</string>
     <string name="side_dock_add_action">Etwas anderes hinzufügen</string>
     <string name="side_dock_add_action_description">Zum Beispiel eine Website, einen neuen Chat in einer App, ein Widget oder die Taschenlampe</string>
@@ -814,6 +814,16 @@
     <string name="whats_new_earlier">Frühere Änderungen anzeigen</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>Ordner über den ganzen Bildschirm\nÖffne deine Ordner als ganzen Bildschirm voller Apps direkt auf dem Hintergrundbild. Du findest das unter \u201eOrdner\u201c, \u201eOrdner öffnen als\u201c. Ordner können sich auch in der Mitte des Bildschirms öffnen statt genau dort, wo sie sind.</item>
+        <item>Widgets in jeder Art von Ordner\nDas Widget eines Ordners ist jetzt auch im Kreis, im Bogen und im Vollbild zu sehen. Halte es gedrückt und ziehe an seinen Rändern, um die Größe zu ändern. Füge ein weiteres hinzu, und beide teilen sich denselben Platz: Wische zur Seite, um zwischen ihnen zu wechseln.</item>
+        <item>Ordner in Ordnern durch Ziehen\nZiehe in einem geöffneten Ordner eine App auf eine andere, um beide in einen neuen Ordner zu legen.</item>
+        <item>Ordner im dynamischen Panel\nLege eine Gruppe von Apps an einen Platz im Panel. Außerdem kann jetzt alles im Panel ein eigenes Symbol haben.</item>
+        <item>Wähle, wie sich Apps öffnen\nAus dem Symbol heraus, heranzoomen, nach oben schieben, von der Seite hereinschieben oder einblenden. Seit Android 14 ist dafür ein weiterer Schritt in den Einstellungen deines Smartphones nötig, und der Launcher zeigt dir, welcher. Du findest das auf der neuen Seite \u201eAnimationen\u201c, zusammen mit der Geschwindigkeit.</item>
+        <item>Designs lösen sich auf\nWenn du ein Design anwendest, lösen sich die Einstellungen auf, und dahinter ist dein neuer Startbildschirm. Du kannst das unter \u201eDesigns\u201c deaktivieren.</item>
+        <item>\u201eDesign aus meinem Hintergrundbild\u201c nimmt immer das neueste\nNachdem du ein Design oder das Hintergrundbild geändert hast, passen die Ideen und die Vorschau zum neuen Bild.</item>
+        <item>Das Wetter, wie Google es sagt\nMit dem Wetter von Google zeigt \u201eAuf einen Blick\u201c jetzt nur noch, was Google sagt. Du liest also nichts mehr von Regen, während die Sonne scheint.</item>
+        <item>Schriftarten leichter vergleichen\nDie Vorschau bleibt beim Scrollen oben, und \u201eStandard des Smartphones\u201c bringt die Schriftart deines Smartphones zurück.</item>
+        <item>Schneller und stabiler\nNeue Formen für Symbole und Ordner sind früher zu sehen. Der Launcher stürzt nicht mehr ab, wenn viele neue Apps nicht auf eine neue Seite passen. Ein Tippen neben den Namen eines runden Ordners schließt ihn.</item>
         <item>Der Launcher spricht vierzehn weitere Sprachen\nDeutsch, Italienisch, Französisch, Portugiesisch, Niederländisch, Spanisch, Russisch, Norwegisch, Chinesisch, Japanisch, Koreanisch, Indonesisch, Hindi und Bengalisch. Er nutzt die Sprache deines Handys. Ab Android 13 kannst du in den Einstellungen unter \u201eSprache\u201c eine andere nur für den Launcher wählen. Klingt ein Text seltsam, melde ihn bitte auf GitHub.</item>
         <item>Tippe Befehle in deiner Sprache\nDie Suche versteht \u201etimer 10\u201c, \u201ewecker 7:30\u201c oder \u201eMama anrufen\u201c und auch Zeiten wie \u201ehalb 8\u201c oder \u201e8 uhr abends\u201c. Die englischen Befehle funktionieren weiterhin.</item>
         <item>Ordner in Ordnern\nLege einen Ordner in einen anderen: Ziehe ihn darauf und halte ihn dort einen Moment, oder halte ihn gedrückt und tippe auf \u201eIn einen Ordner verschieben\u201c. Er öffnet sich an derselben Stelle, und \u201eZurück\u201c bringt dich zum Ordner darum herum. Du aktivierst das unter \u201eOrdner\u201c.</item>
@@ -1287,7 +1297,7 @@
     <string name="language_summary">Die Sprache des Launchers, falls du eine andere möchtest als auf dem Handy</string>
     <string name="language_phone">Wie auf dem Handy</string>
     <string name="look_label">Farben und Schriftarten</string>
-    <string name="look_description">Hell oder dunkel, die Hauptfarbe, Schriftarten und Animationen</string>
+    <string name="look_description">Hell oder dunkel, die Hauptfarbe und Schriftarten</string>
     <string name="icons_description">Symbolpakete, Formen und Symboldesigns</string>
     <string name="glass_description">Ein Look für das Dock, Ordner, Widgets und mehr</string>
     <string name="menus_label">Pop-up-Menüs</string>
@@ -1322,7 +1332,7 @@
     <string name="folder_background">Hintergrund</string>
     <string name="folders_in_folders">Ordner in Ordnern</string>
     <string name="folders_in_folders_allow">Ordner in Ordnern zulassen</string>
-    <string name="folders_in_folders_description">Ziehe einen Ordner auf einen anderen und halte ihn dort einen Moment, oder halte einen Ordner gedrückt und tippe auf \u201eIn einen Ordner verschieben\u201c. Wenn du das deaktivierst, bleiben die vorhandenen erhalten.</string>
+    <string name="folders_in_folders_description">Ziehe einen Ordner auf einen anderen und halte ihn dort einen Moment, oder halte einen Ordner gedrückt und tippe auf \u201eIn einen Ordner verschieben\u201c. Ziehe in einem geöffneten Ordner eine App auf eine andere. Wenn du das deaktivierst, bleiben die vorhandenen erhalten.</string>
     <string name="move_into_folder">In einen Ordner verschieben</string>
     <string name="dock_margins">Abstand um den Hintergrund</string>
     <string name="dock_margins_description">Wie weit der Hintergrund von den Bildschirmrändern und den Symbolen entfernt bleibt</string>
@@ -1403,7 +1413,7 @@
     <string name="theme_description">Macht den Launcher hell, dunkel oder passend zu deinem Smartphone</string>
     <string name="accent_color_description">Färbt Schaltflächen, Menüs und Symboldesigns</string>
     <string name="font_main_description">Die Buchstaben im ganzen Launcher</string>
-    <string name="animation_speed_description">Wie schnell sich Apps und Ordner öffnen und schließen</string>
+    <string name="animation_speed_description">Wie schnell sich App-Übersicht, Ordner, Seiten und Menüs bewegen</string>
     <string name="app_closing_animation_description">Was du siehst, wenn eine App zum Startbildschirm zurückkehrt</string>
     <string name="icon_pack_description">Ersetzt die Symbole deiner Apps durch die eines Pakets</string>
     <string name="icon_shape_description">Schneidet alle Symbole in dieselbe Form</string>
@@ -1892,4 +1902,47 @@
     <string name="search_tab_most_used">Häufig</string>
     <string name="search_tabs_label">Tabs über den zuletzt verwendeten Apps</string>
     <string name="search_tabs_description">Zeigt auch die Apps, die du am häufigsten verwendest, sowie neue und aktualisierte. Die Suche öffnet sich immer mit den zuletzt verwendeten Apps.</string>
+    <string name="crash_notifications_tip_store">Tippe, um Benachrichtigungen zuzulassen. So bekommst du einen Bericht, falls der Launcher abstürzt</string>
+    <string name="folder_widget_add">Weiteres Widget hinzufügen</string>
+    <string name="folder_widget_add_description">Sie teilen sich denselben Platz. Wische zur Seite, um zwischen ihnen zu wechseln.</string>
+    <string name="folder_widget_page_description">Wird mit dem geöffneten Ordner angezeigt. Wenn du mehrere hinzufügst, wische zur Seite, um zwischen ihnen zu wechseln.</string>
+    <string name="folder_widget_rotation_on_open">Jedes Mal, wenn du den Ordner öffnest</string>
+    <string name="folder_widget_size_description">Halte das Widget im geöffneten Ordner gedrückt und ziehe dann an seinen Rändern</string>
+    <string name="folder_widget_usual_size">Zurück zur üblichen Größe</string>
+    <string name="online_summary_store">Wetter, Wechselkurse und Webvorschläge</string>
+    <string name="open_folder_full_screen">Vollbild</string>
+    <string name="open_folder_in_middle">In der Mitte des Bildschirms öffnen</string>
+    <string name="open_folder_in_middle_description">Statt genau dort, wo der Ordner ist</string>
+    <string name="side_dock_add_folder">Ordner hinzufügen</string>
+    <string name="side_dock_add_folder_description">Eine Gruppe von Apps, die sich im Panel öffnet</string>
+    <string name="side_dock_folder_contents">Im Ordner</string>
+    <string name="side_dock_folder_close">Ordner schließen</string>
+    <string name="side_dock_own_icon">Anderes Symbol auswählen</string>
+    <string name="font_reset_to_phone">Standard des Smartphones</string>
+    <string name="theme_after">Nachdem du ein Design angewendet hast</string>
+    <string name="theme_effect">Mit einem Effekt zum Startbildschirm wechseln</string>
+    <string name="theme_effect_description">Die Einstellungen lösen sich auf, und dahinter ist dein neuer Startbildschirm</string>
+    <string name="theme_applying">Design wird geändert\u2026</string>
+    <string name="animations_description">Wie schnell sich alles bewegt</string>
+    <string name="animations_apps">Apps</string>
+    <string name="animations_speed">Geschwindigkeit</string>
+    <string name="app_opening_animation">Animation beim Öffnen von Apps</string>
+    <string name="app_opening_animation_description">Was du siehst, wenn du eine App im Launcher öffnest</string>
+    <string name="app_opening_own">Öffnungsanimationen des Launchers verwenden</string>
+    <string name="app_opening_own_description">Seit Android 14 funktionieren sie nur, wenn Androids eigene Animation zwischen Apps aus ist</string>
+    <string name="app_opening_own_step_title">Noch ein Schritt</string>
+    <string name="app_opening_own_step">Tippe in \u201eEntwickleroptionen\u201c auf \u201eÜbergangsanimationsfaktor\u201c und wähle \u201eAnimation aus\u201c. Lass die anderen beiden Werte, wie sie sind. Dein ganzes Smartphone wechselt dann ohne Animation zwischen Apps.</string>
+    <string name="app_opening_own_open">\u201eEntwickleroptionen\u201c öffnen</string>
+    <string name="app_opening_own_hidden_title">Aktiviere zuerst \u201eEntwickleroptionen\u201c</string>
+    <string name="app_opening_own_hidden">Öffne \u201eÜber das Telefon\u201c und tippe siebenmal auf die Build-Nummer. Auf manchen Smartphones ist sie einen Schritt weiter, unter \u201eSoftwareinformationen\u201c oder \u201eVersion\u201c. Tippe auf Xiaomi-Smartphones stattdessen auf die Betriebssystemversion. Komm dann hierher zurück.</string>
+    <string name="app_opening_own_about">\u201eÜber das Telefon\u201c öffnen</string>
+    <string name="app_opening_own_animator">\u201eAnimationsdauerfaktor\u201c ist aus, deshalb kann der Launcher keine Animationen zeigen. Stelle den Wert in \u201eEntwickleroptionen\u201c auf 1x.</string>
+    <string name="app_opening_own_back_title">Androids eigene Animation ist noch aus</string>
+    <string name="app_opening_own_back">Um sie zurückzubekommen, stelle \u201eÜbergangsanimationsfaktor\u201c in \u201eEntwickleroptionen\u201c auf 1x.</string>
+    <string name="app_opening_icon">Aus dem Symbol heraus</string>
+    <string name="app_opening_zoom">Heranzoomen</string>
+    <string name="app_opening_slide_up">Nach oben schieben</string>
+    <string name="app_opening_slide_in">Von der Seite hereinschieben</string>
+    <string name="app_opening_fade">Einblenden</string>
+    <string name="app_opening_none">Keine</string>
 </resources>

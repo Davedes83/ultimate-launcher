@@ -24,6 +24,7 @@ import androidx.dynamicanimation.animation.FloatValueHolder
 import androidx.dynamicanimation.animation.SpringAnimation
 import androidx.dynamicanimation.animation.SpringForce
 import app.ultimatelauncher.ease.LessMotion
+import app.ultimatelauncher.gestures.Action
 import app.ultimatelauncher.glass.GlassLayer
 import app.ultimatelauncher.settings.UltimateSettings
 import com.android.launcher3.R
@@ -95,17 +96,40 @@ class SideDockPanel(context: Context, private val look: SideDockLook, private va
 
     private val scope = MainScope()
 
+    private var items = SideDockItem.last
+    private var openFolder: Action? = null
+
     init {
         setWillNotDraw(false)
         addView(scroller, LayoutParams(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT))
         isFocusableInTouchMode = true
         contentDescription = context.getString(R.string.side_dock_label)
-        grid.items = SideDockItem.last
+        showItems()
         scope.launch {
-            grid.items = SideDockItem.loadAll(context)
-            requestLayout()
+            items = SideDockItem.loadAll(context)
+            showItems()
         }
     }
+
+    // Folders
+
+    private fun showItems() {
+        val contents = openFolder?.let { folder -> items.firstOrNull { it.action == folder }?.contents }
+        if (contents == null) openFolder = null
+        grid.show(contents ?: items, isFolder = contents != null)
+        requestLayout()
+    }
+
+    private fun setOpenFolder(folder: Action?) {
+        openFolder = folder
+        showItems()
+        scroller.scrollTo(0, 0)
+        grid.alpha = 0f
+        grid.animate().alpha(1f).duration = FADE_MS
+    }
+
+    /** Closes the open folder, or the dock if there's none. */
+    fun goBack() = if (openFolder != null && !isClosing) setOpenFolder(null) else hide()
 
     override fun onDetachedFromWindow() {
         super.onDetachedFromWindow()
@@ -366,7 +390,9 @@ class SideDockPanel(context: Context, private val look: SideDockLook, private va
     }
 
     private inner class GridListener : SideDockGrid.Listener {
-        override fun onOpen(item: SideDockItem, icon: View) = owner.open(item, icon)
+        override fun onOpen(item: SideDockItem, icon: View) = if (item.contents != null) setOpenFolder(item.action) else owner.open(item, icon)
+
+        override fun onCloseFolder() = setOpenFolder(null)
 
         override fun onEdit() = owner.openSettings()
 
@@ -410,6 +436,7 @@ class SideDockPanel(context: Context, private val look: SideDockLook, private va
             // The settings also have the ones that can't be shown now, for example because the app isn't installed
             val hidden = s.sideDockItems.value - old.map { it.action }.toSet()
             s.sideDockItems.set(new.map { it.action } + hidden)
+            items = new
         }
     }
 

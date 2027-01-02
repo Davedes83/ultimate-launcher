@@ -1,7 +1,6 @@
 package app.ultimatelauncher.settings.pages
 
 import android.os.Build
-import app.ultimatelauncher.folder.FolderSpeed
 import app.ultimatelauncher.settings.UltimateSettings
 import app.ultimatelauncher.settings.asState
 import app.ultimatelauncher.settings.ui.Option
@@ -15,7 +14,6 @@ import com.google.android.msdl.data.model.FeedbackLevel
 internal fun experimentsPage(s: UltimateSettings) = page(R.string.experimental_features_label) {
     group(R.string.workspace_label) {
         switch(s.workspaceIncreaseMaxGridSize, R.string.workspace_increase_max_grid_size_label, R.string.workspace_increase_max_grid_size_description)
-        choice(s.folderAnimationSpeed, R.string.folder_animation_speed_label, FolderSpeed.entries.map { Option(it) { text(it.label) } }, R.string.folder_animation_speed_description)
         switch(s.alwaysUseDefaultHomePage, R.string.always_use_default_home_page_label, R.string.always_use_default_home_page_description)
     }
     group(R.string.internal_label, R.string.internal_description) {

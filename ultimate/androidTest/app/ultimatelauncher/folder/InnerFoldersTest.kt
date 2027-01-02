@@ -81,4 +81,16 @@ class InnerFoldersTest {
         assertTrue(outer.anyMatch { it.id == 5 })
         assertFalse(outer.anyMatch { it.id == 6 })
     }
+
+    @Test
+    fun twoAppsBecomeAFolder() {
+        val app = createApp(9)
+        outer.put(createApp(3))
+        assertFalse("nothing else would be left", InnerFolders.canCreate(context, outer, app))
+        outer.put(createApp(4))
+        assertTrue(InnerFolders.canCreate(context, outer, app))
+        assertFalse("a folder", InnerFolders.canCreate(context, outer, other))
+        setting.set(false)
+        assertFalse("turned off", InnerFolders.canCreate(context, outer, app))
+    }
 }

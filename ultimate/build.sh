@@ -3,19 +3,23 @@
 #   ultimate/build.sh             signed release build
 #   ultimate/build.sh --install   build, then install on the connected phone
 #   ultimate/build.sh --debug     debug build, installs beside the release one
+#   ultimate/build.sh --test      signed release build as another app, "Ultimate Test", to try beside the installed one
 #   ultimate/build.sh --play      signed bundle for Google Play, and the same as an app for testing
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-type=Release install=false channel=Ultimate
+type=Release install=false channel=Ultimate test=()
 for arg in "$@"; do
     case "$arg" in
         --debug) type=Debug ;;
         --install) install=true ;;
         --play) channel=Play ;;
-        *) sed -n '2,6p' "$0"; exit 2 ;;
+        --test) test=(-PtestApp) ;;
+        *) sed -n '2,7p' "$0"; exit 2 ;;
     esac
 done
+
+if [[ ${#test[@]} -gt 0 && ( $type == Debug || $channel == Play ) ]]; then echo "--test goes alone or with --install." >&2; exit 2; fi
 
 export ANDROID_HOME="${ANDROID_HOME:-$HOME/Android/Sdk}"
 if [[ -z "${JAVA_HOME:-}" ]]; then
@@ -41,11 +45,16 @@ bundle=()
 if [[ $channel == Play ]]; then bundle=("bundleBaseWithQuickstepPlay$type"); fi
 ./gradlew "${bundle[@]}" "assembleBaseWithQuickstep$channel$type" \
     "compileBaseWithQuickstep$channel${type}Kotlin" --rerun \
-    -Pkotlin.incremental=false \
+    -Pkotlin.incremental=false "${test[@]}" \
     --console=plain --max-workers=6
 
 dir="build/outputs/apk/baseWithQuickstep$channel/${type,,}"
 apk="$(ls -t "$dir"/*.apk | head -1)"
+# It must not be taken for the real one
+if [[ ${#test[@]} -gt 0 ]]; then
+    mv "$apk" "$dir/UltimateTest.apk"
+    apk="$dir/UltimateTest.apk"
+fi
 echo "Built: $PWD/$apk"
 if [[ $channel == Play ]]; then echo "For Google Play: $(ls -t "$PWD/build/outputs/bundle/baseWithQuickstepPlay$type"/*.aab | head -1)"; fi
 

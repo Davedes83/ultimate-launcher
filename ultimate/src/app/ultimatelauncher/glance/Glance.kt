@@ -37,7 +37,7 @@ class Glance private constructor(context: Context) {
 
     /** The ones that the user can turn on, in this order. */
     val sources: List<GlanceSource> = listOf(
-        GoogleCards(context, settings, forecasts),
+        GoogleCards(context, settings),
         WeatherNews(context, settings, forecasts),
         RainCards(context, settings, forecasts),
         EventCards(context, settings),

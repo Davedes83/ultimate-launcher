@@ -632,7 +632,7 @@
     <string name="side_dock_edit">Pilih isi panel dinamis</string>
     <string name="side_dock_removed">%1$s tidak lagi berada di panel dinamis</string>
     <string name="side_dock_contents">Isi panel</string>
-    <string name="side_dock_contents_description">Di panel yang terbuka, tekan lama ikon untuk memindahkannya, atau tarik ke luar untuk menghapusnya.</string>
+    <string name="side_dock_contents_description">Ketuk sesuatu di daftar untuk memilih ikon lain. Di panel yang terbuka, tekan lama ikon untuk memindahkannya, atau tarik ke luar untuk menghapusnya.</string>
     <string name="side_dock_choose_apps">Pilih aplikasi</string>
     <string name="side_dock_add_action">Tambahkan yang lain</string>
     <string name="side_dock_add_action_description">Misalnya situs, chat baru di aplikasi, widget, atau lampu senter</string>
@@ -802,6 +802,16 @@
     <string name="whats_new_earlier">Tampilkan perubahan sebelumnya</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>Folder selayar penuh\nBuka folder sebagai satu layar penuh aplikasi langsung di atas wallpaper. Anda dapat menemukannya di \u201cFolder\u201d, \u201cBuka folder sebagai\u201d. Folder juga dapat terbuka di tengah layar, bukan tepat di tempatnya berada.</item>
+        <item>Widget di semua jenis folder\nWidget folder kini juga tampil di lingkaran, busur, dan layar penuh. Tekan lama lalu tarik tepinya untuk mengubah ukurannya. Tambahkan satu lagi dan keduanya berbagi tempat yang sama: geser ke samping untuk berpindah.</item>
+        <item>Folder di dalam folder dengan menarik\nDi folder yang terbuka, tarik aplikasi ke aplikasi lain untuk menaruh keduanya di folder baru.</item>
+        <item>Folder di panel dinamis\nTaruh sekelompok aplikasi di satu tempat di panel. Semua yang ada di panel kini juga bisa memiliki ikon sendiri.</item>
+        <item>Pilih cara aplikasi terbuka\nKeluar dari ikon, perbesar, geser ke atas, geser masuk dari samping, atau muncul perlahan. Sejak Android 14, ini memerlukan satu langkah lagi di setelan ponsel, dan peluncur menunjukkan caranya. Anda dapat menemukannya di halaman baru \u201cAnimasi\u201d, bersama kecepatannya.</item>
+        <item>Tema melebur\nSaat Anda menerapkan tema, setelan melebur dan layar utama baru Anda ada di baliknya. Anda dapat menonaktifkannya di \u201cTema\u201d.</item>
+        <item>\u201cTema dari wallpaper saya\u201d selalu memakai yang terbaru\nSetelah Anda mengubah tema atau wallpaper, ide dan pratinjau sesuai dengan gambar yang baru.</item>
+        <item>Cuaca seperti kata Google\nDengan cuaca dari Google, \u201cAt a Glance\u201d kini hanya menampilkan apa yang dikatakan Google, jadi tidak lagi memberi tahu tentang hujan saat matahari bersinar.</item>
+        <item>Font lebih mudah dibandingkan\nPratinjau tetap di atas saat Anda menggulir, dan \u201cDefault ponsel\u201d mengembalikan font ponsel Anda.</item>
+        <item>Lebih cepat dan stabil\nBentuk ikon dan folder yang baru tampil lebih cepat. Peluncur tidak lagi error saat banyak aplikasi baru tidak muat di halaman baru. Ketukan di samping nama folder bulat akan menutupnya.</item>
         <item>Launcher kini berbicara empat belas bahasa lagi\nJerman, Italia, Prancis, Portugis, Belanda, Spanyol, Rusia, Norwegia, Tionghoa, Jepang, Korea, Indonesia, Hindi, dan Bengali. Launcher memakai bahasa ponsel Anda. Mulai Android 13, Anda dapat memilih bahasa lain khusus untuk launcher di setelan, pada \u201cBahasa\u201d. Jika ada teks yang terdengar aneh, laporkan di GitHub.</item>
         <item>Ketik perintah dalam bahasa Anda\nPencarian memahami \u201ctimer 10\u201d, \u201calarm 7:30\u201d, atau \u201ctelepon ibu\u201d, juga waktu seperti \u201cjam 8 malam\u201d. Perintah dalam bahasa Inggris tetap berfungsi.</item>
         <item>Folder di dalam folder\nTaruh folder di dalam folder lain: tarik ke sana dan tahan sebentar, atau tekan lama lalu ketuk \u201cPindahkan ke folder\u201d. Folder terbuka di tempat yang sama, dan tombol kembali membawa Anda ke folder yang memuatnya. Anda dapat mengaktifkannya di \u201cFolder\u201d.</item>
@@ -1275,7 +1285,7 @@
     <string name="language_summary">Bahasa launcher, jika Anda ingin yang berbeda dari ponsel</string>
     <string name="language_phone">Sama seperti ponsel</string>
     <string name="look_label">Warna dan font</string>
-    <string name="look_description">Terang atau gelap, warna utama, font, dan animasi</string>
+    <string name="look_description">Terang atau gelap, warna utama, dan font</string>
     <string name="icons_description">Paket ikon, bentuk, dan ikon bertema</string>
     <string name="glass_description">Satu tampilan untuk Dock, folder, widget, dan lainnya</string>
     <string name="menus_label">Menu pop-up</string>
@@ -1310,7 +1320,7 @@
     <string name="folder_background">Latar belakang</string>
     <string name="folders_in_folders">Folder di dalam folder</string>
     <string name="folders_in_folders_allow">Izinkan folder di dalam folder</string>
-    <string name="folders_in_folders_description">Tarik folder ke folder lain dan tahan sebentar, atau tekan lama folder lalu ketuk \u201cPindahkan ke folder\u201d. Jika Anda menonaktifkannya, yang sudah ada tetap di tempatnya.</string>
+    <string name="folders_in_folders_description">Tarik folder ke folder lain dan tahan sebentar, atau tekan lama folder lalu ketuk \u201cPindahkan ke folder\u201d. Di folder yang terbuka, tarik aplikasi ke aplikasi lain. Jika Anda menonaktifkannya, yang sudah ada tetap di tempatnya.</string>
     <string name="move_into_folder">Pindahkan ke folder</string>
     <string name="dock_margins">Jarak di sekitar latar belakang</string>
     <string name="dock_margins_description">Antara latar belakang dan tepi layar atau ikon</string>
@@ -1391,7 +1401,7 @@
     <string name="theme_description">Membuat peluncur terang, gelap, atau sama seperti ponsel Anda</string>
     <string name="accent_color_description">Mewarnai tombol, menu, dan ikon bertema</string>
     <string name="font_main_description">Huruf di seluruh peluncur</string>
-    <string name="animation_speed_description">Seberapa cepat aplikasi dan folder terbuka dan tertutup</string>
+    <string name="animation_speed_description">Seberapa cepat panel aplikasi, folder, halaman, dan menu bergerak</string>
     <string name="app_closing_animation_description">Yang Anda lihat saat aplikasi kembali ke layar utama</string>
     <string name="icon_pack_description">Mengganti ikon aplikasi Anda dengan ikon dari paket</string>
     <string name="icon_shape_description">Memotong semua ikon ke bentuk yang sama</string>
@@ -1880,4 +1890,47 @@
     <string name="search_tab_most_used">Sering digunakan</string>
     <string name="search_tabs_label">Tab di atas aplikasi terbaru</string>
     <string name="search_tabs_description">Juga menampilkan aplikasi yang paling sering Anda gunakan, serta yang baru dan diperbarui. Pencarian selalu terbuka dengan aplikasi terbaru.</string>
+    <string name="crash_notifications_tip_store">Ketuk untuk mengizinkan notifikasi, agar Anda mendapat laporan jika peluncur error</string>
+    <string name="folder_widget_add">Tambahkan widget lain</string>
+    <string name="folder_widget_add_description">Keduanya berbagi tempat yang sama. Geser ke samping untuk berpindah.</string>
+    <string name="folder_widget_page_description">Ditampilkan bersama folder yang terbuka. Jika Anda menambahkan lebih dari satu, geser ke samping untuk berpindah.</string>
+    <string name="folder_widget_rotation_on_open">Setiap kali Anda membuka folder</string>
+    <string name="folder_widget_size_description">Tekan lama widget di folder yang terbuka, lalu tarik tepinya</string>
+    <string name="folder_widget_usual_size">Kembali ke ukuran biasa</string>
+    <string name="online_summary_store">Cuaca, kurs, dan saran web</string>
+    <string name="open_folder_full_screen">Layar penuh</string>
+    <string name="open_folder_in_middle">Buka di tengah layar</string>
+    <string name="open_folder_in_middle_description">Bukan tepat di tempat folder berada</string>
+    <string name="side_dock_add_folder">Tambahkan folder</string>
+    <string name="side_dock_add_folder_description">Sekelompok aplikasi yang terbuka di panel</string>
+    <string name="side_dock_folder_contents">Di dalam folder</string>
+    <string name="side_dock_folder_close">Tutup folder</string>
+    <string name="side_dock_own_icon">Pilih ikon lain</string>
+    <string name="font_reset_to_phone">Default ponsel</string>
+    <string name="theme_after">Setelah Anda menerapkan tema</string>
+    <string name="theme_effect">Buka layar utama dengan efek</string>
+    <string name="theme_effect_description">Setelan melebur, dan layar utama baru Anda ada di baliknya</string>
+    <string name="theme_applying">Mengubah tema\u2026</string>
+    <string name="animations_description">Seberapa cepat semuanya bergerak</string>
+    <string name="animations_apps">Aplikasi</string>
+    <string name="animations_speed">Kecepatan</string>
+    <string name="app_opening_animation">Animasi pembukaan aplikasi</string>
+    <string name="app_opening_animation_description">Yang Anda lihat saat membuka aplikasi dari peluncur</string>
+    <string name="app_opening_own">Gunakan animasi pembukaan milik peluncur</string>
+    <string name="app_opening_own_description">Sejak Android 14, animasi ini hanya berfungsi jika animasi antaraplikasi bawaan Android nonaktif</string>
+    <string name="app_opening_own_step_title">Satu langkah lagi</string>
+    <string name="app_opening_own_step">Ketuk \u201cSkala animasi transisi\u201d di \u201cOpsi developer\u201d, lalu pilih \u201cAnimasi mati\u201d. Biarkan dua skala lainnya seperti semula. Seluruh ponsel lalu berpindah antaraplikasi tanpa animasi.</string>
+    <string name="app_opening_own_open">Buka \u201cOpsi developer\u201d</string>
+    <string name="app_opening_own_hidden_title">Aktifkan \u201cOpsi developer\u201d terlebih dahulu</string>
+    <string name="app_opening_own_hidden">Buka \u201cTentang ponsel\u201d, lalu ketuk nomor build tujuh kali. Di beberapa ponsel, nomor ini ada satu langkah lebih dalam, di \u201cInformasi perangkat lunak\u201d atau \u201cVersi\u201d. Di ponsel Xiaomi, ketuk versi OS sebagai gantinya. Setelah itu, kembali ke sini.</string>
+    <string name="app_opening_own_about">Buka \u201cTentang ponsel\u201d</string>
+    <string name="app_opening_own_animator">\u201cSkala durasi animator\u201d nonaktif, jadi peluncur tidak dapat menampilkan animasi. Setel ke 1x di \u201cOpsi developer\u201d.</string>
+    <string name="app_opening_own_back_title">Animasi bawaan Android masih nonaktif</string>
+    <string name="app_opening_own_back">Untuk mengembalikannya, setel \u201cSkala animasi transisi\u201d ke 1x di \u201cOpsi developer\u201d.</string>
+    <string name="app_opening_icon">Keluar dari ikon</string>
+    <string name="app_opening_zoom">Perbesar</string>
+    <string name="app_opening_slide_up">Geser ke atas</string>
+    <string name="app_opening_slide_in">Geser masuk dari samping</string>
+    <string name="app_opening_fade">Muncul perlahan</string>
+    <string name="app_opening_none">Tidak ada</string>
 </resources>

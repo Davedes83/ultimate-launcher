@@ -121,6 +121,9 @@ final def buildCommit = providers.exec {
     commandLine('git', 'rev-parse', '--short=7', 'HEAD')
 }.standardOutput.asText.get().trim()
 
+// "Ultimate Test": a release build that is another app for Android, to try a version next to the installed one
+final def isTestApp = providers.gradleProperty("testApp").isPresent()
+
 final def quickstepMinSdk = "35"
 final def quickstepMaxSdk = "37"
 
@@ -201,7 +204,11 @@ android {
         }
 
         release {
-            resValue("string", "derived_app_name", "Ultimate Launcher")
+            resValue("string", "derived_app_name", isTestApp ? "Ultimate Test" : "Ultimate Launcher")
+            if (isTestApp) {
+                applicationIdSuffix ".test"
+                resValue("string", "launcher_component", "app.ultimatelauncher.test/app.lawnchair.LawnchairLauncher")
+            }
             minifyEnabled true
             shrinkResources true
             pseudoLocalesEnabled false
@@ -242,9 +249,9 @@ android {
             applicationId "app.ultimatelauncher"
             dimension "channel"
             isDefault true
-            versionCode 55
-            versionName "1.1.6"
-            buildConfigField "String", "VERSION_DISPLAY_NAME", "\"1.1.6 (${buildCommit})\""
+            versionCode 57
+            versionName "1.2.0"
+            buildConfigField "String", "VERSION_DISPLAY_NAME", "\"1.2.0 (${buildCommit})\""
             buildConfigField "String", "MAJOR_VERSION", "\"1.1\""
             // Keeps the launcher itself out of the list of apps
             resValue("string", "launcher_component", "${applicationId}/app.lawnchair.LawnchairLauncher")
@@ -254,9 +261,9 @@ android {
         play {
             applicationId "app.ultimatelauncher"
             dimension "channel"
-            versionCode 56
-            versionName "1.1.6"
-            buildConfigField "String", "VERSION_DISPLAY_NAME", "\"1.1.6 (${buildCommit})\""
+            versionCode 58
+            versionName "1.2.0"
+            buildConfigField "String", "VERSION_DISPLAY_NAME", "\"1.2.0 (${buildCommit})\""
             buildConfigField "String", "MAJOR_VERSION", "\"1.1\""
             // Keeps the launcher itself out of the list of apps
             resValue("string", "launcher_component", "${applicationId}/app.lawnchair.LawnchairLauncher")
@@ -304,6 +311,9 @@ android {
             manifest.srcFile "ultimate/play/AndroidManifest.xml"
             res.srcDirs = ["ultimate/res"]
         }
+
+        // Another color for the icon
+        if (isTestApp) release.res.srcDirs += "ultimate/test/res"
 
         androidTest {
             java.srcDirs = ['ultimate/androidTest']

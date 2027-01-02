@@ -186,6 +186,9 @@ public class AllAppsTransitionController
     private float mShiftRange;      // changes depending on the orientation
     private float mProgress;        // [0, 1], mShiftRange * mProgress = shiftCurrent
 
+    /** Whether it comes from above, and goes back there. */
+    private boolean mIsFromTop;
+
     private ScrimView mScrimView;
 
     private MultiValueAlpha mAppsViewAlpha;
@@ -242,7 +245,10 @@ public class AllAppsTransitionController
         // Allow apps panel to shift the full screen if coming from another app.
         float shiftRange = fromBackground ? mLauncher.getDeviceProfile().getDeviceProperties().getHeightPx() : mShiftRange;
         boolean staysInPlace = LessMotion.isOn(mLauncher) && progress < 1;
-        getAppsViewProgressTranslationY().setValue(staysInPlace ? 0 : mProgress * shiftRange);
+        float shift = staysInPlace ? 0 : mProgress * shiftRange;
+        if (mIsFromTop) shift = -shift;
+        mAppsView.setShiftFromTop(Math.min(shift, 0));
+        getAppsViewProgressTranslationY().setValue(shift);
         mAppsViewAlpha.get(INDEX_APPS_VIEW_IN_PLACE).setValue(
                 staysInPlace ? Utilities.boundToRange(1 - progress, 0f, 1f) : 1f);
         if (staysInPlace) mScrimView.invalidate();
@@ -254,6 +260,11 @@ public class AllAppsTransitionController
         mHasScrim = hasScrim;
         mLauncher.getSystemUiController().updateUiState(
                 UI_STATE_ALL_APPS, hasScrim ? mBarSymbols.findFlagsInDrawer() : 0);
+    }
+
+    /** Call this while it's closed, or open all the way. */
+    public void setFromTop(boolean isFromTop) {
+        mIsFromTop = isFromTop;
     }
 
     public float getProgress() {
@@ -389,6 +400,9 @@ public class AllAppsTransitionController
                 mAllAppScale.updateValue(1f);
             });
         }
+
+        // A finger only pulls it up from below, and back down
+        if (config.isUserControlled()) mIsFromTop = false;
 
         float targetProgress = toState.getVerticalProgress(mLauncher);
         if (Float.compare(mProgress, targetProgress) == 0) {

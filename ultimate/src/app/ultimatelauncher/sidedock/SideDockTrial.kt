@@ -26,7 +26,7 @@ class SideDockTrial(private val activity: ComponentActivity) :
 
     private val back = object : OnBackPressedCallback(false) {
         override fun handleOnBackPressed() {
-            panel?.hide()
+            panel?.goBack()
         }
     }
 

@@ -211,6 +211,8 @@ public class ActivityAllAppsContainerView<T extends Context & ActivityContext>
     private boolean mHasWorkApps;
     private boolean mHasPrivateApps;
     private float[] mBottomSheetCornerRadii;
+    /** How far the panel is above its place, as a negative number. */
+    private float mShiftFromTop;
     private ScrimView mScrimView;
     /** Null if the background has one color. */
     @Nullable private DrawerGlass mGlass;
@@ -1718,6 +1720,11 @@ public class ActivityAllAppsContainerView<T extends Context & ActivityContext>
         }
     }
 
+    /** The background ends where the panel does while it comes from above. */
+    void setShiftFromTop(float shift) {
+        mShiftFromTop = shift;
+    }
+
     private void drawBackgroundOnScrim(Canvas canvas, float scale, @Px int bottomOffsetPx) {
         final View panel = mBottomSheetBackground;
         final boolean hasBottomSheet = panel.getVisibility() == VISIBLE;
@@ -1738,7 +1745,7 @@ public class ActivityAllAppsContainerView<T extends Context & ActivityContext>
         final float topWithScale = topNoScale + verticalScaleOffset;
         final float leftWithScale = left + horizontalScaleOffset;
         final float rightWithScale = right - horizontalScaleOffset;
-        final float bottomWithOffset = panel.getBottom() + bottomOffsetPx;
+        final float bottomWithOffset = panel.getBottom() + bottomOffsetPx + mShiftFromTop;
         // Draw full background panel if presenting on a sheet.
         int bottomSheetBackgroundColor = getBottomSheetBackgroundColor();
         float bottomSheetBackgroundAlpha = Color.alpha(bottomSheetBackgroundColor) / 255.0f;
@@ -1752,7 +1759,12 @@ public class ActivityAllAppsContainerView<T extends Context & ActivityContext>
                     rightWithScale,
                     bottomWithOffset);
             mTmpPath.reset();
-            mTmpPath.addRoundRect(mTmpRectF, mBottomSheetCornerRadii, Direction.CW);
+            if (mShiftFromTop < 0) {
+                float radius = mBottomSheetCornerRadii[0];
+                mTmpPath.addRoundRect(mTmpRectF, radius, radius, Direction.CW);
+            } else {
+                mTmpPath.addRoundRect(mTmpRectF, mBottomSheetCornerRadii, Direction.CW);
+            }
             if (mGlass != null) {
                 mGlass.draw(canvas, mTmpPath, mTmpRectF, mBottomSheetCornerRadii[0]);
                 return;

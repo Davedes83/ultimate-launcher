@@ -9,8 +9,10 @@ import androidx.room.OnConflictStrategy
 import androidx.room.PrimaryKey
 import androidx.room.Query
 import com.android.launcher3.util.ComponentKey
+import kotlinx.serialization.Serializable
 
 /** An icon in an icon pack, of an app or in a picture. The names of the columns are in databases on phones and in backups. */
+@Serializable
 data class PackIcon(
     /** The package of the icon pack, or [APPS] or [PICTURES]. */
     @ColumnInfo(name = "packPackageName") val pack: String,

@@ -16,11 +16,13 @@ import app.ultimatelauncher.backup.ScheduledBackup
 import app.ultimatelauncher.checkup.SpeedTest
 import app.ultimatelauncher.checkup.StartTimer
 import app.ultimatelauncher.closing.AppClosing
+import app.ultimatelauncher.closing.OwnOpening
 import app.ultimatelauncher.colors.Palettes
 import app.ultimatelauncher.drawer.DrawerMenus
 import app.ultimatelauncher.drawer.KeyboardSlide
 import app.ultimatelauncher.ease.HomeButtons
 import app.ultimatelauncher.feed.LeftPage
+import app.ultimatelauncher.folder.FolderCards
 import app.ultimatelauncher.folder.FolderSorting
 import app.ultimatelauncher.fonts.FontLayouts
 import app.ultimatelauncher.gestures.ActionIcons
@@ -44,6 +46,7 @@ import app.ultimatelauncher.suggestions.Suggestions
 import app.ultimatelauncher.theme.ThemeMode
 import app.ultimatelauncher.themes.DailyTheme
 import app.ultimatelauncher.themes.ThemeUpdate
+import app.ultimatelauncher.themes.effect.ThemeEffect
 import app.ultimatelauncher.themes.ThemeWallpapers
 import app.ultimatelauncher.util.AnimationSpeed
 import app.ultimatelauncher.util.Restart
@@ -53,7 +56,7 @@ import app.ultimatelauncher.wallpaper.RecentWallpapers
 import app.ultimatelauncher.wallpaper.SoftWallpaper
 import app.ultimatelauncher.wallpaper.WallpaperDim
 import app.ultimatelauncher.wallpaper.WallpaperLook
-import app.ultimatelauncher.widgets.popup.FolderWidgetView
+import app.ultimatelauncher.widgets.ExtraWidgetHost
 import app.ultimatelauncher.widgets.popup.PopupWidgets
 import app.ultimatelauncher.widgets.stack.WidgetStacks
 import com.android.launcher3.AbstractFloatingView
@@ -154,6 +157,7 @@ class HomeActivity : QuickstepLauncher() {
         HomeRestarts.onReturn(this)
         super.onStart()
         SideDockOverlay.isHomeVisible.value = true
+        ThemeEffect.start(this)
     }
 
     override fun onResume() {
@@ -172,6 +176,7 @@ class HomeActivity : QuickstepLauncher() {
 
     override fun onStop() {
         super.onStop()
+        ownOpening.clear()
         SpeedTest.stop()
         SideDockOverlay.isHomeVisible.value = false
         // Another app or the recent apps cover the home screen now
@@ -185,6 +190,7 @@ class HomeActivity : QuickstepLauncher() {
         stopWaitingForFrame()
         super.onDestroy()
         HomeRestarts.onDestroy(this)
+        ExtraWidgetHost.forgetViews(this)
         Palettes.get(this).removeListener(paletteListener)
         WallpaperLook.get(this).removeListener(wallpaperListener)
         // Does nothing if it was never used
@@ -245,6 +251,7 @@ class HomeActivity : QuickstepLauncher() {
         override fun onStateTransitionComplete(finalState: LauncherState) {
             if (finalState != LauncherState.NORMAL) return
             isSearchOpenedFromHome = false
+            allAppsController.setFromTop(false)
             val drawer = mAppsView ?: return
             if (drawer.isSearching) drawer.post { drawer.reset(false, true) }
         }
@@ -295,7 +302,7 @@ class HomeActivity : QuickstepLauncher() {
     override fun handleHomeTap() {
         if (isRestarting) return
         bottomEdgeSwipe.reset()
-        if (reachMode.reset() || wallpaperView.hide()) return
+        if (ownOpening.clear() || reachMode.reset() || wallpaperView.hide()) return
         gestures.onHomePressed()
     }
 
@@ -326,18 +333,23 @@ class HomeActivity : QuickstepLauncher() {
 
     override fun getSupportedShortcuts(container: Int): Stream<SystemShortcut.Factory<*>> = IconMenu.arrange(this, super.getSupportedShortcuts(container))
 
+    private val ownOpening = OwnOpening(this)
+
     override fun startActivitySafely(v: View?, intent: Intent?, item: ItemInfo?): RunnableList? {
         // While the launcher is still coming back to the screen, this only plans another call
         val isOpeningNow = hasBeenResumed()
         if (isOpeningNow && SpeedBumps.intercept(this, item) { startActivitySafely(v?.takeIf { it.isAttachedToWindow }, intent, item) }) {
             return null
         }
-        val result = super.startActivitySafely(v, intent, item)
-        val component = item?.targetComponent
-        if (result != null && isOpeningNow && component != null && item.itemType == ITEM_TYPE_APPLICATION) {
-            Suggestions.get(this).onOpened(ComponentKey(component, item.user))
+        if (!isOpeningNow) return super.startActivitySafely(v, intent, item)
+        return ownOpening.play(v, intent, item) {
+            val result = super.startActivitySafely(v, intent, item)
+            val component = item?.targetComponent
+            if (result != null && component != null && item.itemType == ITEM_TYPE_APPLICATION) {
+                Suggestions.get(this).onOpened(ComponentKey(component, item.user))
+            }
+            result
         }
-        return result
     }
 
     override fun launchAppPair(appPairIcon: AppPairIcon) {
@@ -351,7 +363,7 @@ class HomeActivity : QuickstepLauncher() {
         if (itemIdMap.none()) return
         val folders = itemIdMap.filterIsInstance<FolderInfo>().map { it.id }.toSet()
         Executors.MAIN_EXECUTOR.execute {
-            FolderWidgetView.removeUnused(this, folders)
+            FolderCards.removeUnused(this, folders)
             val others = LayoutModes.getOtherFolderIds(this)
             settings.forgetFolderSwipes { it !in folders && it !in others }
         }

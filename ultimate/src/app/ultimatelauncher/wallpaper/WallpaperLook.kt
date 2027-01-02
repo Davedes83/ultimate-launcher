@@ -19,6 +19,9 @@ import com.android.launcher3.Utilities
 import com.android.launcher3.util.Executors.MAIN_EXECUTOR
 import com.android.launcher3.util.Executors.UI_HELPER_EXECUTOR
 import java.util.concurrent.CopyOnWriteArrayList
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.update
 
 /**
  * The main colors of the wallpaper, and whether dark text is easy to read on it.
@@ -32,6 +35,10 @@ class WallpaperLook private constructor(private val context: Context) {
         /** There's a new wallpaper. Its colors can still be the same. */
         fun onWallpaperChanged()
     }
+
+    /** Another number when the wallpaper could look different from before. Its id can be new before its picture is. */
+    val version: StateFlow<Int> get() = versions
+    private val versions = MutableStateFlow(0)
 
     private val manager = WallpaperManager.getInstance(context)
     private val listeners = CopyOnWriteArrayList<Listener>()
@@ -88,6 +95,12 @@ class WallpaperLook private constructor(private val context: Context) {
         if (isNew || last.isIncomplete && canRead) update(isNew)
     }
 
+    /** The launcher has set the wallpaper, and its picture is ready now. */
+    fun onPictureReady() = UI_HELPER_EXECUTOR.execute {
+        update(isNew = false)
+        versions.update { it + 1 }
+    }
+
     @SuppressLint("NewApi") // It's checked
     private fun listen() {
         if (!Utilities.ATLEAST_O_MR1) return
@@ -107,6 +120,7 @@ class WallpaperLook private constructor(private val context: Context) {
         } else if (!isNew) {
             return
         }
+        versions.update { it + 1 }
         MAIN_EXECUTOR.execute { listeners.forEach(Listener::onWallpaperChanged) }
     }
 

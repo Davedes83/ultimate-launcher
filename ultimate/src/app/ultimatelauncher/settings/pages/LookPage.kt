@@ -6,7 +6,6 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.platform.LocalContext
 import androidx.core.graphics.ColorUtils
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import app.ultimatelauncher.closing.ClosingEffect
 import app.ultimatelauncher.colors.ColorSource
 import app.ultimatelauncher.icons.CustomIcons
 import app.ultimatelauncher.icons.DarkIcons
@@ -20,7 +19,6 @@ import app.ultimatelauncher.settings.ui.Option
 import app.ultimatelauncher.settings.ui.needs
 import app.ultimatelauncher.settings.ui.page
 import app.ultimatelauncher.settings.ui.text
-import app.ultimatelauncher.util.AnimationSpeed
 import com.android.launcher3.R
 import kotlinx.coroutines.MainScope
 import kotlinx.coroutines.launch
@@ -41,10 +39,6 @@ internal fun lookPage(s: UltimateSettings) = page(R.string.look_label) {
         font(s.fontHeadingMedium, R.string.font_for_buttons, isVisible = hasSeveral)
         font(s.fontBody, R.string.font_for_text, isVisible = hasSeveral)
         font(s.fontBodyMedium, R.string.font_for_important_text, isVisible = hasSeveral)
-    }
-    group(R.string.animations_label) {
-        choice(s.animationDuration, R.string.animation_speed_label, AnimationSpeed.options, R.string.animation_speed_description)
-        choice(s.closingAppOverlay, R.string.app_closing_animation, ClosingEffect.entries.map { Option(it) { text(it.label) } }, R.string.app_closing_animation_description, isVisible = { s.enableGnc.asState().value })
     }
 }
 

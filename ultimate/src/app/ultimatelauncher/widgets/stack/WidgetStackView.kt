@@ -7,6 +7,7 @@ import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Outline
 import android.graphics.Paint
+import android.graphics.Rect
 import android.os.Bundle
 import android.util.AttributeSet
 import android.util.SizeF
@@ -51,11 +52,14 @@ class WidgetStackView @JvmOverloads constructor(
     attrs: AttributeSet? = null,
 ) : FrameLayout(context, attrs) {
 
-    private val stacks = WidgetStacks.getInstance(context)
+    private var stacks = WidgetStacks.getInstance(context)
     private var stackId = 0
     private var contents = StackContents()
     private var scope: CoroutineScope? = null
     private var isListening = false
+
+    /** What happens when the user holds it. On the home screen, that's what widgets do there. */
+    var onHold: (() -> Unit)? = null
 
     /** The widget at the left edge. It isn't a whole number during a swipe. */
     private var position = 0f
@@ -88,9 +92,11 @@ class WidgetStackView @JvmOverloads constructor(
     private var gesture = Gesture.NONE
     private val longPress = Runnable(::onLongPress)
 
+    private val visiblePart = Rect()
     private val showNextOnTimer = object : Runnable {
         override fun run() {
-            if (gesture == Gesture.NONE && childCount > 1) showPage((currentPage + 1) % childCount)
+            // It can be on another page of the home screen
+            if (gesture == Gesture.NONE && childCount > 1 && getGlobalVisibleRect(visiblePart)) showPage((currentPage + 1) % childCount)
             postDelayed(this, ROTATION_INTERVAL_MS)
         }
     }
@@ -108,7 +114,10 @@ class WidgetStackView @JvmOverloads constructor(
 
     fun setStackId(id: Int) {
         if (id == stackId) return
+        updateListening(false)
         stackId = id
+        stacks = WidgetStacks.getInstance(context, id)
+        if (isAttachedToWindow) updateListening(windowVisibility == VISIBLE)
         if (isAttachedToWindow) observeContents()
     }
 
@@ -142,7 +151,7 @@ class WidgetStackView @JvmOverloads constructor(
 
     private fun updateListening(isVisible: Boolean) {
         removeCallbacks(showNextOnTimer)
-        if (isVisible && contents.rotation == StackRotation.TIMER) postDelayed(showNextOnTimer, ROTATION_INTERVAL_MS)
+        if (isVisible && contents.rotation == StackRotation.TIMER && contents.widgetIds.size > 1) postDelayed(showNextOnTimer, ROTATION_INTERVAL_MS)
         if (isVisible == isListening) return
         isListening = isVisible
         if (isVisible) stacks.host.startUpdates(this) else stacks.host.stopUpdates(this)
@@ -311,7 +320,7 @@ class WidgetStackView @JvmOverloads constructor(
         gesture = Gesture.LONG_PRESS
         // The home screen takes over to drag the stack
         parent.requestDisallowInterceptTouchEvent(false)
-        hostView?.performLongClick()
+        onHold?.invoke() ?: hostView?.performLongClick()
     }
 
     override fun onInterceptTouchEvent(ev: MotionEvent): Boolean {

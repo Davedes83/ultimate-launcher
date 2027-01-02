@@ -7,6 +7,7 @@ import android.appwidget.AppWidgetManager
 import android.appwidget.AppWidgetProviderInfo
 import android.content.ActivityNotFoundException
 import android.content.Context
+import android.content.ContextWrapper
 import android.content.Intent
 import android.os.Bundle
 import android.util.Log
@@ -14,6 +15,10 @@ import app.ultimatelauncher.glass.GlassWidgetView
 import app.ultimatelauncher.util.ResultActivity
 import com.android.launcher3.Utilities
 import com.android.launcher3.util.ComponentKey
+import java.lang.ref.WeakReference
+import java.util.Collections
+import java.util.WeakHashMap
+import java.util.concurrent.ConcurrentHashMap
 import kotlinx.coroutines.CompletableDeferred
 
 /**
@@ -29,9 +34,26 @@ class ExtraWidgetHost(private val context: Context, private val hostId: Int, pri
     private val widgetManager = AppWidgetManager.getInstance(context)
     private val host = object : AppWidgetHost(context, hostId) {
         override fun onCreateView(context: Context, appWidgetId: Int, appWidget: AppWidgetProviderInfo?): AppWidgetHostView = if (hasGlass) GlassWidgetView(context) else super.onCreateView(context, appWidgetId, appWidget)
+
+        fun forgetViews() = clearViews()
     }
+
+    /** The screens that show the widgets, by the number of the widget. Android keeps the last view of each one. */
+    private val screens = ConcurrentHashMap<Int, WeakReference<Context>>()
     private val listeningOwners = mutableSetOf<Any>()
     private var pendingConfiguration: CompletableDeferred<Boolean>? = null
+
+    init {
+        synchronized(hosts) { hosts += this }
+    }
+
+    /** Does nothing if another screen already shows some of them. */
+    private fun forgetViews(activity: Activity) {
+        val shown = screens.values.mapNotNull { it.get() }
+        if (activity !in shown || shown.any { it !== activity }) return
+        screens.clear()
+        host.forgetViews()
+    }
 
     fun findProvider(key: ComponentKey): AppWidgetProviderInfo? = widgetManager
         .getInstalledProvidersForProfile(key.user)
@@ -72,13 +94,17 @@ class ExtraWidgetHost(private val context: Context, private val hostId: Int, pri
         return null
     }
 
-    fun deleteWidget(widgetId: Int) = host.deleteAppWidgetId(widgetId)
+    fun deleteWidget(widgetId: Int) {
+        screens -= widgetId
+        host.deleteAppWidgetId(widgetId)
+    }
 
     fun createView(activity: Context, widgetId: Int, info: AppWidgetProviderInfo): AppWidgetHostView = host
         .createView(activity, widgetId, info)
         .also {
             // Android adds some space around widgets, which isn't needed here
             it.setPadding(0, 0, 0, 0)
+            screens[widgetId] = WeakReference(activity.findActivity() ?: context)
         }
 
     /** Widgets get updates while there is at least one [owner], so that hidden ones don't use battery. */
@@ -133,7 +159,13 @@ class ExtraWidgetHost(private val context: Context, private val hostId: Int, pri
 
     companion object {
         private const val TAG = "ExtraWidgetHost"
+        private val hosts = Collections.newSetFromMap(WeakHashMap<ExtraWidgetHost, Boolean>())
         private const val OPTIONAL_SETTINGS = AppWidgetProviderInfo.WIDGET_FEATURE_CONFIGURATION_OPTIONAL or AppWidgetProviderInfo.WIDGET_FEATURE_RECONFIGURABLE
+
+        /** The [activity] is gone, so no host may hold on to its widgets. */
+        fun forgetViews(activity: Activity) = synchronized(hosts) { hosts.toList() }.forEach { it.forgetViews(activity) }
+
+        private fun Context.findActivity(): Context? = generateSequence(this) { (it as? ContextWrapper)?.baseContext }.firstOrNull { it is Activity }
 
         /** Whether the user has to set the widget up before it can be shown. */
         fun AppWidgetProviderInfo.needsSettings(): Boolean {

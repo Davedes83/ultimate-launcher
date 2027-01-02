@@ -4,8 +4,10 @@ import android.content.Context
 import android.graphics.Color
 import android.graphics.Rect
 import androidx.core.graphics.ColorUtils
+import androidx.core.view.isVisible
 import app.ultimatelauncher.home.launcherNullable
 import app.ultimatelauncher.settings.UltimateSettings
+import com.android.launcher3.BubbleTextView
 import com.android.launcher3.DropTarget.DragObject
 import com.android.launcher3.Launcher
 import com.android.launcher3.Utilities
@@ -46,6 +48,29 @@ object InnerFolders {
     fun isClose(folder: Folder, drag: DragObject, center: FloatArray): Boolean = findIcon(folder, drag) { icon, x, y ->
         abs(center[0] - x) < icon.width / 2f && abs(center[1] - y) < icon.height / 2f
     } != null
+
+    /** The app below the finger that turns into a folder together with what's dragged, if it's dropped now. */
+    @JvmStatic
+    fun findAppTarget(folder: Folder, drag: DragObject, center: FloatArray): BubbleTextView? {
+        if (drag.dragInfo is PendingAddShortcutInfo || !canCreate(folder.context, folder.info, drag.dragInfo)) return null
+        val places = folder.content.currentCellLayout?.shortcutsAndWidgets ?: return null
+        val reach = (folder.context.launcherNullable ?: return null).deviceProfile.folderChildIconSizePx * 0.45f
+        val bounds = Rect()
+        return (0 until places.childCount).map(places::getChildAt).filterIsInstance<BubbleTextView>().firstOrNull { app ->
+            if (!app.isVisible || app.tag === drag.dragInfo || app.tag !in folder.info.getContents()) return@firstOrNull false
+            app.getIconBounds(bounds)
+            val middle = floatArrayOf(bounds.exactCenterX(), bounds.exactCenterY())
+            Utilities.getDescendantCoordRelativeToAncestor(app, folder, middle, false)
+            hypot(center[0] - middle[0], center[1] - middle[1]) < reach
+        }
+    }
+
+    /** Whether the [item] and an app in the [folder] can become a folder inside of it. */
+    fun canCreate(context: Context, folder: FolderInfo, item: ItemInfo): Boolean {
+        if (folder.container == ItemInfo.NO_ID || folder.isInner || !FolderInfo.willAcceptItemType(item.itemType)) return false
+        // With a single one left, there would be nothing else in the folder
+        return UltimateSettings.get(context).foldersInFolders.value && folder.getContents().count { it !== item } >= 2
+    }
 
     private fun findIcon(folder: Folder, drag: DragObject, isWanted: (FolderIcon, Float, Float) -> Boolean): FolderIcon? {
         // Something from the widget list may still have questions before it's there

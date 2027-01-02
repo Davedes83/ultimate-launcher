@@ -14,6 +14,7 @@ import android.view.VelocityTracker
 import android.view.View
 import android.view.ViewConfiguration
 import android.view.ViewGroup.LayoutParams.MATCH_PARENT
+import android.view.ViewGroup.LayoutParams.WRAP_CONTENT
 import android.view.accessibility.AccessibilityNodeInfo
 import android.view.animation.OvershootInterpolator
 import android.widget.FrameLayout
@@ -21,11 +22,14 @@ import android.widget.ImageView
 import android.widget.TextView
 import androidx.core.animation.doOnEnd
 import androidx.core.view.ViewCompat
+import androidx.core.view.updateLayoutParams
 import app.ultimatelauncher.HomeScreenFade
 import app.ultimatelauncher.ease.LessMotion
+import app.ultimatelauncher.home.HomeActivity
 import app.ultimatelauncher.settings.UltimateSettings
 import app.ultimatelauncher.util.PageDots
 import app.ultimatelauncher.widgets.popup.FolderWidgetView
+import app.ultimatelauncher.widgets.popup.FolderWidgets
 import com.android.app.animation.Interpolators
 import com.android.launcher3.AbstractFloatingView
 import com.android.launcher3.BubbleTextView
@@ -33,6 +37,7 @@ import com.android.launcher3.Launcher
 import com.android.launcher3.LauncherSettings.Favorites
 import com.android.launcher3.LauncherState
 import com.android.launcher3.R
+import com.android.launcher3.Utilities
 import com.android.launcher3.apppairs.AppPairIcon
 import com.android.launcher3.folder.FolderIcon
 import com.android.launcher3.model.data.AppPairInfo
@@ -53,22 +58,33 @@ import kotlin.math.roundToInt
 import kotlin.math.sin
 
 /**
- * An open folder with its apps in a circle or an arc, right on the wallpaper. If there are too many of them for the
+ * An open folder with its apps in a circle, an arc or in rows over the whole screen, right on the wallpaper. If there are too many of them for the
  * screen, the user swipes to the others. To move or rename something, the user goes from here to the usual grid.
  */
 class RoundFolderView private constructor(
     private val launcher: Launcher,
     private val icon: FolderIcon,
-    private val round: RoundPlaces,
+    private var arrangement: Arrangement,
     private val style: OpenFolderStyle,
     private val cell: Int,
     apps: List<ItemInfo>,
+    private val widget: FolderWidgetView?,
+    /** Finds new places for everything after the size of the widget changed. */
+    private val arrange: () -> Arrangement?,
     /** The one with the folder around this one, which comes back when this one closes. */
     private val outer: RoundFolderView?,
 ) : AbstractFloatingView(launcher, null) {
 
+    /** @property widget where the widget is, if there is one. */
+    private class Arrangement(val round: RoundPlaces, val widget: Rect?)
+
     /** @property home where it is while its [page] is the current one. */
-    private class App(val view: View, val page: Int, val index: Int, val home: PointF)
+    private class Place(val page: Int, val index: Int, val home: PointF)
+
+    /** @property start where the view was put at first. From there on, it's only moved. */
+    private class App(val view: View, val start: PointF, var place: Place)
+
+    private val round get() = arrangement.round
 
     private val density = resources.displayMetrics.density
     private val fade = HomeScreenFade(launcher)
@@ -87,12 +103,18 @@ class RoundFolderView private constructor(
 
     // More than one page
 
-    private val lastPage = round.pages.lastIndex
+    private val lastPage get() = round.pages.lastIndex
 
     /** Which page is visible. It's between two pages while they move. */
     private var position = 0f
     private var pageAnimator: ValueAnimator? = null
     private var isDragging = false
+
+    /** A swipe there is for the widget. */
+    private var isOnWidget = false
+
+    /** The touch only ended changing the size of the widget. */
+    private var isTouchUsed = false
     private var downX = 0f
     private var downY = 0f
     private var downPosition = 0f
@@ -108,13 +130,16 @@ class RoundFolderView private constructor(
         addView(frame, LayoutParams(MATCH_PARENT, MATCH_PARENT))
         frame.setOnClickListener { close(true) }
 
-        val places = round.pages.flatMapIndexed { page, places -> places.mapIndexed { index, place -> Triple(page, index, place) } }
-        this.apps = apps.zip(places) { app, (page, index, place) -> App(addApp(app, place), page, index, place) }
+        this.apps = apps.zip(round.getPlaces()) { app, place -> App(addApp(app, place.home), place.home, place) }
         addTitle()
         addEditButton()
+        widget?.let(::addWidget)
+        placeAroundApps()
         ViewCompat.setAccessibilityPaneTitle(this, title.text)
         show(0f, isOpening = true)
     }
+
+    private fun RoundPlaces.getPlaces() = pages.flatMapIndexed { page, places -> places.mapIndexed { index, place -> Place(page, index, place) } }
 
     private fun addApp(app: ItemInfo, place: PointF): View {
         if (app is FolderInfo) return addFolder(app, place)
@@ -170,12 +195,11 @@ class RoundFolderView private constructor(
             setPadding((16 * density).toInt(), 0, (16 * density).toInt(), 0)
             setOnClickListener { openGrid() }
         }
-        val height = TITLE_HEIGHT * density
-        place(title, 0f, dotsY - DOTS_HEIGHT * density / 2 - height, MATCH_PARENT, height.toInt())
+        // Only as wide as the name, because a tap beside it closes the folder
+        frame.addView(title, FrameLayout.LayoutParams(WRAP_CONTENT, (TITLE_HEIGHT * density).toInt(), Gravity.TOP or Gravity.CENTER_HORIZONTAL))
     }
 
     private fun addEditButton() {
-        val size = 48 * density
         editButton.apply {
             setImageResource(R.drawable.ic_edit)
             setColorFilter(Color.WHITE)
@@ -183,10 +207,56 @@ class RoundFolderView private constructor(
             contentDescription = context.getString(R.string.open_folder_edit)
             setOnClickListener { openGrid() }
         }
+        val size = (EDIT_SIZE * density).toInt()
+        place(editButton, 0f, 0f, size, size)
+    }
+
+    /** Puts the title, the button and the widget where they belong. */
+    private fun placeAroundApps() {
+        val titleTop = dotsY - DOTS_HEIGHT * density / 2 - TITLE_HEIGHT * density
+        title.updateLayoutParams<FrameLayout.LayoutParams> { topMargin = titleTop.roundToInt() }
+        val button = findEditButton(titleTop)
+        editButton.updateLayoutParams<FrameLayout.LayoutParams> {
+            leftMargin = button.x.roundToInt()
+            topMargin = button.y.roundToInt()
+        }
+        val place = arrangement.widget ?: return
+        widget?.updateLayoutParams<FrameLayout.LayoutParams> {
+            width = place.width()
+            height = place.height()
+            leftMargin = place.left
+            topMargin = place.top
+        }
+    }
+
+    private fun findEditButton(titleTop: Float): PointF {
+        val size = EDIT_SIZE * density
         val width = launcher.dragLayer.width
+        if (style == OpenFolderStyle.FULL_SCREEN) {
+            // At the end of the line with the title
+            val side = (8 * density).let { if (Utilities.isRtl(resources)) it else width - size - it }
+            return PointF(side, titleTop)
+        }
         val x = (round.center.x - size / 2).coerceIn(8 * density, width - size - 8 * density)
         val y = if (round.center.x == width / 2f) round.center.y - size / 2 else round.center.y - size - 8 * density
-        place(editButton, x, y, size.toInt(), size.toInt())
+        return PointF(x, y)
+    }
+
+    private fun addWidget(widget: FolderWidgetView) {
+        place(widget, 0f, 0f, 0, 0)
+        // It's always at the top of the screen
+        widget.isAboveFolder = false
+        widget.setOnHold { if (mIsOpen) widget.startResizing(::arrangeAgain) }
+    }
+
+    /** The widget has another size, and the apps use the space that is left. */
+    private fun arrangeAgain() {
+        arrangement = arrange() ?: return
+        apps.zip(round.getPlaces()) { app, place -> app.place = place }
+        pageAnimator?.cancel()
+        position = position.roundToInt().coerceAtMost(lastPage).toFloat()
+        placeAroundApps()
+        show(progress, isOpening = true)
     }
 
     private fun place(view: View, x: Float, y: Float, width: Int, height: Int) {
@@ -205,6 +275,7 @@ class RoundFolderView private constructor(
 
     private fun open() {
         mIsOpen = true
+        widget?.showNext()
         launcher.dragLayer.addView(this)
         animate(1f, OPEN_DURATION)
     }
@@ -212,6 +283,7 @@ class RoundFolderView private constructor(
     override fun handleClose(animate: Boolean) {
         if (!mIsOpen) return
         mIsOpen = false
+        widget?.stopResizing()
         pageAnimator?.cancel()
         if (animate) {
             animate(0f, CLOSE_DURATION)
@@ -248,8 +320,10 @@ class RoundFolderView private constructor(
         }
         title.alpha = background
         editButton.alpha = background
+        widget?.alpha = background
         apps.forEach { app ->
-            val delay = if (isOpening) STAGGER * app.index / round.pages[app.page].size else 0f
+            val home = app.place.home
+            val delay = if (isOpening) STAGGER * app.place.index / round.pages[app.place.page].size else 0f
             val own = ((progress - delay) / (1 - if (isOpening) STAGGER else 0f)).coerceIn(0f, 1f)
             val moved = if (isCalm) {
                 1f
@@ -258,11 +332,11 @@ class RoundFolderView private constructor(
             } else {
                 Interpolators.EMPHASIZED_DECELERATE.getInterpolation(own)
             }
-            val distance = app.page - position
-            val place = if (distance == 0f || isCalm) app.home else app.home.roll(distance)
+            val distance = app.place.page - position
+            val place = if (distance == 0f || isCalm) home else home.roll(distance)
             val view = app.view
-            view.translationX = place.x + (folderCenter.x - place.x) * (1 - moved) - app.home.x
-            view.translationY = place.y + (folderCenter.y - place.y) * (1 - moved) - app.home.y
+            view.translationX = place.x + (folderCenter.x - place.x) * (1 - moved) - app.start.x
+            view.translationY = place.y + (folderCenter.y - place.y) * (1 - moved) - app.start.y
             view.scaleX = (0.3f + 0.7f * moved) * round.scale
             view.scaleY = view.scaleX
             view.alpha = if (isCalm) own * (1 - abs(distance)).coerceAtLeast(0f) else min(1f, own * 3)
@@ -281,6 +355,7 @@ class RoundFolderView private constructor(
 
     /** Where an app is while its page is this many pages away. An arc turns around its corner, and a circle rolls like a wheel. */
     private fun PointF.roll(pages: Float): PointF {
+        if (style == OpenFolderStyle.FULL_SCREEN) return PointF(x + pages * width * if (Utilities.isRtl(resources)) -1 else 1, y)
         val center = round.center
         val angle = Math.toRadians((pages * if (style == OpenFolderStyle.ARC) 90f else ROLL).toDouble())
         val moved = if (style == OpenFolderStyle.ARC) 0f else pages * width
@@ -293,11 +368,20 @@ class RoundFolderView private constructor(
         super.onDraw(canvas)
         if (lastPage == 0) return
         val layer = canvas.saveLayerAlpha(null, (title.alpha * frame.alpha * 255).toInt())
-        dots.draw(canvas, title.left + title.width / 2f, dotsY, title.width * 0.8f, round.pages.size, position, isRtl = false)
+        dots.draw(canvas, width / 2f, dotsY, width * 0.8f, round.pages.size, position, isRtl = style == OpenFolderStyle.FULL_SCREEN && Utilities.isRtl(resources))
         canvas.restoreToCount(layer)
     }
 
     override fun onInterceptTouchEvent(ev: MotionEvent): Boolean {
+        if (ev.actionMasked == MotionEvent.ACTION_DOWN) {
+            isTouchUsed = false
+            if (widget?.isResizing == true && arrangement.widget?.contains(ev.x.toInt(), ev.y.toInt()) != true) {
+                // The first touch somewhere else only ends it, and doesn't open or close anything
+                if (!widget.startsBeside(ev)) widget.stopResizing()
+                isTouchUsed = true
+                return true
+            }
+        }
         if (lastPage == 0) return super.onInterceptTouchEvent(ev)
         if (ev.actionMasked == MotionEvent.ACTION_DOWN) startTouch(ev)
         if (ev.actionMasked == MotionEvent.ACTION_MOVE) startDragging(ev)
@@ -305,6 +389,10 @@ class RoundFolderView private constructor(
     }
 
     override fun onTouchEvent(ev: MotionEvent): Boolean {
+        if (isTouchUsed) {
+            widget?.onTouchBeside(ev)
+            return true
+        }
         if (lastPage == 0) return super.onTouchEvent(ev)
         velocity?.addMovement(ev)
         when (ev.actionMasked) {
@@ -322,6 +410,7 @@ class RoundFolderView private constructor(
 
     private fun startTouch(ev: MotionEvent) {
         isDragging = false
+        isOnWidget = arrangement.widget?.contains(ev.x.toInt(), ev.y.toInt()) == true
         downX = ev.x
         downY = ev.y
         velocity?.recycle()
@@ -329,7 +418,7 @@ class RoundFolderView private constructor(
     }
 
     private fun startDragging(ev: MotionEvent) {
-        if (isDragging || !mIsOpen || hypot(ev.x - downX, ev.y - downY) < touchSlop) return
+        if (isDragging || isOnWidget || !mIsOpen || hypot(ev.x - downX, ev.y - downY) < touchSlop) return
         isDragging = true
         pageAnimator?.cancel()
         // It moves from here on and doesn't jump
@@ -341,6 +430,7 @@ class RoundFolderView private constructor(
 
     /** How many pages it is from the place where the finger came down to this one. */
     private fun findPages(x: Float, y: Float): Float {
+        if (style == OpenFolderStyle.FULL_SCREEN) return (if (Utilities.isRtl(resources)) x - downX else downX - x) / width
         if (style != OpenFolderStyle.ARC) return (downX - x) / (width * 0.7f)
         fun angle(x: Float, y: Float) = atan2(y - round.center.y, x - round.center.x)
         // At the corner itself, there's no angle
@@ -367,7 +457,7 @@ class RoundFolderView private constructor(
         val speed = velocity?.run {
             computeCurrentVelocity(1000)
             // On an arc, up is as good as to the side
-            if (style == OpenFolderStyle.ARC && abs(yVelocity) > abs(xVelocity)) (if (round.center.x > 0) -yVelocity else yVelocity) else xVelocity
+            if (style == OpenFolderStyle.ARC && abs(yVelocity) > abs(xVelocity)) (if (round.center.x > 0) -yVelocity else yVelocity) else if (style == OpenFolderStyle.FULL_SCREEN && Utilities.isRtl(resources)) -xVelocity else xVelocity
         } ?: 0f
         val isFast = abs(speed) > FAST * density
         moveTo(
@@ -444,6 +534,13 @@ class RoundFolderView private constructor(
         private const val SCRIM_ALPHA = 0x73
         private const val TITLE_HEIGHT = 48
         private const val DOTS_HEIGHT = 20
+        private const val EDIT_SIZE = 48
+
+        /** Around the widget. */
+        private const val SIDE = 12
+
+        /** By how much the widget gets lower until the apps have enough space. */
+        private const val STEP = 16
         private const val PAGE_DURATION = 420L
 
         /** How far a circle turns until the next one is there, in degrees. */
@@ -461,6 +558,22 @@ class RoundFolderView private constructor(
             return PointF(position.left + preview.exactCenterX() * scale, position.top + preview.exactCenterY() * scale)
         }
 
+        /** The widget is at the top of the [area]. The apps get at least half of it, or more if they need it. Null if there isn't enough space. */
+        private fun arrangeWith(view: FolderWidgetView, area: Rect, density: Float, arrangeApps: (top: Float) -> RoundPlaces?): Arrangement? {
+            val least = (FolderWidgets.MIN_HEIGHT_DP * density).toInt()
+            val space = area.height() / 2
+            if (space < least) return null
+            val width = min(view.wantedSize.width, area.width())
+            val left = area.centerX() - width / 2
+            var height = min(view.wantedSize.height, space)
+            while (true) {
+                val place = Rect(left, area.top, left + width, area.top + height)
+                arrangeApps(place.bottom + (SIDE + TITLE_HEIGHT) * density)?.let { return Arrangement(it, place) }
+                if (height <= least) return null
+                height = max(least, height - (STEP * density).toInt())
+            }
+        }
+
         /** @return whether the folder is open now. If not, it has to open as a grid. */
         @JvmStatic
         fun open(icon: FolderIcon): Boolean {
@@ -472,9 +585,6 @@ class RoundFolderView private constructor(
             // It opens like the folder around it
             val outer = if (icon.outerFolder == null) null else getOpenView<RoundFolderView>(launcher, TYPE_COMPOSE_VIEW) ?: return false
 
-            // The widget of a folder is only in the grid
-            if (FolderWidgetView.getWidget(launcher, icon.mInfo.id) != null) return false
-
             val grid = launcher.deviceProfile
             val density = launcher.resources.displayMetrics.density
             val cell = max(grid.iconSizePx + grid.iconDrawablePaddingPx + grid.iconTextSizePx * 1.6f, grid.iconSizePx * 1.35f)
@@ -482,15 +592,31 @@ class RoundFolderView private constructor(
             val top = grid.insets.top + TITLE_HEIGHT * density
             val bottom = launcher.dragLayer.height - grid.insets.bottom - 8 * density
             val center = icon.findCenter(launcher)
-            fun arrange(top: Float) = if (style == OpenFolderStyle.CIRCLE) {
-                RoundPlacement.circle(apps.size, width, top, bottom, cell, center.y)
-            } else {
-                RoundPlacement.arc(apps.size, width, top, bottom, cell, isRight = center.x >= width / 2)
+            fun arrange(top: Float, bottom: Float): RoundPlaces? {
+                fun find(top: Float) = when (style) {
+                    OpenFolderStyle.CIRCLE -> RoundPlacement.circle(apps.size, width, top, bottom, cell, center.y)
+
+                    OpenFolderStyle.ARC -> RoundPlacement.arc(apps.size, width, top, bottom, cell, isRight = center.x >= width / 2)
+
+                    else -> {
+                        val side = SIDE * density
+                        // As many as on the home screen. Sideways, there's room for more.
+                        val columns = if (width > launcher.dragLayer.height) ((width - 2 * side) / (cell * 1.3f)).toInt() else grid.inv.numColumns
+                        RoundPlacement.rows(apps.size, side, top, width - side, bottom, cell, columns.coerceAtLeast(1), Utilities.isRtl(launcher.resources))
+                    }
+                }
+                // The dots for the pages need some room too
+                return find(top)?.let { if (it.pages.size > 1) find(top + DOTS_HEIGHT * density) else it }
             }
-            // The dots for the pages need some room too
-            val round = arrange(top)?.let { if (it.pages.size > 1) arrange(top + DOTS_HEIGHT * density) else it } ?: return false
+
+            val view = (launcher as? HomeActivity)?.let { FolderWidgets.createView(it, icon.mInfo.id) }
+            val area = Rect((SIDE * density).toInt(), grid.insets.top + (SIDE * density).toInt(), (width - SIDE * density).toInt(), (bottom - SIDE * density).toInt())
+            val arrangeAll = {
+                if (view == null) arrange(top, bottom)?.let { Arrangement(it, null) } else arrangeWith(view, area, density) { arrange(it, bottom) }
+            }
+            val arrangement = arrangeAll() ?: return false
             if (outer == null) closeAllOpenViews(launcher)
-            RoundFolderView(launcher, icon, round, style, cell.roundToInt(), apps, outer).open()
+            RoundFolderView(launcher, icon, arrangement, style, cell.roundToInt(), apps, view, arrangeAll, outer).open()
             return true
         }
     }

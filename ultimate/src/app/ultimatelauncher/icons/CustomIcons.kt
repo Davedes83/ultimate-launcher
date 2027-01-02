@@ -3,6 +3,7 @@ package app.ultimatelauncher.icons
 import android.content.Context
 import android.os.UserHandle
 import app.ultimatelauncher.data.LauncherDatabase
+import app.ultimatelauncher.settings.UltimateSettings
 import com.android.launcher3.LauncherAppState
 import com.android.launcher3.dagger.ApplicationContext
 import com.android.launcher3.dagger.LauncherAppComponent
@@ -58,8 +59,10 @@ class CustomIcons @Inject constructor(@ApplicationContext private val context: C
         apps.forEach(::refresh)
     }
 
+    fun deleteUnusedPictures() = OwnPictures.deleteUnused(context, icons.value.values + UltimateSettings.get(context).sideDockIcons.value.values)
+
     private fun refresh(app: ComponentKey) {
-        OwnPictures.deleteUnused(context, icons.value.values)
+        deleteUnusedPictures()
         LauncherAppState.getInstance(context).model.onAppIconChanged(app.componentName.packageName, app.user)
     }
 

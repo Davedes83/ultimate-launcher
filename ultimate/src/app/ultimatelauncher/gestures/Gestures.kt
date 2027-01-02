@@ -21,6 +21,10 @@ class Gestures(private val launcher: HomeActivity) {
 
     private val settings = UltimateSettings.get(launcher)
 
+    /** Whether fingers that move down start an action right now. The search comes from the top then. */
+    var isSwipingDown = false
+        private set
+
     fun onDoubleTap() = run(settings.doubleTapAction)
 
     fun onBackPressed() = run(settings.backAction, vibrates = false)
@@ -32,6 +36,14 @@ class Gestures(private val launcher: HomeActivity) {
     }
 
     fun run(setting: Setting<Action>, vibrates: Boolean = true) = run(setting.value, vibrates = vibrates)
+
+    /** Runs the [action] of a swipe down. */
+    fun runDown(action: Action, vibrates: Boolean = true) {
+        // It starts before this returns
+        isSwipingDown = true
+        run(action, vibrates = vibrates)
+        isSwipingDown = false
+    }
 
     /** @param source the icon that was swiped, if there is one. */
     @JvmOverloads

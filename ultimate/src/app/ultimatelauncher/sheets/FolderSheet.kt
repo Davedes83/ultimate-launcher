@@ -11,6 +11,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -19,10 +20,13 @@ import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.unit.dp
 import app.ultimatelauncher.bigitems.BigItemSheet
+import app.ultimatelauncher.folder.FolderCards
 import app.ultimatelauncher.folder.FolderCover
 import app.ultimatelauncher.folder.FolderOrder
 import app.ultimatelauncher.folder.FolderSorting
 import app.ultimatelauncher.gestures.IconSwipe
+import app.ultimatelauncher.settings.Route
+import app.ultimatelauncher.settings.SettingsActivity
 import app.ultimatelauncher.settings.pages.IconSwipeRows
 import app.ultimatelauncher.settings.pages.pickWidget
 import app.ultimatelauncher.settings.ui.CardGroup
@@ -30,8 +34,7 @@ import app.ultimatelauncher.settings.ui.ChoiceRow
 import app.ultimatelauncher.settings.ui.SettingRow
 import app.ultimatelauncher.settings.ui.SwitchRow
 import app.ultimatelauncher.settings.ui.text
-import app.ultimatelauncher.widgets.popup.FolderWidgetView
-import app.ultimatelauncher.widgets.popup.PopupWidgets
+import app.ultimatelauncher.widgets.stack.WidgetStacks
 import com.android.launcher3.Launcher
 import com.android.launcher3.R
 import com.android.launcher3.Utilities
@@ -87,7 +90,7 @@ object FolderSheet {
                             FolderSorting.update(icon)
                         },
                     )
-                    WidgetRow(launcher, folder)
+                    WidgetRows(launcher, folder)
                 }
                 if (icon.outerFolder == null) IconSwipeRows(IconSwipe.getFolderItem(folder.id), opensFolder = hasCover)
             }
@@ -103,36 +106,36 @@ object FolderSheet {
     }
 }
 
-/** The widget that is shown with the open folder. */
+/** The widget that is shown with the open folder, or a stack of them. */
 @Composable
-private fun WidgetRow(launcher: Launcher, info: FolderInfo) {
-    val folder = info.id
+private fun WidgetRows(launcher: Launcher, folder: FolderInfo) {
     val scope = rememberCoroutineScope()
-    val widgets = remember { PopupWidgets.getInstance(launcher) }
-    var widget by remember { mutableStateOf(FolderWidgetView.getWidget(launcher, folder)) }
-    val name = remember(widget) { widget?.let(widgets.host::findProvider)?.loadLabel(launcher.packageManager) }
+    val stacks = remember { WidgetStacks.forFolders(launcher).also { FolderCards.prepare(launcher, folder.id) } }
+    val stackId = FolderCards.getStackId(folder.id)
+    val contents by stacks[stackId].collectAsState()
 
-    fun choose() {
+    fun add() {
         scope.launch {
-            val chosen = pickWidget(launcher, info.getAppContents().mapNotNull { it.targetPackage }.distinct(), isFolder = true)?.widget ?: return@launch
-            if (widgets.getWidgetId(chosen) == null) {
-                val info = widgets.host.findProvider(chosen) ?: return@launch
-                widgets.addWidget(launcher, chosen, info) ?: return@launch
-            }
-            FolderWidgetView.setWidget(launcher, folder, chosen)
-            widget = chosen
+            val chosen = pickWidget(launcher, folder.getAppContents().mapNotNull { it.targetPackage }.distinct(), isFolder = true)?.widget ?: return@launch
+            val info = stacks.host.findProvider(chosen) ?: return@launch
+            val widgetId = stacks.host.addWidget(launcher, info) ?: return@launch
+            stacks.update(stackId) { it.copy(widgetIds = it.widgetIds + widgetId) }
         }
     }
 
-    fun remove() {
-        FolderWidgetView.setWidget(launcher, folder, null)
-        widget = null
+    if (contents.widgetIds.isEmpty() && contents.missing.isEmpty()) {
+        SettingRow(title = text(R.string.folder_widget_label), summary = text(R.string.folder_widget_description), onClick = ::add)
+        return
     }
-
+    val names = remember(contents) {
+        val infos = contents.widgetIds.mapNotNull(stacks.host::getInfo) + contents.missing.mapNotNull(stacks::findProvider)
+        infos.joinToString { it.loadLabel(launcher.packageManager) }
+    }
     SettingRow(
         title = text(R.string.folder_widget_label),
-        summary = name ?: text(R.string.folder_widget_description),
-        end = if (widget == null) null else ({ IconButton(::remove) { Icon(Icons.Rounded.Close, text(R.string.folder_widget_remove)) } }),
-        onClick = ::choose,
+        summary = names.ifEmpty { text(R.string.widget_not_available) },
+        end = { IconButton({ stacks.remove(stackId) }) { Icon(Icons.Rounded.Close, text(R.string.folder_widget_remove)) } },
+        onClick = { launcher.startActivity(SettingsActivity.createIntent(launcher, Route.WidgetStack(stackId))) },
     )
+    SettingRow(title = text(R.string.folder_widget_add), summary = text(R.string.folder_widget_add_description), onClick = ::add)
 }

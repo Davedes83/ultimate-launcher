@@ -9,6 +9,7 @@ import android.media.AudioDeviceInfo
 import android.media.AudioManager
 import android.os.Handler
 import android.os.Looper
+import android.os.PowerManager
 import android.os.Process
 import android.os.UserHandle
 import android.util.Log
@@ -38,7 +39,9 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.callbackFlow
 import kotlinx.coroutines.flow.drop
+import kotlinx.coroutines.flow.filter
 import kotlinx.coroutines.flow.merge
+import kotlinx.coroutines.flow.onEach
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.suspendCancellableCoroutine
 import kotlinx.coroutines.withTimeoutOrNull
@@ -60,6 +63,13 @@ class Suggestions private constructor(private val context: Context) {
     /** Android knows nothing new about the time before this. */
     private var readUntil = 0L
 
+    /** Something changed since the last time. */
+    @Volatile
+    private var isOutdated = false
+
+    /** Asking Android for each app takes the longest. */
+    private val installTimes = HashMap<String, Long>()
+
     private val saved = SavedSuggestions(context)
     private val current = MutableStateFlow<List<Suggestion>?>(null)
 
@@ -78,9 +88,11 @@ class Suggestions private constructor(private val context: Context) {
             scope.launch { if (current.value.isNullOrEmpty()) current.value = saved.read() }
             signals = scope.launch {
                 merge(
-                    context.listenTo(Intent.ACTION_POWER_CONNECTED, Intent.ACTION_POWER_DISCONNECTED),
-                    soundChanges(),
-                    appChanges(),
+                    // While the screen is off, it's enough to know that something changed
+                    merge(context.listenTo(Intent.ACTION_POWER_CONNECTED, Intent.ACTION_POWER_DISCONNECTED), soundChanges()).filter {
+                        isScreenOn.also { isOn -> if (!isOn) isOutdated = true }
+                    },
+                    appChanges().onEach { installTimes.clear() },
                     // They have a value right away
                     clues.map { it.flow.drop(1) }.merge(),
                     settings.neverSuggested.flow.drop(1),
@@ -113,7 +125,7 @@ class Suggestions private constructor(private val context: Context) {
 
     /** The home screen is back, and maybe much later. */
     fun onReturn() {
-        if (isOn && signals != null && System.currentTimeMillis() - lastRefresh > MAX_AGE.inWholeMilliseconds) refresh()
+        if (isOn && signals != null && (isOutdated || System.currentTimeMillis() - lastRefresh > MAX_AGE.inWholeMilliseconds)) refresh()
     }
 
     @Synchronized
@@ -143,6 +155,7 @@ class Suggestions private constructor(private val context: Context) {
         // Without them, the start of the launcher calls this again
         val apps = withTimeoutOrNull(MODEL_WAIT) { getApps() } ?: return
         lastRefresh = System.currentTimeMillis()
+        isOutdated = false
         val byKey = apps.associateBy { it.toComponentKey().toString() }
         if (settings.suggestionsFromUsage.value) learnFromAndroid(apps)
         val moment = Moment.now(context)
@@ -163,10 +176,14 @@ class Suggestions private constructor(private val context: Context) {
         BasicApps.find(context, apps).forEach { add(it, Reason.Unknown) }
         apps.sortedBy { it.title.toString().lowercase() }.forEach { add(it.toComponentKey().toString(), Reason.Unknown) }
         val suggestions = result.map { (app, reason) -> Suggestion(byKey.getValue(app).toComponentKey(), reason) }
-        current.value = suggestions
-        saved.write(suggestions)
+        if (suggestions != current.value) {
+            current.value = suggestions
+            saved.write(suggestions)
+        }
         Log.i(TAG, "${suggestions.size} apps from ${history.all.size} launches in ${System.currentTimeMillis() - lastRefresh} ms")
     }
+
+    private val isScreenOn get() = context.getSystemService(PowerManager::class.java)?.isInteractive != false
 
     private fun readClues() = Clues(
         time = settings.suggestByTime.value,
@@ -190,7 +207,8 @@ class Suggestions private constructor(private val context: Context) {
         val packages = context.packageManager
         val since = System.currentTimeMillis() - NEW_MS
         val newest = apps.filter { it.user == Process.myUserHandle() }.mapNotNull { app ->
-            val time = runCatching { packages.getPackageInfo(app.targetPackage!!, 0).firstInstallTime }.getOrDefault(0L)
+            val name = app.targetPackage ?: return@mapNotNull null
+            val time = installTimes.getOrPut(name) { runCatching { packages.getPackageInfo(name, 0).firstInstallTime }.getOrDefault(0L) }
             (app to time).takeIf { time > since }
         }.maxByOrNull { it.second }?.first ?: return null
         val key = newest.toComponentKey().toString()

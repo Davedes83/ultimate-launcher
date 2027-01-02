@@ -23,7 +23,9 @@ import android.view.View
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
+import androidx.core.view.children
 import androidx.core.view.isInvisible
+import androidx.core.view.updateLayoutParams
 import app.lawnchair.widget.notifications.NotificationsWidgetProvider
 import app.ultimatelauncher.colors.LauncherColors
 import app.ultimatelauncher.colors.LauncherDrawables
@@ -125,8 +127,6 @@ class NotificationsWidgetView @JvmOverloads constructor(
     private fun showItems() {
         if (height == 0) return
         removeAllViews()
-        val rowHeight = resources.getDimensionPixelSize(R.dimen.notifications_widget_row_height)
-        val maxRows = maxOf(1, height / rowHeight)
         when {
             !NotificationAccess.isAllowed(context) ->
                 addMessage(R.string.notifications_widget_no_access) { openAccessSettings() }
@@ -135,6 +135,17 @@ class NotificationsWidgetView @JvmOverloads constructor(
 
             else -> items.take(maxRows).forEach(::addRow)
         }
+        // A bit lower, if that makes room for one more or if the widget itself is lower
+        val rowHeight = (height / childCount).coerceAtMost(usualRowHeight)
+        children.forEach { it.updateLayoutParams<LayoutParams> { height = rowHeight - bottomMargin } }
+    }
+
+    private val usualRowHeight get() = resources.getDimensionPixelSize(R.dimen.notifications_widget_row_height)
+
+    /** With large text, two lines need more room. */
+    private val maxRows: Int get() {
+        val lowest = resources.getDimensionPixelSize(R.dimen.notifications_widget_lowest_row) * resources.configuration.fontScale.coerceAtLeast(1f)
+        return (height / lowest.coerceAtMost(usualRowHeight.toFloat())).toInt().coerceAtLeast(1)
     }
 
     private fun createRow() = LayoutInflater.from(context).inflate(R.layout.notifications_widget_row, this, false).apply {

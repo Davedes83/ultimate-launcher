@@ -100,12 +100,15 @@ constructor(
     }
 
     protected fun verifyIconState() {
-        val newState = parseIconState(iconState)
-        if (newState == iconState) return
+        val oldState = iconState
+        val newState = parseIconState(oldState)
+        if (newState == oldState) return
         currentState = newState
-
-        listeners.forEach { it.onThemeChanged() }
+        onStateChanged(oldState, newState)
     }
+
+    protected open fun onStateChanged(oldState: IconState, newState: IconState) =
+        listeners.forEach { it.onThemeChanged() }
 
     fun addChangeListener(listener: ThemeChangeListener) = listeners.add(listener)
 

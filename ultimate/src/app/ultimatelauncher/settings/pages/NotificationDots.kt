@@ -1,5 +1,6 @@
 package app.ultimatelauncher.settings.pages
 
+import android.content.ActivityNotFoundException
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
@@ -110,3 +111,10 @@ private fun Context.openSetting(action: String, key: String) = startActivity(
         .putExtra(SETTING_KEY, key)
         .putExtra(SETTING_ARGUMENTS, bundleOf(SETTING_KEY to key)),
 )
+
+/** The same for a screen that some phones don't have. Their normal settings open instead. */
+internal fun Context.openPhoneSetting(action: String, key: String) = try {
+    openSetting(action, key)
+} catch (_: ActivityNotFoundException) {
+    openSetting(Settings.ACTION_SETTINGS, key)
+}

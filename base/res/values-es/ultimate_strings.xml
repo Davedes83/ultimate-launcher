@@ -656,7 +656,7 @@
     <string name="side_dock_edit">Elegir qué hay en el panel dinámico</string>
     <string name="side_dock_removed">%1$s ya no está en el panel dinámico</string>
     <string name="side_dock_contents">En el panel</string>
-    <string name="side_dock_contents_description">Con el panel abierto, mantén pulsado un icono para moverlo o arrástralo hacia fuera para quitarlo.</string>
+    <string name="side_dock_contents_description">Toca algo de la lista para elegir otro icono. Con el panel abierto, mantén pulsado un icono para moverlo o arrástralo hacia fuera para quitarlo.</string>
     <string name="side_dock_choose_apps">Elegir aplicaciones</string>
     <string name="side_dock_add_action">Añadir otra cosa</string>
     <string name="side_dock_add_action_description">Por ejemplo, un sitio web, un chat nuevo en una aplicación, un widget o la linterna</string>
@@ -826,6 +826,16 @@
     <string name="whats_new_earlier">Mostrar cambios anteriores</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>Carpetas en toda la pantalla\nAbre tus carpetas como una pantalla entera de aplicaciones directamente sobre el fondo. Lo encontrarás en \u201cCarpetas\u201d, \u201cAbrir carpetas como\u201d. Las carpetas también pueden abrirse en el centro de la pantalla en lugar de justo donde están.</item>
+        <item>Widgets en todo tipo de carpetas\nEl widget de una carpeta ahora también se ve en el círculo, en el arco y en pantalla completa. Mantenlo pulsado y arrastra sus bordes para cambiar el tamaño. Añade otro y compartirán el mismo lugar: desliza hacia los lados para cambiar de uno a otro.</item>
+        <item>Carpetas dentro de carpetas al arrastrar\nEn una carpeta abierta, arrastra una aplicación sobre otra para poner las dos en una carpeta nueva.</item>
+        <item>Carpetas en el panel dinámico\nPon un grupo de aplicaciones en un solo lugar del panel. Además, todo lo que hay en el panel puede tener ahora su propio icono.</item>
+        <item>Elige cómo se abren las aplicaciones\nDesde el icono, acercándose, deslizándose hacia arriba, entrando desde un lado o apareciendo gradualmente. Desde Android 14 hace falta un paso más en los ajustes del teléfono, y el lanzador te enseña cuál. Está en la nueva página \u201cAnimaciones\u201d, junto con la velocidad.</item>
+        <item>Los temas se disuelven\nCuando aplicas un tema, los ajustes se disuelven y detrás aparece tu nueva pantalla de inicio. Puedes desactivarlo en \u201cTemas\u201d.</item>
+        <item>\u201cTema de mi fondo de pantalla\u201d usa siempre el más reciente\nDespués de cambiar el tema o el fondo de pantalla, las ideas y la vista previa corresponden a la nueva imagen.</item>
+        <item>El tiempo tal como lo dice Google\nCon el tiempo de Google, \u201cDe un vistazo\u201d ahora solo muestra lo que dice Google, así que ya no te habla de lluvia mientras brilla el sol.</item>
+        <item>Comparar fuentes es más fácil\nLa vista previa se queda arriba mientras te desplazas, y \u201cPredeterminada del teléfono\u201d recupera la fuente de tu teléfono.</item>
+        <item>Más rápido y estable\nLas nuevas formas de iconos y carpetas se ven antes. El lanzador ya no falla cuando muchas aplicaciones nuevas no caben en una página nueva. Un toque junto al nombre de una carpeta redonda la cierra.</item>
         <item>El launcher habla catorce idiomas más\nAlemán, italiano, francés, portugués, neerlandés, español, ruso, noruego, chino, japonés, coreano, indonesio, hindi y bengalí. Usa el idioma de tu teléfono. A partir de Android 13, puedes elegir otro solo para el launcher en los ajustes, en \u201cIdioma\u201d. Si algún texto suena raro, avísame en GitHub.</item>
         <item>Escribe comandos en tu idioma\nLa búsqueda entiende \u201ctemporizador 10\u201d, \u201calarma 7:30\u201d o \u201cllamar a mamá\u201d, y también horas como \u201c8 de la noche\u201d. Los comandos en inglés siguen funcionando.</item>
         <item>Carpetas dentro de carpetas\nPon una carpeta dentro de otra: arrástrala hasta allí y espera un momento, o mantenla pulsada y toca \u201cMover a una carpeta\u201d. Se abre en el mismo lugar y, al volver atrás, regresas a la carpeta que la contiene. Se activa en \u201cCarpetas\u201d.</item>
@@ -1299,7 +1309,7 @@
     <string name="language_summary">El idioma del launcher, si quieres uno distinto al del teléfono</string>
     <string name="language_phone">Igual que el teléfono</string>
     <string name="look_label">Colores y fuentes</string>
-    <string name="look_description">Claro u oscuro, el color principal, las fuentes y las animaciones</string>
+    <string name="look_description">Claro u oscuro, el color principal y las fuentes</string>
     <string name="icons_description">Paquete de iconos, forma e iconos temáticos</string>
     <string name="glass_description">Un mismo aspecto para el Dock, las carpetas, los widgets y más</string>
     <string name="menus_label">Menús emergentes</string>
@@ -1334,7 +1344,7 @@
     <string name="folder_background">Fondo</string>
     <string name="folders_in_folders">Carpetas dentro de carpetas</string>
     <string name="folders_in_folders_allow">Permitir carpetas dentro de carpetas</string>
-    <string name="folders_in_folders_description">Arrastra una carpeta sobre otra y espera un momento, o mantén pulsada una carpeta y toca \u201cMover a una carpeta\u201d. Si lo desactivas, las que ya hay se quedan.</string>
+    <string name="folders_in_folders_description">Arrastra una carpeta sobre otra y espera un momento, o mantén pulsada una carpeta y toca \u201cMover a una carpeta\u201d. En una carpeta abierta, arrastra una aplicación sobre otra. Si lo desactivas, las que ya hay se quedan.</string>
     <string name="move_into_folder">Mover a una carpeta</string>
     <string name="dock_margins">Espacio alrededor del fondo</string>
     <string name="dock_margins_description">Entre el fondo y los bordes de la pantalla o los iconos</string>
@@ -1415,7 +1425,7 @@
     <string name="theme_description">Pone el lanzador en claro, en oscuro o igual que tu teléfono</string>
     <string name="accent_color_description">Da color a los botones, los menús y los iconos temáticos</string>
     <string name="font_main_description">Las letras de todo el lanzador</string>
-    <string name="animation_speed_description">La rapidez con la que se abren y se cierran las aplicaciones y las carpetas</string>
+    <string name="animation_speed_description">La rapidez con la que se mueven el cajón de aplicaciones, las carpetas, las páginas y los menús</string>
     <string name="app_closing_animation_description">Lo que ves cuando una aplicación vuelve a la pantalla de inicio</string>
     <string name="icon_pack_description">Reemplaza los iconos de tus aplicaciones por los de un paquete</string>
     <string name="icon_shape_description">Recorta todos los iconos con la misma forma</string>
@@ -1904,4 +1914,47 @@
     <string name="search_tab_most_used">Más usadas</string>
     <string name="search_tabs_label">Pestañas sobre las aplicaciones recientes</string>
     <string name="search_tabs_description">Muestra también las aplicaciones que más usas, y las nuevas y actualizadas. La búsqueda siempre se abre con las aplicaciones recientes.</string>
+    <string name="crash_notifications_tip_store">Toca para permitir las notificaciones: así recibirás un informe si el lanzador falla</string>
+    <string name="folder_widget_add">Añadir otro widget</string>
+    <string name="folder_widget_add_description">Comparten el mismo lugar. Desliza hacia los lados para cambiar de uno a otro.</string>
+    <string name="folder_widget_page_description">Se muestra con la carpeta abierta. Si añades más de uno, desliza hacia los lados para cambiar de uno a otro.</string>
+    <string name="folder_widget_rotation_on_open">Cada vez que abres la carpeta</string>
+    <string name="folder_widget_size_description">Mantén pulsado el widget en la carpeta abierta y arrastra sus bordes</string>
+    <string name="folder_widget_usual_size">Volver al tamaño habitual</string>
+    <string name="online_summary_store">Tiempo, tipos de cambio y sugerencias web</string>
+    <string name="open_folder_full_screen">Pantalla completa</string>
+    <string name="open_folder_in_middle">Abrir en el centro de la pantalla</string>
+    <string name="open_folder_in_middle_description">En lugar de justo donde está la carpeta</string>
+    <string name="side_dock_add_folder">Añadir una carpeta</string>
+    <string name="side_dock_add_folder_description">Un grupo de aplicaciones que se abre en el panel</string>
+    <string name="side_dock_folder_contents">En la carpeta</string>
+    <string name="side_dock_folder_close">Cerrar la carpeta</string>
+    <string name="side_dock_own_icon">Elegir otro icono</string>
+    <string name="font_reset_to_phone">Predeterminada del teléfono</string>
+    <string name="theme_after">Después de aplicar un tema</string>
+    <string name="theme_effect">Ir a la pantalla de inicio con un efecto</string>
+    <string name="theme_effect_description">Los ajustes se disuelven y detrás aparece tu nueva pantalla de inicio</string>
+    <string name="theme_applying">Cambiando el tema\u2026</string>
+    <string name="animations_description">La rapidez con la que se mueve todo</string>
+    <string name="animations_apps">Aplicaciones</string>
+    <string name="animations_speed">Velocidad</string>
+    <string name="app_opening_animation">Animación al abrir aplicaciones</string>
+    <string name="app_opening_animation_description">Lo que ves al abrir una aplicación desde el lanzador</string>
+    <string name="app_opening_own">Usar las animaciones de apertura del lanzador</string>
+    <string name="app_opening_own_description">Desde Android 14, solo funcionan si la animación propia de Android entre aplicaciones está desactivada</string>
+    <string name="app_opening_own_step_title">Un paso más</string>
+    <string name="app_opening_own_step">Toca \u201cEscala de animación de transición\u201d en \u201cOpciones para desarrolladores\u201d y elige \u201cAnimación desactivada\u201d. Deja las otras dos escalas como están. Todo el teléfono cambiará entonces de aplicación sin animación.</string>
+    <string name="app_opening_own_open">Abrir \u201cOpciones para desarrolladores\u201d</string>
+    <string name="app_opening_own_hidden_title">Activa primero \u201cOpciones para desarrolladores\u201d</string>
+    <string name="app_opening_own_hidden">Abre \u201cInformación del teléfono\u201d y toca siete veces el número de compilación. En algunos teléfonos está un paso más adentro, en \u201cInformación de software\u201d o \u201cVersión\u201d. En los teléfonos Xiaomi, toca en su lugar la versión del sistema operativo. Después, vuelve aquí.</string>
+    <string name="app_opening_own_about">Abrir \u201cInformación del teléfono\u201d</string>
+    <string name="app_opening_own_animator">\u201cEscala de duración de animación\u201d está desactivada, así que el lanzador no puede mostrar animaciones. Ponla en 1x en \u201cOpciones para desarrolladores\u201d.</string>
+    <string name="app_opening_own_back_title">La animación propia de Android sigue desactivada</string>
+    <string name="app_opening_own_back">Para recuperarla, pon \u201cEscala de animación de transición\u201d en 1x en \u201cOpciones para desarrolladores\u201d.</string>
+    <string name="app_opening_icon">Desde el icono</string>
+    <string name="app_opening_zoom">Acercar</string>
+    <string name="app_opening_slide_up">Deslizar hacia arriba</string>
+    <string name="app_opening_slide_in">Entrar desde un lado</string>
+    <string name="app_opening_fade">Aparecer gradualmente</string>
+    <string name="app_opening_none">Ninguna</string>
 </resources>

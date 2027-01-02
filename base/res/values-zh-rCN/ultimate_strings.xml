@@ -632,7 +632,7 @@
     <string name="side_dock_edit">选择动态面板中的内容</string>
     <string name="side_dock_removed">%1$s 已不在动态面板中</string>
     <string name="side_dock_contents">面板内容</string>
-    <string name="side_dock_contents_description">在打开的面板中，按住图标可移动，拖出面板可移除。</string>
+    <string name="side_dock_contents_description">点按列表中的项目可为其选择其他图标。在打开的面板中，按住图标可移动，拖出面板可移除。</string>
     <string name="side_dock_choose_apps">选择应用</string>
     <string name="side_dock_add_action">添加其他内容</string>
     <string name="side_dock_add_action_description">例如网站、应用中的新聊天、微件或手电筒</string>
@@ -802,6 +802,16 @@
     <string name="whats_new_earlier">显示以前的更改</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>占满整个屏幕的文件夹\n文件夹可以全屏打开，应用直接显示在壁纸上。您可以在\u201c文件夹\u201d下的\u201c文件夹打开方式\u201d中找到此选项。文件夹也可以在屏幕中央打开，而不是在其所在的位置。</item>
+        <item>各种文件夹都能使用微件\n文件夹的微件现在也会显示在圆形、弧形和全屏样式中。按住微件并拖动其边缘可更改大小。再添加一个，它们就会共用同一位置：左右滑动即可切换。</item>
+        <item>拖动即可在文件夹中创建文件夹\n在打开的文件夹中，将一个应用拖到另一个应用上，即可将两者放入新文件夹。</item>
+        <item>动态面板中的文件夹\n将一组应用放在面板中的一个位置。面板中的所有内容现在也可以有自己的图标。</item>
+        <item>选择应用的打开方式\n从图标展开、放大、向上滑动、从侧面滑入或淡入。从 Android 14 开始，还需要在手机设置中多操作一步，启动器会告诉您怎么做。您可以在新页面\u201c动画\u201d中找到此选项，速度也在那里。</item>
+        <item>主题消散特效\n应用主题时，设置界面会逐渐消散，后面就是您的新主屏幕。您可以在\u201c主题\u201d下关闭此效果。</item>
+        <item>\u201c根据我的壁纸生成主题\u201d始终使用最新壁纸\n更改主题或壁纸后，创意和预览会与新图片保持一致。</item>
+        <item>天气与 Google 保持一致\n使用来自 Google 的天气时，\u201c资讯一览\u201d现在只显示 Google 提供的内容，不会再在晴天提示下雨。</item>
+        <item>更方便地比较字体\n滚动时预览会保持在顶部，点按\u201c手机默认\u201d即可恢复手机的字体。</item>
+        <item>更快、更稳定\n图标和文件夹的新形状显示得更快。当许多新应用在新页面上放不下时，启动器不会再崩溃。点按圆形文件夹名称旁边的位置即可将其关闭。</item>
         <item>启动器新增十四种语言\n德语、意大利语、法语、葡萄牙语、荷兰语、西班牙语、俄语、挪威语、中文、日语、韩语、印度尼西亚语、印地语和孟加拉语。启动器使用您手机的语言。从 Android 13 开始，您可以在设置的\u201c语言\u201d里为它单独选择其他语言。如果某段文字读起来不自然，请在 GitHub 上反馈。</item>
         <item>用您的语言输入命令\n搜索能看懂\u201c倒计时 10\u201d、\u201c闹钟 7:30\u201d或\u201c打电话给妈妈\u201d，也能看懂\u201c晚上8点半\u201d这样的时间。英文命令仍然可用。</item>
         <item>文件夹中的文件夹\n将一个文件夹放入另一个文件夹：拖到上面并停留片刻，或者按住它并点按\u201c移到文件夹\u201d。它会在同一位置打开，按返回即可回到外层文件夹。您可以在\u201c文件夹\u201d下开启此功能。</item>
@@ -1275,7 +1285,7 @@
     <string name="language_summary">启动器的语言，可以与手机的语言不同</string>
     <string name="language_phone">与手机相同</string>
     <string name="look_label">颜色和字体</string>
-    <string name="look_description">浅色或深色、主色、字体和动画</string>
+    <string name="look_description">浅色或深色、主色和字体</string>
     <string name="icons_description">图标包、形状和主题图标</string>
     <string name="glass_description">Dock 栏、文件夹、微件等的统一外观</string>
     <string name="menus_label">弹出菜单</string>
@@ -1310,7 +1320,7 @@
     <string name="folder_background">背景</string>
     <string name="folders_in_folders">文件夹中的文件夹</string>
     <string name="folders_in_folders_allow">允许文件夹中包含文件夹</string>
-    <string name="folders_in_folders_description">将一个文件夹拖到另一个文件夹上并停留片刻，或者按住文件夹并点按\u201c移到文件夹\u201d。如果关闭此选项，已有的会保留。</string>
+    <string name="folders_in_folders_description">将一个文件夹拖到另一个文件夹上并停留片刻，或者按住文件夹并点按\u201c移到文件夹\u201d。在打开的文件夹中，将一个应用拖到另一个应用上。如果关闭此选项，已有的会保留。</string>
     <string name="move_into_folder">移到文件夹</string>
     <string name="dock_margins">背景周围的间距</string>
     <string name="dock_margins_description">背景与屏幕边缘和图标之间的距离</string>
@@ -1391,7 +1401,7 @@
     <string name="theme_description">让启动器使用浅色、深色或与手机保持一致</string>
     <string name="accent_color_description">为按钮、菜单和主题图标着色</string>
     <string name="font_main_description">整个启动器中的文字</string>
-    <string name="animation_speed_description">应用和文件夹打开与关闭的速度</string>
+    <string name="animation_speed_description">应用抽屉、文件夹、页面和菜单移动的速度</string>
     <string name="app_closing_animation_description">应用返回主屏幕时您看到的效果</string>
     <string name="icon_pack_description">用图标包中的图标替换您的应用图标</string>
     <string name="icon_shape_description">将所有图标裁剪为相同形状</string>
@@ -1880,4 +1890,47 @@
     <string name="search_tab_most_used">最常使用</string>
     <string name="search_tabs_label">最近用过的应用上方的标签页</string>
     <string name="search_tabs_description">还会显示您最常使用的应用，以及新安装和更新过的应用。搜索打开时始终先显示最近用过的应用。</string>
+    <string name="crash_notifications_tip_store">点按即可允许通知，以便在启动器崩溃时收到报告</string>
+    <string name="folder_widget_add">再添加一个微件</string>
+    <string name="folder_widget_add_description">它们共用同一位置。左右滑动即可切换。</string>
+    <string name="folder_widget_page_description">与打开的文件夹一起显示。如果添加多个，左右滑动即可切换。</string>
+    <string name="folder_widget_rotation_on_open">每次打开文件夹时</string>
+    <string name="folder_widget_size_description">在打开的文件夹中按住微件，然后拖动其边缘</string>
+    <string name="folder_widget_usual_size">恢复常规大小</string>
+    <string name="online_summary_store">天气、汇率和网络建议</string>
+    <string name="open_folder_full_screen">全屏</string>
+    <string name="open_folder_in_middle">在屏幕中央打开</string>
+    <string name="open_folder_in_middle_description">而不是在文件夹所在的位置</string>
+    <string name="side_dock_add_folder">添加文件夹</string>
+    <string name="side_dock_add_folder_description">在面板中打开的一组应用</string>
+    <string name="side_dock_folder_contents">文件夹中的内容</string>
+    <string name="side_dock_folder_close">关闭文件夹</string>
+    <string name="side_dock_own_icon">选择其他图标</string>
+    <string name="font_reset_to_phone">手机默认</string>
+    <string name="theme_after">应用主题后</string>
+    <string name="theme_effect">以特效转到主屏幕</string>
+    <string name="theme_effect_description">设置界面逐渐消散，后面就是您的新主屏幕</string>
+    <string name="theme_applying">正在更改主题\u2026</string>
+    <string name="animations_description">所有内容移动的速度</string>
+    <string name="animations_apps">应用</string>
+    <string name="animations_speed">速度</string>
+    <string name="app_opening_animation">应用打开动画</string>
+    <string name="app_opening_animation_description">从启动器打开应用时看到的效果</string>
+    <string name="app_opening_own">使用启动器的打开动画</string>
+    <string name="app_opening_own_description">从 Android 14 开始，仅当 Android 自带的应用切换动画关闭时才有效</string>
+    <string name="app_opening_own_step_title">还差一步</string>
+    <string name="app_opening_own_step">在\u201c开发者选项\u201d中点按\u201c过渡动画缩放\u201d，然后选择\u201c关闭动画\u201d。另外两项缩放保持不变。之后，整个手机切换应用时都不会有动画。</string>
+    <string name="app_opening_own_open">打开\u201c开发者选项\u201d</string>
+    <string name="app_opening_own_hidden_title">请先开启\u201c开发者选项\u201d</string>
+    <string name="app_opening_own_hidden">打开\u201c关于手机\u201d，连续点按版本号（Build 号）七次。在某些手机上，它在更深一层的\u201c软件信息\u201d或\u201c版本\u201d中。在小米手机上，请改为点按操作系统版本。然后返回此处。</string>
+    <string name="app_opening_own_about">打开\u201c关于手机\u201d</string>
+    <string name="app_opening_own_animator">\u201cAnimator 时长缩放\u201d已关闭，因此启动器无法显示动画。请在\u201c开发者选项\u201d中将其设为 1x。</string>
+    <string name="app_opening_own_back_title">Android 自带的动画仍处于关闭状态</string>
+    <string name="app_opening_own_back">如需恢复，请在\u201c开发者选项\u201d中将\u201c过渡动画缩放\u201d设为 1x。</string>
+    <string name="app_opening_icon">从图标展开</string>
+    <string name="app_opening_zoom">放大</string>
+    <string name="app_opening_slide_up">向上滑动</string>
+    <string name="app_opening_slide_in">从侧面滑入</string>
+    <string name="app_opening_fade">淡入</string>
+    <string name="app_opening_none">无</string>
 </resources>

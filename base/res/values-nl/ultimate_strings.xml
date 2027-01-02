@@ -644,7 +644,7 @@
     <string name="side_dock_edit">Kiezen wat er in het dynamische paneel staat</string>
     <string name="side_dock_removed">%1$s staat niet meer in het dynamische paneel</string>
     <string name="side_dock_contents">In het paneel</string>
-    <string name="side_dock_contents_description">Houd in het geopende paneel een icoon vast om het te verplaatsen, of sleep het naar buiten om het te verwijderen.</string>
+    <string name="side_dock_contents_description">Tik op iets in de lijst om er een ander icoon voor te kiezen. Houd in het geopende paneel een icoon vast om het te verplaatsen, of sleep het naar buiten om het te verwijderen.</string>
     <string name="side_dock_choose_apps">Apps kiezen</string>
     <string name="side_dock_add_action">Iets anders toevoegen</string>
     <string name="side_dock_add_action_description">Bijvoorbeeld een website, een nieuwe chat in een app, een widget of de zaklamp</string>
@@ -814,6 +814,16 @@
     <string name="whats_new_earlier">Eerdere wijzigingen tonen</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>Mappen over het hele scherm\nOpen je mappen als een heel scherm vol apps, direct op de achtergrond. Je vindt het onder \u201cMappen\u201d, \u201cMappen openen als\u201d. Mappen kunnen ook in het midden van het scherm openen in plaats van precies waar ze staan.</item>
+        <item>Widgets in elk soort map\nDe widget van een map is nu ook te zien in de cirkel, de boog en het volledige scherm. Houd de widget vast en sleep aan de randen om de grootte te wijzigen. Voeg er nog een toe en ze delen dezelfde plek: veeg opzij om ertussen te wisselen.</item>
+        <item>Mappen in mappen door te slepen\nSleep in een geopende map een app op een andere om ze samen in een nieuwe map te zetten.</item>
+        <item>Mappen in het dynamische paneel\nZet een groep apps op één plek in het paneel. Alles in het paneel kan nu ook een eigen icoon hebben.</item>
+        <item>Kies hoe apps openen\nVanuit het icoon, inzoomen, omhoog schuiven, vanaf de zijkant inschuiven of infaden. Sinds Android 14 is daarvoor nog één stap nodig in de instellingen van je telefoon, en de launcher laat zien welke. Je vindt het op de nieuwe pagina \u201cAnimaties\u201d, samen met de snelheid.</item>
+        <item>Thema\u2019s lossen op\nAls je een thema toepast, lossen de instellingen op, met daarachter je nieuwe startscherm. Je kunt dit uitzetten onder \u201cThema\u2019s\u201d.</item>
+        <item>\u201cThema uit mijn achtergrondafbeelding\u201d gebruikt altijd de nieuwste\nNadat je een thema of de achtergrond hebt gewijzigd, passen de ideeën en het voorbeeld bij de nieuwe afbeelding.</item>
+        <item>Het weer zoals Google het zegt\nMet het weer van Google toont \u201cIn een oogopslag\u201d nu alleen wat Google zegt. Je leest dus niet meer over regen terwijl de zon schijnt.</item>
+        <item>Lettertypen makkelijker vergelijken\nHet voorbeeld blijft bovenaan terwijl je scrolt, en \u201cStandaard van telefoon\u201d zet het lettertype van je telefoon terug.</item>
+        <item>Sneller en stabieler\nNieuwe vormen voor iconen en mappen zijn eerder te zien. De launcher crasht niet meer als veel nieuwe apps niet op een nieuwe pagina passen. Een tik naast de naam van een ronde map sluit die map.</item>
         <item>De launcher spreekt veertien talen meer\nDuits, Italiaans, Frans, Portugees, Nederlands, Spaans, Russisch, Noors, Chinees, Japans, Koreaans, Indonesisch, Hindi en Bengaals. Hij gebruikt de taal van je telefoon. Vanaf Android 13 kun je in de instellingen onder \u201cTaal\u201d een andere kiezen, alleen voor de launcher. Klinkt een tekst vreemd, meld het dan op GitHub.</item>
         <item>Typ opdrachten in je eigen taal\nDe zoekfunctie begrijpt \u201ctimer 10\u201d, \u201cwekker 7:30\u201d of \u201cbel mama\u201d, en ook tijden zoals \u201chalf 8\u201d of \u201c8 uur \u2019s avonds\u201d. De Engelse opdrachten werken nog steeds.</item>
         <item>Mappen in mappen\nZet een map in een andere: sleep de map erheen en houd die daar even vast, of houd de map vast en tik op \u201cNaar een map verplaatsen\u201d. De map opent op dezelfde plek, en met terug ga je naar de map eromheen. Je zet dit aan onder \u201cMappen\u201d.</item>
@@ -1287,7 +1297,7 @@
     <string name="language_summary">De taal van de launcher, als je een andere wilt dan op je telefoon</string>
     <string name="language_phone">Zoals op de telefoon</string>
     <string name="look_label">Kleuren en lettertypen</string>
-    <string name="look_description">Licht of donker, de hoofdkleur, lettertypen en animaties</string>
+    <string name="look_description">Licht of donker, de hoofdkleur en lettertypen</string>
     <string name="icons_description">Icoonpakketten, vormen en thema-iconen</string>
     <string name="glass_description">Eén uiterlijk voor het dock, mappen, widgets en meer</string>
     <string name="menus_label">Pop-upmenu\u2019s</string>
@@ -1322,7 +1332,7 @@
     <string name="folder_background">Achtergrond</string>
     <string name="folders_in_folders">Mappen in mappen</string>
     <string name="folders_in_folders_allow">Mappen in mappen toestaan</string>
-    <string name="folders_in_folders_description">Sleep een map op een andere en houd die daar even vast, of houd een map vast en tik op \u201cNaar een map verplaatsen\u201d. Als je dit uitzet, blijven de mappen die je al hebt.</string>
+    <string name="folders_in_folders_description">Sleep een map op een andere en houd die daar even vast, of houd een map vast en tik op \u201cNaar een map verplaatsen\u201d. Sleep in een geopende map een app op een andere. Als je dit uitzet, blijven de mappen die je al hebt.</string>
     <string name="move_into_folder">Naar een map verplaatsen</string>
     <string name="dock_margins">Ruimte rond de achtergrond</string>
     <string name="dock_margins_description">Hoe ver de achtergrond van de randen van het scherm en van de iconen blijft</string>
@@ -1403,7 +1413,7 @@
     <string name="theme_description">Maakt de launcher licht, donker of hetzelfde als je telefoon</string>
     <string name="accent_color_description">Kleurt knoppen, menu\u2019s en thema-iconen</string>
     <string name="font_main_description">De letters in de hele launcher</string>
-    <string name="animation_speed_description">Hoe snel apps en mappen openen en sluiten</string>
+    <string name="animation_speed_description">Hoe snel de app-lade, mappen, pagina\u2019s en menu\u2019s bewegen</string>
     <string name="app_closing_animation_description">Wat je ziet als een app teruggaat naar het startscherm</string>
     <string name="icon_pack_description">Vervangt de iconen van je apps door die van een pakket</string>
     <string name="icon_shape_description">Snijdt alle iconen in dezelfde vorm</string>
@@ -1892,4 +1902,47 @@
     <string name="search_tab_most_used">Meest gebruikt</string>
     <string name="search_tabs_label">Tabbladen boven de recente apps</string>
     <string name="search_tabs_description">Toont ook de apps die je het meest gebruikt, en nieuwe en bijgewerkte apps. De zoekfunctie opent altijd met de recente apps.</string>
+    <string name="crash_notifications_tip_store">Tik om meldingen toe te staan. Dan krijg je een rapport als de launcher crasht</string>
+    <string name="folder_widget_add">Nog een widget toevoegen</string>
+    <string name="folder_widget_add_description">Ze delen dezelfde plek. Veeg opzij om ertussen te wisselen.</string>
+    <string name="folder_widget_page_description">Wordt bij de geopende map getoond. Als je er meer toevoegt, veeg je opzij om ertussen te wisselen.</string>
+    <string name="folder_widget_rotation_on_open">Elke keer dat je de map opent</string>
+    <string name="folder_widget_size_description">Houd de widget in de geopende map vast en sleep dan aan de randen</string>
+    <string name="folder_widget_usual_size">Terug naar de gewone grootte</string>
+    <string name="online_summary_store">Weer, wisselkoersen en websuggesties</string>
+    <string name="open_folder_full_screen">Volledig scherm</string>
+    <string name="open_folder_in_middle">Openen in het midden van het scherm</string>
+    <string name="open_folder_in_middle_description">In plaats van precies waar de map staat</string>
+    <string name="side_dock_add_folder">Een map toevoegen</string>
+    <string name="side_dock_add_folder_description">Een groep apps die in het paneel opent</string>
+    <string name="side_dock_folder_contents">In de map</string>
+    <string name="side_dock_folder_close">De map sluiten</string>
+    <string name="side_dock_own_icon">Een ander icoon kiezen</string>
+    <string name="font_reset_to_phone">Standaard van telefoon</string>
+    <string name="theme_after">Nadat je een thema hebt toegepast</string>
+    <string name="theme_effect">Naar het startscherm gaan met een effect</string>
+    <string name="theme_effect_description">De instellingen lossen op, met daarachter je nieuwe startscherm</string>
+    <string name="theme_applying">Het thema wordt gewijzigd\u2026</string>
+    <string name="animations_description">Hoe snel alles beweegt</string>
+    <string name="animations_apps">Apps</string>
+    <string name="animations_speed">Snelheid</string>
+    <string name="app_opening_animation">Animatie bij het openen van apps</string>
+    <string name="app_opening_animation_description">Wat je ziet als je een app opent vanuit de launcher</string>
+    <string name="app_opening_own">De openingsanimaties van de launcher gebruiken</string>
+    <string name="app_opening_own_description">Sinds Android 14 werken ze alleen als Androids eigen animatie tussen apps uit staat</string>
+    <string name="app_opening_own_step_title">Nog één stap</string>
+    <string name="app_opening_own_step">Tik op \u201cOvergangsanimatieschaal\u201d in \u201cOntwikkelaarsopties\u201d en kies \u201cAnimatie uit\u201d. Laat de andere twee schalen zoals ze zijn. Je hele telefoon wisselt dan zonder animatie tussen apps.</string>
+    <string name="app_opening_own_open">\u201cOntwikkelaarsopties\u201d openen</string>
+    <string name="app_opening_own_hidden_title">Zet eerst \u201cOntwikkelaarsopties\u201d aan</string>
+    <string name="app_opening_own_hidden">Open \u201cOver de telefoon\u201d en tik zeven keer op het buildnummer. Op sommige telefoons staat het een stap verder, onder \u201cSoftware-informatie\u201d of \u201cVersie\u201d. Tik op Xiaomi-telefoons in plaats daarvan op de versie van het besturingssysteem. Kom daarna hier terug.</string>
+    <string name="app_opening_own_about">\u201cOver de telefoon\u201d openen</string>
+    <string name="app_opening_own_animator">\u201cDuur van animatieschaal\u201d staat uit, dus de launcher kan geen animaties tonen. Zet dit op 1x in \u201cOntwikkelaarsopties\u201d.</string>
+    <string name="app_opening_own_back_title">Androids eigen animatie staat nog uit</string>
+    <string name="app_opening_own_back">Zet \u201cOvergangsanimatieschaal\u201d op 1x in \u201cOntwikkelaarsopties\u201d om die terug te krijgen.</string>
+    <string name="app_opening_icon">Vanuit het icoon</string>
+    <string name="app_opening_zoom">Inzoomen</string>
+    <string name="app_opening_slide_up">Omhoog schuiven</string>
+    <string name="app_opening_slide_in">Vanaf de zijkant inschuiven</string>
+    <string name="app_opening_fade">Infaden</string>
+    <string name="app_opening_none">Geen</string>
 </resources>

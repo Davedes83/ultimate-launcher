@@ -644,7 +644,7 @@
     <string name="side_dock_edit">Velg hva som er i det dynamiske panelet</string>
     <string name="side_dock_removed">%1$s er ikke lenger i det dynamiske panelet</string>
     <string name="side_dock_contents">I panelet</string>
-    <string name="side_dock_contents_description">Hold inne et ikon i det åpne panelet for å flytte det, eller dra det ut for å fjerne det.</string>
+    <string name="side_dock_contents_description">Trykk på noe i listen for å velge et annet ikon for det. Hold inne et ikon i det åpne panelet for å flytte det, eller dra det ut for å fjerne det.</string>
     <string name="side_dock_choose_apps">Velg apper</string>
     <string name="side_dock_add_action">Legg til noe annet</string>
     <string name="side_dock_add_action_description">For eksempel et nettsted, en ny chat i en app, en modul eller lommelykten</string>
@@ -814,6 +814,16 @@
     <string name="whats_new_earlier">Vis tidligere endringer</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>Mapper over hele skjermen\nÅpne mappene dine som en hel skjerm med apper rett på bakgrunnen. Du finner det under \u00abMapper\u00bb, \u00abÅpne mapper som\u00bb. Mapper kan også åpnes midt på skjermen i stedet for akkurat der de er.</item>
+        <item>Moduler i alle slags mapper\nModulen til en mappe vises nå også i sirkelen, buen og fullskjerm. Hold den inne og dra i kantene for å endre størrelsen. Legg til en til, så deler de samme plass: Sveip til siden for å bytte mellom dem.</item>
+        <item>Mapper i mapper ved å dra\nI en åpen mappe drar du en app over på en annen for å legge begge i en ny mappe.</item>
+        <item>Mapper i det dynamiske panelet\nLegg en gruppe apper på ett sted i panelet. Alt i panelet kan nå også ha sitt eget ikon.</item>
+        <item>Velg hvordan apper åpnes\nUt av ikonet, zoom inn, skyv opp, skyv inn fra siden eller ton inn. Siden Android 14 trengs det ett steg til i telefonens innstillinger, og launcheren viser deg hvilket. Du finner det på den nye siden \u00abAnimasjoner\u00bb, sammen med hastigheten.</item>
+        <item>Temaer løser seg opp\nNår du tar i bruk et tema, løser innstillingene seg opp, og den nye startskjermen er bak dem. Du kan slå det av under \u00abTemaer\u00bb.</item>
+        <item>\u00abTema fra bakgrunnen min\u00bb bruker alltid den nyeste\nNår du har byttet tema eller bakgrunn, passer ideene og forhåndsvisningen til det nye bildet.</item>
+        <item>Været slik Google sier det\nMed vær fra Google viser \u00abHurtig overblikk\u00bb nå bare det Google sier, så du leser ikke lenger om regn mens solen skinner.</item>
+        <item>Skrifter er lettere å sammenligne\nForhåndsvisningen blir øverst mens du blar, og \u00abTelefonens standard\u00bb gir deg telefonens skrift tilbake.</item>
+        <item>Raskere og mer stabil\nNye former for ikoner og mapper vises tidligere. Launcheren krasjer ikke lenger når mange nye apper ikke får plass på en ny side. Et trykk ved siden av navnet på en rund mappe lukker den.</item>
         <item>Launcheren snakker fjorten språk til\nTysk, italiensk, fransk, portugisisk, nederlandsk, spansk, russisk, norsk, kinesisk, japansk, koreansk, indonesisk, hindi og bengali. Den bruker språket på telefonen din. Fra Android 13 kan du velge et annet språk bare for launcheren i innstillingene, under \u00abSpråk\u00bb. Hvis en tekst høres rar ut, meld gjerne fra på GitHub.</item>
         <item>Skriv kommandoer på ditt språk\nSøket forstår \u00abtimer 10\u00bb, \u00abalarm 7:30\u00bb eller \u00abring mamma\u00bb, og også klokkeslett som \u00abhalv 8\u00bb eller \u00ab8 om kvelden\u00bb. De engelske kommandoene virker fortsatt.</item>
         <item>Mapper i mapper\nLegg en mappe i en annen: Dra den dit og hold den der et øyeblikk, eller hold den inne og trykk på \u00abFlytt til en mappe\u00bb. Den åpnes på samme sted, og tilbake tar deg til mappen rundt den. Du slår det på under \u00abMapper\u00bb.</item>
@@ -1287,7 +1297,7 @@
     <string name="language_summary">Språket i launcheren, hvis du vil ha et annet enn på telefonen</string>
     <string name="language_phone">Som på telefonen</string>
     <string name="look_label">Farger og skrifter</string>
-    <string name="look_description">Lyst eller mørkt, hovedfargen, skrifter og animasjoner</string>
+    <string name="look_description">Lyst eller mørkt, hovedfargen og skrifter</string>
     <string name="icons_description">Ikonpakke, form og ikoner med tema</string>
     <string name="glass_description">Ett utseende for Dock, mapper, moduler og mer</string>
     <string name="menus_label">Popup-menyer</string>
@@ -1322,7 +1332,7 @@
     <string name="folder_background">Bakgrunn</string>
     <string name="folders_in_folders">Mapper i mapper</string>
     <string name="folders_in_folders_allow">Tillat mapper i mapper</string>
-    <string name="folders_in_folders_description">Dra en mappe over på en annen og hold den der et øyeblikk, eller hold inne en mappe og trykk på \u00abFlytt til en mappe\u00bb. Hvis du slår dette av, blir de som allerede finnes, værende.</string>
+    <string name="folders_in_folders_description">Dra en mappe over på en annen og hold den der et øyeblikk, eller hold inne en mappe og trykk på \u00abFlytt til en mappe\u00bb. I en åpen mappe drar du en app over på en annen. Hvis du slår dette av, blir de som allerede finnes, værende.</string>
     <string name="move_into_folder">Flytt til en mappe</string>
     <string name="dock_margins">Avstand rundt bakgrunnen</string>
     <string name="dock_margins_description">Mellom bakgrunnen og kantene av skjermen eller ikonene</string>
@@ -1403,7 +1413,7 @@
     <string name="theme_description">Gjør launcheren lys, mørk eller lik telefonen din</string>
     <string name="accent_color_description">Farger knapper, menyer og ikoner med tema</string>
     <string name="font_main_description">Bokstavene i hele launcheren</string>
-    <string name="animation_speed_description">Hvor raskt apper og mapper åpnes og lukkes</string>
+    <string name="animation_speed_description">Hvor raskt appskuffen, mapper, sider og menyer beveger seg</string>
     <string name="app_closing_animation_description">Det du ser når en app går tilbake til startskjermen</string>
     <string name="icon_pack_description">Bytter ut ikonene til appene dine med dem fra en pakke</string>
     <string name="icon_shape_description">Skjærer alle ikoner til samme form</string>
@@ -1892,4 +1902,47 @@
     <string name="search_tab_most_used">Mest brukt</string>
     <string name="search_tabs_label">Faner over nylige apper</string>
     <string name="search_tabs_description">Viser også appene du bruker mest, og nye og oppdaterte apper. Søket åpnes alltid med nylige apper.</string>
+    <string name="crash_notifications_tip_store">Trykk for å tillate varsler, så får du en rapport hvis launcheren krasjer</string>
+    <string name="folder_widget_add">Legg til en modul til</string>
+    <string name="folder_widget_add_description">De deler samme plass. Sveip til siden for å bytte mellom dem.</string>
+    <string name="folder_widget_page_description">Vises sammen med den åpne mappen. Hvis du legger til flere, sveiper du til siden for å bytte mellom dem.</string>
+    <string name="folder_widget_rotation_on_open">Hver gang du åpner mappen</string>
+    <string name="folder_widget_size_description">Hold inne modulen i den åpne mappen, og dra deretter i kantene</string>
+    <string name="folder_widget_usual_size">Tilbake til vanlig størrelse</string>
+    <string name="online_summary_store">Vær, valutakurser og nettforslag</string>
+    <string name="open_folder_full_screen">Fullskjerm</string>
+    <string name="open_folder_in_middle">Åpne midt på skjermen</string>
+    <string name="open_folder_in_middle_description">I stedet for akkurat der mappen er</string>
+    <string name="side_dock_add_folder">Legg til en mappe</string>
+    <string name="side_dock_add_folder_description">En gruppe apper som åpnes i panelet</string>
+    <string name="side_dock_folder_contents">I mappen</string>
+    <string name="side_dock_folder_close">Lukk mappen</string>
+    <string name="side_dock_own_icon">Velg et annet ikon</string>
+    <string name="font_reset_to_phone">Telefonens standard</string>
+    <string name="theme_after">Etter at du har tatt i bruk et tema</string>
+    <string name="theme_effect">Gå til startskjermen med en effekt</string>
+    <string name="theme_effect_description">Innstillingene løser seg opp, og den nye startskjermen er bak dem</string>
+    <string name="theme_applying">Bytter tema\u2026</string>
+    <string name="animations_description">Hvor raskt alt beveger seg</string>
+    <string name="animations_apps">Apper</string>
+    <string name="animations_speed">Hastighet</string>
+    <string name="app_opening_animation">Animasjon når apper åpnes</string>
+    <string name="app_opening_animation_description">Det du ser når du åpner en app fra launcheren</string>
+    <string name="app_opening_own">Bruk launcherens åpningsanimasjoner</string>
+    <string name="app_opening_own_description">Siden Android 14 fungerer de bare når Androids egen animasjon mellom apper er av</string>
+    <string name="app_opening_own_step_title">Ett steg til</string>
+    <string name="app_opening_own_step">Trykk på \u00abAnimasjonsskala for overgang\u00bb i \u00abUtvikleralternativer\u00bb, og velg \u00abAnimasjon av\u00bb. La de to andre skalaene være som de er. Hele telefonen bytter da mellom apper uten animasjon.</string>
+    <string name="app_opening_own_open">Åpne \u00abUtvikleralternativer\u00bb</string>
+    <string name="app_opening_own_hidden_title">Slå på \u00abUtvikleralternativer\u00bb først</string>
+    <string name="app_opening_own_hidden">Åpne \u00abOm telefonen\u00bb, og trykk sju ganger på delversjonsnummeret. På noen telefoner ligger det ett steg lenger inn, under \u00abProgramvareinformasjon\u00bb eller \u00abVersjon\u00bb. På Xiaomi-telefoner trykker du i stedet på operativsystemversjonen. Kom deretter tilbake hit.</string>
+    <string name="app_opening_own_about">Åpne \u00abOm telefonen\u00bb</string>
+    <string name="app_opening_own_animator">\u00abVarighetsskala for animasjoner\u00bb er av, så launcheren kan ikke vise animasjoner. Sett den til 1x i \u00abUtvikleralternativer\u00bb.</string>
+    <string name="app_opening_own_back_title">Androids egen animasjon er fortsatt av</string>
+    <string name="app_opening_own_back">Sett \u00abAnimasjonsskala for overgang\u00bb til 1x i \u00abUtvikleralternativer\u00bb for å få den tilbake.</string>
+    <string name="app_opening_icon">Ut av ikonet</string>
+    <string name="app_opening_zoom">Zoom inn</string>
+    <string name="app_opening_slide_up">Skyv opp</string>
+    <string name="app_opening_slide_in">Skyv inn fra siden</string>
+    <string name="app_opening_fade">Ton inn</string>
+    <string name="app_opening_none">Ingen</string>
 </resources>

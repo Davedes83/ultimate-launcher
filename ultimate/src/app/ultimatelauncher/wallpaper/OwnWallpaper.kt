@@ -68,7 +68,7 @@ object OwnWallpaper {
             putString(NAME, name)
             if (withLockScreen) putInt(LOCK_ID, maxOf(id, manager.getWallpaperId(WallpaperManager.FLAG_LOCK)))
         }
-        // Android may have told about it before the launcher knew that it can read it
-        WallpaperLook.get(context).refresh()
+        // Android may have told about it before the launcher could read the new picture
+        WallpaperLook.get(context).onPictureReady()
     }
 }

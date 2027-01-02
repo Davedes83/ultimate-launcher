@@ -10,11 +10,14 @@ import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonEncoder
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonObjectBuilder
+import kotlinx.serialization.json.addJsonObject
 import kotlinx.serialization.json.buildJsonObject
 import kotlinx.serialization.json.contentOrNull
+import kotlinx.serialization.json.jsonArray
 import kotlinx.serialization.json.jsonObject
 import kotlinx.serialization.json.jsonPrimitive
 import kotlinx.serialization.json.put
+import kotlinx.serialization.json.putJsonArray
 import kotlinx.serialization.json.putJsonObject
 
 /**
@@ -54,6 +57,19 @@ object ActionSerializer : KSerializer<Action> {
             put("isInDrawer", action.isInDrawer)
         }
 
+        is PanelFolder -> json(PANEL_FOLDER) {
+            put("folder", action.id)
+            put("name", action.name)
+            putJsonArray("apps") {
+                action.apps.forEach { app ->
+                    addJsonObject {
+                        put("app", app.app.toString())
+                        put("name", app.name)
+                    }
+                }
+            }
+        }
+
         is ShowWidget -> json(WIDGET) {
             put("widgetName", action.name)
             put("widget", action.widget.toString())
@@ -76,6 +92,11 @@ object ActionSerializer : KSerializer<Action> {
 
         FOLDER -> json.text("folder")?.toIntOrNull()?.let { OpenFolder(it, json.text("name").orEmpty(), json.text("isInDrawer").toBoolean()) }
 
+        PANEL_FOLDER -> json.text("folder")?.toIntOrNull()?.let { id ->
+            val apps = json["apps"]?.jsonArray.orEmpty().map { it.jsonObject }
+            PanelFolder(id, json.text("name").orEmpty(), apps.mapNotNull { app -> app.key("app")?.let { OpenApp(it, app.text("name").orEmpty()) } })
+        }
+
         WIDGET -> json.key("widget")?.let { ShowWidget(it, json.text("widgetName").orEmpty()) }
 
         else -> SimpleAction.entries.firstOrNull { it.id == type }
@@ -90,5 +111,6 @@ object ActionSerializer : KSerializer<Action> {
     private const val SHORTCUT = "openShortcut"
     private const val WEBSITE = "openWebsite"
     private const val FOLDER = "openFolder"
+    private const val PANEL_FOLDER = "panelFolder"
     private const val WIDGET = "showWidget"
 }

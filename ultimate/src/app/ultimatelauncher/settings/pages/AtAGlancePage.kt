@@ -8,6 +8,8 @@ import app.ultimatelauncher.glance.GlanceMode
 import app.ultimatelauncher.glance.GlancePosition
 import app.ultimatelauncher.glance.GlanceTimeFormat
 import app.ultimatelauncher.glance.SMARTSPACER_PACKAGE
+import app.ultimatelauncher.glance.cards.GoogleCards
+import app.ultimatelauncher.glance.cards.RainCards
 import app.ultimatelauncher.settings.Route
 import app.ultimatelauncher.settings.UltimateSettings
 import app.ultimatelauncher.settings.asState
@@ -33,8 +35,11 @@ internal fun atAGlancePage(s: UltimateSettings, context: Context, isWidget: Bool
         }
     }
     group(R.string.what_to_show, isVisible = isOurs) {
+        val isGoogle: Condition = { GoogleCards.isWeatherShown(context, s.smartspaceAagWidget.asState().value, s.smartspaceWeather.asState().value) }
         Glance.get(context).sources.filter { it.isAvailable }.forEach { source ->
-            custom(source.label, source.description) { GlanceSourceRow(source) }
+            // The rain is from another service, and would sometimes say the opposite of Google
+            val obstacle = if (source is RainCards) needs(R.string.weather_from_google) { !isGoogle() } else null
+            custom(source.label, source.description, obstacle = obstacle) { GlanceSourceRow(source) }
         }
         link(Route.Weather(), R.string.glance_weather_place, R.string.glance_weather_place_description) { s.weatherPlace.asState().value?.name }
     }

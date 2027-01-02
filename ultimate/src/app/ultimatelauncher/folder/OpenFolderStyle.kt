@@ -19,6 +19,9 @@ enum class OpenFolderStyle(@param:StringRes val label: Int) {
 
     /** Around the lower corner on the side of the folder, where the thumb is. */
     ARC(R.string.open_folder_arc),
+
+    /** In rows over the whole screen. */
+    FULL_SCREEN(R.string.open_folder_full_screen),
     ;
 
     companion object {
@@ -30,7 +33,7 @@ enum class OpenFolderStyle(@param:StringRes val label: Int) {
  * Where the apps of a folder are.
  *
  * @property center the point around which they are.
- * @property radius how far away the last ones are.
+ * @property radius how far away the last ones are, upwards.
  * @property scale how large the icons are. With 1, they have their usual size.
  * @property pages the middle of each app. There's only more than one page if there are too many apps for the screen.
  */
@@ -110,6 +113,37 @@ object RoundPlacement {
             }
         }
         return RoundPlaces(center, arrangement.rings.first().radius, arrangement.scale, pages)
+    }
+
+    /**
+     * In rows, page by page. They start below each other in the middle of the space.
+     *
+     * @param columns how many there are, if they have enough space.
+     */
+    fun rows(count: Int, left: Float, top: Float, right: Float, bottom: Float, cell: Float, columns: Int, isRtl: Boolean): RoundPlaces? {
+        val width = right - left
+        val scale = (width / columns / cell).coerceIn(SMALLEST, 1f)
+        val size = cell * scale
+        val rowHeight = size * 1.12f
+        val inRow = min(columns, (width / size).toInt())
+        val most = ((bottom - top - size) / rowHeight).toInt() + 1
+        if (inRow < 1 || bottom - top < size) return null
+        val pages = List(count) { it }.chunked(inRow * most)
+        val rows = if (pages.size > 1) most else ceil(count / inRow.toFloat()).toInt()
+        val height = size + (rows - 1) * rowHeight
+        val first = top + (bottom - top - height) / 2 + size / 2
+        val step = width / inRow
+        return RoundPlaces(
+            center = PointF((left + right) / 2, first),
+            radius = 0f,
+            scale = scale,
+            pages = pages.map { page ->
+                page.indices.map {
+                    val column = it % inRow
+                    PointF(left + step * ((if (isRtl) inRow - 1 - column else column) + 0.5f), first + it / inRow * rowHeight)
+                }
+            },
+        )
     }
 
     /** @param findRings returns the ones that fit with a scale, the largest one first. */

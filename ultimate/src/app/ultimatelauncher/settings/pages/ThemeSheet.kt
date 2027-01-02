@@ -26,11 +26,11 @@ import androidx.compose.material.icons.rounded.DriveFileRenameOutline
 import androidx.compose.material.icons.rounded.SaveAlt
 import androidx.compose.material.icons.rounded.Share
 import androidx.compose.material3.Button
-import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -42,9 +42,11 @@ import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.window.DialogWindowProvider
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import app.ultimatelauncher.Edition
 import app.ultimatelauncher.glass.GlassTone
@@ -63,6 +65,7 @@ import app.ultimatelauncher.settings.ultimateSettings
 import app.ultimatelauncher.themes.SavedThemes
 import app.ultimatelauncher.themes.Theme
 import app.ultimatelauncher.themes.ThemeChanger
+import app.ultimatelauncher.themes.effect.ThemeEffect
 import app.ultimatelauncher.themes.isDark
 import app.ultimatelauncher.themes.withMode
 import com.android.launcher3.R
@@ -85,6 +88,11 @@ internal fun ThemeSheet(chosen: Theme, isOwn: Boolean, onDismiss: () -> Unit) = 
     val saved = SavedThemes.get(context)
     var withWallpaper by remember { mutableStateOf(true) }
     var isWorking by remember { mutableStateOf(false) }
+    val view = LocalView.current
+    DisposableEffect(view) {
+        ThemeEffect.onSheet((view.parent as? DialogWindowProvider)?.window)
+        onDispose { ThemeEffect.onSheet(null) }
+    }
     Column(
         modifier = Modifier.verticalScroll(rememberScrollState()).navigationBarsPadding().padding(bottom = 16.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
@@ -122,14 +130,15 @@ internal fun ThemeSheet(chosen: Theme, isOwn: Boolean, onDismiss: () -> Unit) = 
             onClick = {
                 isWorking = true
                 scope.launch {
-                    context.tell(ThemeChanger.apply(context, theme, withWallpaper).text)
+                    if (ThemeEffect.isWanted(context)) ThemeEffect.apply(context, theme, withWallpaper, onDismiss).join() else context.tell(ThemeChanger.apply(context, theme, withWallpaper).text)
                     close()
                 }
             },
             modifier = Modifier.padding(horizontal = 16.dp).fillMaxWidth(),
             enabled = !isWorking,
         ) {
-            if (isWorking) CircularProgressIndicator(Modifier.size(20.dp), strokeWidth = 2.dp) else Text(text(R.string.theme_apply))
+            // Not something that turns: the phone is too busy for that, and the effect has only a picture of it
+            Text(text(if (isWorking) R.string.theme_applying else R.string.theme_apply))
         }
     }
 }

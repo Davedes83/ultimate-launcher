@@ -18,6 +18,8 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
+import app.ultimatelauncher.folder.FolderCards
+import app.ultimatelauncher.settings.asState
 import app.ultimatelauncher.settings.ui.ActionRow
 import app.ultimatelauncher.settings.ui.CardGroup
 import app.ultimatelauncher.settings.ui.ChoiceRow
@@ -28,6 +30,7 @@ import app.ultimatelauncher.settings.ui.PageFrame
 import app.ultimatelauncher.settings.ui.ReorderGroup
 import app.ultimatelauncher.settings.ui.SettingRow
 import app.ultimatelauncher.settings.ui.text
+import app.ultimatelauncher.settings.ultimateSettings
 import app.ultimatelauncher.widgets.stack.StackRotation
 import app.ultimatelauncher.widgets.stack.WidgetStacks
 import com.android.launcher3.R
@@ -39,7 +42,7 @@ fun WidgetStackPage(stackId: Int) {
     val context = LocalContext.current
     val activity = context as Activity
     val scope = rememberCoroutineScope()
-    val stacks = remember { WidgetStacks.getInstance(context) }
+    val stacks = remember { WidgetStacks.getInstance(context, stackId) }
     val contents by stacks[stackId].collectAsState()
 
     fun addMissing() {
@@ -64,7 +67,9 @@ fun WidgetStackPage(stackId: Int) {
         }
     }
 
-    PageFrame(Header(text(R.string.widget_stack_label), text(R.string.widget_stack_description))) {
+    val isFolder = FolderCards.isFolder(stackId)
+    val header = if (isFolder) Header(text(R.string.folder_widget_label), text(R.string.folder_widget_page_description)) else Header(text(R.string.widget_stack_label), text(R.string.widget_stack_description))
+    PageFrame(header) {
         if (contents.widgetIds.isNotEmpty()) {
             ReorderGroup(
                 items = contents.widgetIds,
@@ -104,12 +109,26 @@ fun WidgetStackPage(stackId: Int) {
         }
         CardGroup {
             ChoiceRow(
-                options = remember { StackRotation.entries.map { Option(it) { text(it.labelResId) } } },
+                options = remember { StackRotation.entries.map { Option(it) { text(if (isFolder && it == StackRotation.ON_RETURN) R.string.folder_widget_rotation_on_open else it.labelResId) } } },
                 value = contents.rotation,
                 onChoose = { new -> stacks.update(stackId) { it.copy(rotation = new) } },
                 title = text(R.string.widget_stack_rotation),
                 summary = text(R.string.widget_stack_rotation_description),
             )
         }
+        if (isFolder) CardGroup { FolderWidgetSize(stackId) }
+    }
+}
+
+/** The size is changed in the open folder. Here is only the way back. */
+@Composable
+private fun FolderWidgetSize(stackId: Int) {
+    val context = LocalContext.current
+    val cards by ultimateSettings().folderCards.asState()
+    val isUsual = remember(cards) { FolderCards.getOfStack(context, stackId).run { columns == 0 && rows == 0 } }
+    if (isUsual) {
+        SettingRow(title = text(R.string.item_size), summary = text(R.string.folder_widget_size_description))
+    } else {
+        ActionRow(title = text(R.string.folder_widget_usual_size), summary = text(R.string.folder_widget_size_description), onClick = { FolderCards.setSize(context, stackId, 0, 0) })
     }
 }

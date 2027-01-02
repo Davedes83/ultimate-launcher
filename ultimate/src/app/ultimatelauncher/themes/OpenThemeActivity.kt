@@ -21,6 +21,7 @@ import androidx.core.content.IntentCompat
 import app.ultimatelauncher.settings.pages.ThemeSheet
 import app.ultimatelauncher.settings.pages.tell
 import app.ultimatelauncher.theme.UltimateTheme
+import app.ultimatelauncher.themes.effect.ThemeEffect
 import com.android.launcher3.R
 import java.io.IOException
 import java.io.InputStream
@@ -32,6 +33,7 @@ class OpenThemeActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        ThemeEffect.onScreen(window)
         val file = if (intent.action == Intent.ACTION_SEND) IntentCompat.getParcelableExtra(intent, Intent.EXTRA_STREAM, Uri::class.java) else intent.data
         enableEdgeToEdge()
         setContent {

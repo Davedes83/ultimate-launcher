@@ -126,9 +126,12 @@ fun OpenFolderStylePreference(label: String, selected: OpenFolderStyle, onSelect
             OpenFolderStyle.GRID -> List(9) { Offset(width * (0.22f + it % 3 * 0.28f), width * (0.22f + it / 3 * 0.28f)) }
             OpenFolderStyle.CIRCLE -> RoundPlacement.circle(7, width, 0f, width, width * 0.24f, width / 2).toOffsets()
             OpenFolderStyle.ARC -> RoundPlacement.arc(5, width, 0f, width, width * 0.22f, isRight = true).toOffsets()
+            OpenFolderStyle.FULL_SCREEN -> List(12) { Offset(width * (0.26f + it % 3 * 0.24f), width * (0.17f + it / 3 * 0.22f)) }
         }
         if (style == OpenFolderStyle.GRID) drawRoundRect(colors[0], size = size, cornerRadius = CornerRadius(width * 0.2f))
-        places.forEachIndexed { index, center -> drawCircle(colors[1 + index % 3], radius = width * 0.1f, center = center) }
+        if (style == OpenFolderStyle.FULL_SCREEN) drawRoundRect(colors[0], topLeft = Offset(width * 0.1f, 0f), size = Size(width * 0.8f, width), cornerRadius = CornerRadius(width * 0.1f))
+        val radius = width * if (style == OpenFolderStyle.FULL_SCREEN) 0.08f else 0.1f
+        places.forEachIndexed { index, center -> drawCircle(colors[1 + index % 3], radius, center) }
     }
 }
 

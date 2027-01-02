@@ -82,6 +82,7 @@ import androidx.core.content.res.ResourcesCompat;
 import androidx.core.view.WindowInsetsCompat;
 import com.android.launcher3.AbstractFloatingView;
 import com.android.launcher3.Alarm;
+import com.android.launcher3.BubbleTextView;
 import com.android.launcher3.CellLayout;
 import com.android.launcher3.DeviceProfile;
 import com.android.launcher3.DragSource;
@@ -96,6 +97,7 @@ import com.android.launcher3.Utilities;
 import com.android.launcher3.accessibility.AccessibleDragListenerAdapter;
 import com.android.launcher3.accessibility.FolderAccessibilityHelper;
 import com.android.launcher3.anim.KeyboardInsetAnimationCallback;
+import com.android.launcher3.celllayout.CellLayoutLayoutParams;
 import com.android.launcher3.compat.AccessibilityManagerCompat;
 import com.android.launcher3.config.FeatureFlags;
 import com.android.launcher3.dagger.LauncherComponentProvider;
@@ -127,7 +129,7 @@ import com.android.launcher3.widget.PendingAddShortcutInfo;
 
 import com.androidinternal.graphics.ColorUtils;
 
-import app.ultimatelauncher.widgets.popup.FolderWidgetView;
+import app.ultimatelauncher.widgets.popup.FolderWidgets;
 import app.ultimatelauncher.folder.InnerFolders;
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
@@ -239,7 +241,7 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
     FolderIcon mFolderIcon;
 
     // The widget that is shown with this folder while it's open
-    private FolderWidgetView mWidgetView;
+    private FolderWidgets mWidgets;
 
     @Thunk
     FolderPagedView mContent;
@@ -317,6 +319,10 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
     private final Map<FolderInfo, FolderIcon> mInnerIcons = new IdentityHashMap<>();
     // Where a dragged app goes if it's dropped now, instead of into this folder
     private @Nullable FolderIcon mInnerTarget;
+
+    // The app that turns into a folder if something is dropped now
+    private @Nullable BubbleTextView mAppTarget;
+    private PreviewBackground mAppTargetBackground;
 
     /**
      * Used to inflate the Workspace from XML.
@@ -882,7 +888,7 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
         mContent.bindItems(items);
         mContent.setCanAnnouncePageDescriptionForFolder(true);
         closeWidget(false);
-        mWidgetView = FolderWidgetView.create(this, mActivityContext.asContext());
+        mWidgets = FolderWidgets.create(this, mActivityContext.asContext());
         centerAboutIcon();
         mItemsInvalidated = true;
         updateTextViewFocus();
@@ -905,8 +911,8 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
         Log.d("b/383526431", "animateOpen: content child count before: "
                 + mContent.getTotalChildCount());
 
-        if (mWidgetView != null) {
-            mWidgetView.open();
+        if (mWidgets != null) {
+            mWidgets.open();
         }
 
         mContent.completePendingPageChanges();
@@ -1106,9 +1112,9 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
 
     /** Closes the widget that belongs to this folder. */
     private void closeWidget(boolean animate) {
-        if (mWidgetView != null) {
-            mWidgetView.close(animate);
-            mWidgetView = null;
+        if (mWidgets != null) {
+            mWidgets.close(animate);
+            mWidgets = null;
         }
     }
 
@@ -1288,6 +1294,13 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
             return;
         }
 
+        setAppTarget(isAtScrollEdge(r[0]) ? null : InnerFolders.findAppTarget(this, d, r));
+        if (mAppTarget != null) {
+            mReorderAlarm.cancelAlarm();
+            mPrevTargetRank = -1;
+            return;
+        }
+
         // In a sorted folder, the others have no reason to make room.
         if (mTargetRank != mPrevTargetRank && !isSorted()) {
             mReorderAlarm.cancelAlarm();
@@ -1323,6 +1336,16 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
                 mScrollHintDir = SCROLL_NONE;
             }
         }
+    }
+
+    /** Whether something that is held there changes the page. */
+    private boolean isAtScrollEdge(float x) {
+        float cellOverlap = mContent.getCurrentCellLayout().getCellWidth()
+                * ICON_OVERSCROLL_WIDTH_FACTOR;
+        boolean isAtStart = mContent.mIsRtl ? x > getWidth() - cellOverlap : x < cellOverlap;
+        boolean isAtEnd = mContent.mIsRtl ? x < cellOverlap : x > getWidth() - cellOverlap;
+        int page = mContent.getNextPage();
+        return (isAtStart && page > 0) || (isAtEnd && page < mContent.getPageCount() - 1);
     }
 
     private void showScrollHint(int direction, DragObject d) {
@@ -1374,7 +1397,10 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
 
     public void onDragExit(DragObject d) {
         // Before a drop, this is still needed
-        if (!d.dragComplete) setInnerTarget(null, null);
+        if (!d.dragComplete) {
+            setInnerTarget(null, null);
+            setAppTarget(null);
+        }
         // We only close the folder if this is a true drag exit, ie. not because
         // a drop has occurred above the folder.
         if (!d.dragComplete) {
@@ -1519,9 +1545,15 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
         mActivityContext.updateOpenFolderPosition(inOutPosition, sTempRect, width, height);
         left = inOutPosition[0];
         top = inOutPosition[1];
-        if (mWidgetView != null) {
+        if (UltimateSettings.get(getContext()).getFoldersInMiddle().getValue()) {
+            left = Utilities.boundToRange(sTempRect.centerX() - width / 2,
+                    sTempRect.left, sTempRect.right - width);
+            top = Utilities.boundToRange(sTempRect.centerY() - height / 2,
+                    sTempRect.top, sTempRect.bottom - height);
+        }
+        if (mWidgets != null) {
             // The widget may need the folder to move
-            top = mWidgetView.place(sTempRect, left, top, width, height);
+            top = mWidgets.place(sTempRect, left, top, width, height);
         }
 
         int folderPivotX = width / 2 + (centeredLeft - left);
@@ -1535,6 +1567,12 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
         lp.y = top;
 
         mBackground.setBounds(0, 0, width, height);
+    }
+
+    /** Call this when a widget of this folder has another size. */
+    public void updateWidgetPlaces() {
+        centerAboutIcon();
+        requestLayout();
     }
 
     protected int getContentAreaHeight() {
@@ -1726,11 +1764,39 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
         if (icon != null) icon.onDragEnter(item);
     }
 
-    /** Like {@link #rearrangeChildren()}, but with free places at the end to keep the size. */
-    private void closeGaps() {
+    /** Shows that a folder with this app will be there after a drop. */
+    private void setAppTarget(@Nullable BubbleTextView app) {
+        if (app == mAppTarget) return;
+        if (mAppTarget != null) mAppTargetBackground.animateToRest();
+        mAppTarget = app;
+        if (app == null) return;
+        mAppTargetBackground = new PreviewBackground(getContext());
+        mAppTargetBackground.setupForApp(getContext(), mActivityContext, app);
+        CellLayoutLayoutParams lp = (CellLayoutLayoutParams) app.getLayoutParams();
+        mAppTargetBackground.animateToAccept(
+                (CellLayout) app.getParent().getParent(), lp.getCellX(), lp.getCellY());
+    }
+
+    /** Puts a new folder where the app is, with the app in it. What's dropped can go there then. */
+    private FolderIcon createInnerFolder(ItemInfo app) {
+        int before = mContent.getAllocatedContentSize();
+        FolderInfo inner = new FolderInfo();
+        addFolderContent(inner, mInfo.getContents().indexOf(app), false);
+        removeFolderContent(false, app);
+        FolderIcon icon = getInnerIcon(inner);
+        icon.getFolder().addFolderContent(app);
+        // It has to be in its place before something flies there
+        closeGaps(before);
+        measure(MeasureSpec.makeMeasureSpec(getWidth(), MeasureSpec.EXACTLY),
+                MeasureSpec.makeMeasureSpec(getHeight(), MeasureSpec.EXACTLY));
+        layout(getLeft(), getTop(), getRight(), getBottom());
+        return icon;
+    }
+
+    /** Like {@link #rearrangeChildren()}, but with free places at the end to keep the size from before. */
+    private void closeGaps(int before) {
         ArrayList<View> views = new ArrayList<>(
                 FolderSorting.sortViews(getContext(), mInfo, getIconsInReadingOrder()));
-        int before = mContent.getAllocatedContentSize();
         // A page with nothing on it isn't needed
         while (views.size() < before && views.size() % mContent.itemsPerPage() != 0) {
             views.add(null);
@@ -1747,7 +1813,7 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
         mIsExternalDrag = false;
         mIsDragInProgress = false;
         mItemsInvalidated = true;
-        closeGaps();
+        closeGaps(mContent.getAllocatedContentSize());
         Launcher launcher = mLauncherDelegate.getLauncher();
         if (launcher != null && !launcher.isInState(EDIT_MODE)) {
             launcher.getStateManager().goToState(NORMAL, SPRING_LOADED_EXIT_DELAY);
@@ -1812,6 +1878,11 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
 
     @Override
     public void onDrop(DragObject d, DragOptions options) {
+        if (mAppTarget != null) {
+            ItemInfo app = (ItemInfo) mAppTarget.getTag();
+            setAppTarget(null);
+            if (mInfo.getContents().contains(app)) mInnerTarget = createInnerFolder(app);
+        }
         if (mInnerTarget != null) {
             dropIntoInnerFolder(d);
             return;
@@ -2228,9 +2299,13 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
                     return true;
                 }
                 return false;
-            } else if (mWidgetView != null && dl.isEventOverView(mWidgetView, ev)) {
+            } else if (mWidgets != null && mWidgets.takes(ev)) {
                 // The widget belongs to the folder
                 return false;
+            } else if (mWidgets != null && mWidgets.startsBeside(ev)) {
+                return true;
+            } else if (mWidgets != null && mWidgets.stopResizing()) {
+                return true;
             } else if (!dl.isEventOverView(this, ev)) {
                 // Defer folder close to ACTION_UP so multi-finger gestures
                 // (e.g. 3-finger screenshot, palm swipe) don't dismiss the
@@ -2247,6 +2322,9 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
 
     @Override
     public boolean onControllerTouchEvent(MotionEvent ev) {
+        if (mWidgets != null && mWidgets.onTouchBeside(ev)) {
+            return true;
+        }
         if (!mPendingOutsideClose && !mPendingOutsideKeyboardDismiss) {
             return false;
         }

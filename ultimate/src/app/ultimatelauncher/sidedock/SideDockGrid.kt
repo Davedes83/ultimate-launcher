@@ -17,6 +17,7 @@ import android.view.ViewGroup
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
+import androidx.annotation.DrawableRes
 import androidx.core.graphics.ColorUtils
 import androidx.core.view.isInvisible
 import com.android.app.animation.Interpolators.EMPHASIZED_DECELERATE
@@ -30,6 +31,7 @@ internal class SideDockGrid(context: Context, private val look: SideDockLook, pr
     interface Listener {
         fun onOpen(item: SideDockItem, icon: View)
         fun onEdit()
+        fun onCloseFolder()
 
         /** The user holds an icon. From now on [onMove] gets where the finger is on the screen. */
         fun onLift(cell: View, x: Float, y: Float)
@@ -47,7 +49,14 @@ internal class SideDockGrid(context: Context, private val look: SideDockLook, pr
 
     private val cells = mutableListOf<Cell>()
     private val editButton = Cell(createEditIcon(), context.getString(R.string.edit_label), null).apply { contentDescription = context.getString(R.string.side_dock_edit) }
-    private val columns get() = look.columns.coerceIn(1, cells.size + 1)
+
+    /** The first one while a folder is open. */
+    private val backButton = Cell(createRoundIcon(R.drawable.ic_back), context.getString(R.string.side_dock_folder_close), null)
+
+    /** What's in front of the icons. They don't move while a folder is open. */
+    private val before get() = if (isFolder) 1 else 0
+    private val count get() = before + cells.size + if (isFolder) 0 else 1
+    private val columns get() = look.columns.coerceIn(1, count)
 
     private var lifted: Cell? = null
     private var chosen: Cell? = null
@@ -62,10 +71,25 @@ internal class SideDockGrid(context: Context, private val look: SideDockLook, pr
             removeAllViews()
             cells.clear()
             value.mapTo(cells) { Cell(it.createIcon(context, look, iconSize), it.name, it) }
+            if (isFolder) addView(backButton)
             cells.forEach(::addView)
-            addView(editButton)
+            if (!isFolder) addView(editButton)
             grow(growth)
         }
+
+    /** Whether the [items] are the ones of a folder. */
+    private var isFolder = false
+
+    fun show(items: List<SideDockItem>, isFolder: Boolean) {
+        if (isFolder != this.isFolder) {
+            if (lifted != null) return
+            this.isFolder = isFolder
+            chooseNothing()
+            removeAllViews()
+            cells.clear()
+        }
+        this.items = items
+    }
 
     /** How far the dock has come out, from 0 to 1. The icons come one after the other. */
     private var growth = 0f
@@ -76,12 +100,14 @@ internal class SideDockGrid(context: Context, private val look: SideDockLook, pr
 
     private fun dp(size: Int) = (size * density).roundToInt()
 
-    private fun createEditIcon(): Drawable {
+    private fun createEditIcon() = createRoundIcon(R.drawable.ic_plus)
+
+    private fun createRoundIcon(@DrawableRes symbol: Int): Drawable {
         val circle = GradientDrawable().apply {
             shape = GradientDrawable.OVAL
             setColor(ColorUtils.setAlphaComponent(look.textColor, 0x1F))
         }
-        val plus = context.getDrawable(R.drawable.ic_plus)!!.mutate().apply { setTint(look.textColor) }
+        val plus = context.getDrawable(symbol)!!.mutate().apply { setTint(look.textColor) }
         return LayerDrawable(arrayOf(circle, plus)).apply {
             setLayerSize(0, iconSize * 3 / 4, iconSize * 3 / 4)
             setLayerGravity(0, Gravity.CENTER)
@@ -96,13 +122,13 @@ internal class SideDockGrid(context: Context, private val look: SideDockLook, pr
         val width = MeasureSpec.makeMeasureSpec(cellWidth, MeasureSpec.EXACTLY)
         val height = MeasureSpec.makeMeasureSpec(cellHeight, MeasureSpec.EXACTLY)
         repeat(childCount) { getChildAt(it).measure(width, height) }
-        val rows = (cells.size + columns) / columns
+        val rows = (count + columns - 1) / columns
         setMeasuredDimension(columns * cellWidth, rows * cellHeight)
     }
 
     override fun onLayout(changed: Boolean, l: Int, t: Int, r: Int, b: Int) {
-        cells.forEachIndexed { index, cell -> cell.placeAt(index) }
-        editButton.placeAt(cells.size)
+        if (isFolder) backButton.placeAt(0) else editButton.placeAt(cells.size)
+        cells.forEachIndexed { index, cell -> cell.placeAt(before + index) }
     }
 
     private fun Cell.placeAt(index: Int) {
@@ -142,7 +168,7 @@ internal class SideDockGrid(context: Context, private val look: SideDockLook, pr
     // Choosing with the finger that pulled the dock out
 
     /** Makes the icon at this place larger. Returns whether it's another one than before. */
-    fun choose(x: Float, y: Float): Boolean = setChosen(cells.firstOrNull { x >= it.left && x < it.right && y >= it.top && y < it.bottom })
+    fun choose(x: Float, y: Float): Boolean = setChosen((if (isFolder) cells + backButton else cells).firstOrNull { x >= it.left && x < it.right && y >= it.top && y < it.bottom })
 
     fun chooseNothing() {
         setChosen(null)
@@ -240,8 +266,14 @@ internal class SideDockGrid(context: Context, private val look: SideDockLook, pr
             background = RippleDrawable(ColorStateList.valueOf(ColorUtils.setAlphaComponent(look.textColor, 0x33)), null, mask)
             addView(picture, LayoutParams(iconSize, iconSize))
             if (look.hasNames) addView(createName(name), LayoutParams(LayoutParams.MATCH_PARENT, dp(NAME_DP)))
-            setOnClickListener { if (item == null) listener.onEdit() else listener.onOpen(item, picture) }
-            if (item != null) setOnLongClickListener { lift(this) }
+            setOnClickListener {
+                when {
+                    item != null -> listener.onOpen(item, picture)
+                    this === backButton -> listener.onCloseFolder()
+                    else -> listener.onEdit()
+                }
+            }
+            if (item != null) setOnLongClickListener { !isFolder && lift(this) }
         }
 
         private fun createName(name: String) = TextView(context).apply {

@@ -1,11 +1,12 @@
 #!/usr/bin/env bash
 # Open a build on the running emulator, as an update over an older build, and fail if it crashes.
 #   ultimate/smoke-test.sh old.apk new.apk
+#   P=app.ultimatelauncher.test ultimate/smoke-test.sh old.apk new.apk   for "Ultimate Test"
 # Start the emulator first:
 #   ANDROID_AVD_HOME=~/Android/avd ~/Android/Sdk/emulator/emulator -avd ultimate -no-window -no-audio
 # It wipes the launcher's data, so this only ever uses an emulator, never a real phone.
 set -euo pipefail
-old="$1" new="$2" app=app.ultimatelauncher
+old="$1" new="$2" app="${P:-app.ultimatelauncher}"
 adb=("${ANDROID_HOME:-$HOME/Android/Sdk}/platform-tools/adb" -e)
 
 # Behind the lock screen nothing would be drawn, and the test would pass without having tested anything

@@ -221,7 +221,7 @@ class SideDockOverlay(private val service: AccessibilityService) : SideDockHandl
             super.onAttachedToWindow()
             panel.requestFocus()
             if (!Utilities.ATLEAST_T) return
-            val callback = OnBackInvokedCallback { panel.hide() }
+            val callback = OnBackInvokedCallback { panel.goBack() }
             backCallback = callback
             findOnBackInvokedDispatcher()?.registerOnBackInvokedCallback(OnBackInvokedDispatcher.PRIORITY_DEFAULT, callback)
         }
@@ -233,7 +233,7 @@ class SideDockOverlay(private val service: AccessibilityService) : SideDockHandl
 
         override fun dispatchKeyEvent(event: KeyEvent): Boolean {
             if (event.keyCode != KeyEvent.KEYCODE_BACK) return super.dispatchKeyEvent(event)
-            if (event.action == KeyEvent.ACTION_UP) panel.hide()
+            if (event.action == KeyEvent.ACTION_UP) panel.goBack()
             return true
         }
 

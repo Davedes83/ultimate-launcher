@@ -67,8 +67,15 @@ object AppLock {
     /** Whether the user has to unlock the app now. */
     fun isLocked(context: Context, packageName: String, user: UserHandle) = needsToAsk(context, App(packageName, user))
 
-    private fun needsToAsk(context: Context, app: App): Boolean {
-        if (app == openingNow || app in unlocked) return false
+    /** Whether the user has chosen to lock the app, also if it's unlocked now. */
+    fun isProtected(context: Context, intent: Intent?, item: ItemInfo?): Boolean {
+        val packageName = intent?.component?.packageName ?: intent?.`package` ?: item?.targetPackage ?: return false
+        return isChosen(context, App(packageName, item?.user ?: Process.myUserHandle()))
+    }
+
+    private fun needsToAsk(context: Context, app: App) = app != openingNow && app !in unlocked && isChosen(context, app)
+
+    private fun isChosen(context: Context, app: App): Boolean {
         val prefs = UltimateSettings.get(context)
         val isLocked = prefs.lockedApps.value.contains(app) ||
             prefs.lockHiddenApps.value && prefs.hiddenApps.value.contains(app)

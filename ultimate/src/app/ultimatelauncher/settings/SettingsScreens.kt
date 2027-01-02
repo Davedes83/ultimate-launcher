@@ -77,7 +77,10 @@ import app.ultimatelauncher.settings.pages.ModePage
 import app.ultimatelauncher.settings.pages.ModesPage
 import app.ultimatelauncher.settings.pages.NeverSuggestedPage
 import app.ultimatelauncher.settings.pages.OtherLauncherPage
+import app.ultimatelauncher.settings.pages.IconTarget
 import app.ultimatelauncher.settings.pages.PackIconsPage
+import app.ultimatelauncher.settings.pages.PanelFolderAppsPage
+import app.ultimatelauncher.settings.pages.PanelFolderPage
 import app.ultimatelauncher.settings.pages.PageScreen
 import app.ultimatelauncher.settings.pages.Pages
 import app.ultimatelauncher.settings.pages.PickAppScreen
@@ -97,7 +100,6 @@ import app.ultimatelauncher.settings.pages.WelcomePage
 import app.ultimatelauncher.settings.pages.WidgetStackPage
 import app.ultimatelauncher.video.VideoWallpaperPage
 import com.android.launcher3.R
-import com.android.launcher3.util.ComponentKey
 
 /** Opens other screens, and goes back. */
 val LocalNavigation = staticCompositionLocalOf<NavController> { error("Only the settings have it") }
@@ -225,6 +227,7 @@ private fun NavGraphBuilder.lookScreens() {
     page<Route.Guide>()
     page<Route.Themes>()
     page<Route.Look>()
+    page<Route.Animations>()
     page<Route.Icons>()
     screen<Route.IconPack> { IconPackPage() }
     page<Route.ThemedIcons>()
@@ -250,6 +253,8 @@ private fun NavGraphBuilder.placeScreens() {
     screen<Route.DockSearchPart> { SearchPartPage(it.isSecond) }
     page<Route.DynamicPanel>()
     screen<Route.DynamicPanelApps> { SideDockAppsPage() }
+    screen<Route.PanelFolder> { PanelFolderPage(it.id) }
+    screen<Route.PanelFolderApps> { PanelFolderAppsPage(it.id) }
     page<Route.Drawer>()
     screen<Route.DrawerFolders> { DrawerFoldersPage() }
     screen<Route.DrawerFolder> { DrawerFolderPage(it.id) }
@@ -304,8 +309,8 @@ private fun NavGraphBuilder.choiceScreens() {
     screen<Route.PickShortcut> { PickShortcutPage() }
     screen<Route.PickFolder> { PickFolderPage() }
     screen<Route.PickWidget> { PickWidgetPage(it.first?.split(',').orEmpty().toSet(), it.isFolder) }
-    screen<Route.ChooseIcon> { ChooseIconPage(ComponentKey.fromString(it.app)!!) }
-    screen<Route.PackIcons> { PackIconsPage(ComponentKey.fromString(it.app)!!, it.pack) }
+    screen<Route.ChooseIcon> { ChooseIconPage(IconTarget.parse(it.app)!!) }
+    screen<Route.PackIcons> { PackIconsPage(IconTarget.parse(it.app)!!, it.pack) }
 }
 
 @Composable

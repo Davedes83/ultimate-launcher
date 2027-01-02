@@ -98,7 +98,7 @@ import com.android.launcher3.widget.picker.model.WidgetPickerDataProvider;
 
 import java.util.List;
 
-import app.ultimatelauncher.ease.LessMotion;
+import app.ultimatelauncher.closing.AppOpening;
 
 /**
  * An interface to be used along with a context for various activities in Launcher. This allows a
@@ -539,9 +539,8 @@ public interface ActivityContext extends SavedStateRegistryOwner {
                 height = bounds.height();
             }
         }
-        ActivityOptions options = allowBGLaunch(LessMotion.isOn(v.getContext())
-                ? ActivityOptions.makeCustomAnimation(v.getContext(),
-                        android.R.anim.fade_in, android.R.anim.fade_out)
+        ActivityOptions chosen = AppOpening.createOptions(v);
+        ActivityOptions options = allowBGLaunch(chosen != null ? chosen
                 : ActivityOptions.makeClipRevealAnimation(v, left, top, width, height));
         options.setLaunchDisplayId(
                 (v != null && v.getDisplay() != null) ? v.getDisplay().getDisplayId()

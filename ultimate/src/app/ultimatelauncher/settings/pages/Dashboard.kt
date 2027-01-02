@@ -228,7 +228,7 @@ private fun Tips() {
     // The launcher shows a notification after a crash
     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
         val permission = rememberPermission(Manifest.permission.POST_NOTIFICATIONS)
-        if (!permission.isGranted) Tip(R.string.crash_notifications_tip, permission.ask)
+        if (!permission.isGranted) Tip(if (Edition.isPlay) R.string.crash_notifications_tip_store else R.string.crash_notifications_tip, permission.ask)
     }
 }
 

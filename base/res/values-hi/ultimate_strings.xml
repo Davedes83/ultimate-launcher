@@ -644,7 +644,7 @@
     <string name="side_dock_edit">चुनें कि डाइनैमिक पैनल में क्या हो</string>
     <string name="side_dock_removed">%1$s अब डाइनैमिक पैनल में नहीं है</string>
     <string name="side_dock_contents">पैनल में</string>
-    <string name="side_dock_contents_description">खुले पैनल में, किसी आइकॉन की जगह बदलने के लिए उसे दबाकर रखें या उसे हटाने के लिए बाहर खींचें।</string>
+    <string name="side_dock_contents_description">दूसरा आइकॉन चुनने के लिए, सूची में किसी आइटम पर टैप करें। खुले पैनल में, किसी आइकॉन की जगह बदलने के लिए उसे दबाकर रखें या उसे हटाने के लिए बाहर खींचें।</string>
     <string name="side_dock_choose_apps">ऐप चुनें</string>
     <string name="side_dock_add_action">कुछ और जोड़ें</string>
     <string name="side_dock_add_action_description">जैसे, कोई वेबसाइट, किसी ऐप में नई चैट, विजेट या फ़्लैशलाइट</string>
@@ -814,6 +814,16 @@
     <string name="whats_new_earlier">पुराने बदलाव दिखाएं</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>पूरी स्क्रीन पर फ़ोल्डर\nअपने फ़ोल्डर को सीधे वॉलपेपर पर, ऐप से भरी पूरी स्क्रीन की तरह खोलें। यह \u201cफ़ोल्डर\u201d में \u201cफ़ोल्डर इस तरह खोलें\u201d के अंदर मिलेगा। फ़ोल्डर अपनी जगह के बजाय स्क्रीन के बीच में भी खुल सकते हैं।</item>
+        <item>हर तरह के फ़ोल्डर में विजेट\nफ़ोल्डर का विजेट अब गोले, आर्क और फ़ुल स्क्रीन में भी दिखता है। साइज़ बदलने के लिए उसे दबाकर रखें और उसके किनारे खींचें। एक और जोड़ने पर दोनों एक ही जगह पर रहते हैं: इन्हें बदलने के लिए दाएं या बाएं स्वाइप करें।</item>
+        <item>खींचकर फ़ोल्डर के अंदर फ़ोल्डर\nखुले फ़ोल्डर में, दोनों ऐप को नए फ़ोल्डर में रखने के लिए एक ऐप को दूसरे पर खींचें।</item>
+        <item>डाइनैमिक पैनल में फ़ोल्डर\nपैनल में एक ही जगह पर कई ऐप का ग्रुप रखें। अब पैनल की हर चीज़ का अपना आइकॉन भी हो सकता है।</item>
+        <item>चुनें कि ऐप कैसे खुलें\nआइकॉन से बाहर, ज़ूम इन, ऊपर की ओर स्लाइड, किनारे से स्लाइड या धीरे-धीरे दिखना। Android 14 से इसके लिए फ़ोन की सेटिंग में एक और चरण पूरा करना होता है और लॉन्चर आपको इसका तरीका बताता है। यह नए पेज \u201cऐनिमेशन\u201d पर रफ़्तार के साथ मिलेगा।</item>
+        <item>थीम घुलकर बदलती हैं\nथीम लागू करने पर, सेटिंग धीरे-धीरे घुलकर गायब हो जाती हैं और उनके पीछे आपकी नई होम स्क्रीन होती है। इसे \u201cथीम\u201d में जाकर बंद किया जा सकता है।</item>
+        <item>\u201cमेरे वॉलपेपर से थीम\u201d हमेशा सबसे नए वॉलपेपर से\nथीम या वॉलपेपर बदलने के बाद, आइडिया और झलक नई तस्वीर के हिसाब से होते हैं।</item>
+        <item>मौसम, जैसा Google बताता है\nGoogle से मौसम की जानकारी लेने पर, \u201cएक नज़र में\u201d में अब सिर्फ़ वही दिखता है जो Google बताता है। इसलिए, धूप निकली होने पर अब बारिश की जानकारी नहीं दिखती।</item>
+        <item>फ़ॉन्ट की तुलना करना आसान\nस्क्रोल करने पर झलक सबसे ऊपर बनी रहती है और \u201cफ़ोन का डिफ़ॉल्ट\u201d से आपके फ़ोन का फ़ॉन्ट वापस आ जाता है।</item>
+        <item>ज़्यादा तेज़ और भरोसेमंद\nआइकॉन और फ़ोल्डर के नए आकार जल्दी दिखते हैं। कई नए ऐप के नए पेज पर न समाने पर लॉन्चर अब क्रैश नहीं होता। गोल फ़ोल्डर के नाम के बगल में टैप करने पर वह बंद हो जाता है।</item>
         <item>लॉन्चर अब चौदह और भाषाओं में\nजर्मन, इटैलियन, फ़्रेंच, पुर्तगाली, डच, स्पैनिश, रूसी, नॉर्वेजियन, चीनी, जापानी, कोरियन, इंडोनेशियाई, हिन्दी और बांग्ला। लॉन्चर आपके फ़ोन की भाषा इस्तेमाल करता है। Android 13 से, सेटिंग में \u201cभाषा\u201d पर जाकर सिर्फ़ उसके लिए दूसरी भाषा चुनी जा सकती है। अगर कोई टेक्स्ट अटपटा लगे, तो कृपया GitHub पर बताएं।</item>
         <item>अपनी भाषा में कमांड टाइप करें\nसर्च \u201cटाइमर 10\u201d, \u201cअलार्म 7:30\u201d या \u201cमम्मी को कॉल करें\u201d समझता है, और \u201cरात 9 बजे\u201d जैसा समय भी। \u201cmummy ko call karo\u201d भी काम करता है। अंग्रेज़ी के कमांड पहले की तरह काम करते हैं।</item>
         <item>फ़ोल्डर के अंदर फ़ोल्डर\nएक फ़ोल्डर को दूसरे में रखें: उसे खींचकर वहां ले जाएं और थोड़ी देर रुकें या उसे दबाकर रखें और \u201cफ़ोल्डर में डालें\u201d पर टैप करें। यह उसी जगह खुलता है और वापस जाने पर आप बाहर वाले फ़ोल्डर में पहुंचते हैं। इसे \u201cफ़ोल्डर\u201d में जाकर चालू करें।</item>
@@ -1287,7 +1297,7 @@
     <string name="language_summary">लॉन्चर की भाषा, अगर आपको फ़ोन से अलग भाषा चाहिए</string>
     <string name="language_phone">फ़ोन जैसी</string>
     <string name="look_label">रंग और फ़ॉन्ट</string>
-    <string name="look_description">लाइट या डार्क, मुख्य रंग, फ़ॉन्ट और ऐनिमेशन</string>
+    <string name="look_description">लाइट या डार्क, मुख्य रंग और फ़ॉन्ट</string>
     <string name="icons_description">आइकॉन पैक, आकार और थीम वाले आइकॉन</string>
     <string name="glass_description">डॉक, फ़ोल्डर, विजेट वगैरह के लिए एक ही लुक</string>
     <string name="menus_label">पॉप-अप मेन्यू</string>
@@ -1322,7 +1332,7 @@
     <string name="folder_background">बैकग्राउंड</string>
     <string name="folders_in_folders">फ़ोल्डर के अंदर फ़ोल्डर</string>
     <string name="folders_in_folders_allow">फ़ोल्डर के अंदर फ़ोल्डर रखने दें</string>
-    <string name="folders_in_folders_description">एक फ़ोल्डर को दूसरे पर खींचकर थोड़ी देर रुकें या फ़ोल्डर को दबाकर रखें और \u201cफ़ोल्डर में डालें\u201d पर टैप करें। इसे बंद करने पर भी पहले से मौजूद ऐसे फ़ोल्डर बने रहते हैं।</string>
+    <string name="folders_in_folders_description">एक फ़ोल्डर को दूसरे पर खींचकर थोड़ी देर रुकें या फ़ोल्डर को दबाकर रखें और \u201cफ़ोल्डर में डालें\u201d पर टैप करें। खुले फ़ोल्डर में, एक ऐप को दूसरे पर खींचें। इसे बंद करने पर भी पहले से मौजूद ऐसे फ़ोल्डर बने रहते हैं।</string>
     <string name="move_into_folder">फ़ोल्डर में डालें</string>
     <string name="dock_margins">बैकग्राउंड के चारों ओर की जगह</string>
     <string name="dock_margins_description">बैकग्राउंड और स्क्रीन के किनारों या आइकॉन के बीच</string>
@@ -1403,7 +1413,7 @@
     <string name="theme_description">लॉन्चर को लाइट, डार्क या आपके फ़ोन जैसा बनाता है</string>
     <string name="accent_color_description">बटन, मेन्यू और थीम वाले आइकॉन को रंग देता है</string>
     <string name="font_main_description">पूरे लॉन्चर के अक्षर</string>
-    <string name="animation_speed_description">ऐप और फ़ोल्डर कितनी तेज़ी से खुलते और बंद होते हैं</string>
+    <string name="animation_speed_description">ऐप ड्रॉअर, फ़ोल्डर, पेज और मेन्यू कितनी तेज़ी से चलते हैं</string>
     <string name="app_closing_animation_description">ऐप के होम स्क्रीन पर वापस जाते समय आपको क्या दिखता है</string>
     <string name="icon_pack_description">आपके ऐप के आइकॉन की जगह किसी पैक के आइकॉन लगाता है</string>
     <string name="icon_shape_description">सभी आइकॉन को एक ही आकार में काटता है</string>
@@ -1892,4 +1902,47 @@
     <string name="search_tab_most_used">ज़्यादा इस्तेमाल</string>
     <string name="search_tabs_label">हाल ही के ऐप के ऊपर टैब</string>
     <string name="search_tabs_description">वे ऐप भी दिखाता है जिन्हें आप सबसे ज़्यादा इस्तेमाल करते हैं, साथ ही नए और अपडेट किए गए ऐप। सर्च हमेशा हाल ही के ऐप के साथ खुलता है।</string>
+    <string name="crash_notifications_tip_store">सूचनाओं की अनुमति देने के लिए टैप करें। इससे लॉन्चर क्रैश होने पर आपको रिपोर्ट मिलेगी</string>
+    <string name="folder_widget_add">एक और विजेट जोड़ें</string>
+    <string name="folder_widget_add_description">ये एक ही जगह पर रहते हैं। इन्हें बदलने के लिए दाएं या बाएं स्वाइप करें।</string>
+    <string name="folder_widget_page_description">खुले फ़ोल्डर के साथ दिखता है। एक से ज़्यादा जोड़ने पर, इन्हें बदलने के लिए दाएं या बाएं स्वाइप करें।</string>
+    <string name="folder_widget_rotation_on_open">हर बार फ़ोल्डर खोलने पर</string>
+    <string name="folder_widget_size_description">खुले फ़ोल्डर में विजेट को दबाकर रखें, फिर उसके किनारे खींचें</string>
+    <string name="folder_widget_usual_size">सामान्य साइज़ पर वापस जाएं</string>
+    <string name="online_summary_store">मौसम, करेंसी के रेट और वेब सुझाव</string>
+    <string name="open_folder_full_screen">फ़ुल स्क्रीन</string>
+    <string name="open_folder_in_middle">स्क्रीन के बीच में खोलें</string>
+    <string name="open_folder_in_middle_description">फ़ोल्डर की अपनी जगह के बजाय</string>
+    <string name="side_dock_add_folder">फ़ोल्डर जोड़ें</string>
+    <string name="side_dock_add_folder_description">ऐप्लिकेशन का ग्रुप, जो पैनल में खुलता है</string>
+    <string name="side_dock_folder_contents">फ़ोल्डर में</string>
+    <string name="side_dock_folder_close">फ़ोल्डर बंद करें</string>
+    <string name="side_dock_own_icon">दूसरा आइकॉन चुनें</string>
+    <string name="font_reset_to_phone">फ़ोन का डिफ़ॉल्ट</string>
+    <string name="theme_after">थीम लागू करने के बाद</string>
+    <string name="theme_effect">इफ़ेक्ट के साथ होम स्क्रीन पर जाएं</string>
+    <string name="theme_effect_description">सेटिंग धीरे-धीरे घुलकर गायब हो जाती हैं और उनके पीछे आपकी नई होम स्क्रीन होती है</string>
+    <string name="theme_applying">थीम बदली जा रही है\u2026</string>
+    <string name="animations_description">सब कुछ कितनी तेज़ी से चलता है</string>
+    <string name="animations_apps">ऐप</string>
+    <string name="animations_speed">रफ़्तार</string>
+    <string name="app_opening_animation">ऐप खुलने का ऐनिमेशन</string>
+    <string name="app_opening_animation_description">लॉन्चर से ऐप खोलने पर आपको क्या दिखता है</string>
+    <string name="app_opening_own">लॉन्चर के ऐनिमेशन इस्तेमाल करें</string>
+    <string name="app_opening_own_description">Android 14 से ये सिर्फ़ तब काम करते हैं, जब ऐप बदलने का Android का अपना ऐनिमेशन बंद हो</string>
+    <string name="app_opening_own_step_title">एक और चरण</string>
+    <string name="app_opening_own_step">\u201cडेवलपर के लिए सेटिंग और टूल\u201d में \u201cट्रांज़िशन ऐनिमेशन स्‍केल\u201d पर टैप करें और \u201cएनिमेशन बंद\u201d चुनें। बाकी दोनों स्केल को वैसे ही रहने दें। इसके बाद, पूरे फ़ोन में ऐप बिना ऐनिमेशन के बदलते हैं।</string>
+    <string name="app_opening_own_open">\u201cडेवलपर के लिए सेटिंग और टूल\u201d खोलें</string>
+    <string name="app_opening_own_hidden_title">पहले \u201cडेवलपर के लिए सेटिंग और टूल\u201d चालू करें</string>
+    <string name="app_opening_own_hidden">\u201cफ़ोन के बारे में जानकारी\u201d खोलें और बिल्ड नंबर पर सात बार टैप करें। कुछ फ़ोन पर यह एक चरण आगे, \u201cसॉफ़्टवेयर जानकारी\u201d या \u201cवर्शन\u201d में होता है। Xiaomi फ़ोन पर, इसके बजाय OS वर्शन पर टैप करें। इसके बाद यहां वापस आएं।</string>
+    <string name="app_opening_own_about">\u201cफ़ोन के बारे में जानकारी\u201d खोलें</string>
+    <string name="app_opening_own_animator">\u201cऐनिमेटर ड्यूरेशन स्केल\u201d बंद है, इसलिए लॉन्चर ऐनिमेशन नहीं दिखा सकता। इसे \u201cडेवलपर के लिए सेटिंग और टूल\u201d में 1x पर सेट करें।</string>
+    <string name="app_opening_own_back_title">Android का अपना ऐनिमेशन अब भी बंद है</string>
+    <string name="app_opening_own_back">इसे वापस पाने के लिए, \u201cडेवलपर के लिए सेटिंग और टूल\u201d में \u201cट्रांज़िशन ऐनिमेशन स्‍केल\u201d को 1x पर सेट करें।</string>
+    <string name="app_opening_icon">आइकॉन से बाहर</string>
+    <string name="app_opening_zoom">ज़ूम इन</string>
+    <string name="app_opening_slide_up">ऊपर की ओर स्लाइड</string>
+    <string name="app_opening_slide_in">किनारे से स्लाइड</string>
+    <string name="app_opening_fade">धीरे-धीरे दिखना</string>
+    <string name="app_opening_none">कोई नहीं</string>
 </resources>

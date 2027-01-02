@@ -632,7 +632,7 @@
     <string name="side_dock_edit">ダイナミックパネルの内容を選択</string>
     <string name="side_dock_removed">%1$s をダイナミックパネルから削除しました</string>
     <string name="side_dock_contents">パネルの内容</string>
-    <string name="side_dock_contents_description">開いたパネルでアイコンを長押しすると移動でき、パネルの外にドラッグすると削除できます。</string>
+    <string name="side_dock_contents_description">リストの項目をタップすると、別のアイコンを選択できます。開いたパネルでは、アイコンを長押しすると移動でき、パネルの外にドラッグすると削除できます。</string>
     <string name="side_dock_choose_apps">アプリを選択</string>
     <string name="side_dock_add_action">その他の項目を追加</string>
     <string name="side_dock_add_action_description">例: ウェブサイト、アプリの新しいチャット、ウィジェット、ライト</string>
@@ -802,6 +802,16 @@
     <string name="whats_new_earlier">以前の変更を表示</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>画面全体に広がるフォルダ\nフォルダを、壁紙の上に直接アプリが並ぶ全画面で開けます。「フォルダ」の「フォルダの開き方」で選べます。フォルダがある場所ではなく、画面の中央で開くこともできます。</item>
+        <item>どのフォルダでもウィジェット\nフォルダのウィジェットが、円形、弧、全画面でも表示されるようになりました。長押しして端をドラッグするとサイズを変更できます。もう 1 つ追加すると同じ場所に重なり、左右にスワイプして切り替えられます。</item>
+        <item>ドラッグでフォルダの中にフォルダ\n開いたフォルダの中でアプリを別のアプリの上にドラッグすると、両方が新しいフォルダに入ります。</item>
+        <item>ダイナミックパネルにフォルダ\nアプリのグループをパネルの 1 か所にまとめられます。パネルのすべての項目に、専用のアイコンも設定できるようになりました。</item>
+        <item>アプリの開き方を選択\nアイコンから広がる、ズームイン、上にスライド、横からスライド、フェードインから選べます。Android 14 以降では、スマートフォンの設定であと 1 ステップ必要で、その方法はランチャーが案内します。速さと一緒に、新しいページ「アニメーション」にあります。</item>
+        <item>テーマが溶けるように切り替わる\nテーマを適用すると、設定画面が溶けるように消え、その後ろから新しいホーム画面が現れます。「テーマ」でオフにできます。</item>
+        <item>「壁紙から作るテーマ」が常に最新の壁紙を使用\nテーマや壁紙を変更した後、アイデアとプレビューも新しい画像に合わせて変わります。</item>
+        <item>Google のとおりの天気\nGoogle の天気を使うと、「At a Glance」には Google の情報だけが表示されるようになりました。晴れているのに雨と表示されることはもうありません。</item>
+        <item>フォントを比べやすく\nスクロールしてもプレビューが上に残り、「スマートフォンの既定」でスマートフォンのフォントに戻せます。</item>
+        <item>より速く、より安定\nアイコンとフォルダの新しい形が早く表示されます。多くの新しいアプリが新しいページに収まらないときに、ランチャーがクラッシュすることはなくなりました。円形フォルダの名前の横をタップすると、フォルダが閉じます。</item>
         <item>ランチャーが新たに14の言語に対応\nドイツ語、イタリア語、フランス語、ポルトガル語、オランダ語、スペイン語、ロシア語、ノルウェー語、中国語、日本語、韓国語、インドネシア語、ヒンディー語、ベンガル語です。スマートフォンの言語で表示されます。Android 13 以降では、設定の「言語」で、ランチャーだけ別の言語を選べます。不自然な文章があれば、GitHub でお知らせください。</item>
         <item>日本語でコマンドを入力\n検索で「タイマー 10」、「アラーム 7:30」、「母に電話」などが使えます。「午後3時半」のような時刻もわかります。英語のコマンドもこれまでどおり使えます。</item>
         <item>フォルダの中のフォルダ\nフォルダを別のフォルダに入れられます。別のフォルダの上にドラッグして少し待つか、長押しして「フォルダに移動」をタップします。同じ場所で開き、「戻る」で外側のフォルダに戻ります。「フォルダ」でオンにできます。</item>
@@ -1275,7 +1285,7 @@
     <string name="language_summary">ランチャーの言語。スマートフォンとは別の言語にできます</string>
     <string name="language_phone">スマートフォンと同じ</string>
     <string name="look_label">色とフォント</string>
-    <string name="look_description">ライトまたはダーク、メインカラー、フォント、アニメーション</string>
+    <string name="look_description">ライトまたはダーク、メインカラー、フォント</string>
     <string name="icons_description">アイコンパック、形状、テーマアイコン</string>
     <string name="glass_description">ドック、フォルダ、ウィジェットなどを同じ外観にします</string>
     <string name="menus_label">ポップアップメニュー</string>
@@ -1310,7 +1320,7 @@
     <string name="folder_background">背景</string>
     <string name="folders_in_folders">フォルダの中のフォルダ</string>
     <string name="folders_in_folders_allow">フォルダにフォルダを入れられるようにする</string>
-    <string name="folders_in_folders_description">フォルダを別のフォルダの上にドラッグして少し待つか、長押しして「フォルダに移動」をタップします。オフにしても、すでに入っているフォルダはそのまま残ります。</string>
+    <string name="folders_in_folders_description">フォルダを別のフォルダの上にドラッグして少し待つか、長押しして「フォルダに移動」をタップします。開いたフォルダの中では、アプリを別のアプリの上にドラッグします。オフにしても、すでにあるフォルダはそのまま残ります。</string>
     <string name="move_into_folder">フォルダに移動</string>
     <string name="dock_margins">背景の周りの余白</string>
     <string name="dock_margins_description">画面の端やアイコンと背景の間隔</string>
@@ -1391,7 +1401,7 @@
     <string name="theme_description">ランチャーをライト、ダーク、またはスマートフォンと同じにします</string>
     <string name="accent_color_description">ボタン、メニュー、テーマアイコンに色を付けます</string>
     <string name="font_main_description">ランチャー全体の文字</string>
-    <string name="animation_speed_description">アプリやフォルダが開閉する速さ</string>
+    <string name="animation_speed_description">アプリドロワー、フォルダ、ページ、メニューが動く速さ</string>
     <string name="app_closing_animation_description">アプリがホーム画面に戻るときの見え方</string>
     <string name="icon_pack_description">アプリのアイコンをアイコンパックのものに置き換えます</string>
     <string name="icon_shape_description">すべてのアイコンを同じ形に切り抜きます</string>
@@ -1880,4 +1890,47 @@
     <string name="search_tab_most_used">よく使う</string>
     <string name="search_tabs_label">最近使ったアプリの上にタブを表示</string>
     <string name="search_tabs_description">よく使うアプリや、新しいアプリ、更新されたアプリも表示します。検索は常に最近使ったアプリから始まります。</string>
+    <string name="crash_notifications_tip_store">タップして通知を許可すると、ランチャーがクラッシュしたときにレポートを受け取れます</string>
+    <string name="folder_widget_add">ウィジェットを追加</string>
+    <string name="folder_widget_add_description">同じ場所に重なります。左右にスワイプして切り替えます。</string>
+    <string name="folder_widget_page_description">開いたフォルダと一緒に表示されます。複数追加した場合は、左右にスワイプして切り替えます。</string>
+    <string name="folder_widget_rotation_on_open">フォルダを開くたび</string>
+    <string name="folder_widget_size_description">開いたフォルダのウィジェットを長押しして、端をドラッグします</string>
+    <string name="folder_widget_usual_size">通常のサイズに戻す</string>
+    <string name="online_summary_store">天気、為替レート、ウェブの候補</string>
+    <string name="open_folder_full_screen">全画面</string>
+    <string name="open_folder_in_middle">画面の中央で開く</string>
+    <string name="open_folder_in_middle_description">フォルダがある場所ではなく、中央に開きます</string>
+    <string name="side_dock_add_folder">フォルダを追加</string>
+    <string name="side_dock_add_folder_description">パネルの中で開くアプリのグループ</string>
+    <string name="side_dock_folder_contents">フォルダの中身</string>
+    <string name="side_dock_folder_close">フォルダを閉じる</string>
+    <string name="side_dock_own_icon">別のアイコンを選択</string>
+    <string name="font_reset_to_phone">スマートフォンの既定</string>
+    <string name="theme_after">テーマを適用した後</string>
+    <string name="theme_effect">エフェクト付きでホーム画面に移動</string>
+    <string name="theme_effect_description">設定画面が溶けるように消え、その後ろから新しいホーム画面が現れます</string>
+    <string name="theme_applying">テーマを変更しています\u2026</string>
+    <string name="animations_description">すべての動きの速さ</string>
+    <string name="animations_apps">アプリ</string>
+    <string name="animations_speed">速さ</string>
+    <string name="app_opening_animation">アプリを開くアニメーション</string>
+    <string name="app_opening_animation_description">ランチャーからアプリを開くときの見え方</string>
+    <string name="app_opening_own">ランチャーのアニメーションを使う</string>
+    <string name="app_opening_own_description">Android 14 以降では、アプリを切り替えるときの Android 自体のアニメーションがオフの場合にのみ動作します</string>
+    <string name="app_opening_own_step_title">あと 1 ステップ</string>
+    <string name="app_opening_own_step">「開発者向けオプション」で「トランジション アニメ スケール」をタップし、「アニメーションオフ」を選択します。ほかの 2 つのスケールはそのままにしてください。スマートフォン全体で、アプリの切り替えがアニメーションなしになります。</string>
+    <string name="app_opening_own_open">「開発者向けオプション」を開く</string>
+    <string name="app_opening_own_hidden_title">先に「開発者向けオプション」をオンにしてください</string>
+    <string name="app_opening_own_hidden">「デバイス情報」を開き、ビルド番号を 7 回タップします。機種によっては、さらに 1 つ先の「ソフトウェア情報」または「バージョン」の中にあります。Xiaomi のスマートフォンでは、代わりに OS のバージョンをタップします。その後、ここに戻ってください。</string>
+    <string name="app_opening_own_about">「デバイス情報」を開く</string>
+    <string name="app_opening_own_animator">「Animator 再生時間スケール」がオフのため、ランチャーはアニメーションを表示できません。「開発者向けオプション」で 1x に設定してください。</string>
+    <string name="app_opening_own_back_title">Android 自体のアニメーションはまだオフです</string>
+    <string name="app_opening_own_back">元に戻すには、「開発者向けオプション」で「トランジション アニメ スケール」を 1x に設定してください。</string>
+    <string name="app_opening_icon">アイコンから広がる</string>
+    <string name="app_opening_zoom">ズームイン</string>
+    <string name="app_opening_slide_up">上にスライド</string>
+    <string name="app_opening_slide_in">横からスライド</string>
+    <string name="app_opening_fade">フェードイン</string>
+    <string name="app_opening_none">なし</string>
 </resources>

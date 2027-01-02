@@ -18,6 +18,9 @@ object AnimationSpeed {
     const val DEFAULT_DURATION = 1f
     private const val TAG = "AnimationSpeed"
 
+    /** All of them, see [options]. */
+    val DURATIONS = listOf(0.5f, 0.75f, DEFAULT_DURATION, 1.5f, 2f)
+
     private var isChanged = false
 
     /** @param duration how long animations take compared to normal, so lower is faster. */
@@ -38,12 +41,12 @@ object AnimationSpeed {
     }
 
     val options: List<Option<Float>> get() = listOf(
-        entry(0.5f, R.string.animation_speed_very_fast),
-        entry(0.75f, R.string.animation_speed_fast),
-        entry(DEFAULT_DURATION, R.string.animation_speed_normal),
-        entry(1.5f, R.string.animation_speed_slow),
-        entry(2f, R.string.animation_speed_very_slow),
-    )
+        R.string.animation_speed_very_fast,
+        R.string.animation_speed_fast,
+        R.string.animation_speed_normal,
+        R.string.animation_speed_slow,
+        R.string.animation_speed_very_slow,
+    ).zip(DURATIONS) { label, duration -> entry(duration, label) }
 
     private fun entry(duration: Float, labelResId: Int) = Option(duration) { stringResource(labelResId) }
 }

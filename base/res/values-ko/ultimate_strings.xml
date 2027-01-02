@@ -632,7 +632,7 @@
     <string name="side_dock_edit">다이내믹 패널 내용 선택</string>
     <string name="side_dock_removed">다이내믹 패널에서 %1$s을(를) 삭제했습니다</string>
     <string name="side_dock_contents">패널 내용</string>
-    <string name="side_dock_contents_description">열린 패널에서 아이콘을 길게 눌러 옮기거나 패널 밖으로 드래그하여 삭제하세요.</string>
+    <string name="side_dock_contents_description">목록에서 항목을 탭하면 다른 아이콘을 선택할 수 있습니다. 열린 패널에서 아이콘을 길게 눌러 옮기거나 패널 밖으로 드래그하여 삭제하세요.</string>
     <string name="side_dock_choose_apps">앱 선택</string>
     <string name="side_dock_add_action">다른 항목 추가</string>
     <string name="side_dock_add_action_description">예: 웹사이트, 앱의 새 채팅, 위젯, 손전등</string>
@@ -802,6 +802,16 @@
     <string name="whats_new_earlier">이전 변경사항 표시</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>화면 전체를 채우는 폴더\n폴더를 배경화면 위에 바로 앱이 펼쳐지는 전체 화면으로 열 수 있습니다. \u201c폴더\u201d의 \u201c폴더 여는 방식\u201d에서 선택하세요. 폴더가 있는 자리 대신 화면 가운데에서 열 수도 있습니다.</item>
+        <item>모든 종류의 폴더에 위젯\n이제 폴더의 위젯이 원형, 호, 전체 화면에도 표시됩니다. 길게 누르고 가장자리를 드래그하면 크기를 바꿀 수 있습니다. 하나 더 추가하면 같은 자리를 함께 사용하며, 옆으로 스와이프하여 전환합니다.</item>
+        <item>드래그로 폴더 안에 폴더 만들기\n열린 폴더에서 앱을 다른 앱 위로 드래그하면 둘 다 새 폴더에 들어갑니다.</item>
+        <item>다이내믹 패널의 폴더\n앱 그룹을 패널의 한자리에 넣을 수 있습니다. 이제 패널의 모든 항목에 별도의 아이콘도 지정할 수 있습니다.</item>
+        <item>앱이 열리는 방식 선택\n아이콘에서 펼치기, 확대, 위로 슬라이드, 옆에서 슬라이드, 서서히 나타나기 중에서 선택하세요. Android 14부터는 휴대전화 설정에서 한 단계가 더 필요하며, 런처가 방법을 알려 줍니다. 속도와 함께 새 페이지 \u201c애니메이션\u201d에 있습니다.</item>
+        <item>녹아내리듯 바뀌는 테마\n테마를 적용하면 설정이 녹아내리듯 사라지고 그 뒤에 새 홈 화면이 나타납니다. \u201c테마\u201d에서 끌 수 있습니다.</item>
+        <item>\u201c내 배경화면으로 만드는 테마\u201d가 항상 최신 배경화면 사용\n테마나 배경화면을 바꾸면 아이디어와 미리보기도 새 사진에 맞춰 바뀝니다.</item>
+        <item>Google이 알려 주는 그대로의 날씨\nGoogle 날씨를 사용하면 이제 \u201c한눈에 보기\u201d에 Google의 정보만 표시되므로, 해가 떠 있는데 비가 온다고 나오지 않습니다.</item>
+        <item>더 쉬워진 글꼴 비교\n스크롤해도 미리보기가 위쪽에 남아 있고, \u201c휴대전화 기본값\u201d을 누르면 휴대전화의 글꼴로 돌아갑니다.</item>
+        <item>더 빠르고 안정적으로\n아이콘과 폴더의 새로운 모양이 더 빨리 표시됩니다. 많은 새 앱이 새 페이지에 다 들어가지 않을 때 런처가 더 이상 비정상 종료되지 않습니다. 둥근 폴더의 이름 옆을 탭하면 폴더가 닫힙니다.</item>
         <item>런처가 14개 언어를 더 지원합니다\n독일어, 이탈리아어, 프랑스어, 포르투갈어, 네덜란드어, 스페인어, 러시아어, 노르웨이어, 중국어, 일본어, 한국어, 인도네시아어, 힌디어, 벵골어입니다. 휴대전화의 언어로 표시됩니다. Android 13부터는 설정의 \u201c언어\u201d에서 런처에만 다른 언어를 선택할 수 있습니다. 어색한 문구가 있으면 GitHub에 알려 주세요.</item>
         <item>한국어로 명령을 입력하세요\n검색에서 \u201c타이머 10\u201d, \u201c알람 7:30\u201d, \u201c엄마에게 전화\u201d를 이해하며, \u201c저녁 7시 반\u201d 같은 시각도 이해합니다. 영어 명령도 계속 사용할 수 있습니다.</item>
         <item>폴더 안의 폴더\n폴더를 다른 폴더에 넣을 수 있습니다. 다른 폴더 위로 드래그해 잠시 기다리거나, 길게 누르고 \u201c폴더로 이동\u201d을 탭하세요. 같은 자리에서 열리며, 뒤로 가면 바깥쪽 폴더로 돌아갑니다. \u201c폴더\u201d에서 켤 수 있습니다.</item>
@@ -1275,7 +1285,7 @@
     <string name="language_summary">휴대전화와 다른 언어를 원할 때 런처의 언어를 선택합니다</string>
     <string name="language_phone">휴대전화와 동일</string>
     <string name="look_label">색상 및 글꼴</string>
-    <string name="look_description">라이트 또는 다크, 기본 색상, 글꼴, 애니메이션</string>
+    <string name="look_description">라이트 또는 다크, 기본 색상, 글꼴</string>
     <string name="icons_description">아이콘 팩, 모양, 테마 아이콘</string>
     <string name="glass_description">독, 폴더, 위젯 등에 적용하는 하나의 디자인</string>
     <string name="menus_label">팝업 메뉴</string>
@@ -1310,7 +1320,7 @@
     <string name="folder_background">배경</string>
     <string name="folders_in_folders">폴더 안의 폴더</string>
     <string name="folders_in_folders_allow">폴더 안에 폴더 허용</string>
-    <string name="folders_in_folders_description">폴더를 다른 폴더 위로 드래그해 잠시 기다리거나, 폴더를 길게 누르고 \u201c폴더로 이동\u201d을 탭하세요. 이 옵션을 꺼도 이미 있는 폴더는 유지됩니다.</string>
+    <string name="folders_in_folders_description">폴더를 다른 폴더 위로 드래그해 잠시 기다리거나, 폴더를 길게 누르고 \u201c폴더로 이동\u201d을 탭하세요. 열린 폴더에서는 앱을 다른 앱 위로 드래그하세요. 이 옵션을 꺼도 이미 있는 폴더는 유지됩니다.</string>
     <string name="move_into_folder">폴더로 이동</string>
     <string name="dock_margins">배경 주변 간격</string>
     <string name="dock_margins_description">배경과 화면 가장자리 또는 아이콘 사이의 간격</string>
@@ -1391,7 +1401,7 @@
     <string name="theme_description">런처를 라이트, 다크 또는 휴대전화와 동일하게 설정합니다</string>
     <string name="accent_color_description">버튼, 메뉴, 테마 아이콘에 색상을 적용합니다</string>
     <string name="font_main_description">런처 전체에 사용되는 글자</string>
-    <string name="animation_speed_description">앱과 폴더가 열리고 닫히는 속도</string>
+    <string name="animation_speed_description">앱 서랍, 폴더, 페이지, 메뉴가 움직이는 속도</string>
     <string name="app_closing_animation_description">앱이 홈 화면으로 돌아갈 때 보이는 효과</string>
     <string name="icon_pack_description">앱 아이콘을 아이콘 팩의 아이콘으로 바꿉니다</string>
     <string name="icon_shape_description">모든 아이콘을 같은 모양으로 자릅니다</string>
@@ -1880,4 +1890,47 @@
     <string name="search_tab_most_used">많이 사용</string>
     <string name="search_tabs_label">최근 앱 위에 탭 표시</string>
     <string name="search_tabs_description">가장 많이 사용하는 앱과 새 앱, 업데이트된 앱도 표시합니다. 검색은 항상 최근 앱으로 열립니다.</string>
+    <string name="crash_notifications_tip_store">탭하여 알림을 허용하면 런처가 비정상 종료될 때 보고서를 받을 수 있습니다</string>
+    <string name="folder_widget_add">위젯 더 추가</string>
+    <string name="folder_widget_add_description">같은 자리를 함께 사용합니다. 옆으로 스와이프하여 전환하세요.</string>
+    <string name="folder_widget_page_description">열린 폴더와 함께 표시됩니다. 여러 개를 추가하면 옆으로 스와이프하여 전환하세요.</string>
+    <string name="folder_widget_rotation_on_open">폴더를 열 때마다</string>
+    <string name="folder_widget_size_description">열린 폴더에서 위젯을 길게 누른 다음 가장자리를 드래그하세요</string>
+    <string name="folder_widget_usual_size">기본 크기로 되돌리기</string>
+    <string name="online_summary_store">날씨, 환율, 웹 추천 검색어</string>
+    <string name="open_folder_full_screen">전체 화면</string>
+    <string name="open_folder_in_middle">화면 가운데에서 열기</string>
+    <string name="open_folder_in_middle_description">폴더가 있는 자리 대신</string>
+    <string name="side_dock_add_folder">폴더 추가</string>
+    <string name="side_dock_add_folder_description">패널 안에서 열리는 앱 그룹</string>
+    <string name="side_dock_folder_contents">폴더 안</string>
+    <string name="side_dock_folder_close">폴더 닫기</string>
+    <string name="side_dock_own_icon">다른 아이콘 선택</string>
+    <string name="font_reset_to_phone">휴대전화 기본값</string>
+    <string name="theme_after">테마를 적용한 후</string>
+    <string name="theme_effect">효과와 함께 홈 화면으로 이동</string>
+    <string name="theme_effect_description">설정이 녹아내리듯 사라지고 그 뒤에 새 홈 화면이 나타납니다</string>
+    <string name="theme_applying">테마 변경 중\u2026</string>
+    <string name="animations_description">모든 것이 움직이는 속도</string>
+    <string name="animations_apps">앱</string>
+    <string name="animations_speed">속도</string>
+    <string name="app_opening_animation">앱 열기 애니메이션</string>
+    <string name="app_opening_animation_description">런처에서 앱을 열 때 보이는 모습</string>
+    <string name="app_opening_own">런처의 열기 애니메이션 사용</string>
+    <string name="app_opening_own_description">Android 14부터는 앱을 전환할 때 나오는 Android 자체 애니메이션이 꺼져 있어야만 작동합니다</string>
+    <string name="app_opening_own_step_title">한 단계 더</string>
+    <string name="app_opening_own_step">\u201c개발자 옵션\u201d에서 \u201c전환 애니메이션 배율\u201d을 탭하고 \u201c애니메이션 사용 안함\u201d을 선택하세요. 나머지 두 배율은 그대로 두세요. 그러면 휴대전화 전체에서 앱이 애니메이션 없이 전환됩니다.</string>
+    <string name="app_opening_own_open">\u201c개발자 옵션\u201d 열기</string>
+    <string name="app_opening_own_hidden_title">먼저 \u201c개발자 옵션\u201d을 켜세요</string>
+    <string name="app_opening_own_hidden">\u201c휴대전화 정보\u201d를 열고 빌드 번호를 일곱 번 탭하세요. 일부 휴대전화에서는 한 단계 더 들어가 \u201c소프트웨어 정보\u201d 또는 \u201c버전\u201d에 있습니다. Xiaomi 휴대전화에서는 대신 OS 버전을 탭하세요. 그런 다음 여기로 돌아오세요.</string>
+    <string name="app_opening_own_about">\u201c휴대전화 정보\u201d 열기</string>
+    <string name="app_opening_own_animator">\u201cAnimator 길이 배율\u201d이 꺼져 있어 런처가 애니메이션을 표시할 수 없습니다. \u201c개발자 옵션\u201d에서 1x로 설정하세요.</string>
+    <string name="app_opening_own_back_title">Android 자체 애니메이션이 아직 꺼져 있습니다</string>
+    <string name="app_opening_own_back">다시 켜려면 \u201c개발자 옵션\u201d에서 \u201c전환 애니메이션 배율\u201d을 1x로 설정하세요.</string>
+    <string name="app_opening_icon">아이콘에서 펼치기</string>
+    <string name="app_opening_zoom">확대</string>
+    <string name="app_opening_slide_up">위로 슬라이드</string>
+    <string name="app_opening_slide_in">옆에서 슬라이드</string>
+    <string name="app_opening_fade">서서히 나타나기</string>
+    <string name="app_opening_none">없음</string>
 </resources>

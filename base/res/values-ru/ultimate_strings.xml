@@ -668,7 +668,7 @@
     <string name="side_dock_edit">Выбрать, что есть в динамической панели</string>
     <string name="side_dock_removed">%1$s больше нет в динамической панели</string>
     <string name="side_dock_contents">В панели</string>
-    <string name="side_dock_contents_description">В открытой панели удерживайте иконку, чтобы переместить её, или вытащите её наружу, чтобы убрать.</string>
+    <string name="side_dock_contents_description">Нажмите на что-нибудь в списке, чтобы выбрать другую иконку. В открытой панели удерживайте иконку, чтобы переместить её, или вытащите её наружу, чтобы убрать.</string>
     <string name="side_dock_choose_apps">Выбрать приложения</string>
     <string name="side_dock_add_action">Добавить что-то ещё</string>
     <string name="side_dock_add_action_description">Например, сайт, новый чат в приложении, виджет или фонарик</string>
@@ -838,6 +838,16 @@
     <string name="whats_new_earlier">Показать прежние изменения</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>Папки на весь экран\nОткрывайте папки как целый экран приложений прямо на обоях. Это можно выбрать в разделе \u00abПапки\u00bb, \u00abОткрывать папки как\u00bb. Папки также могут открываться в центре экрана, а не там, где они находятся.</item>
+        <item>Виджеты в папках любого вида\nВиджет папки теперь виден и в круге, и в дуге, и на весь экран. Удерживайте его и потяните за края, чтобы изменить размер. Добавьте ещё один, и они займут одно место: смахивайте вбок, чтобы переключаться между ними.</item>
+        <item>Папки в папках перетаскиванием\nВ открытой папке перетащите одно приложение на другое, чтобы положить оба в новую папку.</item>
+        <item>Папки в динамической панели\nСоберите группу приложений в одном месте панели. Кроме того, у всего в панели теперь может быть своя иконка.</item>
+        <item>Выберите, как открываются приложения\nИз иконки, с увеличением, со сдвигом вверх, сбоку или плавно. Начиная с Android 14 для этого нужен ещё один шаг в настройках телефона, и лаунчер покажет какой. Это находится на новой странице \u00abАнимация\u00bb вместе со скоростью.</item>
+        <item>Темы растворяются\nКогда вы применяете тему, настройки растворяются, а за ними появляется ваш новый главный экран. Это можно отключить в разделе \u00abТемы\u00bb.</item>
+        <item>\u00abТема из моих обоев\u00bb всегда берёт самые новые\nПосле смены темы или обоев идеи и предпросмотр соответствуют новому изображению.</item>
+        <item>Погода так, как говорит Google\nС погодой от Google виджет \u00abСамое главное\u00bb теперь показывает только то, что говорит Google, и больше не сообщает о дожде, когда светит солнце.</item>
+        <item>Шрифты проще сравнивать\nПредпросмотр остаётся вверху при прокрутке, а кнопка \u00abКак в телефоне\u00bb возвращает шрифт вашего телефона.</item>
+        <item>Быстрее и стабильнее\nНовые формы иконок и папок появляются быстрее. Лаунчер больше не выдаёт сбой, когда много новых приложений не помещается на новую страницу. Нажатие рядом с названием круглой папки закрывает её.</item>
         <item>Лаунчер говорит ещё на четырнадцати языках\nНемецкий, итальянский, французский, португальский, нидерландский, испанский, русский, норвежский, китайский, японский, корейский, индонезийский, хинди и бенгальский. Он использует язык телефона. Начиная с Android 13 можно выбрать другой язык только для лаунчера: в настройках, раздел \u00abЯзык\u00bb. Если какой-то текст звучит странно, сообщите об этом на GitHub.</item>
         <item>Вводите команды на своём языке\nПоиск понимает \u00abтаймер 10\u00bb, \u00abбудильник 7:30\u00bb или \u00abзвонок мама\u00bb, а также время вроде \u00ab8 вечера\u00bb. Команды на английском по-прежнему работают.</item>
         <item>Папки в папках\nПоложите одну папку в другую: перетащите её туда и немного подержите или удерживайте её и нажмите \u00abПереместить в папку\u00bb. Она открывается на том же месте, а \u00abНазад\u00bb возвращает к внешней папке. Включается в разделе \u00abПапки\u00bb.</item>
@@ -1311,7 +1321,7 @@
     <string name="language_summary">Язык лаунчера, если нужен не такой, как на телефоне</string>
     <string name="language_phone">Как на телефоне</string>
     <string name="look_label">Цвета и шрифты</string>
-    <string name="look_description">Светлая или тёмная, основной цвет, шрифты и анимация</string>
+    <string name="look_description">Светлая или тёмная, основной цвет и шрифты</string>
     <string name="icons_description">Наборы иконок, формы и тематические иконки</string>
     <string name="glass_description">Единое оформление для док-панели, папок, виджетов и не только</string>
     <string name="menus_label">Всплывающие меню</string>
@@ -1346,7 +1356,7 @@
     <string name="folder_background">Фон</string>
     <string name="folders_in_folders">Папки в папках</string>
     <string name="folders_in_folders_allow">Разрешить папки в папках</string>
-    <string name="folders_in_folders_description">Перетащите папку на другую и немного подержите там или удерживайте папку и нажмите \u00abПереместить в папку\u00bb. Если вы это отключите, уже созданные останутся.</string>
+    <string name="folders_in_folders_description">Перетащите папку на другую и немного подержите там или удерживайте папку и нажмите \u00abПереместить в папку\u00bb. В открытой папке перетащите одно приложение на другое. Если вы это отключите, уже созданные останутся.</string>
     <string name="move_into_folder">Переместить в папку</string>
     <string name="dock_margins">Отступы вокруг фона</string>
     <string name="dock_margins_description">Насколько фон отстоит от краёв экрана и от иконок</string>
@@ -1427,7 +1437,7 @@
     <string name="theme_description">Делает лаунчер светлым, тёмным или таким же, как телефон</string>
     <string name="accent_color_description">Окрашивает кнопки, меню и тематические иконки</string>
     <string name="font_main_description">Буквы во всём лаунчере</string>
-    <string name="animation_speed_description">Насколько быстро открываются и закрываются приложения и папки</string>
+    <string name="animation_speed_description">Насколько быстро движутся список приложений, папки, страницы и меню</string>
     <string name="app_closing_animation_description">Что вы видите, когда приложение возвращается на главный экран</string>
     <string name="icon_pack_description">Заменяет иконки приложений иконками из набора</string>
     <string name="icon_shape_description">Придаёт всем иконкам одну форму</string>
@@ -1916,4 +1926,47 @@
     <string name="search_tab_most_used">Частые</string>
     <string name="search_tabs_label">Вкладки над недавними приложениями</string>
     <string name="search_tabs_description">Показывает также приложения, которыми вы пользуетесь чаще всего, а также новые и обновлённые. Поиск всегда открывается с недавними приложениями.</string>
+    <string name="crash_notifications_tip_store">Нажмите, чтобы разрешить уведомления: вы получите отчёт, если в лаунчере произойдёт сбой</string>
+    <string name="folder_widget_add">Добавить ещё один виджет</string>
+    <string name="folder_widget_add_description">Они находятся в одном месте. Смахивайте вбок, чтобы переключаться между ними.</string>
+    <string name="folder_widget_page_description">Виден вместе с открытой папкой. Если добавить несколько, смахивайте вбок, чтобы переключаться между ними.</string>
+    <string name="folder_widget_rotation_on_open">При каждом открытии папки</string>
+    <string name="folder_widget_size_description">Удерживайте виджет в открытой папке, а затем потяните за его края</string>
+    <string name="folder_widget_usual_size">Вернуть обычный размер</string>
+    <string name="online_summary_store">Погода, курсы валют и веб-подсказки</string>
+    <string name="open_folder_full_screen">Весь экран</string>
+    <string name="open_folder_in_middle">Открывать в центре экрана</string>
+    <string name="open_folder_in_middle_description">А не там, где находится папка</string>
+    <string name="side_dock_add_folder">Добавить папку</string>
+    <string name="side_dock_add_folder_description">Группа приложений, которая открывается в панели</string>
+    <string name="side_dock_folder_contents">В папке</string>
+    <string name="side_dock_folder_close">Закрыть папку</string>
+    <string name="side_dock_own_icon">Выбрать другую иконку</string>
+    <string name="font_reset_to_phone">Как в телефоне</string>
+    <string name="theme_after">После применения темы</string>
+    <string name="theme_effect">Переходить на главный экран с эффектом</string>
+    <string name="theme_effect_description">Настройки растворяются, а за ними появляется ваш новый главный экран</string>
+    <string name="theme_applying">Тема меняется\u2026</string>
+    <string name="animations_description">Насколько быстро всё движется</string>
+    <string name="animations_apps">Приложения</string>
+    <string name="animations_speed">Скорость</string>
+    <string name="app_opening_animation">Анимация открытия приложений</string>
+    <string name="app_opening_animation_description">Что вы видите, когда открываете приложение из лаунчера</string>
+    <string name="app_opening_own">Использовать анимацию открытия лаунчера</string>
+    <string name="app_opening_own_description">Начиная с Android 14 она работает, только если собственная анимация Android между приложениями отключена</string>
+    <string name="app_opening_own_step_title">Ещё один шаг</string>
+    <string name="app_opening_own_step">Нажмите \u00abАнимация переходов\u00bb в разделе \u00abДля разработчиков\u00bb и выберите \u00abБез анимации\u00bb. Две другие настройки анимации оставьте как есть. После этого весь телефон будет переключаться между приложениями без анимации.</string>
+    <string name="app_opening_own_open">Открыть \u00abДля разработчиков\u00bb</string>
+    <string name="app_opening_own_hidden_title">Сначала включите раздел \u00abДля разработчиков\u00bb</string>
+    <string name="app_opening_own_hidden">Откройте \u00abО телефоне\u00bb и семь раз нажмите на номер сборки. На некоторых телефонах он находится на шаг дальше, в разделе \u00abСведения о ПО\u00bb или \u00abВерсия\u00bb. На телефонах Xiaomi вместо этого нажимайте на версию ОС. Затем вернитесь сюда.</string>
+    <string name="app_opening_own_about">Открыть \u00abО телефоне\u00bb</string>
+    <string name="app_opening_own_animator">Настройка \u00abДлительность анимации\u00bb отключена, поэтому лаунчер не может показывать анимацию. Установите для неё 1x в разделе \u00abДля разработчиков\u00bb.</string>
+    <string name="app_opening_own_back_title">Собственная анимация Android всё ещё отключена</string>
+    <string name="app_opening_own_back">Чтобы вернуть её, установите для настройки \u00abАнимация переходов\u00bb значение 1x в разделе \u00abДля разработчиков\u00bb.</string>
+    <string name="app_opening_icon">Из иконки</string>
+    <string name="app_opening_zoom">Увеличение</string>
+    <string name="app_opening_slide_up">Сдвиг вверх</string>
+    <string name="app_opening_slide_in">Появление сбоку</string>
+    <string name="app_opening_fade">Плавное появление</string>
+    <string name="app_opening_none">Нет</string>
 </resources>

@@ -78,7 +78,7 @@ internal fun searchPage(s: UltimateSettings, context: Context) = page(R.string.s
         linkSwitch(s, SearchProviderId.HISTORY, obstacle = findsAll) { text(R.string.search_history_description) }
         switch(s.searchResultCalculator, R.string.all_apps_search_result_calculator, R.string.search_calculator_description, obstacle = findsAll)
         switch(s.searchResultCommands, R.string.commands_label, R.string.commands_description, obstacle = findsAll)
-        link(Route.Online, R.string.online_label, R.string.online_summary, obstacle = findsAll)
+        link(Route.Online, R.string.online_label, if (Edition.isPlay) R.string.online_summary_store else R.string.online_summary, obstacle = findsAll)
     }
     group(R.string.search_how) {
         choice(
