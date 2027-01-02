@@ -3,9 +3,11 @@ package app.ultimatelauncher.folder
 import android.animation.ValueAnimator
 import android.graphics.Canvas
 import android.graphics.Color
+import android.graphics.Paint
 import android.graphics.PointF
 import android.graphics.Rect
 import android.graphics.drawable.ColorDrawable
+import android.graphics.drawable.GradientDrawable
 import android.os.Bundle
 import android.text.TextUtils
 import android.view.Gravity
@@ -33,19 +35,24 @@ import app.ultimatelauncher.widgets.popup.FolderWidgets
 import com.android.app.animation.Interpolators
 import com.android.launcher3.AbstractFloatingView
 import com.android.launcher3.BubbleTextView
+import com.android.launcher3.DropTarget
 import com.android.launcher3.Launcher
 import com.android.launcher3.LauncherSettings.Favorites
 import com.android.launcher3.LauncherState
 import com.android.launcher3.R
 import com.android.launcher3.Utilities
 import com.android.launcher3.apppairs.AppPairIcon
+import com.android.launcher3.dragndrop.DragController
+import com.android.launcher3.dragndrop.DragOptions
 import com.android.launcher3.folder.FolderIcon
 import com.android.launcher3.model.data.AppPairInfo
 import com.android.launcher3.model.data.FolderInfo
 import com.android.launcher3.model.data.ItemInfo
 import com.android.launcher3.model.data.WorkspaceItemInfo
+import com.android.launcher3.popup.PopupContainerWithArrow
 import com.android.launcher3.touch.ItemClickHandler
 import com.android.launcher3.views.BaseDragLayer
+import java.util.IdentityHashMap
 import kotlin.math.abs
 import kotlin.math.atan2
 import kotlin.math.ceil
@@ -59,7 +66,7 @@ import kotlin.math.sin
 
 /**
  * An open folder with its apps in a circle, an arc or in rows over the whole screen, right on the wallpaper. If there are too many of them for the
- * screen, the user swipes to the others. To move or rename something, the user goes from here to the usual grid.
+ * screen, the user swipes to the others. What's held can be dragged onto something else, to another place or to the home screen.
  */
 class RoundFolderView private constructor(
     private val launcher: Launcher,
@@ -67,10 +74,10 @@ class RoundFolderView private constructor(
     private var arrangement: Arrangement,
     private val style: OpenFolderStyle,
     private val cell: Int,
-    apps: List<ItemInfo>,
+    items: List<ItemInfo>,
     private val widget: FolderWidgetView?,
-    /** Finds new places for everything after the size of the widget changed. */
-    private val arrange: () -> Arrangement?,
+    /** Finds places for this number of things, next to the widget as it is now. */
+    private val arrange: (Int) -> Arrangement?,
     /** The one with the folder around this one, which comes back when this one closes. */
     private val outer: RoundFolderView?,
 ) : AbstractFloatingView(launcher, null) {
@@ -82,7 +89,27 @@ class RoundFolderView private constructor(
     private class Place(val page: Int, val index: Int, val home: PointF)
 
     /** @property start where the view was put at first. From there on, it's only moved. */
-    private class App(val view: View, val start: PointF, var place: Place)
+    private class App(val item: ItemInfo, val view: View, val start: PointF, var place: Place) {
+        /** Where it comes from while everything moves to new places. */
+        var from: PointF? = null
+        val center get() = PointF(start.x + view.translationX, start.y + view.translationY)
+    }
+
+    /**
+     * What the finger holds.
+     *
+     * @property home where it was.
+     * @property center where it is now.
+     * @property hasMoved is false as long as the finger is where it was, and only the menu is open.
+     */
+    private class Carried(val app: App, val downX: Float, val downY: Float) {
+        val home = app.center
+        val center = app.center
+        var hasMoved = false
+        var target: App? = null
+        var isOnHome = false
+        var isAtEdge = false
+    }
 
     private val round get() = arrangement.round
 
@@ -90,7 +117,7 @@ class RoundFolderView private constructor(
     private val fade = HomeScreenFade(launcher)
     private val scrim = ColorDrawable(Color.BLACK)
     private val frame = FrameLayout(launcher)
-    private val apps: List<App>
+    private var apps: List<App>
     private val title = TextView(launcher)
     private val dots = PageDots(density, Color.WHITE)
     private val editButton = ImageView(launcher)
@@ -121,6 +148,30 @@ class RoundFolderView private constructor(
     private val touchSlop = ViewConfiguration.get(launcher).scaledTouchSlop
     private var velocity: VelocityTracker? = null
 
+    // Dragging something
+
+    private var carried: Carried? = null
+    private var isFingerDown = false
+    private var fingerX = 0f
+    private var fingerY = 0f
+
+    /** How far everything is on the way to its new place. */
+    private var settled = 1f
+    private var settleAnimator: ValueAnimator? = null
+    private val platePaint = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = PLATE }
+    private val iconBounds = Rect()
+    private val turnPage = Runnable { turnPageAtEdge() }
+
+    /** Something from the menu is dragged to the home screen. */
+    private val dragListener = object : DragController.DragListener {
+        override fun onDragStart(dragObject: DropTarget.DragObject, options: DragOptions) {
+            close(false)
+            outer?.close(false)
+        }
+
+        override fun onDragEnd() = Unit
+    }
+
     init {
         layoutParams = BaseDragLayer.LayoutParams(MATCH_PARENT, MATCH_PARENT).apply { ignoreInsets = true }
         background = scrim
@@ -130,7 +181,7 @@ class RoundFolderView private constructor(
         addView(frame, LayoutParams(MATCH_PARENT, MATCH_PARENT))
         frame.setOnClickListener { close(true) }
 
-        this.apps = apps.zip(round.getPlaces()) { app, place -> App(addApp(app, place.home), place.home, place) }
+        apps = items.zip(round.getPlaces(), ::createApp)
         addTitle()
         addEditButton()
         widget?.let(::addWidget)
@@ -140,6 +191,8 @@ class RoundFolderView private constructor(
     }
 
     private fun RoundPlaces.getPlaces() = pages.flatMapIndexed { page, places -> places.mapIndexed { index, place -> Place(page, index, place) } }
+
+    private fun createApp(item: ItemInfo, place: Place) = App(item, addApp(item, place.home), place.home, place)
 
     private fun addApp(app: ItemInfo, place: PointF): View {
         if (app is FolderInfo) return addFolder(app, place)
@@ -156,10 +209,7 @@ class RoundFolderView private constructor(
                 outer?.close(false)
             }, APP_OPEN_TIME)
         }
-        view.setOnLongClickListener {
-            openGrid()
-            true
-        }
+        view.setOnLongClickListener(::hold)
         place(view, place.x - cell / 2, place.y - cell / 2, cell, cell)
         return view
     }
@@ -168,10 +218,7 @@ class RoundFolderView private constructor(
         val view = icon.folder.createInnerIcon(folder)
         view.folderName.setTextColor(Color.WHITE)
         view.setOnClickListener(ItemClickHandler.INSTANCE)
-        view.setOnLongClickListener {
-            openGrid()
-            true
-        }
+        view.setOnLongClickListener(::hold)
         place(view, place.x - cell / 2, place.y - cell / 2, cell, cell)
         return view
     }
@@ -185,7 +232,7 @@ class RoundFolderView private constructor(
 
     private fun addTitle() {
         title.apply {
-            text = icon.mInfo.title?.takeIf { it.isNotBlank() } ?: context.getString(R.string.unnamed_folder)
+            text = findName()
             textSize = 20f
             setTextColor(Color.WHITE)
             setShadowLayer(4 * density, 0f, density, 0x80000000.toInt())
@@ -198,6 +245,8 @@ class RoundFolderView private constructor(
         // Only as wide as the name, because a tap beside it closes the folder
         frame.addView(title, FrameLayout.LayoutParams(WRAP_CONTENT, (TITLE_HEIGHT * density).toInt(), Gravity.TOP or Gravity.CENTER_HORIZONTAL))
     }
+
+    private fun findName() = icon.mInfo.title?.takeIf { it.isNotBlank() } ?: context.getString(R.string.unnamed_folder)
 
     private fun addEditButton() {
         editButton.apply {
@@ -251,7 +300,7 @@ class RoundFolderView private constructor(
 
     /** The widget has another size, and the apps use the space that is left. */
     private fun arrangeAgain() {
-        arrangement = arrange() ?: return
+        arrangement = arrange(apps.size) ?: return
         apps.zip(round.getPlaces()) { app, place -> app.place = place }
         pageAnimator?.cancel()
         position = position.roundToInt().coerceAtMost(lastPage).toFloat()
@@ -277,6 +326,7 @@ class RoundFolderView private constructor(
         mIsOpen = true
         widget?.showNext()
         launcher.dragLayer.addView(this)
+        launcher.dragController.addDragListener(dragListener)
         animate(1f, OPEN_DURATION)
     }
 
@@ -285,6 +335,8 @@ class RoundFolderView private constructor(
         mIsOpen = false
         widget?.stopResizing()
         pageAnimator?.cancel()
+        stopCarrying()
+        finishSettling()
         if (animate) {
             animate(0f, CLOSE_DURATION)
         } else {
@@ -322,6 +374,7 @@ class RoundFolderView private constructor(
         editButton.alpha = background
         widget?.alpha = background
         apps.forEach { app ->
+            if (carried?.takeIf { it.hasMoved }?.app === app) return@forEach showCarried(app)
             val home = app.place.home
             val delay = if (isOpening) STAGGER * app.place.index / round.pages[app.place.page].size else 0f
             val own = ((progress - delay) / (1 - if (isOpening) STAGGER else 0f)).coerceIn(0f, 1f)
@@ -341,6 +394,11 @@ class RoundFolderView private constructor(
             view.scaleY = view.scaleX
             view.alpha = if (isCalm) own * (1 - abs(distance)).coerceAtLeast(0f) else min(1f, own * 3)
             view.visibility = if (abs(distance) < 1) VISIBLE else INVISIBLE
+            val from = app.from
+            if (from != null && settled < 1) {
+                view.translationX = lerp(from.x - app.start.x, view.translationX, settled)
+                view.translationY = lerp(from.y - app.start.y, view.translationY, settled)
+            }
         }
         invalidate()
     }
@@ -366,6 +424,7 @@ class RoundFolderView private constructor(
 
     override fun onDraw(canvas: Canvas) {
         super.onDraw(canvas)
+        carried?.target?.let { drawPlate(canvas, it) }
         if (lastPage == 0) return
         val layer = canvas.saveLayerAlpha(null, (title.alpha * frame.alpha * 255).toInt())
         dots.draw(canvas, width / 2f, dotsY, width * 0.8f, round.pages.size, position, isRtl = style == OpenFolderStyle.FULL_SCREEN && Utilities.isRtl(resources))
@@ -373,6 +432,7 @@ class RoundFolderView private constructor(
     }
 
     override fun onInterceptTouchEvent(ev: MotionEvent): Boolean {
+        if (followCarried(ev)) return true
         if (ev.actionMasked == MotionEvent.ACTION_DOWN) {
             isTouchUsed = false
             if (widget?.isResizing == true && arrangement.widget?.contains(ev.x.toInt(), ev.y.toInt()) != true) {
@@ -389,6 +449,7 @@ class RoundFolderView private constructor(
     }
 
     override fun onTouchEvent(ev: MotionEvent): Boolean {
+        if (followCarried(ev)) return true
         if (isTouchUsed) {
             widget?.onTouchBeside(ev)
             return true
@@ -489,6 +550,225 @@ class RoundFolderView private constructor(
         announceForAccessibility(resources.getString(R.string.default_scroll_format, target + 1, lastPage + 1))
     }
 
+    // Dragging something
+
+    override fun dispatchTouchEvent(ev: MotionEvent): Boolean {
+        isFingerDown = ev.actionMasked != MotionEvent.ACTION_UP && ev.actionMasked != MotionEvent.ACTION_CANCEL
+        fingerX = ev.x
+        fingerY = ev.y
+        return super.dispatchTouchEvent(ev)
+    }
+
+    /** Shows the menu of a [view]. It closes again if the finger moves on, and then the view goes with it. */
+    private fun hold(view: View): Boolean {
+        if (!mIsOpen || launcher.isWorkspaceLoading) return true
+        val app = apps.find { it.view === view } ?: return true
+        if (view is FolderIcon) FolderMenu.show(view) else if (view is BubbleTextView) PopupContainerWithArrow.showForIcon(view)
+        // A screen reader only wants the menu
+        if (!isFingerDown || UltimateSettings.get(context).lockHomeScreen.value) return true
+        finishSettling()
+        carried = Carried(app, fingerX, fingerY)
+        // From here on, this view gets the touches, and nobody around it
+        parent.requestDisallowInterceptTouchEvent(true)
+        return true
+    }
+
+    /** @return whether the touch is for what's held. */
+    private fun followCarried(ev: MotionEvent): Boolean {
+        val held = carried ?: return false
+        when (ev.actionMasked) {
+            MotionEvent.ACTION_MOVE -> carry(held, ev.x, ev.y)
+            MotionEvent.ACTION_UP -> drop(held)
+            MotionEvent.ACTION_CANCEL -> putBack(held)
+        }
+        return true
+    }
+
+    private fun carry(held: Carried, x: Float, y: Float) {
+        if (!held.hasMoved) {
+            if (hypot(x - held.downX, y - held.downY) < resources.getDimension(R.dimen.deep_shortcuts_start_drag_threshold)) return
+            held.hasMoved = true
+            held.app.view.z = 1f
+            closeOpenViews(launcher, true, TYPE_ACTION_POPUP or TYPE_OPTIONS_POPUP)
+            showHomeTarget(true)
+        }
+        held.center.set(held.home.x + x - held.downX, held.home.y + y - held.downY)
+        held.isOnHome = isOnTitle(x, y)
+        held.target = if (held.isOnHome) null else findTarget(held)
+        (title.background as? GradientDrawable)?.setColor(if (held.isOnHome) PLATE_ACTIVE else PLATE)
+        val isAtEdge = lastPage > 0 && !held.isOnHome && (x < EDGE * density || x > width - EDGE * density)
+        if (isAtEdge != held.isAtEdge) {
+            held.isAtEdge = isAtEdge
+            removeCallbacks(turnPage)
+            if (isAtEdge) postDelayed(turnPage, EDGE_TIME)
+        }
+        showCarried(held.app)
+        invalidate()
+    }
+
+    private fun showCarried(app: App) = app.view.run {
+        val center = carried?.center ?: return
+        translationX = center.x - app.start.x
+        translationY = center.y - app.start.y
+        scaleX = round.scale * CARRIED_SCALE
+        scaleY = scaleX
+        alpha = 1f
+        visibility = VISIBLE
+    }
+
+    private fun lerp(from: Float, to: Float, part: Float) = from + (to - from) * part
+
+    private fun turnPageAtEdge() {
+        val held = carried ?: return
+        val isForward = (fingerX > width / 2f) != (style == OpenFolderStyle.FULL_SCREEN && Utilities.isRtl(resources))
+        val page = position.roundToInt() + if (isForward) 1 else -1
+        if (page !in 0..lastPage) return
+        held.target = null
+        moveTo(page)
+        // If the finger stays there, it goes on
+        postDelayed(turnPage, PAGE_DURATION + EDGE_TIME)
+    }
+
+    private fun isOnTitle(x: Float, y: Float): Boolean {
+        val space = 12 * density
+        return x > title.left - space && x < title.right + space && y > title.top - space && y < title.bottom + space
+    }
+
+    /** The folder or app that takes what's [held], if it's dropped now. */
+    private fun findTarget(held: Carried): App? {
+        if (pageAnimator?.isRunning == true) return null
+        val page = position.roundToInt()
+        fun distance(app: App) = app.center.let { hypot(it.x - held.center.x, it.y - held.center.y) }
+        val closest = apps.filter { it !== held.app && it.place.page == page }.minByOrNull(::distance) ?: return null
+        return closest.takeIf { distance(it) < launcher.deviceProfile.iconSizePx * round.scale * REACH && canTake(it.item, held.app.item) }
+    }
+
+    private fun canTake(target: ItemInfo, item: ItemInfo) = when (target) {
+        is FolderInfo -> InnerFolders.accepts(context, target, item)
+        is WorkspaceItemInfo -> InnerFolders.canCreate(context, icon.mInfo, item)
+        else -> false
+    }
+
+    /** Behind the icon that takes what's held. */
+    private fun drawPlate(canvas: Canvas, target: App) {
+        val view = target.view
+        if (view is FolderIcon) view.getPreviewBounds(iconBounds) else (view as? BubbleTextView ?: return).getIconBounds(iconBounds)
+        val x = target.center.x + (iconBounds.exactCenterX() - view.width / 2f) * view.scaleX
+        val y = target.center.y + (iconBounds.exactCenterY() - view.height / 2f) * view.scaleY
+        canvas.drawCircle(x, y, iconBounds.width() * view.scaleX * 0.72f, platePaint)
+    }
+
+    /** While something is held, the place of the title takes it to the home screen. */
+    private fun showHomeTarget(isVisible: Boolean) {
+        title.text = if (isVisible) context.getString(R.string.action_move_to_workspace) else findName()
+        title.background = if (!isVisible) {
+            null
+        } else {
+            GradientDrawable().apply {
+                cornerRadius = TITLE_HEIGHT * density / 2
+                setColor(PLATE)
+            }
+        }
+        editButton.visibility = if (isVisible) INVISIBLE else VISIBLE
+    }
+
+    private fun stopCarrying() {
+        removeCallbacks(turnPage)
+        if (carried?.hasMoved == true) showHomeTarget(false)
+        carried = null
+    }
+
+    private fun putBack(held: Carried) {
+        stopCarrying()
+        if (!held.hasMoved) return
+        held.app.from = held.center
+        settle()
+    }
+
+    private fun drop(held: Carried) {
+        val folder = icon.folder
+        val item = held.app.item
+        val target = held.target
+        val rank = if (held.hasMoved && target == null && !held.isOnHome) findRank(held) else null
+        if (held.isOnHome && InnerFolders.moveToHome(launcher, folder, item)) {
+            stopCarrying()
+            close(true)
+            outer?.close(true)
+            return
+        }
+        if (target == null && rank == null) return putBack(held)
+        stopCarrying()
+        held.app.from = held.center
+        var created: FolderInfo? = null
+        when (val other = target?.item) {
+            null -> folder.moveFolderContent(item, folder.info.getContents().indexOf(apps[checkNotNull(rank)].item))
+            is FolderInfo -> InnerFolders.put(folder, other, item)
+            else -> created = InnerFolders.combine(folder, other, item)
+        }
+        update()
+        if (created != null) InnerFolders.suggestName(folder, created)
+    }
+
+    /** The place in the folder that is the closest to what's [held], or null if it can't go there. */
+    private fun findRank(held: Carried): Int? {
+        if (FolderSorting.isSorted(context, icon.mInfo)) return null
+        val rank = round.findClosest(position.roundToInt(), held.center, cell.toFloat()) ?: if (isBehindLast(held.center)) apps.lastIndex else return null
+        return rank.takeIf { apps.getOrNull(it) !== held.app && it < apps.size }
+    }
+
+    /** In the empty space after the last row, or at its end. */
+    private fun isBehindLast(point: PointF) = style == OpenFolderStyle.FULL_SCREEN && position.roundToInt() == lastPage && point.y > round.pages.last().last().y - cell / 2
+
+    /** Shows what's in the folder now. */
+    private fun update() {
+        val items = if (icon.folder.isDestroyed) emptyList() else findItems(launcher, icon)
+        arrangement = (if (items.isEmpty()) null else arrange(items.size)) ?: return close(true)
+        pageAnimator?.cancel()
+        position = position.roundToInt().coerceAtMost(lastPage).toFloat()
+        val old = IdentityHashMap<ItemInfo, App>()
+        apps.forEach { old[it.item] = it }
+        apps = items.zip(round.getPlaces()) { item, place ->
+            val known = old[item]
+            val from = known?.from ?: known?.takeIf { it.view.visibility == VISIBLE }?.center
+            // A folder has to show what was added
+            val app = if (known == null || item is FolderInfo) createApp(item, place) else old.remove(item)!!.also { it.place = place }
+            app.also { it.from = from }
+        }
+        old.values.forEach { frame.removeView(it.view) }
+        placeAroundApps()
+        settle()
+    }
+
+    /** Everything moves to its place. */
+    private fun settle() {
+        settleAnimator?.cancel()
+        settled = 0f
+        settleAnimator = ValueAnimator.ofFloat(0f, 1f).apply {
+            duration = if (isCalm) 1 else SETTLE_DURATION
+            interpolator = Interpolators.EMPHASIZED_DECELERATE
+            addUpdateListener {
+                settled = it.animatedValue as Float
+                show(progress, isOpening = true)
+            }
+            doOnEnd { finishSettling() }
+            start()
+        }
+        show(progress, isOpening = true)
+    }
+
+    private fun finishSettling() {
+        settled = 1f
+        settleAnimator?.apply {
+            settleAnimator = null
+            removeAllListeners()
+            cancel()
+        }
+        apps.forEach {
+            it.from = null
+            it.view.z = 0f
+        }
+    }
+
     override fun getAccessibilityClassName(): CharSequence = "androidx.viewpager.widget.ViewPager"
 
     override fun onInitializeAccessibilityNodeInfo(info: AccessibilityNodeInfo) {
@@ -517,6 +797,9 @@ class RoundFolderView private constructor(
         mIsOpen = false
         animator?.cancel()
         pageAnimator?.cancel()
+        stopCarrying()
+        finishSettling()
+        launcher.dragController.removeDragListener(dragListener)
         velocity?.recycle()
         velocity = null
         if (outer == null) fade.alpha = 1f else outer.setBehind(0f)
@@ -546,6 +829,18 @@ class RoundFolderView private constructor(
         /** How far a circle turns until the next one is there, in degrees. */
         private const val ROLL = 100f
 
+        private const val SETTLE_DURATION = 320L
+
+        /** How close to the edge of the screen something has to be to get to the next page, in dp, and for how long. */
+        private const val EDGE = 24
+        private const val EDGE_TIME = 500L
+        private const val CARRIED_SCALE = 1.1f
+
+        /** How close two icons have to be to become a folder, as a part of their size. */
+        private const val REACH = 0.55f
+        private const val PLATE = 0x40FFFFFF
+        private const val PLATE_ACTIVE = 0x99FFFFFF.toInt()
+
         /** In dp per second. */
         private const val FAST = 350
         private val OVERSHOOT = OvershootInterpolator(1.1f)
@@ -574,13 +869,15 @@ class RoundFolderView private constructor(
             }
         }
 
+        private fun findItems(launcher: Launcher, icon: FolderIcon) = FolderSorting.sort(launcher, icon.mInfo).filter { it is WorkspaceItemInfo || it is AppPairInfo || it is FolderInfo }
+
         /** @return whether the folder is open now. If not, it has to open as a grid. */
         @JvmStatic
         fun open(icon: FolderIcon): Boolean {
             val launcher = icon.getActivity() as? Launcher ?: return false
             val style = UltimateSettings.get(launcher).openFolderStyle.value
             if (style == OpenFolderStyle.GRID || !launcher.isInState(LauncherState.NORMAL)) return false
-            val apps = FolderSorting.sort(launcher, icon.mInfo).filter { it is WorkspaceItemInfo || it is AppPairInfo || it is FolderInfo }
+            val apps = findItems(launcher, icon)
             if (apps.isEmpty()) return false
             // It opens like the folder around it
             val outer = if (icon.outerFolder == null) null else getOpenView<RoundFolderView>(launcher, TYPE_COMPOSE_VIEW) ?: return false
@@ -592,17 +889,17 @@ class RoundFolderView private constructor(
             val top = grid.insets.top + TITLE_HEIGHT * density
             val bottom = launcher.dragLayer.height - grid.insets.bottom - 8 * density
             val center = icon.findCenter(launcher)
-            fun arrange(top: Float, bottom: Float): RoundPlaces? {
+            fun arrange(count: Int, top: Float, bottom: Float): RoundPlaces? {
                 fun find(top: Float) = when (style) {
-                    OpenFolderStyle.CIRCLE -> RoundPlacement.circle(apps.size, width, top, bottom, cell, center.y)
+                    OpenFolderStyle.CIRCLE -> RoundPlacement.circle(count, width, top, bottom, cell, center.y)
 
-                    OpenFolderStyle.ARC -> RoundPlacement.arc(apps.size, width, top, bottom, cell, isRight = center.x >= width / 2)
+                    OpenFolderStyle.ARC -> RoundPlacement.arc(count, width, top, bottom, cell, isRight = center.x >= width / 2)
 
                     else -> {
                         val side = SIDE * density
                         // As many as on the home screen. Sideways, there's room for more.
                         val columns = if (width > launcher.dragLayer.height) ((width - 2 * side) / (cell * 1.3f)).toInt() else grid.inv.numColumns
-                        RoundPlacement.rows(apps.size, side, top, width - side, bottom, cell, columns.coerceAtLeast(1), Utilities.isRtl(launcher.resources))
+                        RoundPlacement.rows(count, side, top, width - side, bottom, cell, columns.coerceAtLeast(1), Utilities.isRtl(launcher.resources))
                     }
                 }
                 // The dots for the pages need some room too
@@ -611,10 +908,10 @@ class RoundFolderView private constructor(
 
             val view = (launcher as? HomeActivity)?.let { FolderWidgets.createView(it, icon.mInfo.id) }
             val area = Rect((SIDE * density).toInt(), grid.insets.top + (SIDE * density).toInt(), (width - SIDE * density).toInt(), (bottom - SIDE * density).toInt())
-            val arrangeAll = {
-                if (view == null) arrange(top, bottom)?.let { Arrangement(it, null) } else arrangeWith(view, area, density) { arrange(it, bottom) }
+            val arrangeAll = { count: Int ->
+                if (view == null) arrange(count, top, bottom)?.let { Arrangement(it, null) } else arrangeWith(view, area, density) { arrange(count, it, bottom) }
             }
-            val arrangement = arrangeAll() ?: return false
+            val arrangement = arrangeAll(apps.size) ?: return false
             if (outer == null) closeAllOpenViews(launcher)
             RoundFolderView(launcher, icon, arrangement, style, cell.roundToInt(), apps, view, arrangeAll, outer).open()
             return true

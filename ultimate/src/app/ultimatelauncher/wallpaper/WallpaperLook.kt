@@ -52,6 +52,9 @@ class WallpaperLook private constructor(private val context: Context) {
     /** The most important one is the first. It's empty if the phone doesn't tell them. */
     val colors: List<Int> get() = state.colors
 
+    /** Whether the phone has told the launcher anything about the colors. A gray wallpaper has no [colors], but these are known. */
+    val areColorsKnown get() = with(state) { colors.isNotEmpty() || mainColors.isNotEmpty() }
+
     /** What covers the most of the wallpaper. This can also be gray, black or white. */
     val mainColors: List<Int> get() = state.mainColors
 
@@ -70,6 +73,8 @@ class WallpaperLook private constructor(private val context: Context) {
     @Volatile
     var canRead = WallpaperPicture.canRead(context)
         private set
+
+    private val lookAgain = Runnable { update(isNew = false) }
 
     init {
         listen()
@@ -92,7 +97,7 @@ class WallpaperLook private constructor(private val context: Context) {
         val last = state
         val isNew = readId() != last.id
         canRead = WallpaperPicture.canRead(context)
-        if (isNew || last.isIncomplete && canRead) update(isNew)
+        if (isNew || !areColorsKnown || last.isIncomplete && canRead) update(isNew)
     }
 
     /** The launcher has set the wallpaper, and its picture is ready now. */
@@ -110,8 +115,18 @@ class WallpaperLook private constructor(private val context: Context) {
         )
     }
 
+    /** Samsung phones may have a new wallpaper before they know its colors, and don't tell when they do. */
+    @WorkerThread
+    private fun lookAgainSoon() {
+        if (!Utilities.ATLEAST_O_MR1 || manager.getWallpaperColors(WallpaperManager.FLAG_SYSTEM) != null) return
+        val handler = UI_HELPER_EXECUTOR.handler
+        handler.removeCallbacks(lookAgain)
+        LOOK_AGAIN_AFTER.forEach { handler.postDelayed(lookAgain, it) }
+    }
+
     @WorkerThread
     private fun update(isNew: Boolean) {
+        if (isNew) lookAgainSoon()
         canRead = WallpaperPicture.canRead(context)
         val new = read(canUsePicture = true)
         if (new != state) {
@@ -220,6 +235,9 @@ class WallpaperLook private constructor(private val context: Context) {
 
         /** Enough to find the main colors. */
         private const val PICTURE_WIDTH = 112
+
+        /** In milliseconds after a new wallpaper. */
+        private val LOOK_AGAIN_AFTER = listOf(2_000L, 8_000L, 25_000L)
 
         @SuppressLint("StaticFieldLeak") // It's the context of the app
         @Volatile

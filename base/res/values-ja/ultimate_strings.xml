@@ -802,6 +802,8 @@
     <string name="whats_new_earlier">以前の変更を表示</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>どのフォルダ表示でもアプリをドラッグ\n円形、弧、全画面でアプリを長押ししてドラッグできます。別のアプリに重ねると新しいフォルダになり、フォルダの中、別の場所、ホーム画面にも移動できます。動かさずに長押しすると、メニューが表示されます。</item>
+        <item>「壁紙から作るテーマ」がより多くの壁紙に対応\nランチャー以外で選んだ壁紙の色も認識し、プレビューに表示します。スマートフォンから色を取得できない場合は、その旨を表示します。</item>
         <item>画面全体に広がるフォルダ\nフォルダを、壁紙の上に直接アプリが並ぶ全画面で開けます。「フォルダ」の「フォルダの開き方」で選べます。フォルダがある場所ではなく、画面の中央で開くこともできます。</item>
         <item>どのフォルダでもウィジェット\nフォルダのウィジェットが、円形、弧、全画面でも表示されるようになりました。長押しして端をドラッグするとサイズを変更できます。もう 1 つ追加すると同じ場所に重なり、左右にスワイプして切り替えられます。</item>
         <item>ドラッグでフォルダの中にフォルダ\n開いたフォルダの中でアプリを別のアプリの上にドラッグすると、両方が新しいフォルダに入ります。</item>
@@ -1177,7 +1179,7 @@
     <string name="themes_wallpaper_current">現在の壁紙に戻る</string>
     <string name="themes_wallpaper_error">ランチャーはこの画像を読み取れませんでした</string>
     <string name="themes_wallpaper_hidden">ランチャーは壁紙を参照できません</string>
-    <string name="themes_wallpaper_hidden_description">わかるのは主な色だけです。画像も参照できると、より合うテーマを提案でき、プレビューも実際の見た目に近くなります。Android は、すべてのファイルへのアクセスがあるアプリにだけ画像を表示します。</string>
+    <string name="themes_wallpaper_hidden_description">画像を参照できると、より合うテーマを提案でき、プレビューも実際の見た目に近くなります。Android は、すべてのファイルへのアクセスがあるアプリにだけ画像を表示します。</string>
     <string name="themes_wallpaper_live">ライブ壁紙をお使いのため、ランチャーには主な色しかわかりません。</string>
     <string name="wallpaper_gray">白黒</string>
     <string name="wallpaper_detail_little">落ち着いた、余白の多い画像</string>
@@ -1933,4 +1935,7 @@
     <string name="app_opening_slide_in">横からスライド</string>
     <string name="app_opening_fade">フェードイン</string>
     <string name="app_opening_none">なし</string>
+    <string name="themes_wallpaper_unknown">壁紙に含まれる色をスマートフォンから取得できないため、これらのアイデアにはスマートフォンのメインの色を使っています。</string>
+    <string name="wallpaper_pick_mine">自分の壁紙を選択</string>
+    <string name="wallpaper_from_pictures">ホーム画面用の画像</string>
 </resources>

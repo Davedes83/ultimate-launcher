@@ -249,9 +249,9 @@ android {
             applicationId "app.ultimatelauncher"
             dimension "channel"
             isDefault true
-            versionCode 57
-            versionName "1.2.0"
-            buildConfigField "String", "VERSION_DISPLAY_NAME", "\"1.2.0 (${buildCommit})\""
+            versionCode 59
+            versionName "1.2.1"
+            buildConfigField "String", "VERSION_DISPLAY_NAME", "\"1.2.1 (${buildCommit})\""
             buildConfigField "String", "MAJOR_VERSION", "\"1.1\""
             // Keeps the launcher itself out of the list of apps
             resValue("string", "launcher_component", "${applicationId}/app.lawnchair.LawnchairLauncher")
@@ -261,9 +261,9 @@ android {
         play {
             applicationId "app.ultimatelauncher"
             dimension "channel"
-            versionCode 58
-            versionName "1.2.0"
-            buildConfigField "String", "VERSION_DISPLAY_NAME", "\"1.2.0 (${buildCommit})\""
+            versionCode 60
+            versionName "1.2.1"
+            buildConfigField "String", "VERSION_DISPLAY_NAME", "\"1.2.1 (${buildCommit})\""
             buildConfigField "String", "MAJOR_VERSION", "\"1.1\""
             // Keeps the launcher itself out of the list of apps
             resValue("string", "launcher_component", "${applicationId}/app.lawnchair.LawnchairLauncher")

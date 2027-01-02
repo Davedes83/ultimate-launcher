@@ -171,6 +171,20 @@
             android:exported="false"
             android:theme="@style/Theme.Transparent" />
 
+        <!-- In the list of apps for a new wallpaper, which "Wallpaper" in the menu of the home screen can open -->
+        <activity
+            android:name="app.ultimatelauncher.wallpaper.ChooseWallpaperActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:label="@string/wallpaper_from_pictures"
+            android:theme="@style/Theme.Transparent">
+            <intent-filter>
+                <action android:name="android.intent.action.SET_WALLPAPER" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
         <!-- Turned on as soon as the user chooses a video -->
         <service
             android:name="app.ultimatelauncher.video.VideoWallpaperService"

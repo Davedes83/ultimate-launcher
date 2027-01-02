@@ -583,7 +583,7 @@
     <string name="glass_access_allow">允许</string>
     <string name="glass_access_question">要让玻璃查看您的壁纸吗？</string>
     <string name="glass_access_steps">Android 只向拥有所有文件访问权限的应用显示壁纸。没有此权限，这种玻璃就无法模糊或弯曲您的壁纸。\n\n请在下一个屏幕上开启 %1$s 的开关，然后返回。</string>
-    <string name="wallpaper_pick_description">Android 只允许启动器看到在这里设置的壁纸。请重新选择你的图片，它会成为主屏幕的壁纸。</string>
+    <string name="wallpaper_pick_description">Android 只允许启动器看到在这里设置的壁纸。请重新选择您的图片，它会成为主屏幕的壁纸。</string>
     <string name="glass_live_wallpaper">Android 不会向其他应用显示动态壁纸，因此玻璃无法模糊或弯曲您的壁纸。使用图片则可以。</string>
     <string name="glass_color">颜色</string>
     <string name="glass_color_description">此处所有内容使用的颜色</string>
@@ -802,6 +802,8 @@
     <string name="whats_new_earlier">显示以前的更改</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>在各种文件夹视图中拖动应用\n在圆形、弧形和全屏样式中，按住应用并拖动：拖到另一个应用上可创建新文件夹，也可以拖入文件夹、拖到其他位置或主屏幕。按住不动则会显示应用的菜单。</item>
+        <item>\u201c根据我的壁纸生成主题\u201d能识别更多壁纸\n它能识别您在启动器之外选择的壁纸的颜色，并在预览中显示。如果手机没有提供颜色，会有相应说明。</item>
         <item>占满整个屏幕的文件夹\n文件夹可以全屏打开，应用直接显示在壁纸上。您可以在\u201c文件夹\u201d下的\u201c文件夹打开方式\u201d中找到此选项。文件夹也可以在屏幕中央打开，而不是在其所在的位置。</item>
         <item>各种文件夹都能使用微件\n文件夹的微件现在也会显示在圆形、弧形和全屏样式中。按住微件并拖动其边缘可更改大小。再添加一个，它们就会共用同一位置：左右滑动即可切换。</item>
         <item>拖动即可在文件夹中创建文件夹\n在打开的文件夹中，将一个应用拖到另一个应用上，即可将两者放入新文件夹。</item>
@@ -1177,7 +1179,7 @@
     <string name="themes_wallpaper_current">返回我的壁纸</string>
     <string name="themes_wallpaper_error">启动器无法读取此图片</string>
     <string name="themes_wallpaper_hidden">启动器无法查看您的壁纸</string>
-    <string name="themes_wallpaper_hidden_description">它只知道主要颜色。如果也能查看图片，灵感会更合适，预览也会更真实。Android 只向拥有所有文件访问权限的应用显示图片。</string>
+    <string name="themes_wallpaper_hidden_description">如果能查看图片，灵感会更合适，预览也会更真实。Android 只向拥有所有文件访问权限的应用显示图片。</string>
     <string name="themes_wallpaper_live">您使用的是动态壁纸，因此启动器只知道其主要颜色。</string>
     <string name="wallpaper_gray">黑白</string>
     <string name="wallpaper_detail_little">安静，留白较多</string>
@@ -1933,4 +1935,7 @@
     <string name="app_opening_slide_in">从侧面滑入</string>
     <string name="app_opening_fade">淡入</string>
     <string name="app_opening_none">无</string>
+    <string name="themes_wallpaper_unknown">您的手机没有提供壁纸中的颜色，因此这些灵感使用手机的主要颜色。</string>
+    <string name="wallpaper_pick_mine">选择我的壁纸</string>
+    <string name="wallpaper_from_pictures">主屏幕图片</string>
 </resources>

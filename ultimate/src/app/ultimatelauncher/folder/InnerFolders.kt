@@ -10,10 +10,13 @@ import app.ultimatelauncher.settings.UltimateSettings
 import com.android.launcher3.BubbleTextView
 import com.android.launcher3.DropTarget.DragObject
 import com.android.launcher3.Launcher
+import com.android.launcher3.LauncherSettings.Favorites.CONTAINER_DESKTOP
 import com.android.launcher3.Utilities
 import com.android.launcher3.Workspace
+import com.android.launcher3.dagger.LauncherComponentProvider
 import com.android.launcher3.folder.Folder
 import com.android.launcher3.folder.FolderIcon
+import com.android.launcher3.logging.InstanceIdSequence
 import com.android.launcher3.model.data.FolderInfo
 import com.android.launcher3.model.data.ItemInfo
 import com.android.launcher3.widget.PendingAddShortcutInfo
@@ -87,6 +90,42 @@ object InnerFolders {
     }
 
     // Changes
+
+    /** Puts a new folder with both where the [app] is. Only call this if [canCreate]. */
+    fun combine(outer: Folder, app: ItemInfo, item: ItemInfo): FolderInfo {
+        val inner = FolderInfo()
+        outer.addFolderContent(inner, outer.info.getContents().indexOf(app), false)
+        outer.removeFolderContent(false, app, item)
+        val folder = outer.getInnerIcon(inner).folder
+        folder.addFolderContent(app)
+        folder.addFolderContent(item)
+        return inner
+    }
+
+    /** Moves the [item] from the [outer] folder into the [inner] one. */
+    fun put(outer: Folder, inner: FolderInfo, item: ItemInfo) {
+        // If only the inner one is left, the outer one goes away
+        outer.getInnerIcon(inner).folder.addFolderContent(item)
+        outer.removeFolderContent(false, item)
+    }
+
+    /** Names a new folder after what's in it, like on the home screen. */
+    fun suggestName(outer: Folder, inner: FolderInfo) = LauncherComponentProvider.get(outer.context).folderNameSuggestionLoader.getSuggestedFolderName(inner.getAppContents()) { names ->
+        if (inner in outer.info.getContents()) outer.getInnerIcon(inner).setLabelSuggestion(names, InstanceIdSequence().newInstanceId())
+    }
+
+    /** Moves the [item] out of the [folder] to the next free place. Returns false if there is none. */
+    fun moveToHome(launcher: Launcher, folder: Folder, item: ItemInfo): Boolean {
+        val cell = IntArray(2)
+        val screen = launcher.accessibilityDelegate.findSpaceOnWorkspace(item, cell)
+        if (screen == -1) return false
+        // First of all, because a folder with a single app goes away, and everything that the database still has in it
+        launcher.modelWriter.moveItemInDatabase(item, CONTAINER_DESKTOP, screen, cell[0], cell[1])
+        folder.removeFolderContent(false, item)
+        // A new page isn't ready before the next frame
+        launcher.workspace.post { launcher.inflateAndBindItemWithAnimation(item) }
+        return true
+    }
 
     /** Puts the last app of a folder where the folder was. Returns false if the folder isn't there anymore. */
     @JvmStatic

@@ -607,7 +607,7 @@
     <string name="glass_access_allow">Autoriser</string>
     <string name="glass_access_question">Laisser le verre voir votre fond d\u2019écran\u00a0?</string>
     <string name="glass_access_steps">Android ne montre le fond d\u2019écran qu\u2019aux applis qui ont accès à tous les fichiers. Sans cet accès, ce verre ne peut ni flouter ni déformer votre fond d\u2019écran.\n\nActivez l\u2019interrupteur de %1$s sur l\u2019écran suivant, puis revenez.</string>
-    <string name="wallpaper_pick_description">Android ne montre au launcher qu’un fond d’écran défini ici. Choisis à nouveau ton image, et elle devient le fond de ton écran d’accueil.</string>
+    <string name="wallpaper_pick_description">Android ne montre au launcher qu\u2019un fond d\u2019écran défini ici. Choisissez à nouveau votre image, et elle devient le fond de votre écran d\u2019accueil.</string>
     <string name="glass_live_wallpaper">Android ne montre pas un fond d\u2019écran animé aux autres applis, le verre ne peut donc ni flouter ni déformer le vôtre. Cela fonctionne avec une image.</string>
     <string name="glass_color">Couleur</string>
     <string name="glass_color_description">La couleur que prend tout ce qui se trouve ici</string>
@@ -826,6 +826,8 @@
     <string name="whats_new_earlier">Afficher les changements précédents</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>Faites glisser les applis dans toutes les vues de dossier\nDans le cercle, l\u2019arc et le plein écran, appuyez longuement sur une appli et faites-la glisser\u00a0: sur une autre pour créer un dossier, dans un dossier, à un autre endroit ou sur l\u2019écran d\u2019accueil. Si vous appuyez longuement sans la déplacer, son menu s\u2019affiche.</item>
+        <item>\u00ab\u00a0Thème à partir de mon fond d\u2019écran\u00a0\u00bb connaît plus de fonds d\u2019écran\nIl reconnaît les couleurs d\u2019un fond d\u2019écran choisi en dehors du launcher, et les aperçus les montrent. Si votre téléphone n\u2019indique pas les couleurs, c\u2019est précisé.</item>
         <item>Des dossiers sur tout l\u2019écran\nOuvrez vos dossiers comme un écran entier d\u2019applis, directement sur le fond d\u2019écran. Vous trouverez cette option sous \u00ab\u00a0Dossiers\u00a0\u00bb, \u00ab\u00a0Ouvrir les dossiers en\u00a0\u00bb. Les dossiers peuvent aussi s\u2019ouvrir au milieu de l\u2019écran plutôt qu\u2019à l\u2019endroit où ils se trouvent.</item>
         <item>Des widgets dans tous les types de dossiers\nLe widget d\u2019un dossier apparaît maintenant aussi dans le cercle, l\u2019arc et le plein écran. Appuyez longuement dessus et faites glisser ses bords pour changer sa taille. Ajoutez-en un autre et ils partagent le même endroit\u00a0: balayez sur le côté pour passer de l\u2019un à l\u2019autre.</item>
         <item>Des dossiers dans les dossiers en glissant\nDans un dossier ouvert, faites glisser une appli sur une autre pour placer les deux dans un nouveau dossier.</item>
@@ -1201,7 +1203,7 @@
     <string name="themes_wallpaper_current">Revenir à mon fond d\u2019écran</string>
     <string name="themes_wallpaper_error">Le lanceur ne peut pas lire cette image</string>
     <string name="themes_wallpaper_hidden">Le lanceur ne peut pas voir votre fond d\u2019écran</string>
-    <string name="themes_wallpaper_hidden_description">Il ne connaît que les couleurs principales. S\u2019il peut aussi voir l\u2019image, les idées conviennent mieux et les aperçus sont réels. Android ne la montre qu\u2019aux applis qui ont accès à tous les fichiers.</string>
+    <string name="themes_wallpaper_hidden_description">S\u2019il peut voir l\u2019image, les idées conviennent mieux et les aperçus sont réels. Android ne la montre qu\u2019aux applis qui ont accès à tous les fichiers.</string>
     <string name="themes_wallpaper_live">Votre fond d\u2019écran est animé, le lanceur ne connaît donc que ses couleurs principales.</string>
     <string name="wallpaper_gray">Noir et blanc</string>
     <string name="wallpaper_detail_little">Calme, avec beaucoup d\u2019espace libre</string>
@@ -1957,4 +1959,7 @@
     <string name="app_opening_slide_in">Entrer par le côté</string>
     <string name="app_opening_fade">Fondu</string>
     <string name="app_opening_none">Aucune</string>
+    <string name="themes_wallpaper_unknown">Votre téléphone n\u2019indique pas les couleurs de votre fond d\u2019écran. Ces idées utilisent donc la couleur principale de votre téléphone.</string>
+    <string name="wallpaper_pick_mine">Choisir mon fond d\u2019écran</string>
+    <string name="wallpaper_from_pictures">Image pour l\u2019écran d\u2019accueil</string>
 </resources>

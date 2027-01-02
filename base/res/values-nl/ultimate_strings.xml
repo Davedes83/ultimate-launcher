@@ -814,6 +814,8 @@
     <string name="whats_new_earlier">Eerdere wijzigingen tonen</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>Sleep apps in elke mapweergave\nHoud in de cirkel, de boog en het volledige scherm een app vast en sleep hem: op een andere app voor een nieuwe map, in een map, naar een andere plek of naar het startscherm. Als je de app vasthoudt zonder te bewegen, zie je het menu.</item>
+        <item>\u2018Thema uit mijn achtergrondafbeelding\u2019 kent meer achtergronden\nHet herkent de kleuren van een achtergrond die je buiten de launcher hebt gekozen, en de voorbeelden laten ze zien. Als je telefoon de kleuren niet doorgeeft, staat dat erbij.</item>
         <item>Mappen over het hele scherm\nOpen je mappen als een heel scherm vol apps, direct op de achtergrond. Je vindt het onder \u201cMappen\u201d, \u201cMappen openen als\u201d. Mappen kunnen ook in het midden van het scherm openen in plaats van precies waar ze staan.</item>
         <item>Widgets in elk soort map\nDe widget van een map is nu ook te zien in de cirkel, de boog en het volledige scherm. Houd de widget vast en sleep aan de randen om de grootte te wijzigen. Voeg er nog een toe en ze delen dezelfde plek: veeg opzij om ertussen te wisselen.</item>
         <item>Mappen in mappen door te slepen\nSleep in een geopende map een app op een andere om ze samen in een nieuwe map te zetten.</item>
@@ -1189,7 +1191,7 @@
     <string name="themes_wallpaper_current">Terug naar mijn achtergrondafbeelding</string>
     <string name="themes_wallpaper_error">De launcher kan deze afbeelding niet lezen</string>
     <string name="themes_wallpaper_hidden">De launcher kan je achtergrondafbeelding niet zien</string>
-    <string name="themes_wallpaper_hidden_description">De launcher kent alleen de hoofdkleuren. Als die ook de afbeelding kan zien, passen de ideeën beter en zijn de voorbeelden echt. Android toont de afbeelding alleen aan apps met toegang tot alle bestanden.</string>
+    <string name="themes_wallpaper_hidden_description">Als de launcher de afbeelding kan zien, passen de ideeën beter en zijn de voorbeelden echt. Android toont de afbeelding alleen aan apps met toegang tot alle bestanden.</string>
     <string name="themes_wallpaper_live">Je hebt een live achtergrond, dus de launcher kent alleen de hoofdkleuren ervan.</string>
     <string name="wallpaper_gray">Zwart-wit</string>
     <string name="wallpaper_detail_little">Rustig, met veel vrije ruimte</string>
@@ -1945,4 +1947,7 @@
     <string name="app_opening_slide_in">Vanaf de zijkant inschuiven</string>
     <string name="app_opening_fade">Infaden</string>
     <string name="app_opening_none">Geen</string>
+    <string name="themes_wallpaper_unknown">Je telefoon geeft niet door welke kleuren er in je achtergrondafbeelding zitten, dus deze ideeën gebruiken de hoofdkleur van je telefoon.</string>
+    <string name="wallpaper_pick_mine">Mijn achtergrond kiezen</string>
+    <string name="wallpaper_from_pictures">Afbeelding voor het startscherm</string>
 </resources>

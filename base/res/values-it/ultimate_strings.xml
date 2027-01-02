@@ -826,6 +826,8 @@
     <string name="whats_new_earlier">Mostra le modifiche precedenti</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>Trascina le app in ogni vista delle cartelle\nNel cerchio, nell\u2019arco e a schermo intero, tieni premuta un\u2019app e trascinala: su un\u2019altra app per una nuova cartella, in una cartella, in un altro posto o nella schermata Home. Se la tieni premuta senza muoverla, compare il suo menu.</item>
+        <item>\u201cTema dal mio sfondo\u201d conosce più sfondi\nRiconosce i colori di uno sfondo scelto fuori dal launcher, e le anteprime li mostrano. Se il telefono non dice i colori, viene indicato.</item>
         <item>Cartelle a tutto schermo\nApri le cartelle come un\u2019intera schermata di app, direttamente sullo sfondo. Trovi l\u2019opzione in \u201cCartelle\u201d, \u201cApri le cartelle come\u201d. Le cartelle possono anche aprirsi al centro dello schermo invece che proprio dove si trovano.</item>
         <item>Widget in ogni tipo di cartella\nIl widget di una cartella ora si vede anche nel cerchio, nell\u2019arco e a schermo intero. Tienilo premuto e trascina i suoi bordi per cambiarne la dimensione. Aggiungine un altro e condivideranno lo stesso posto: scorri di lato per passare dall\u2019uno all\u2019altro.</item>
         <item>Cartelle dentro le cartelle trascinando\nIn una cartella aperta, trascina un\u2019app su un\u2019altra per metterle entrambe in una nuova cartella.</item>
@@ -1201,7 +1203,7 @@
     <string name="themes_wallpaper_current">Torna al mio sfondo</string>
     <string name="themes_wallpaper_error">Il launcher non può leggere questa immagine</string>
     <string name="themes_wallpaper_hidden">Il launcher non può vedere il tuo sfondo</string>
-    <string name="themes_wallpaper_hidden_description">Conosce solo i colori principali. Se può vedere anche l\u2019immagine, le idee sono più adatte e le anteprime sono reali. Android la mostra solo alle app con accesso a tutti i file.</string>
+    <string name="themes_wallpaper_hidden_description">Se può vedere l\u2019immagine, le idee sono più adatte e le anteprime sono reali. Android la mostra solo alle app con accesso a tutti i file.</string>
     <string name="themes_wallpaper_live">Il tuo sfondo è animato, quindi il launcher conosce solo i suoi colori principali.</string>
     <string name="wallpaper_gray">Bianco e nero</string>
     <string name="wallpaper_detail_little">Tranquillo, con molto spazio libero</string>
@@ -1957,4 +1959,7 @@
     <string name="app_opening_slide_in">Ingresso di lato</string>
     <string name="app_opening_fade">Dissolvenza</string>
     <string name="app_opening_none">Nessuna</string>
+    <string name="themes_wallpaper_unknown">Il telefono non dice quali colori ci sono nel tuo sfondo, quindi queste idee usano il colore principale del telefono.</string>
+    <string name="wallpaper_pick_mine">Scegli il mio sfondo</string>
+    <string name="wallpaper_from_pictures">Immagine per la schermata Home</string>
 </resources>

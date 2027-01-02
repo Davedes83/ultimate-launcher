@@ -28,6 +28,8 @@ and you can bring your home screen along from the launcher that you use now.
 
 </div>
 
+**1.2.1** is a small update with fixes for 1.2.0: dragging apps works in every folder view, and themes know the colors of more wallpapers.
+
 ## Features
 
 <div align="center">
@@ -41,7 +43,7 @@ and you can bring your home screen along from the launcher that you use now.
 - Your own number of rows and columns, and apps and folders that can be large, wide or tall. Apps in a large folder open with one tap
 - Folders open as a grid, a circle, an arc for your thumb, or over the whole screen, right where they are or in the middle
 - Widgets inside folders, one or several to swipe between, in the size you like
-- Folders inside folders, if you like it tidy
+- Folders inside folders, if you like it tidy: drag one app onto another in an open folder
 - Move, hide and add pages in the page manager, and choose the one that the home button opens
 - Stack several widgets in one place and swipe between them
 - Date, weather, rain, appointments, alarms and music at the top of the first page
@@ -133,7 +135,7 @@ shows step by step what the launcher can do, and "Quick setup" changes grid, doc
 
 ## Good to know
 - Google only lets launchers that came with the phone show Discover next to the home screen. Here, a swipe to the left page opens it in the Google app, or you choose the info page or another app for it.
-- Android doesn't show a live wallpaper to other apps, so glass can't bend one. With a picture it can.
+- Android doesn't show a live wallpaper to other apps, so glass can't bend one. With a picture it can, if the launcher has access to all files or you choose the picture through the launcher: "Ultimate Launcher" is in Android's list of wallpaper apps.
 - It has been tested most on phones with Android 16 and 17. If something looks wrong on your phone, please [open an issue](https://github.com/Davedes83/ultimate-launcher/issues). "Share problem report" under Settings > Check-up makes a file that helps, without your apps, folders or messages in it.
 
 ## Privacy

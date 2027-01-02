@@ -124,10 +124,13 @@ class ThemePainter private constructor(private val context: Context, theme: Them
 
     private fun loadCurrentWallpaper(): Bitmap {
         WallpaperPicture.load(context, width)?.let { return it.cropTo(width, height) }
-        // The launcher only knows its colors
-        val colors = WallpaperLook.get(context).mainColors.ifEmpty { listOf(0xFF5B6C8F.toInt(), 0xFF2B3550.toInt()) }
+        // The launcher only knows its colors, or not even these
+        val known = WallpaperLook.get(context).run { mainColors + colors }.distinct().take(3)
+        val colors = known.ifEmpty { listOf(ColorSource.Phone.getColor(context)) }
+        val end = ColorUtils.blendARGB(colors.last(), Color.BLACK, if (colors.size == 1) 0.5f else 0.2f)
+        val shades = (if (colors.size == 1) colors else colors.dropLast(1)) + end
         val result = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888)
-        paint.shader = LinearGradient(0f, 0f, width / 2f, height.toFloat(), colors.first(), ColorUtils.blendARGB(colors.last(), Color.BLACK, 0.2f), Shader.TileMode.CLAMP)
+        paint.shader = LinearGradient(0f, 0f, width / 2f, height.toFloat(), shades.toIntArray(), null, Shader.TileMode.CLAMP)
         Canvas(result).drawRect(0f, 0f, width.toFloat(), height.toFloat(), paint)
         paint.shader = null
         return result

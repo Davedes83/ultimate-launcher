@@ -583,7 +583,7 @@
     <string name="glass_access_allow">Izinkan</string>
     <string name="glass_access_question">Izinkan kaca melihat wallpaper Anda?</string>
     <string name="glass_access_steps">Android hanya menampilkan wallpaper ke aplikasi yang memiliki akses ke semua file. Tanpa akses itu, kaca ini tidak dapat memburamkan atau membengkokkan wallpaper Anda.\n\nAktifkan tombol untuk %1$s di layar berikutnya, lalu kembali.</string>
-    <string name="wallpaper_pick_description">Android hanya memperlihatkan wallpaper yang dipasang di sini kepada launcher. Pilih lagi gambarmu, dan gambar itu menjadi wallpaper layar utamamu.</string>
+    <string name="wallpaper_pick_description">Android hanya memperlihatkan wallpaper yang dipasang di sini kepada peluncur. Pilih lagi gambar Anda, dan gambar itu menjadi wallpaper layar utama Anda.</string>
     <string name="glass_live_wallpaper">Android tidak menampilkan wallpaper animasi ke aplikasi lain, jadi kaca tidak dapat memburamkan atau membengkokkannya. Dengan gambar, ini berfungsi.</string>
     <string name="glass_color">Warna</string>
     <string name="glass_color_description">Warna yang dipakai semua yang ada di sini</string>
@@ -802,6 +802,8 @@
     <string name="whats_new_earlier">Tampilkan perubahan sebelumnya</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>Tarik aplikasi di semua tampilan folder\nDi lingkaran, busur, dan layar penuh, tekan lama aplikasi lalu tarik: ke aplikasi lain untuk membuat folder baru, ke dalam folder, ke tempat lain, atau ke layar utama. Jika ditekan lama tanpa digeser, menunya akan muncul.</item>
+        <item>\u201cTema dari wallpaper saya\u201d mengenal lebih banyak wallpaper\nWarna wallpaper yang Anda pilih di luar peluncur kini dikenali dan tampil di pratinjau. Jika ponsel tidak memberi tahu warnanya, hal itu akan disebutkan.</item>
         <item>Folder selayar penuh\nBuka folder sebagai satu layar penuh aplikasi langsung di atas wallpaper. Anda dapat menemukannya di \u201cFolder\u201d, \u201cBuka folder sebagai\u201d. Folder juga dapat terbuka di tengah layar, bukan tepat di tempatnya berada.</item>
         <item>Widget di semua jenis folder\nWidget folder kini juga tampil di lingkaran, busur, dan layar penuh. Tekan lama lalu tarik tepinya untuk mengubah ukurannya. Tambahkan satu lagi dan keduanya berbagi tempat yang sama: geser ke samping untuk berpindah.</item>
         <item>Folder di dalam folder dengan menarik\nDi folder yang terbuka, tarik aplikasi ke aplikasi lain untuk menaruh keduanya di folder baru.</item>
@@ -1177,7 +1179,7 @@
     <string name="themes_wallpaper_current">Kembali ke wallpaper saya</string>
     <string name="themes_wallpaper_error">Peluncur tidak dapat membaca gambar ini</string>
     <string name="themes_wallpaper_hidden">Peluncur tidak dapat melihat wallpaper Anda</string>
-    <string name="themes_wallpaper_hidden_description">Peluncur hanya mengetahui warna utamanya. Jika gambarnya juga dapat dilihat, idenya lebih cocok dan pratinjaunya lebih nyata. Android hanya menampilkan gambar ke aplikasi yang memiliki akses ke semua file.</string>
+    <string name="themes_wallpaper_hidden_description">Jika gambarnya dapat dilihat, idenya lebih cocok dan pratinjaunya lebih nyata. Android hanya menampilkan gambar ke aplikasi yang memiliki akses ke semua file.</string>
     <string name="themes_wallpaper_live">Anda menggunakan wallpaper animasi, jadi peluncur hanya mengetahui warna utamanya.</string>
     <string name="wallpaper_gray">Hitam dan putih</string>
     <string name="wallpaper_detail_little">Tenang, dengan banyak ruang kosong</string>
@@ -1933,4 +1935,7 @@
     <string name="app_opening_slide_in">Geser masuk dari samping</string>
     <string name="app_opening_fade">Muncul perlahan</string>
     <string name="app_opening_none">Tidak ada</string>
+    <string name="themes_wallpaper_unknown">Ponsel Anda tidak memberi tahu warna apa saja yang ada di wallpaper Anda, jadi ide ini memakai warna utama ponsel Anda.</string>
+    <string name="wallpaper_pick_mine">Pilih wallpaper saya</string>
+    <string name="wallpaper_from_pictures">Gambar untuk layar utama</string>
 </resources>

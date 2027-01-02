@@ -6,6 +6,7 @@ import android.graphics.Bitmap
 import android.graphics.Color
 import androidx.annotation.StringRes
 import androidx.annotation.WorkerThread
+import app.ultimatelauncher.colors.ColorSource
 import app.ultimatelauncher.colors.averageColor
 import app.ultimatelauncher.wallpaper.SeedColors
 import app.ultimatelauncher.wallpaper.WallpaperLook
@@ -31,11 +32,12 @@ enum class Detail(@param:StringRes val label: Int) {
  * What a theme has to know about a wallpaper to go with it.
  *
  * @property colors the most important one is the first. Empty if everything is gray.
+ * @property areColorsKnown whether the [colors] are from the wallpaper. Otherwise it's the one of the phone.
  * @property detail of the whole picture, or null if the launcher only knows the colors.
  * @property detailAtDock the same for the lower part.
  * @property canHaveSymbols whether icons without a background are easy to see everywhere on it.
  */
-data class WallpaperTraits(val colors: List<Int>, val detail: Detail?, val detailAtDock: Detail?, val mood: Mood, val canHaveSymbols: Boolean) {
+data class WallpaperTraits(val colors: List<Int>, val detail: Detail?, val detailAtDock: Detail?, val mood: Mood, val canHaveSymbols: Boolean, val areColorsKnown: Boolean = true) {
 
     companion object {
         /** Large enough to see what is in the picture, and small enough to be fast. */
@@ -64,7 +66,9 @@ data class WallpaperTraits(val colors: List<Int>, val detail: Detail?, val detai
         fun ofCurrent(context: Context): WallpaperTraits {
             val (width, height) = context.getScreenSize()
             val picture = WallpaperPicture.load(context, WIDTH)?.cropTo(WIDTH, WIDTH * height / width)
-            return of(WallpaperLook.get(context).colors, picture)
+            val look = WallpaperLook.get(context)
+            if (look.areColorsKnown || picture != null) return of(look.colors, picture)
+            return of(listOf(ColorSource.Phone.getColor(context)), null).copy(areColorsKnown = false)
         }
 
         @WorkerThread

@@ -814,6 +814,8 @@
     <string name="whats_new_earlier">Frühere Änderungen anzeigen</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>Apps in jeder Ordneransicht ziehen\nHalte im Kreis, im Bogen und im Vollbild eine App gedrückt und ziehe sie: auf eine andere App für einen neuen Ordner, in einen Ordner, an einen anderen Platz oder auf den Startbildschirm. Hältst du sie gedrückt, ohne sie zu bewegen, erscheint ihr Menü.</item>
+        <item>\u201eDesign aus meinem Hintergrundbild\u201c kennt mehr Hintergrundbilder\nEs erkennt die Farben eines Hintergrundbilds, das du außerhalb des Launchers ausgewählt hast, und die Vorschauen zeigen sie. Wenn dein Smartphone die Farben nicht verrät, steht das dabei.</item>
         <item>Ordner über den ganzen Bildschirm\nÖffne deine Ordner als ganzen Bildschirm voller Apps direkt auf dem Hintergrundbild. Du findest das unter \u201eOrdner\u201c, \u201eOrdner öffnen als\u201c. Ordner können sich auch in der Mitte des Bildschirms öffnen statt genau dort, wo sie sind.</item>
         <item>Widgets in jeder Art von Ordner\nDas Widget eines Ordners ist jetzt auch im Kreis, im Bogen und im Vollbild zu sehen. Halte es gedrückt und ziehe an seinen Rändern, um die Größe zu ändern. Füge ein weiteres hinzu, und beide teilen sich denselben Platz: Wische zur Seite, um zwischen ihnen zu wechseln.</item>
         <item>Ordner in Ordnern durch Ziehen\nZiehe in einem geöffneten Ordner eine App auf eine andere, um beide in einen neuen Ordner zu legen.</item>
@@ -1189,7 +1191,7 @@
     <string name="themes_wallpaper_current">Zurück zu meinem Hintergrundbild</string>
     <string name="themes_wallpaper_error">Der Launcher kann dieses Bild nicht lesen</string>
     <string name="themes_wallpaper_hidden">Dein Hintergrundbild ist für den Launcher nicht sichtbar</string>
-    <string name="themes_wallpaper_hidden_description">Er kennt nur die Hauptfarben. Wenn er auch das Bild sehen kann, passen die Ideen besser und die Vorschauen sind echt. Android zeigt es nur Apps mit Zugriff auf alle Dateien.</string>
+    <string name="themes_wallpaper_hidden_description">Wenn er das Bild sehen kann, passen die Ideen besser und die Vorschauen sind echt. Android zeigt es nur Apps mit Zugriff auf alle Dateien.</string>
     <string name="themes_wallpaper_live">Du verwendest einen Live-Hintergrund, daher kennt der Launcher nur dessen Hauptfarben.</string>
     <string name="wallpaper_gray">Schwarz-weiß</string>
     <string name="wallpaper_detail_little">Ruhig, mit viel freier Fläche</string>
@@ -1945,4 +1947,7 @@
     <string name="app_opening_slide_in">Von der Seite hereinschieben</string>
     <string name="app_opening_fade">Einblenden</string>
     <string name="app_opening_none">Keine</string>
+    <string name="themes_wallpaper_unknown">Dein Smartphone sagt nicht, welche Farben in deinem Hintergrundbild sind, deshalb nutzen diese Ideen die Hauptfarbe deines Smartphones.</string>
+    <string name="wallpaper_pick_mine">Mein Hintergrundbild auswählen</string>
+    <string name="wallpaper_from_pictures">Bild für den Startbildschirm</string>
 </resources>

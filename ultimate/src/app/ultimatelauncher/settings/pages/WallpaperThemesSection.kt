@@ -39,6 +39,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.compose.LifecycleResumeEffect
 import app.ultimatelauncher.settings.UltimateSettings
 import app.ultimatelauncher.settings.ui.NoticeRow
 import app.ultimatelauncher.settings.ui.WarningRow
@@ -125,6 +126,11 @@ internal fun WallpaperThemesSection(s: UltimateSettings) {
     val scope = rememberCoroutineScope()
     val access = rememberWallpaperAccess()
     val changes by WallpaperLook.get(context).version.collectAsState()
+    LifecycleResumeEffect(Unit) {
+        // Maybe the phone knows the colors by now
+        WallpaperLook.get(context).refresh()
+        onPauseOrDispose { }
+    }
     LaunchedEffect(changes, access) { LastIdeas.update(context, s, access) }
     val picker = rememberLauncherForActivityResult(PickVisualMedia()) { chosen ->
         if (chosen != null) scope.launch { if (!LastIdeas.use(context, s, chosen)) context.tell(R.string.themes_wallpaper_error) }
@@ -139,6 +145,9 @@ internal fun WallpaperThemesSection(s: UltimateSettings) {
         }
     }
     Column(Modifier.fillMaxWidth().themeBackground()) {
+        if (picture == null && access == WallpaperAccess.BLOCKED) {
+            WallpaperNotice(text(R.string.themes_wallpaper_hidden), text(R.string.themes_wallpaper_hidden_description))
+        }
         LastIdeas.traits?.let { Findings(it, isPicked = picture != null) }
         ThemeGrid(themes, areOwn = false, isOneRow = true)
         Column(Modifier.padding(start = 16.dp, end = 16.dp, bottom = 16.dp), Arrangement.spacedBy(8.dp)) {
@@ -148,9 +157,7 @@ internal fun WallpaperThemesSection(s: UltimateSettings) {
                 OutlinedButton({ scope.launch { LastIdeas.useCurrent(context, s, access) } }, Modifier.fillMaxWidth()) { ButtonContent(Icons.Rounded.Wallpaper, text(R.string.themes_wallpaper_current)) }
             }
         }
-        if (picture == null && access == WallpaperAccess.BLOCKED) {
-            WallpaperNotice(text(R.string.themes_wallpaper_hidden), text(R.string.themes_wallpaper_hidden_description))
-        } else if (picture == null && access == WallpaperAccess.IMPOSSIBLE) {
+        if (picture == null && access == WallpaperAccess.IMPOSSIBLE && LastIdeas.traits?.areColorsKnown == true) {
             WarningRow(text(R.string.themes_wallpaper_live))
         }
     }
@@ -161,14 +168,15 @@ internal fun WallpaperThemesSection(s: UltimateSettings) {
 @Composable
 private fun Findings(traits: WallpaperTraits, isPicked: Boolean) = Column(Modifier.padding(start = 16.dp, top = 16.dp, end = 16.dp), Arrangement.spacedBy(8.dp)) {
     val colors = MaterialTheme.colorScheme
-    Text(text(if (isPicked) R.string.themes_wallpaper_in_picture else R.string.themes_wallpaper_in_current), style = MaterialTheme.typography.bodySmall, color = colors.onSurfaceVariant)
+    val title = if (isPicked) R.string.themes_wallpaper_in_picture else if (traits.areColorsKnown) R.string.themes_wallpaper_in_current else R.string.themes_wallpaper_unknown
+    Text(text(title), style = MaterialTheme.typography.bodySmall, color = colors.onSurfaceVariant)
     FlowRow(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalArrangement = Arrangement.spacedBy(6.dp), itemVerticalAlignment = Alignment.CenterVertically) {
         if (traits.colors.isNotEmpty()) {
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 traits.colors.forEach { Box(Modifier.size(22.dp).background(Color(it), CircleShape).border(1.dp, colors.onSurface.copy(alpha = 0.2f), CircleShape)) }
             }
         }
-        val words = listOfNotNull(R.string.wallpaper_gray.takeIf { traits.colors.isEmpty() }, traits.detail?.label).map { text(it) }
+        val words = listOfNotNull(R.string.wallpaper_gray.takeIf { traits.colors.isEmpty() && traits.areColorsKnown }, traits.detail?.label).map { text(it) }
         Text(words.joinToString(" · "), style = MaterialTheme.typography.labelLarge)
     }
 }

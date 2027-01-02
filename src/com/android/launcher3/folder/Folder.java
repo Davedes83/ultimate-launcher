@@ -1501,7 +1501,8 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
         int total = mInfo.getContents().size();
         for (int i = 0; i < total; i++) {
             ItemInfo itemInfo = mInfo.getContents().get(i);
-            if (verifier.updateRankAndPos(itemInfo, i)) {
+            // The database can have another rank than the item, for example after something was removed
+            if (verifier.updateRankAndPos(itemInfo, i) || !isBind) {
                 items.add(itemInfo);
             }
         }
@@ -2059,6 +2060,22 @@ public class Folder extends AbstractFloatingView implements ClipPathView, DragSo
 
         mActivityContext.getModelWriter().notifyItemModified(mInfo);
         mFolderIcon.onItemsChanged(animate);
+    }
+
+    /** Moves something in this folder to another place in the order of the user. */
+    public void moveFolderContent(ItemInfo item, int rank) {
+        List<ItemInfo> contents = mInfo.getContents();
+        if (!contents.remove(item)) return;
+        contents.add(Utilities.boundToRange(rank, 0, contents.size()), item);
+        updateItemLocationsInDatabaseBatch(false);
+        if (mContent.areViewsBound()) {
+            ArrayList<View> views = new ArrayList<>(getIconsInReadingOrder());
+            views.sort(Comparator.comparingInt(v -> contents.indexOf((ItemInfo) v.getTag())));
+            mContent.arrangeChildren(views);
+            mItemsInvalidated = true;
+        }
+        mActivityContext.getModelWriter().notifyItemModified(mInfo);
+        mFolderIcon.onItemsChanged(false);
     }
 
     /** Remove all matching app or shortcut. Does not change the DB. */

@@ -618,6 +618,8 @@
     <string name="glass_access_allow">Allow it</string>
     <string name="glass_access_question">Let the glass see your wallpaper?</string>
     <string name="glass_access_steps">Android only shows the wallpaper to apps with access to all files. Without it, this glass can\u2019t blur or bend your wallpaper.\n\nTurn on the switch for %1$s on the next screen, and then come back.</string>
+    <string name="wallpaper_pick_mine">Choose my wallpaper</string>
+    <string name="wallpaper_from_pictures">Picture for the home screen</string>
     <string name="wallpaper_pick_description">Android only shows the launcher a wallpaper that was set here. Choose your picture again, and it becomes the wallpaper of your home screen.</string>
     <string name="glass_live_wallpaper">Android doesn\u2019t show a live wallpaper to other apps, so the glass can\u2019t blur or bend yours. It works with a picture.</string>
     <string name="glass_color">Color</string>
@@ -847,6 +849,8 @@
     <string name="whats_new_earlier">Show earlier changes</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>Drag apps in every folder view\nIn the circle, the arc and the full screen, hold an app and drag it: onto another app for a new folder, into a folder, to another place, or to the home screen. Holding it without moving shows its menu.</item>
+        <item>Theme from my wallpaper knows more wallpapers\nIt notices the colors of a wallpaper that you chose outside the launcher, and the previews show them. If your phone doesn\u2019t tell the colors, it says so.</item>
         <item>Folders over the whole screen\nOpen your folders as a full screen of apps right on the wallpaper. You find it under \u201cFolders\u201d, \u201cOpen folders as\u201d. Folders can also open in the middle of the screen instead of right where they are.</item>
         <item>Widgets in every kind of folder\nThe widget of a folder now also shows in the circle, the arc and the full screen. Hold it and drag its edges to change its size. Add another one and they share the same place: swipe sideways to change between them.</item>
         <item>Folders inside folders by dragging\nIn an open folder, drag an app onto another one to put both into a new folder.</item>
@@ -1223,13 +1227,14 @@
     <string name="themes_wallpaper">Theme from my wallpaper</string>
     <string name="themes_wallpaper_description">Finds colors, icons and glass that go with the picture you have or like</string>
     <string name="themes_wallpaper_in_current">In your wallpaper</string>
+    <string name="themes_wallpaper_unknown">Your phone doesn\u2019t say which colors are in your wallpaper, so these ideas use the main color of your phone.</string>
     <string name="themes_wallpaper_in_picture">In your picture</string>
     <string name="themes_wallpaper_more">More ideas</string>
     <string name="themes_wallpaper_pick">Choose another picture</string>
     <string name="themes_wallpaper_current">Back to my wallpaper</string>
     <string name="themes_wallpaper_error">The launcher can\u2019t read this picture</string>
     <string name="themes_wallpaper_hidden">Your wallpaper is hidden from the launcher</string>
-    <string name="themes_wallpaper_hidden_description">It only knows the main colors. If it can see the picture too, the ideas fit better and the previews are real. Android only shows it to apps with access to all files.</string>
+    <string name="themes_wallpaper_hidden_description">If it can see the picture, the ideas fit better and the previews are real. Android only shows it to apps with access to all files.</string>
     <string name="themes_wallpaper_live">Your wallpaper is a live one, so the launcher only knows its main colors.</string>
     <string name="wallpaper_gray">Black and white</string>
     <string name="wallpaper_detail_little">Quiet, with a lot of free space</string>

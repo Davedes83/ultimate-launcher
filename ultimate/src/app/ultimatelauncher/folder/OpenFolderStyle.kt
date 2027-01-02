@@ -7,6 +7,7 @@ import kotlin.math.PI
 import kotlin.math.asin
 import kotlin.math.ceil
 import kotlin.math.cos
+import kotlin.math.hypot
 import kotlin.math.min
 import kotlin.math.sin
 
@@ -37,7 +38,16 @@ enum class OpenFolderStyle(@param:StringRes val label: Int) {
  * @property scale how large the icons are. With 1, they have their usual size.
  * @property pages the middle of each app. There's only more than one page if there are too many apps for the screen.
  */
-class RoundPlaces(val center: PointF, val radius: Float, val scale: Float, val pages: List<List<PointF>>)
+class RoundPlaces(val center: PointF, val radius: Float, val scale: Float, val pages: List<List<PointF>>) {
+
+    /** The number of the place on the [page] that is the closest to the [point], counted from the first page. Null if all are further away than the [reach]. */
+    fun findClosest(page: Int, point: PointF, reach: Float): Int? {
+        fun distance(place: PointF) = hypot(place.x - point.x, place.y - point.y)
+        val places = pages.getOrNull(page) ?: return null
+        val closest = places.indices.minByOrNull { distance(places[it]) }?.takeIf { distance(places[it]) < reach } ?: return null
+        return pages.take(page).sumOf { it.size } + closest
+    }
+}
 
 /**
  * Finds room for any number of apps. A few of them have a single ring. With more, the icons get a bit smaller or there's

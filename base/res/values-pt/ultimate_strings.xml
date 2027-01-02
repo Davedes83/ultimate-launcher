@@ -826,6 +826,8 @@
     <string name="whats_new_earlier">Mostrar mudanças anteriores</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>Arraste apps em todas as visualizações de pasta\nNo círculo, no arco e na tela cheia, mantenha um app pressionado e arraste-o: sobre outro app para criar uma pasta, para dentro de uma pasta, para outro lugar ou para a tela inicial. Se você mantiver o app pressionado sem movê-lo, o menu dele aparece.</item>
+        <item>\u201cTema do meu papel de parede\u201d conhece mais papéis de parede\nEle reconhece as cores de um papel de parede escolhido fora do launcher, e as prévias as mostram. Se o telefone não informar as cores, isso é avisado.</item>
         <item>Pastas na tela inteira\nAbra suas pastas como uma tela cheia de apps, direto sobre o papel de parede. Você encontra isto em \u201cPastas\u201d, \u201cAbrir pastas como\u201d. As pastas também podem abrir no meio da tela em vez de exatamente onde estão.</item>
         <item>Widgets em todo tipo de pasta\nO widget de uma pasta agora também aparece no círculo, no arco e na tela cheia. Mantenha-o pressionado e arraste as bordas para mudar o tamanho. Adicione outro e eles dividem o mesmo lugar: deslize para o lado para alternar entre eles.</item>
         <item>Pastas dentro de pastas ao arrastar\nEm uma pasta aberta, arraste um app sobre outro para colocar os dois em uma nova pasta.</item>
@@ -1201,7 +1203,7 @@
     <string name="themes_wallpaper_current">Voltar ao meu papel de parede</string>
     <string name="themes_wallpaper_error">O launcher não consegue ler esta imagem</string>
     <string name="themes_wallpaper_hidden">O launcher não pode ver seu papel de parede</string>
-    <string name="themes_wallpaper_hidden_description">Ele só conhece as cores principais. Se também puder ver a imagem, as ideias combinam melhor e as prévias são reais. O Android só a mostra a apps com acesso a todos os arquivos.</string>
+    <string name="themes_wallpaper_hidden_description">Se puder ver a imagem, as ideias combinam melhor e as prévias são reais. O Android só a mostra a apps com acesso a todos os arquivos.</string>
     <string name="themes_wallpaper_live">Seu papel de parede é animado, então o launcher só conhece as cores principais dele.</string>
     <string name="wallpaper_gray">Preto e branco</string>
     <string name="wallpaper_detail_little">Tranquilo, com muito espaço livre</string>
@@ -1957,4 +1959,7 @@
     <string name="app_opening_slide_in">Entrar pelo lado</string>
     <string name="app_opening_fade">Surgir aos poucos</string>
     <string name="app_opening_none">Nenhuma</string>
+    <string name="themes_wallpaper_unknown">Seu telefone não informa quais cores há no seu papel de parede, então estas ideias usam a cor principal do telefone.</string>
+    <string name="wallpaper_pick_mine">Escolher meu papel de parede</string>
+    <string name="wallpaper_from_pictures">Imagem para a tela inicial</string>
 </resources>

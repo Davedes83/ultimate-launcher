@@ -814,6 +814,8 @@
     <string name="whats_new_earlier">Vis tidligere endringer</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>Dra apper i alle mappevisninger\nI sirkelen, buen og fullskjerm holder du inne en app og drar den: over på en annen app for en ny mappe, inn i en mappe, til en annen plass eller til startskjermen. Holder du den inne uten å bevege den, vises menyen.</item>
+        <item>\u00abTema fra bakgrunnen min\u00bb kjenner flere bakgrunner\nDet oppdager fargene i en bakgrunn du har valgt utenfor launcheren, og forhåndsvisningene viser dem. Hvis telefonen ikke oppgir fargene, får du vite det.</item>
         <item>Mapper over hele skjermen\nÅpne mappene dine som en hel skjerm med apper rett på bakgrunnen. Du finner det under \u00abMapper\u00bb, \u00abÅpne mapper som\u00bb. Mapper kan også åpnes midt på skjermen i stedet for akkurat der de er.</item>
         <item>Moduler i alle slags mapper\nModulen til en mappe vises nå også i sirkelen, buen og fullskjerm. Hold den inne og dra i kantene for å endre størrelsen. Legg til en til, så deler de samme plass: Sveip til siden for å bytte mellom dem.</item>
         <item>Mapper i mapper ved å dra\nI en åpen mappe drar du en app over på en annen for å legge begge i en ny mappe.</item>
@@ -1189,7 +1191,7 @@
     <string name="themes_wallpaper_current">Tilbake til bakgrunnen min</string>
     <string name="themes_wallpaper_error">Launcheren kunne ikke lese dette bildet</string>
     <string name="themes_wallpaper_hidden">Launcheren kan ikke se bakgrunnen din</string>
-    <string name="themes_wallpaper_hidden_description">Den kjenner bare hovedfargene. Hvis den også kan se bildet, passer ideene bedre og forhåndsvisningen er mer virkelighetstro. Android viser bare bildet til apper med tilgang til alle filer.</string>
+    <string name="themes_wallpaper_hidden_description">Hvis den kan se bildet, passer ideene bedre og forhåndsvisningen er mer virkelighetstro. Android viser bare bildet til apper med tilgang til alle filer.</string>
     <string name="themes_wallpaper_live">Du har en levende bakgrunn, så launcheren kjenner bare hovedfargene i den.</string>
     <string name="wallpaper_gray">Svart og hvitt</string>
     <string name="wallpaper_detail_little">Rolig, med mye tom plass</string>
@@ -1945,4 +1947,7 @@
     <string name="app_opening_slide_in">Skyv inn fra siden</string>
     <string name="app_opening_fade">Ton inn</string>
     <string name="app_opening_none">Ingen</string>
+    <string name="themes_wallpaper_unknown">Telefonen din sier ikke hvilke farger som er i bakgrunnen din, så disse ideene bruker hovedfargen på telefonen.</string>
+    <string name="wallpaper_pick_mine">Velg bakgrunnen min</string>
+    <string name="wallpaper_from_pictures">Bilde til startskjermen</string>
 </resources>

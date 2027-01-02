@@ -826,6 +826,8 @@
     <string name="whats_new_earlier">Mostrar cambios anteriores</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>Arrastra aplicaciones en todas las vistas de carpeta\nEn el círculo, el arco y la pantalla completa, mantén pulsada una aplicación y arrástrala: sobre otra para crear una carpeta, a una carpeta, a otro lugar o a la pantalla de inicio. Si la mantienes pulsada sin moverla, aparece su menú.</item>
+        <item>\u00abTema de mi fondo de pantalla\u00bb conoce más fondos\nDetecta los colores de un fondo que hayas elegido fuera del launcher, y las vistas previas los muestran. Si tu teléfono no indica los colores, te avisa.</item>
         <item>Carpetas en toda la pantalla\nAbre tus carpetas como una pantalla entera de aplicaciones directamente sobre el fondo. Lo encontrarás en \u201cCarpetas\u201d, \u201cAbrir carpetas como\u201d. Las carpetas también pueden abrirse en el centro de la pantalla en lugar de justo donde están.</item>
         <item>Widgets en todo tipo de carpetas\nEl widget de una carpeta ahora también se ve en el círculo, en el arco y en pantalla completa. Mantenlo pulsado y arrastra sus bordes para cambiar el tamaño. Añade otro y compartirán el mismo lugar: desliza hacia los lados para cambiar de uno a otro.</item>
         <item>Carpetas dentro de carpetas al arrastrar\nEn una carpeta abierta, arrastra una aplicación sobre otra para poner las dos en una carpeta nueva.</item>
@@ -1201,7 +1203,7 @@
     <string name="themes_wallpaper_current">Volver a mi fondo de pantalla</string>
     <string name="themes_wallpaper_error">El lanzador no pudo leer esta imagen</string>
     <string name="themes_wallpaper_hidden">El lanzador no puede ver tu fondo de pantalla</string>
-    <string name="themes_wallpaper_hidden_description">Solo conoce los colores principales. Si también puede ver la imagen, las ideas encajan mejor y la vista previa es más realista. Android solo muestra la imagen a las aplicaciones con acceso a todos los archivos.</string>
+    <string name="themes_wallpaper_hidden_description">Si puede ver la imagen, las ideas encajan mejor y la vista previa es más realista. Android solo muestra la imagen a las aplicaciones con acceso a todos los archivos.</string>
     <string name="themes_wallpaper_live">Tienes un fondo animado, así que el lanzador solo conoce sus colores principales.</string>
     <string name="wallpaper_gray">Blanco y negro</string>
     <string name="wallpaper_detail_little">Tranquilo, con mucho espacio vacío</string>
@@ -1957,4 +1959,7 @@
     <string name="app_opening_slide_in">Entrar desde un lado</string>
     <string name="app_opening_fade">Aparecer gradualmente</string>
     <string name="app_opening_none">Ninguna</string>
+    <string name="themes_wallpaper_unknown">Tu teléfono no indica qué colores hay en tu fondo de pantalla, así que estas ideas usan el color principal del teléfono.</string>
+    <string name="wallpaper_pick_mine">Elegir mi fondo de pantalla</string>
+    <string name="wallpaper_from_pictures">Imagen para la pantalla de inicio</string>
 </resources>

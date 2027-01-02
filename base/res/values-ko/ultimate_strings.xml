@@ -802,6 +802,8 @@
     <string name="whats_new_earlier">이전 변경사항 표시</string>
     <!-- The first line is the title. -->
     <string-array name="whats_new">
+        <item>모든 폴더 보기에서 앱 드래그\n원형, 호, 전체 화면에서 앱을 길게 누른 채 드래그하세요. 다른 앱 위에 놓으면 새 폴더가 되고, 폴더 안이나 다른 자리, 홈 화면으로도 옮길 수 있습니다. 움직이지 않고 길게 누르면 메뉴가 표시됩니다.</item>
+        <item>\u201c내 배경화면으로 만드는 테마\u201d가 더 많은 배경화면을 인식\n런처 밖에서 선택한 배경화면의 색상도 인식하여 미리보기에 보여 줍니다. 휴대전화가 색상을 알려 주지 않으면 그렇다고 표시합니다.</item>
         <item>화면 전체를 채우는 폴더\n폴더를 배경화면 위에 바로 앱이 펼쳐지는 전체 화면으로 열 수 있습니다. \u201c폴더\u201d의 \u201c폴더 여는 방식\u201d에서 선택하세요. 폴더가 있는 자리 대신 화면 가운데에서 열 수도 있습니다.</item>
         <item>모든 종류의 폴더에 위젯\n이제 폴더의 위젯이 원형, 호, 전체 화면에도 표시됩니다. 길게 누르고 가장자리를 드래그하면 크기를 바꿀 수 있습니다. 하나 더 추가하면 같은 자리를 함께 사용하며, 옆으로 스와이프하여 전환합니다.</item>
         <item>드래그로 폴더 안에 폴더 만들기\n열린 폴더에서 앱을 다른 앱 위로 드래그하면 둘 다 새 폴더에 들어갑니다.</item>
@@ -1177,7 +1179,7 @@
     <string name="themes_wallpaper_current">내 배경화면으로 돌아가기</string>
     <string name="themes_wallpaper_error">런처가 이 사진을 읽을 수 없습니다</string>
     <string name="themes_wallpaper_hidden">런처가 배경화면을 볼 수 없습니다</string>
-    <string name="themes_wallpaper_hidden_description">주요 색상만 알 수 있습니다. 사진도 볼 수 있으면 아이디어가 더 잘 맞고 미리보기도 실제와 더 비슷합니다. Android는 모든 파일에 액세스할 수 있는 앱에만 사진을 보여 줍니다.</string>
+    <string name="themes_wallpaper_hidden_description">사진을 볼 수 있으면 아이디어가 더 잘 맞고 미리보기도 실제와 더 비슷합니다. Android는 모든 파일에 액세스할 수 있는 앱에만 사진을 보여 줍니다.</string>
     <string name="themes_wallpaper_live">라이브 배경화면을 사용 중이므로 런처는 주요 색상만 알 수 있습니다.</string>
     <string name="wallpaper_gray">흑백</string>
     <string name="wallpaper_detail_little">차분하고 여백이 많음</string>
@@ -1933,4 +1935,7 @@
     <string name="app_opening_slide_in">옆에서 슬라이드</string>
     <string name="app_opening_fade">서서히 나타나기</string>
     <string name="app_opening_none">없음</string>
+    <string name="themes_wallpaper_unknown">휴대전화가 배경화면의 색상을 알려 주지 않아 이 아이디어에는 휴대전화의 주요 색상을 사용합니다.</string>
+    <string name="wallpaper_pick_mine">내 배경화면 선택</string>
+    <string name="wallpaper_from_pictures">홈 화면용 사진</string>
 </resources>
